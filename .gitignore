@@ -1,0 +1,5 @@
+data/raw/*.zip
+*.key
+.env
+census_api_key
+__pycache__/
