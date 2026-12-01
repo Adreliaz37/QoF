@@ -432,6 +432,40 @@ in Pilsen now rather than improved health for long-time residents — the same c
 <p class="small">Full methods, provenance and verification: docs/health_methods_findings.md.</p>
 """))
 
+# ------------------------------------------------------------------ education (module 60)
+if (TAB / "cps_enrollment_by_area.csv").exists():
+    EXTRA_REFS += [
+        "Chicago Public Schools. (2017–2025). <i>Chicago Public Schools – School Profile Information</i> (SY2016-17 to SY2024-25) and <i>School Progress Reports</i> (SY2015-16 to SY2024-25) [Data sets]. Chicago Data Portal. Retrieved December 1, 2026.",
+        "Chicago Public Schools. (2012–2014). <i>Progress Report Cards</i> (SY2011-12 to SY2013-14) [Data sets: 9xs2-f89t, qemx-3d9f, 2m8w-izji]. Chicago Data Portal. Retrieved December 1, 2026.",
+    ]
+    pages.append(page(opener("", "Education & youth", "Enrollment fell 23% — exactly as fast as the number of children. English learners now make up half of students.", "Section") + f"""
+{fig("E1_enrollment_index", "Enrollment at CPS schools located in each area, indexed to SY2016-17 = 100.", "CPS School Profile Information, SY2016-17 to SY2024-25 (Chicago Data Portal)", 2.75, 52)}
+<div class="grid2 tight">
+<p><b>Enrollment.</b> The 15 CPS schools located in Pilsen enrolled 6,989 students in SY2016-17 and 5,403 in SY2024-25 (−22.7%; CPS −11.9%).
+Elementary fell 24% and high school 20% (Juarez 1,739 → 1,508). No school opened or closed. Resident children (ACS under-18) fell by the same
+proportion (−23%, significant), so the ratio of students in Pilsen schools to resident children barely moved (96 → 97 per 100):
+<b>the enrollment loss is demographic, not a loss of market share.</b></p>
+<p><b>Unit of analysis.</b> These are schools <i>located</i> in Pilsen, not the schools Pilsen children attend — student residence is not public.
+Profile files carry uncertain year labels (some counts may refer to the following school year); results were re-run with a one-year shift and
+conclusions do not change. SY2019-20 profiles and SY2019-21 progress reports were not published; the SY2023-24 progress file duplicates SY2022-23 and was excluded.</p>
+</div>
+{fig("E2_pilsen_enrollment_by_sector", "Pilsen enrollment by school type and level.", "CPS School Profile Information", 2.6)}
+"""))
+    pages.append(page(f"""
+{fig("E3_juarez_graduation", "Benito Juárez Community Academy five-year graduation rate vs CPS.", "CPS Progress Reports & Report Cards (Chicago Data Portal)", 2.75, 52)}
+{fig("E4_composition", "Student composition in Pilsen schools vs CPS: low-income (definition changes; SY2017-18 omitted), English learners and Hispanic students.", "CPS School Profile Information", 2.3)}
+<div class="grid2 tight">
+<p><b>Outcomes.</b> Juárez's graduation rate rose from 56.2% (class of 2011) to 80.9% (2016), fell below CPS in 2020–2022 and reached 86.6% in 2023 (CPS 85.6%).
+Freshman on-track was 86.0% (CPS 88.7%). Attendance fell from about 90% to 76–79% after 2020, in line with other CPS high schools. College enrollment was
+46.5% in 2022 (CPS 61.8%); a reported 79.5% for 2023 is a 33-point one-year jump and should be confirmed with CPS before use.</p>
+<p><b>Who the students are.</b> English learners rose from 31.5% to 51.4% of students in Pilsen schools (CPS 17.4% → 27.3%), with a jump in SY2024-25 consistent with
+recent newcomer arrivals. Low-income shares are not comparable over time because CPS changed its measure (SY2017-18 values are anomalous district-wide).
+<b>Implication:</b> a shrinking but increasingly English-learning student body — the opposite of the resident population's trend — points to schools as
+the main remaining anchor of Pilsen's immigrant families.</p>
+</div>
+<p class="small">Full methods and verification: docs/education_methods_findings.md. Blocked: cps.edu historical enrollment (2005–2016) and ISBE report cards.</p>
+"""))
+
 # ------------------------------------------------------------------ 17 crime
 pages.append(page(opener("07", "Public safety", "Still safer than the city average, but the margin has narrowed.", "Section") + f"""
 {fig("C1_rates_lws_vs_chicago_2007_2025", "Crime rates per 1,000 residents, Pilsen vs Chicago, 2007–2025.", "Chicago Crimes ijzp-q8t2; Census 2010/2020 population", 2.35, 75)}
@@ -595,7 +629,7 @@ sc = pd.DataFrame([
     ["Jobs 5", "Industrial vacancy from 11.7% to 9%", "Jobs located in Pilsen +31%; vacancy data not public", "Direction positive", "part"],
     ["Health 2", "+10% insurance enrollment, ages 18–64", "Uninsured working-age: 40.9% → 15.6%", "Met (policy-driven)", "met"],
     ["Health 5", "+10% green space", "Not measured in this edition", "Not yet assessed", "na"],
-    ["Education 1", "+20% enrollment at Pilsen schools", "Children fell from 24.7% to 16.7% of residents; CPS data next phase", "At risk", "miss"],
+    ["Education 1", "+20% enrollment at Pilsen schools", "Enrollment at the 15 CPS schools in Pilsen −22.7% (SY2016-17 → SY2024-25), tracking a −23% drop in resident children", "Not met", "miss"],
     ["Arts 4.4", "5 new murals in 5 years", "No public registry used", "Cannot assess", "na"],
     ["Coordination 1", "100% of resources on a community website", "Qualitative", "Ask PPC", "na"],
 ], columns=["Plan ref.", "2017 target", "Evidence 2026", "Assessment", "k"])
@@ -605,7 +639,7 @@ pages.append(page(opener("10", "The 2017 targets, scored", "Public data can scor
 {table(sc, "data-table scorecard")}
 <div class="callout soft"><b>Records requested from partners</b> to complete this scorecard: affordable units developed and preserved (TRP, SCH, ESDC);
 workshop and counseling participants (SCH, TRP); property-tax exemptions initiated (Alderman's office / Assessor); artists trained
-(ESDC, PACC); murals and public art (PACC, ElevArte); school enrollment by school (CPS).</div>
+(ESDC, PACC); murals and public art (PACC, ElevArte); historical enrollment 2005–2016 and student residence (CPS).</div>
 """))
 
 # ------------------------------------------------------------------ what to track
@@ -632,7 +666,7 @@ pages.append(page(opener("11", "What to track next", "A compact dashboard of ind
 <li><b>Add an AI & digital opportunity agenda</b> and repeat the community survey with a digital-skills module.</li>
 </ol></div>
 <div><h3>Next phase of this study</h3>
-<ul class="recs"><li>CPS enrollment and outcomes by school (plan Education section).</li>
+<ul class="recs"><li>CPS student residence data (where Pilsen children attend school), via data-sharing agreement.</li>
 <li>Chicago Health Atlas indicators (life expectancy, chronic disease).</li>
 <li>Cook County Assessor: sales, assessments and exemptions by parcel.</li>
 <li>Building permits and demolitions; repeat of the 18th Street walking survey.</li>
