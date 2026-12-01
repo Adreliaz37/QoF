@@ -3,7 +3,7 @@
 Revalidación, actualización y extensión del *Pilsen Quality-of-Life Plan* (UIC Great Cities Institute, 2017) con datos públicos del U.S. Census Bureau y del Portal de Datos de la Ciudad de Chicago.
 
 ## Estado
-**Documento principal (inglés, carta vertical, 26 págs.):** [`report/Pilsen_Ten_Years_On_2026.pdf`](report/Pilsen_Ten_Years_On_2026.pdf)
+**Documento principal (inglés, carta vertical, 27 págs.):** [`report/Pilsen_Ten_Years_On_2026.pdf`](report/Pilsen_Ten_Years_On_2026.pdf)
 
 | Módulo | Estado | Scripts | Documento |
 |---|---|---|---|
@@ -15,7 +15,8 @@ Revalidación, actualización y extensión del *Pilsen Quality-of-Life Plan* (UI
 | Seguridad pública 2007–2026 | ✅ | 20 | [`docs/public_safety_methods_findings.md`](docs/public_safety_methods_findings.md) |
 | Tecnología, acceso digital y preparación para AI | ✅ primera versión | 12, 15 | Reporte, sección 08 |
 | Documento editorial (HTML → PDF) | ✅ v1.0 | 40, 41 | `report/` |
-| CPS, Health Atlas, Assessor, BTOS (AI en empresas) | ⏳ siguiente fase | — | — |
+| Adopción de AI en empresas (Census BTOS: EE.UU., Illinois, metro Chicago, sector, tamaño) | ✅ | 50 | Reporte, p. 20 |
+| CPS, Health Atlas, Assessor | ⏳ siguiente fase | — | — |
 
 ### Reproducir
 ```
@@ -23,6 +24,7 @@ python3 scripts/10_geo_crosswalk.py && python3 scripts/11_census_fetch.py && pyt
 python3 scripts/13_verify_2017_plan.py && python3 scripts/14_tract_segmentation.py && python3 scripts/15_census_figures.py
 python3 scripts/01_business_licenses.py && python3 scripts/02_business_moves.py && python3 scripts/16_business_figures_en.py
 python3 scripts/20_public_safety.py && python3 scripts/30_lodes_jobs.py
+python3 scripts/50_btos_ai.py
 python3 scripts/40_build_report.py && node scripts/41_print_pdf.js
 ```
 Requiere `pandas matplotlib shapely scikit-learn` y Playwright (Chromium). Las descargas crudas del censo y LODES no se versionan (se regeneran con los scripts 11 y 30).

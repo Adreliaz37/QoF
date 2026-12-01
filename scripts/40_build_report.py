@@ -27,10 +27,12 @@ PILSEN, CHI = "Lower West Side (Pilsen)", "City of Chicago"
 # ------------------------------------------------------------------ components
 PAGE_NO = [0]
 SECTION = ["" ]
+TOCMAP = {}
 
 
 def page(body, cls="", folio=True):
     PAGE_NO[0] += 1
+    TOCMAP.setdefault(SECTION[0], PAGE_NO[0])
     f = (f'<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>{E(SECTION[0])}</span>'
          f'<span class="pn">{PAGE_NO[0]:02d}</span></div>') if folio else ""
     return f'<section class="page {cls}">{body}{f}</section>'
@@ -86,12 +88,14 @@ pages.append(page(f"""
 
 # ------------------------------------------------------------------ 2 about + contents
 SECTION[0] = "About this update"
-toc = [("At a glance", 3), ("Executive summary", 4), ("Study area, data and approach", 5), ("01 People", 6),
-       ("02 Income, education & work", 8), ("03 Housing", 9), ("04 Neighborhood change", 10),
-       ("05 Local economy & 18th Street", 12), ("06 Jobs & commuting", 15), ("07 Public safety", 17),
-       ("08 Technology, digital access & AI readiness", 18), ("09 Redline: verifying the 2017 plan", 20),
-       ("10 The 2017 targets, scored", 22), ("11 What to track next", 23), ("Methods & sources", 24)]
-toc_html = "".join(f'<li><span>{E(t)}</span><span class="dots"></span><span>{p:02d}</span></li>' for t, p in toc)
+TOC_ORDER = [("At a glance", "At a glance"), ("Executive summary", "Executive summary"), ("Study area, data and approach", "Study area, data and approach"),
+             ("01 People", "People"), ("02 Income, education & work", "Income, education & work"), ("03 Housing", "Housing"),
+             ("04 Neighborhood change", "Neighborhood change"), ("05 Local economy & 18th Street", "Local economy & 18th Street"),
+             ("06 Jobs & commuting", "Jobs & commuting"), ("07 Public safety", "Public safety"),
+             ("08 Technology, digital access & AI readiness", "Technology, digital access & AI readiness"),
+             ("09 Redline: verifying the 2017 plan", "Redline: verifying the 2017 plan"), ("10 The 2017 targets, scored", "The 2017 targets, scored"),
+             ("11 What to track next", "What to track next"), ("Methods & sources", "Methods & sources")]
+toc_html = "%%TOC%%"
 pages.append(page(f"""
 <div class="grid2 about">
   <div>
@@ -395,7 +399,7 @@ only 5.9% of jobs located in Pilsen (Chicago 25.6%), while 16.1% of resident wor
 Pilsen but works elsewhere.</p>
 </div>"""))
 ai = pd.DataFrame([
-    ["AI adoption by businesses", "Census Business Trends & Outlook Survey (BTOS) — biweekly AI-use questions since 2023", "Illinois / Chicago metro; by sector", "Ready to add (needs census.gov access)"],
+    ["AI adoption by businesses", "Census Business Trends & Outlook Survey (BTOS) — biweekly AI-use questions since 2023", "U.S., Illinois, Chicago metro; sector; firm size", "Included (next page)"],
     ["AI exposure of residents' jobs", "Occupation-level AI exposure scores (academic indices) × ACS occupations of residents (C24010)", "Community area / tract", "Proposed — method defined"],
     ["Digital skills & AI use by residents", "Short module in a new Pilsen Quality-of-Life survey (the 2016 survey had none)", "Pilsen", "Proposed — needs survey"],
     ["Home internet & devices", "ACS B28001/B28002", "Tract", "Included (p.18)"],
@@ -421,6 +425,28 @@ metro), and a survey module on digital skills — reported every two years.</div
 </div>
 {table(ai, "data-table compact")}
 """))
+
+# ------------------------------------------------------------------ BTOS AI adoption
+bt = pd.read_csv(TAB / "btos_ai_summary_latest6.csv").set_index("area")
+jm = pd.read_csv(TAB / "btos_ai_jobmix_weighted.csv").set_index(["base", "geo"]).weighted_ai_use
+ee = pd.read_csv(TAB / "btos_ai_employment_effects.csv").set_index(["q", "answer"]).est
+pages.append(page(f"""
+<div class="eyebrow">Technology & AI · Business adoption</div>
+<h2 class="serif big">One in four Chicago-area businesses now uses AI</h2>
+<p class="lede-sm">{bt.loc['Chicago metro','Uses AI now (Q7)']:.0f}% of Chicago-metro employer businesses used AI in the last two weeks (16% a year earlier; U.S. {bt.loc['United States','Uses AI now (Q7)']:.0f}%), and {bt.loc['Chicago metro','Employees use generative AI (Q8)']:.0f}% report employees using generative AI for work tasks.</p>
+{fig("A1_btos_ai_use_series", "Share of employer businesses using AI, and expecting to use it, Dec 2025 – Nov 2026.", "Census BTOS Q7, Q28 · National, State, Top 25 MSA files", 1.85)}
+{fig("A2_btos_ai_sector_size", "AI use by sector and by firm size (U.S., mean of the latest six cycles). Pilsen's largest employment sectors sit in the middle and bottom of the ranking.", "Census BTOS Q7 · Sector, Employment Size Class files", 2.15)}
+{fig("A3_ai_jobmix_index", "Expected AI adoption of the local job base: national sector rates weighted by 2024 jobs by sector.", "Census BTOS × LEHD LODES 8 (2024)", 1.35)}
+<div class="grid2 tight" style="font-size:7.9pt">
+<p><b>What this means for Pilsen.</b> Adoption is concentrated in information, professional services and finance (40–47%) and in large firms (42% at 250+
+employees, 24% at 1–4). The jobs located in Pilsen — logistics, wholesale, food service, health and administrative support — are in sectors
+with below-average adoption, and most of its 800 licensed businesses are small. Pilsen's job base therefore sits about five points below
+Chicago's on expected AI use (22% vs 27%), while its residents, who increasingly work downtown, are close to the city average (25% vs 26%).</p>
+<p><b>Jobs.</b> Nationally, among businesses reporting, {ee.loc[(9,'Increased')]:.0f}% said AI increased their headcount over six months and
+{ee.loc[(9,'Decreased')]:.1f}% that it decreased it — so far a modest employment effect. <b>Caveats:</b> the survey now labels AI "Super Intelligence (SI),
+formerly referred to as AI"; the current question (any business function) began in late 2025 and is not comparable with earlier, narrower BTOS
+estimates. Estimates are shares of firms, not workers; metro estimates carry standard errors of ±2–3 points.</p>
+</div>"""))
 
 # ------------------------------------------------------------------ 20-21 redline
 SECTION[0] = "Redline: verifying the 2017 plan"
@@ -575,6 +601,8 @@ pages.append(page("""
 </div>""", "backcover", folio=False))
 
 CSS = (ROOT / "report/report.css").read_text()
+toc_real = "".join(f'<li><span>{E(t)}</span><span class="dots"></span><span>{TOCMAP.get(k, 0):02d}</span></li>' for t, k in TOC_ORDER)
+pages = [pg.replace("%%TOC%%", toc_real) for pg in pages]
 doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>Pilsen, Ten Years On</title>
 <style>{CSS}</style></head><body>{''.join(pages)}</body></html>"""
 (OUT / "pilsen_ten_years_on.html").write_text(doc)
