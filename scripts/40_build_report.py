@@ -24,6 +24,12 @@ def v(geo, ind, year):
 
 PILSEN, CHI = "Lower West Side (Pilsen)", "City of Chicago"
 
+
+def cen(geo, ind, year):
+    """Decennial census value (complete count)."""
+    s_ = D[(D.geo == geo) & (D.indicator == ind) & (D.year == year) & D.source.str.startswith("Census")]
+    return s_.value.iloc[0] if len(s_) else float("nan")
+
 # ------------------------------------------------------------------ components
 PAGE_NO = [0]
 SECTION = ["" ]
@@ -152,7 +158,7 @@ rows = [("Latino share of residents", "Hispanic or Latino", 0, False),
         ("Working-age adults without health insurance", "Uninsured, age working-age (18/19–64)", 0, False),
         ("Median gross rent (2024 $)", "Median gross rent (2024 $)", 0, True),
         ("Renters paying 30%+ of income on housing", "Renters cost-burdened (30%+ of income)", 0, False),
-        ("Owner-occupied homes", "Owner-occupied households", 0, False),
+        ("Family households", "Family households", 0, False),
         ("Residents under 18", "Under 18", 0, False),
         ("Residents in computer, engineering & science jobs", "Computer, engineering & science occupations (employed residents)", 1, False),
         ("Workers who work from home", "Works from home (workers 16+)", 0, False)]
@@ -162,9 +168,10 @@ for lab, ind, d, m in rows:
     tiles += f'<div class="glance"><div class="gl">{E(lab)}</div><div class="gv"><span class="g0">{a}</span><span class="arrow">→</span><span class="g1">{b}</span></div><div class="gc">Chicago today: {c}</div></div>'
 pages.append(page(f"""
 <div class="eyebrow">At a glance</div>
-<h2 class="serif big">Pilsen changed faster in nine years than in the previous thirty</h2>
+<h2 class="serif big">Nine years that reshaped Pilsen</h2>
 <p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Of 43 indicators tested, 32 changed
-significantly (90% level, false-discovery rate controlled at 10%); the population total itself did not.</p>
+significantly (90% level, false-discovery rate controlled at 10%); the population total itself did not. Real median household income,
+which fell between 2000 and 2011–15, rose 68% in the nine years that followed.</p>
 <div class="glance-grid">{tiles}</div>
 <div class="grid3 small-stats">
   {stat("158 → 158", "Licensed storefronts on 18th Street", "2016 → 2026: stable count, new occupants")}
@@ -176,6 +183,12 @@ significantly (90% level, false-discovery rate controlled at 10%); the populatio
 
 # ------------------------------------------------------------------ 4 executive summary
 SECTION[0] = "Executive summary"
+TY31 = pd.read_csv(TAB / "tract_typology.csv")
+TY31 = TY31[TY31.ca_num == 31]
+TYC = TY31.typology.value_counts().to_dict()
+_rb = pd.read_csv(TAB / "robust_typology_pilsen.csv")
+_rb["gi"] = _rb["Gentrifying"] + _rb["Higher-income, intensifying"]
+RB_MIN, RB_MAX = int(_rb.gi.min()), int(_rb.gi.max())
 pages.append(page(f"""
 <div class="eyebrow">Executive summary</div>
 <h2 class="serif big">From a threatened Mexican port of entry to a neighborhood in transition</h2>
@@ -184,7 +197,8 @@ pages.append(page(f"""
 <p class="lede-sm">In 2017 the plan warned that rising housing costs and stagnant wages threatened Pilsen's Latino identity. The
 data since then show that the threat materialized — not through population collapse, but through replacement.</p>
 <h3>1. Fewer Latino residents, more households</h3>
-<p>Pilsen lost 16,300 Latino residents between 2000 and 2020 (39,144 → 23,974, Census). Since the plan's baseline the
+<p>Pilsen had {cen(PILSEN, "Hispanic or Latino population", 2000):,.0f} Latino residents in 2000 and {cen(PILSEN, "Hispanic or Latino population", 2020):,.0f} in 2020
+(Census) — a loss of {cen(PILSEN, "Hispanic or Latino population", 2000) - cen(PILSEN, "Hispanic or Latino population", 2020):,.0f}, or {(1 - cen(PILSEN, "Hispanic or Latino population", 2020) / cen(PILSEN, "Hispanic or Latino population", 2000)) * 100:.0f}%. Since the plan's baseline the
 Latino share fell from 80.5% to 68.2% while the number of households grew 23% (11,958 → 14,718) and housing units
 rose 17%. Households are smaller, younger adults and non-Latino White residents are more numerous, and children
 fell from one in four residents to one in six.</p>
@@ -193,10 +207,11 @@ fell from one in four residents to one in six.</p>
 first time. Bachelor's-degree attainment almost doubled (23% → 42%). Rent burden fell from 51% to 36% of renters. These are
 not mainly the same families doing better: the tract typology shows newcomers with higher incomes replacing
 lower-income Latino households.</p>
-<h3>3. The typology is unambiguous</h3>
-<p>All 11 Pilsen census tracts are either <b>gentrifying</b> (5) or <b>higher-income and intensifying</b> (4) or stable higher-income (2).
-Seven show a Latino displacement signal (Latino population down ≥10% and share down ≥5 points). Only one Pilsen tract
-still fits the "immigrant Mexican core" profile that describes 14 tracts in Little Village.</p>
+<h3>3. Every tract is gentrifying or already higher-income</h3>
+<p>Of Pilsen's {len(TY31)} census tracts, {TYC.get("Gentrifying", 0)} are <b>gentrifying</b>, {TYC.get("Higher-income, intensifying", 0)} are <b>higher-income and intensifying</b> and
+{TYC.get("Higher-income, stable", 0)} are higher-income and stable; none is low-income and stable. {int(TY31.latino_displacement_signal.sum())} show a Latino displacement signal
+(Latino population down ≥10% and share down ≥5 points). Under 18 alternative specifications, {RB_MIN}–{RB_MAX} tracts fall in the first two
+categories (Appendix A.8). Only one Pilsen tract still fits the "immigrant Mexican core" profile that describes 14 tracts in Little Village.</p>
 </div>
 <div>
 <h3>4. 18th Street held its count, not its character</h3>
@@ -210,8 +225,7 @@ residents, down from 4.8%. Pilsen residents increasingly commute to the Loop and
 <p>Crime rates in 2025 remain below the city average, but the gap has narrowed since 2007, and property crime in 2024 briefly
 exceeded the city rate.</p>
 <h3>7. The 2017 plan needs a corrected baseline</h3>
-<p>Of 66 figures checked, 34 are confirmed. Fifteen are corrected (including four mislabeled job sectors), 12 crime figures are
-re-defined because the plan mixed definitions, and five could not be reproduced or verified.</p>
+<p>%%REDLINE_SUMMARY%%</p>
 <div class="callout"><b>Implication.</b> The policy question has shifted from <i>preventing</i> gentrification to <i>governing</i> it:
 protecting the remaining Mexican immigrant households, legacy businesses and affordable units, and connecting residents to the jobs
 now located in their own neighborhood.</div>
@@ -309,16 +323,80 @@ Pilsen's change is driven by in-migration rather than by gains for long-time res
 
 # ------------------------------------------------------------------ 9 housing
 pages.append(page(opener("03", "Housing", "Real rents up 24% and home values up 38% since the plan's baseline — far faster than Chicago.", "Section") + f"""
-{fig("P6_housing_costs", "Median gross rent and median home value, 2024 dollars.", "Census 2000 SF3 H062/H084; ACS B25063/B25075", 2.4, "17–18")}
-{fig("P7_burden_ownership", "Cost-burdened renters and owner-occupancy, 2011–15 (grey) to 2020–24.", "ACS B25070, B25003", 2.4, "17–18")}
+{fig("P6_housing_costs", "Median gross rent and median home value, 2024 dollars.", "Census 2000 SF3 H062/H084; ACS B25063/B25075", 2.05, "17–18")}
+{fig("P7_burden_ownership", "Cost-burdened renters and owner-occupancy, 2011–15 (grey) to 2020–24 (ACS estimates; see the note on ownership below).", "ACS B25070, B25003", 2.05, "17–18")}
 <div class="grid2 tight">
 <p><b>Lower burden is not more affordability.</b> The share of renters paying 30%+ of income fell from 51% to 36% — now well below
-Chicago (48%) — because higher-income renters arrived, not because rents fell. Ownership rose from 27% to 32% as
-new condominiums were added (housing units +2,360).</p>
+Chicago (48%) — because higher-income renters arrived, not because rents fell.</p>
+<p><b>Ownership: read with care.</b> The ACS suggests owner-occupancy rose from {v(PILSEN, "Owner-occupied households", 2015):.0f}% to {v(PILSEN, "Owner-occupied households", 2024):.0f}% (±3), but the
+complete-count censuses found {cen(PILSEN, "Owner-occupied households", 2010):.1f}% in 2010 and {cen(PILSEN, "Owner-occupied households", 2020):.1f}% in 2020 — no change. The ACS has run several points above
+the census in Pilsen since 2006–10, so neither its level nor its apparent rise should be relied on. Occupied units grew from
+{cen(PILSEN, "Households", 2010):,.0f} to {cen(PILSEN, "Households", 2020):,.0f} between the two censuses (+{(cen(PILSEN, "Households", 2020) / cen(PILSEN, "Households", 2010) - 1) * 100:.0f}%).</p>
 <div class="callout soft"><b>Affordable inventory.</b> The City's affordable rental list shows <b>352 supported units in 15
 properties</b> in Pilsen, 13 of them owned or managed by The Resurrection Project, and only <b>11 units under the Affordable
 Requirements Ordinance</b> — far from the plan's target of 250 inclusionary units (p.20).</div>
 </div>"""))
+
+# ------------------------------------------------------------------ property market & assessment (module 80)
+PROPERTY_REFS = []
+if (TAB / "property_sales_medians.csv").exists():
+    PROPERTY_REFS = [
+        "Bailey, M. J., Muth, R. F., & Nourse, H. O. (1963). A regression method for real estate price index construction. <i>Journal of the American Statistical Association, 58</i>(304), 933–942.",
+        "Case, K. E., & Shiller, R. J. (1989). The efficiency of the market for single-family homes. <i>American Economic Review, 79</i>(1), 125–137.",
+        "International Association of Assessing Officers. (2013). <i>Standard on ratio studies</i>. IAAO.",
+        "Cook County Assessor's Office. (2026). <i>Assessor – Parcel Sales</i> [wvhk-k5uv]; <i>Assessed Values</i> [uzyt-m557]; <i>Parcel Universe (Historical)</i> [nj4t-kc8j]; <i>Residential characteristics</i> [x54s-btds, 3r7i-mrz4]. Cook County Open Data. Retrieved December 1, 2026.",
+        "Cook County Recorder of Deeds. (2015). <i>Foreclosures, 2011–March 2015</i> [epxa-9ihc, 9br9-dhca, nk2q-7kjv]. Cook County Open Data. Retrieved December 1, 2026.",
+    ]
+    PS_ = pd.read_csv(TAB / "property_sales_medians.csv"); PS_ = PS_[PS_["filter"] == "arms_length"]
+    ALLC = "All (SF + 2-6 flat + condo)"
+
+    def ps(geo, yr, cls=ALLC, col="median_2024usd"):
+        return PS_[(PS_.geo == geo) & (PS_.year == yr) & (PS_.class_group == cls)][col].iloc[0]
+
+    k = lambda x: f"${x/1000:,.0f}k"
+    RSI = pd.read_csv(TAB / "property_repeat_sales_index.csv"); RSI = RSI[RSI.year == 2025].set_index("geo")
+    STK = pd.read_csv(TAB / "property_stock_by_class.csv"); STK = STK[STK.geo == PILSEN].set_index(["class_group", "year"]).n_pins
+    CB = pd.read_csv(TAB / "property_corporate_buyers.csv"); CB = CB[CB.class_group == "All"].set_index(["geo", "year"])
+    RSY = pd.read_csv(TAB / "property_ratio_study.csv"); RSY = RSY[RSY.geo == PILSEN].set_index("year")
+    TRI = pd.read_csv(TAB / "property_acs_triangulation.csv"); TRI = TRI[TRI.geo == PILSEN].set_index("window")
+    CCV = pd.read_csv(TAB / "property_condo_conversions.csv"); CCV = CCV[CCV.geo == PILSEN]
+    PPSF = pd.read_csv(TAB / "property_price_per_sqft.csv"); PPSF = PPSF[PPSF.class_group == "2-6 flat"].set_index(["geo", "year"]).median_ppsf_2024usd
+    FCL = pd.read_csv(TAB / "property_foreclosure_taxsale_2011_2014.csv"); FCL = FCL[FCL.geo == PILSEN].set_index("year").filings_per_200_parcels
+    real_p = (ps(PILSEN, 2024) / ps(PILSEN, 2016) - 1) * 100
+    real_c = (ps(CHI, 2024) / ps(CHI, 2016) - 1) * 100
+    pages.append(page(opener("", "Property market & assessment", f"Homes that sell in Pilsen cost {real_p:.0f}% more in real terms than in 2016 — and assessments weigh hardest on lower-priced homes.", "Section · New in this edition") + f"""
+{fig("R1_median_sale_prices_by_class", "Median arm's-length sale price by property class, 2024 dollars, with bootstrap 95% confidence intervals. Cells with fewer than 20 sales are suppressed.", "Cook County Assessor, Parcel Sales wvhk-k5uv", 2.75, 17)}
+<div class="grid2 tight">
+<p><b>Prices.</b> The median arm's-length residential sale in Pilsen rose from {k(ps(PILSEN, 2016))} in 2016 (95% CI {k(ps(PILSEN, 2016, col="ci_lo_2024usd"))}–{k(ps(PILSEN, 2016, col="ci_hi_2024usd"))};
+n = {ps(PILSEN, 2016, col="n_sales"):.0f}) to {k(ps(PILSEN, 2024))} in 2024 ({k(ps(PILSEN, 2024, col="ci_lo_2024usd"))}–{k(ps(PILSEN, 2024, col="ci_hi_2024usd"))}; n = {ps(PILSEN, 2024, col="n_sales"):.0f}), +{real_p:.0f}% in 2024 dollars;
+Chicago rose {real_c:.0f}% ({k(ps(CHI, 2016))} → {k(ps(CHI, 2024))}). The 2025 median was {k(ps(PILSEN, 2025, col="median_nominal"))} (nominal; n = {ps(PILSEN, 2025, col="n_sales"):.0f}).
+Two-to-six-flat buildings — the core of Pilsen's housing stock — sold for {k(ps(PILSEN, 2016, "2-6 flat"))} in 2016 and {k(ps(PILSEN, 2024, "2-6 flat"))} in 2024
+(${PPSF[(PILSEN, 2016)]:.0f} → ${PPSF[(PILSEN, 2025)]:.0f} per square foot by 2025; Chicago ${PPSF[(CHI, 2016)]:.0f} → ${PPSF[(CHI, 2025)]:.0f}).</p>
+<p><b>Same homes, resold.</b> A repeat-sales index, which holds the mix of properties constant (Bailey, Muth & Nourse, 1963; Case & Shiller, 1989),
+puts Pilsen at {RSI.loc[PILSEN, "index_2016_100"]:.0f} in 2025 (2016 = 100; 95% CI {RSI.loc[PILSEN, "ci_lo"]:.0f}–{RSI.loc[PILSEN, "ci_hi"]:.0f}; {RSI.loc[PILSEN, "n_pairs"]:.0f} sale pairs) against {RSI.loc[CHI, "index_2016_100"]:.0f} for Chicago.
+Several neighbors rose faster — Little Village {RSI.loc["South Lawndale (Little Village)", "index_2016_100"]:.0f}, McKinley Park {RSI.loc["McKinley Park", "index_2016_100"]:.0f}, Brighton Park {RSI.loc["Brighton Park", "index_2016_100"]:.0f} —
+so Pilsen's appreciation is part of a wider Southwest Side wave whose frontier has moved beyond it.</p>
+</div>
+{fig("R2_repeat_sales_index", "Repeat-sales price index (2016 = 100, nominal), with bootstrap confidence bands.", "Cook County Assessor, Parcel Sales; pairs of arm's-length sales of the same parcel", 2.6)}
+"""))
+    pages.append(page(f"""
+{fig("R3_flat_stock_and_corporate_buyers", "Stock of two-to-six-flat buildings and condominiums, and share of purchases by companies (LLC, Inc., trusts excluded).", "Cook County Assessor, Assessed Values uzyt-m557 and Parcel Sales", 2.9)}
+{fig("R4_assessment_ratio_study", "Assessment ratio study: level (median ratio), uniformity (COD) and vertical equity (PRD).", "Cook County Assessor; IAAO (2013) standards", 2.75)}
+<div class="grid2 tight" style="font-size:8pt">
+<p><b>Stock and buyers.</b> The number of two-to-six-flat buildings was stable ({STK[("2-6 flat", 2016)]:,.0f} in 2016, {STK[("2-6 flat", 2025)]:,.0f} in 2025) while condominium units rose
+from {STK[("Condominium", 2016)]:,.0f} to {STK[("Condominium", 2025)]:,.0f} and condominium buildings from {STK[("Condo buildings (PIN10s)", 2016)]:,.0f} to {STK[("Condo buildings (PIN10s)", 2025)]:,.0f}.
+Of {CCV.new_condo_buildings.sum():.0f} condominium buildings created since 2011, {CCV.new_condo_bldgs_new_construction.sum():.0f} were new construction and {CCV.new_condo_bldgs_conversion.sum():.0f} conversions of older buildings.
+Companies bought {CB.loc[(PILSEN, 2017), "share"] * 100:.0f}% of the homes sold in Pilsen in 2017 (95% CI {CB.loc[(PILSEN, 2017), "ci_lo"] * 100:.0f}–{CB.loc[(PILSEN, 2017), "ci_hi"] * 100:.0f}%; Chicago {CB.loc[(CHI, 2017), "share"] * 100:.0f}%)
+and {CB.loc[(PILSEN, 2025), "share"] * 100:.0f}% in 2025 (Chicago {CB.loc[(CHI, 2025), "share"] * 100:.0f}%).</p>
+<p><b>Assessments.</b> By IAAO standards Pilsen's assessments are neither uniform nor neutral: in 2025 the coefficient of dispersion was {RSY.loc[2025, "cod"]:.0f}
+(standard: ≤ 15) and the price-related differential {RSY.loc[2025, "prd"]:.2f} (95% CI {RSY.loc[2025, "prd_lo"]:.2f}–{RSY.loc[2025, "prd_hi"]:.2f}; standard: 0.98–1.03), meaning lower-priced
+homes are assessed at a higher share of their sale price than expensive ones. Both measures improved since 2016 ({RSY.loc[2016, "cod"]:.0f}; {RSY.loc[2016, "prd"]:.2f}).
+<b>Triangulation:</b> homes that sold in 2011–15 went for {TRI.loc["2011-2015", "ratio_sale_to_acs"] * 100:.0f}% of the value owners reported to the ACS; in 2020–24, for {TRI.loc["2020-2024", "ratio_sale_to_acs"] * 100:.0f}% —
+the market now prices Pilsen above what long-time owners believe their homes are worth.</p>
+</div>
+<p class="small"><b>Plan targets.</b> Foreclosure filings fell from {FCL[2011]:.1f} to {FCL[2014]:.1f} per 200 parcels between 2011 and 2014 (target: 1), after which the Recorder's public files end.
+Property-tax exemptions and freezes cannot be scored: no parcel-level exemption data are published. Full methods: docs/property_methods_findings.md.</p>
+"""))
 
 # ------------------------------------------------------------------ 10-11 neighborhood change
 thr = json.load(open(TAB / "tract_typology_thresholds.json"))
@@ -367,15 +445,19 @@ pages.append(page(f"""
 {fig("B4_spanish_names", "Share of establishments with Spanish-language names — a proxy for Mexican/Latino-identified commerce.", "Chicago Business Licenses; name-based indicator (see Methods)", 2.3)}
 {fig("B5_18th_followup", "Follow-up of the 2016 walking inventory of 18th Street (plan Appendix B).", "Plan App. B matched to licenses by address ±4 and name similarity", 2.0, "95–98")}
 """))
+FT = pd.read_csv(TAB / "biz_moves_flow_tests.csv")
 pages.append(page(f"""
 <div class="grid-side">
 <div class="side">
 <div class="eyebrow">Relocations</div>
-<h3 class="serif">Fewer moves within Pilsen, more arrivals from the center</h3>
-<p>Matching each business's city-wide license history identifies 386 relocations since 2006.</p>
-<p>Moves <i>within</i> Pilsen fell from 100 (2006–16) to 44 (2017–26): a business losing its space now tends to close or leave.</p>
-<p>Among departures, the share going to the Latino southwest (Little Village, Back of the Yards, Brighton Park, McKinley Park,
-Bridgeport) fell from 57% to 38%. Among arrivals, the share coming from central and North Side areas rose from 47% to 59%.</p>
+<h3 class="serif">Fewer moves within Pilsen, fewer departures to the Latino southwest</h3>
+<p>Matching each business's city-wide license history identifies {len(pd.read_csv(TAB / "biz_moves.csv"))} relocations since 2006.</p>
+<p>Moves <i>within</i> Pilsen fell from {FT.loc[2, "k_2006_16"]:.0f} in 2006–16 ({FT.loc[2, "share_2006_16"]:.1f} a year) to {FT.loc[2, "k_2017_26"]:.0f} in 2017–26 ({FT.loc[2, "share_2017_26"]:.1f} a year):
+a business losing its space now tends to close or leave.</p>
+<p>Among departures, the share going to Southwest Side community areas (Little Village, Back of the Yards, Brighton Park, McKinley Park,
+Bridgeport and others) fell from {FT.loc[0, "share_2006_16"]:.0f}% ({FT.loc[0, "k_2006_16"]:.0f} of {FT.loc[0, "n_2006_16"]:.0f}) to {FT.loc[0, "share_2017_26"]:.0f}% ({FT.loc[0, "k_2017_26"]:.0f} of {FT.loc[0, "n_2017_26"]:.0f};
+Fisher exact p = {FT.loc[0, "p_fisher"]:.2f}). Among arrivals, the share from central and North Side areas rose from {FT.loc[1, "share_2006_16"]:.0f}% to {FT.loc[1, "share_2017_26"]:.0f}%,
+a difference that is <b>not statistically significant</b> (p = {FT.loc[1, "p_fisher"]:.2f}) with {FT.loc[1, "n_2006_16"]:.0f} and {FT.loc[1, "n_2017_26"]:.0f} cases.</p>
 <p class="small">Counts are a lower bound: moves with a new owner and a new name are not detected.</p>
 </div>
 <div>{fig("B6_relocations", "Business relocations by period.", "Chicago Business Licenses, same accounts citywide (46,483 records)", 2.35)}
@@ -397,7 +479,7 @@ pages.append(page(f"""
 """))
 
 # ------------------------------------------------------------------ health (module 70)
-EXTRA_REFS = []
+EXTRA_REFS = list(PROPERTY_REFS)
 if (TAB / "health_change_baseline_latest.csv").exists():
     EXTRA_REFS += [
         "Chicago Department of Public Health. (2026). <i>Chicago Health Atlas</i> [Data set; API v1]. Retrieved December 1, 2026, from chicagohealthatlas.org.",
@@ -576,6 +658,10 @@ for fn, topic in [("health_verification_2017.csv", "Health"), ("cps_verification
     if (TAB / fn).exists():
         for r in pd.read_csv(TAB / fn).itertuples():
             st = str(r.status)
+            for long_, short_ in [("Not verifiable", "Not verifiable"), ("Triangulated", "Triangulated"), ("Context", "Context only"),
+                                  ("Not reproduced", "Not reproduced"), ("Not met", "Not met"), ("Confirmed", "Confirmed"), ("Corrected", "Corrected")]:
+                if st.startswith(long_):
+                    st = short_
             k = "confirmed" if st.startswith(("Confirmed", "Met")) else "corrected" if st.startswith(("Corrected", "Not met", "Not reproduced")) else "not"
             p_, o_ = (f"<del>{E(str(r.plan_value))}</del>", f"<ins>{E(str(r.recomputed))[:140]}</ins>") if k == "corrected" else (E(str(r.plan_value)), E(str(r.recomputed))[:140])
             R.append([topic, E(str(r.indicator)), p_, o_, E(str(r.plan_page)), f'<span class="st {k}">{E(st)}</span>', E(str(r.primary_source))[:80]])
@@ -601,7 +687,7 @@ def _lines(row):
     return max(1, max(-(-len(t) // w) for t, w in zip(txt, widths)))
 import re
 rest = RT.iloc[17:]
-BUDGET = 52
+BUDGET = 48
 chunks, cur, used = [], [], 0
 for _, r in rest.iterrows():
     h = _lines(r.values) + 0.6
@@ -622,13 +708,14 @@ SECTION[0] = "The 2017 targets, scored"
 sc = pd.DataFrame([
     ["Housing 1.1", "Develop 75 affordable units with CHA vouchers / LIHTC (5 yrs)", "No public build dates; city lists 352 supported units in CA 31", "Cannot assess — request TRP/SCH records", "na"],
     ["Housing 1.2", "250 affordable units via 21% inclusionary zoning (3 yrs)", "City ARO inventory lists 11 ARO units in CA 31", "Far below target", "miss"],
-    ["Housing 4.2", "Foreclosure rate 1 per 200 parcels (5 yrs)", "Not in public portal at CA level", "Cannot assess", "na"],
-    ["Housing 4.5", "500 property-tax exemptions/freezes (5 yrs)", "Cook County Assessor exemption data (next phase)", "Not yet assessed", "na"],
+    ["Housing 3.1", "Preserve 75 two-to-seven-unit properties (5 yrs)", "Stock of 2–6 flat buildings stable: 3,491 (2016) → 3,513 (2025); cannot be attributed to the program", "Context only", "na"],
+    ["Housing 4.2", "Foreclosure rate 1 per 200 parcels (5 yrs)", "Filings per 200 parcels: 4.05 (2011) → 2.04 (2014); Recorder data on the portal end in March 2015", "Cannot assess (baseline only)", "na"],
+    ["Housing 4.5", "500 property-tax exemptions/freezes (5 yrs)", "No parcel-level exemption data on the open portal; the tax-code table suppresses 88% of Pilsen rows", "Cannot assess", "na"],
     ["Jobs 3", "Reduce 18th St vacancy rate to 5%", "Licensed storefronts flat at 158; vacancy needs a walking survey", "Cannot assess — repeat survey", "na"],
     ["Jobs 5", "+5% residents employed in the Pilsen Industrial Corridor", "Residents working in Pilsen: 6.3% (2014) → 5.8% (2024)", "Not met", "miss"],
     ["Jobs 5", "Industrial vacancy from 11.7% to 9%", "Jobs located in Pilsen +31%; vacancy data not public", "Direction positive", "part"],
     ["Health 2", "+10% insurance enrollment, ages 18–64", "Uninsured working-age: 40.9% → 15.6%", "Met (policy-driven)", "met"],
-    ["Health 5", "+10% green space", "Not measured in this edition", "Not yet assessed", "na"],
+    ["Health 5", "+10% green-space ratio", "Park acres per 1,000 residents +6% (2010 → 2020), only because population fell; no new Park District acreage", "Not met", "miss"],
     ["Education 1", "+20% enrollment at Pilsen schools", "Enrollment at the 15 CPS schools in Pilsen −22.7% (SY2016-17 → SY2024-25), tracking a −23% drop in resident children", "Not met", "miss"],
     ["Arts 4.4", "5 new murals in 5 years", "No public registry used", "Cannot assess", "na"],
     ["Coordination 1", "100% of resources on a community website", "Qualitative", "Ask PPC", "na"],
@@ -667,10 +754,10 @@ pages.append(page(opener("11", "What to track next", "A compact dashboard of ind
 </ol></div>
 <div><h3>Next phase of this study</h3>
 <ul class="recs"><li>CPS student residence data (where Pilsen children attend school), via data-sharing agreement.</li>
-<li>Chicago Health Atlas indicators (life expectancy, chronic disease).</li>
-<li>Cook County Assessor: sales, assessments and exemptions by parcel.</li>
-<li>Building permits and demolitions; repeat of the 18th Street walking survey.</li>
-<li>Business AI adoption (Census BTOS) for Illinois and Chicago.</li></ul></div>
+<li>Parcel-level property-tax exemptions and bills (Cook County PTAXSIM), to score the plan's tax-relief targets.</li>
+<li>Building permits and demolitions; a repeat of the 18th Street walking survey with the 2016 protocol.</li>
+<li>A new community survey (the 2016 survey was not repeated), with a digital-skills and AI module.</li>
+<li>Partner program records for the targets that public data cannot score.</li></ul></div>
 </div>"""))
 
 # ------------------------------------------------------------------ methodological appendix
@@ -690,6 +777,13 @@ pages.append(page("""
 CSS = (ROOT / "report/report.css").read_text()
 TOC_FULL = [("At a glance", "At a glance"), ("Executive summary", "Executive summary"),
             ("Study area, data and approach", "Study area, data and approach"), ("Pilsen, building by building", "Pilsen, building by building")] + TOCLIST
+_c = RT.Status.str.extract(r">([^<]+)<")[0]
+_n = lambda *keys: int(sum(_c.str.startswith(k).sum() for k in keys))
+REDLINE_SUMMARY = (f"Of {len(RT)} figures and targets checked against primary sources, {_n('Confirmed', 'Met')} are confirmed. "
+                   f"{_n('Corrected')} are corrected (including four mislabeled job sectors), {_n('Re-defined')} crime figures are re-defined because "
+                   f"the plan mixed definitions, {_n('Not reproduced', 'Not met')} could not be reproduced or were not met, and the remaining "
+                   f"{len(RT) - _n('Confirmed', 'Met', 'Corrected', 'Re-defined', 'Not reproduced', 'Not met')} cannot be verified with public data.")
+pages = [pg.replace("%%REDLINE_SUMMARY%%", REDLINE_SUMMARY) for pg in pages]
 toc_real = "".join(f'<li><span>{E(t)}</span><span class="dots"></span><span>{TOCMAP.get(k, 0):02d}</span></li>' for t, k in TOC_FULL)
 pages = [pg.replace("%%TOC%%", toc_real) for pg in pages]
 doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>Pilsen, Ten Years On</title>

@@ -1,0 +1,120 @@
+geo,year,deeds_res_classes,arms_length,arms_sf_flat_condo,unmapped_block_fallback
+Lower West Side (Pilsen),2010,104,93,92,1
+Lower West Side (Pilsen),2011,118,100,99,0
+Lower West Side (Pilsen),2012,195,125,122,0
+Lower West Side (Pilsen),2013,226,165,160,1
+Lower West Side (Pilsen),2014,258,189,185,2
+Lower West Side (Pilsen),2015,262,160,156,9
+Lower West Side (Pilsen),2016,402,194,184,16
+Lower West Side (Pilsen),2017,442,226,221,3
+Lower West Side (Pilsen),2018,416,207,188,0
+Lower West Side (Pilsen),2019,387,204,190,0
+Lower West Side (Pilsen),2020,283,176,159,1
+Lower West Side (Pilsen),2021,268,220,208,1
+Lower West Side (Pilsen),2022,208,173,161,0
+Lower West Side (Pilsen),2023,177,149,139,0
+Lower West Side (Pilsen),2024,169,135,132,0
+Lower West Side (Pilsen),2025,194,167,155,0
+Lower West Side (Pilsen),2026,141,125,117,0
+South Lawndale (Little Village),2010,256,232,232,5
+South Lawndale (Little Village),2011,214,205,204,0
+South Lawndale (Little Village),2012,291,227,226,0
+South Lawndale (Little Village),2013,333,247,245,0
+South Lawndale (Little Village),2014,285,213,212,0
+South Lawndale (Little Village),2015,276,182,181,0
+South Lawndale (Little Village),2016,494,234,233,0
+South Lawndale (Little Village),2017,493,252,251,0
+South Lawndale (Little Village),2018,495,264,263,0
+South Lawndale (Little Village),2019,518,269,266,0
+South Lawndale (Little Village),2020,267,171,171,0
+South Lawndale (Little Village),2021,284,264,257,0
+South Lawndale (Little Village),2022,283,234,231,0
+South Lawndale (Little Village),2023,203,181,180,0
+South Lawndale (Little Village),2024,190,163,160,0
+South Lawndale (Little Village),2025,200,178,178,0
+South Lawndale (Little Village),2026,139,123,123,0
+Near West Side,2010,1298,486,435,152
+Near West Side,2011,1805,513,465,84
+Near West Side,2012,1683,616,562,45
+Near West Side,2013,2176,694,638,62
+Near West Side,2014,2065,590,535,79
+Near West Side,2015,2278,649,580,59
+Near West Side,2016,2704,658,581,44
+Near West Side,2017,2687,643,577,49
+Near West Side,2018,2442,624,562,0
+Near West Side,2019,2485,634,581,0
+Near West Side,2020,2082,608,530,0
+Near West Side,2021,2604,929,815,20
+Near West Side,2022,2078,682,615,0
+Near West Side,2023,1524,505,444,0
+Near West Side,2024,1533,533,485,0
+Near West Side,2025,1636,504,453,0
+Near West Side,2026,1370,448,411,0
+Bridgeport,2010,195,156,144,8
+Bridgeport,2011,251,173,158,20
+Bridgeport,2012,292,193,179,1
+Bridgeport,2013,343,237,211,9
+Bridgeport,2014,381,235,222,27
+Bridgeport,2015,406,258,238,13
+Bridgeport,2016,582,272,254,5
+Bridgeport,2017,658,338,305,25
+Bridgeport,2018,608,307,291,0
+Bridgeport,2019,580,308,275,0
+Bridgeport,2020,424,244,232,0
+Bridgeport,2021,446,340,312,0
+Bridgeport,2022,341,275,242,0
+Bridgeport,2023,253,191,177,0
+Bridgeport,2024,272,219,194,0
+Bridgeport,2025,295,219,201,3
+Bridgeport,2026,218,147,131,0
+McKinley Park,2010,103,93,80,0
+McKinley Park,2011,103,89,78,3
+McKinley Park,2012,121,90,75,13
+McKinley Park,2013,147,104,99,0
+McKinley Park,2014,117,91,86,1
+McKinley Park,2015,159,109,100,3
+McKinley Park,2016,247,129,115,2
+McKinley Park,2017,217,123,114,0
+McKinley Park,2018,226,142,135,0
+McKinley Park,2019,237,120,111,0
+McKinley Park,2020,148,99,91,0
+McKinley Park,2021,205,148,126,0
+McKinley Park,2022,133,108,97,0
+McKinley Park,2023,98,89,80,0
+McKinley Park,2024,103,87,72,0
+McKinley Park,2025,139,117,96,0
+McKinley Park,2026,86,74,68,0
+Brighton Park,2010,283,238,236,1
+Brighton Park,2011,266,218,215,0
+Brighton Park,2012,309,237,231,3
+Brighton Park,2013,343,240,231,5
+Brighton Park,2014,316,237,226,2
+Brighton Park,2015,314,218,214,0
+Brighton Park,2016,441,235,231,0
+Brighton Park,2017,422,226,218,0
+Brighton Park,2018,425,239,235,0
+Brighton Park,2019,395,223,214,0
+Brighton Park,2020,247,168,166,0
+Brighton Park,2021,251,229,221,0
+Brighton Park,2022,242,217,207,0
+Brighton Park,2023,194,174,166,0
+Brighton Park,2024,193,168,159,0
+Brighton Park,2025,185,162,157,0
+Brighton Park,2026,140,126,121,0
+City of Chicago,2010,31480,21965,21244,1539
+City of Chicago,2011,29777,21165,20502,1470
+City of Chicago,2012,38616,25327,24504,1528
+City of Chicago,2013,49176,30469,29488,1345
+City of Chicago,2014,45285,28378,27435,1155
+City of Chicago,2015,48318,27966,27014,1115
+City of Chicago,2016,65374,31489,30466,1416
+City of Chicago,2017,65558,32791,31676,1062
+City of Chicago,2018,63533,33174,32099,0
+City of Chicago,2019,61180,31207,30146,2
+City of Chicago,2020,47984,29837,28730,13
+City of Chicago,2021,52240,37806,36288,29
+City of Chicago,2022,44447,32313,31222,1
+City of Chicago,2023,35276,25856,25003,2
+City of Chicago,2024,34617,25218,24374,44
+City of Chicago,2025,35273,25359,24530,31
+City of Chicago,2026,27576,19639,19036,3

@@ -20,6 +20,12 @@ def provenance():
         ["Crimes – 2001 to Present", "City of Chicago / CPD", "ijzp-q8t2", "2007–Nov 2026", "Community area", "data.cityofchicago.org"],
         ["Affordable Rental Housing Developments", "City of Chicago / DOH", "s6ha-ppgi", "Current", "Property", "data.cityofchicago.org"],
         ["Community Area boundaries", "City of Chicago", "igwz-8jzy", "Current", "77 CAs", "data.cityofchicago.org"],
+        ["Building Footprints", "City of Chicago", "syp8-uezg (active buildings, year built)", "Current", "Building", "data.cityofchicago.org"],
+        ["School Profile Information; School Progress Reports", "Chicago Public Schools", "17 yearly datasets (IDs in docs/education_methods_findings.md)", "SY2011-12 – SY2024-25", "School", "data.cityofchicago.org"],
+        ["Chicago Health Atlas (IDPH vital records, Healthy Chicago Survey, EPA, CDC PLACES)", "Chicago Dept. of Public Health", "API v1 indicator keys (docs/health_methods_findings.md)", "2010–2024", "Community area", "chicagohealthatlas.org/api/v1"],
+        ["Public health statistics (historical); Park boundaries and locations", "CDPH; Chicago Park District", "qjr3-bm53, iqnk-2tcu, j6cj-r444; ejsh-fztr, wwy2-k7b3", "1990–2016", "Community area; park", "data.cityofchicago.org"],
+        ["Parcel Sales; Assessed Values; Parcel Universe; characteristics", "Cook County Assessor's Office", "wvhk-k5uv, uzyt-m557, nj4t-kc8j, x54s-btds, 3r7i-mrz4", "2010–Nov 2026", "Parcel (PIN)", "datacatalog.cookcountyil.gov"],
+        ["Foreclosure filings; Annual tax sale", "Cook County Recorder; Treasurer", "epxa-9ihc, 9br9-dhca, nk2q-7kjv; 55ju-2fs9", "2011–Mar 2015", "Parcel (PIN)", "datacatalog.cookcountyil.gov"],
         ["Consumer Price Index (CPI-U, U.S. city average)", "U.S. Bureau of Labor Statistics", "CUUR0000SA0, annual averages", "1999–2024", "National", "bls.gov (values documented in code)"],
         ["Pilsen Quality-of-Life Plan", "UIC Great Cities Institute", "Report v2.3 (printed pages cited)", "2017", "Pilsen", "Provided by the project team"],
     ]
@@ -126,8 +132,9 @@ These approximations ignore covariance between tracts and are conservative for s
 <h3>Medians</h3>
 <p>Community-area medians are computed from aggregated frequency distributions by linear interpolation in the median bracket:
 <span class="eq">m = L + (N/2 − F) / f × h</span>, with lower bound <i>L</i>, cumulative count below the bracket <i>F</i>, bracket count <i>f</i> and width <i>h</i>.
-Averaging tract medians is invalid and is the likely source of inconsistent income figures in the 2017 plan. Medians carry no MOE here;
-their uncertainty is discussed qualitatively.</p>
+Averaging tract medians is invalid and is the likely source of inconsistent income figures in the 2017 plan. <b>Validation:</b> applied to single
+tracts, the routine reproduces the medians published by the Census Bureau for 2020–24 — gross rent (B25064) within %%VAL_RENT%%% and household income
+(B19013) within %%VAL_INC%%% (median absolute error; <i>robust_median_validation.csv</i>). Aggregated medians carry no MOE here; their uncertainty is discussed qualitatively.</p>
 </div>
 <div>
 <h3>Testing change</h3>
@@ -151,6 +158,13 @@ jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al
     # A4 robustness
     P = pd.read_csv(TAB / "robust_typology_pilsen.csv")
     P["Gent. + intensifying"] = P["Gentrifying"] + P["Higher-income, intensifying"]
+    _gi = P["Gent. + intensifying"]
+    _low = int((P.get("Low-income, not gentrifying", pd.Series([0] * len(P))) > 0).sum())
+    _ds = pd.read_csv(TAB / "robust_displacement.csv").pilsen_tracts
+    _val = pd.read_csv(TAB / "robust_median_validation.csv").set_index("table").median_abs_rel_error_pct
+    TOK = {"%%RB_MIN%%": str(int(_gi.min())), "%%RB_MAX%%": str(int(_gi.max())), "%%RB_MED%%": f"{_gi.median():g}", "%%RB_LOW%%": str(_low),
+           "%%DS_MIN%%": str(int(_ds.min())), "%%DS_MAX%%": str(int(_ds.max())),
+           "%%VAL_RENT%%": f"{_val['B25064']:g}", "%%VAL_INC%%": f"{_val['B19013']:g}"}
     P["spec"] = (P.spec.str.replace("inc≤", "", regex=False).str.replace(" | signal=", " · ", regex=False)
                  .str.replace(" | edu=share_pp", " · Δpp", regex=False).str.replace(" | edu=share_ratio", " · ratio", regex=False))
     P = P[["spec", "Gentrifying", "Higher-income, intensifying", "Early signs of change", "Higher-income, stable", "Gent. + intensifying"]]
@@ -166,12 +180,12 @@ jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al
 <div class="grid2">
 <div><h3>Typology sensitivity — Pilsen's 11 tracts under 18 specifications</h3>
 {table(P, "data-table compact tiny")}
-<p class="small">Across all specifications, 6 to 9 of Pilsen's 11 tracts (median 8) are classified as gentrifying or higher-income intensifying, and
-none is classified as low-income and stable. The qualitative conclusion is robust; the split between "gentrifying" and "intensifying" depends on
-the income threshold.</p></div>
+<p class="small">Across the 18 specifications, %%RB_MIN%% to %%RB_MAX%% of Pilsen's 11 tracts (median %%RB_MED%%) are classified as gentrifying or higher-income
+intensifying; a tract is classified as low-income and not gentrifying in %%RB_LOW%% of the 18. The qualitative conclusion is robust; the split between
+"gentrifying" and "intensifying" depends on the income threshold, and stricter change thresholds move tracts to "early signs" or "stable".</p></div>
 <div><h3>Displacement-signal thresholds</h3>
 {table(Dd, "data-table compact tiny")}
-<p class="small">The number of Pilsen tracts flagged ranges from 5 to 7 of 11.</p>
+<p class="small">The number of Pilsen tracts flagged ranges from %%DS_MIN%% to %%DS_MAX%% of 11.</p>
 <h3>Cluster diagnostics</h3>
 {table(K, "data-table compact tiny")}
 <p class="small"><b>Interpretation.</b> Cluster structure is weak to moderate (silhouette ≈ 0.2–0.27) and the k = 4 solution is moderately stable
@@ -195,6 +209,9 @@ Small counts (e.g., 165 information jobs) are volatile.</p>
 <p><b>Measurement and geography.</b> Areal-weighting and the modifiable areal unit problem (Openshaw, 1984) affect tract harmonization; the 2020
 census applies differential privacy (Kenny et al., 2021); ACS 2020 data collection was disrupted by the pandemic; LODES reassigns
 employer addresses (a 2015–2021 health/education relocation is documented).</p>
+<p><b>Survey versus complete counts.</b> Where both exist they are compared. Owner-occupancy is the clearest divergence: ACS estimates for Pilsen
+(27% in 2011–15, 32% in 2020–24) run several points above the 2010 and 2020 census counts (24% in both), consistent with lower survey response
+among renters; ACS tenure levels are therefore not interpreted.</p>
 <p><b>Ecological inference.</b> Area-level associations do not describe individuals (Robinson, 1950). Tract typologies flag places,
 not households.</p>
 <p><b>External validity.</b> Findings describe Pilsen and its comparators; Chicago's Latino gateway neighborhoods have followed
@@ -205,6 +222,10 @@ may reflect undocumented choices rather than error.</p>
 qualitative evidence. These are priorities for the next phase.</p>
 </div>"""))
     # A6 references
+    for i_, pg_ in enumerate(out):
+        for t_, v_ in TOK.items():
+            pg_ = pg_.replace(t_, v_)
+        out[i_] = pg_
     refs = list(REFS) + list(extra_refs)
     refs = sorted(set(refs), key=lambda r: r.lower())
     out.append(page(f"""

@@ -1,0 +1,97 @@
+geo,year,new_condo_buildings,new_condo_bldgs_conversion,new_condo_bldgs_new_construction,new_condo_bldgs_unknown_age,new_condo_units,retired_condo_buildings,flat_to_single_family,single_family_to_flat
+Lower West Side (Pilsen),2011,0,0,0,0,0,0,1,6
+Lower West Side (Pilsen),2012,0,0,0,0,0,0,13,15
+Lower West Side (Pilsen),2013,1,1,0,0,6,1,2,3
+Lower West Side (Pilsen),2014,1,0,0,1,18,0,7,6
+Lower West Side (Pilsen),2015,1,0,1,0,2,0,9,6
+Lower West Side (Pilsen),2016,2,0,2,0,7,0,4,6
+Lower West Side (Pilsen),2017,4,0,3,1,36,0,5,4
+Lower West Side (Pilsen),2018,3,3,0,0,10,0,18,9
+Lower West Side (Pilsen),2019,8,1,7,0,28,0,3,6
+Lower West Side (Pilsen),2020,7,1,6,0,30,0,0,4
+Lower West Side (Pilsen),2021,6,0,6,0,23,0,1,4
+Lower West Side (Pilsen),2022,10,1,9,0,51,2,3,0
+Lower West Side (Pilsen),2023,10,0,10,0,39,0,1,1
+Lower West Side (Pilsen),2024,4,0,4,0,14,0,6,10
+Lower West Side (Pilsen),2025,7,2,5,0,27,1,1,5
+Lower West Side (Pilsen),2026,3,0,0,3,8,1,2,3
+South Lawndale (Little Village),2011,0,0,0,0,0,0,1,5
+South Lawndale (Little Village),2012,0,0,0,0,0,1,2,22
+South Lawndale (Little Village),2013,0,0,0,0,0,0,0,6
+South Lawndale (Little Village),2014,0,0,0,0,0,0,6,8
+South Lawndale (Little Village),2015,0,0,0,0,0,0,11,10
+South Lawndale (Little Village),2016,0,0,0,0,0,0,2,10
+South Lawndale (Little Village),2017,0,0,0,0,0,0,2,1
+South Lawndale (Little Village),2018,0,0,0,0,0,0,19,7
+South Lawndale (Little Village),2019,0,0,0,0,0,0,0,6
+South Lawndale (Little Village),2020,0,0,0,0,0,0,2,2
+South Lawndale (Little Village),2021,0,0,0,0,0,0,2,2
+South Lawndale (Little Village),2022,0,0,0,0,0,0,0,0
+South Lawndale (Little Village),2023,0,0,0,0,0,0,0,1
+South Lawndale (Little Village),2024,0,0,0,0,0,0,3,13
+South Lawndale (Little Village),2025,0,0,0,0,0,0,0,5
+South Lawndale (Little Village),2026,0,0,0,0,0,0,1,10
+Near West Side,2011,6,2,1,3,425,3,3,1
+Near West Side,2012,6,4,1,1,828,3,10,2
+Near West Side,2013,5,0,4,1,155,4,0,3
+Near West Side,2014,5,5,0,0,18,2,2,1
+Near West Side,2015,5,3,2,0,258,5,9,4
+Near West Side,2016,2,2,0,0,15,3,4,1
+Near West Side,2017,6,4,1,1,27,1,7,1
+Near West Side,2018,7,2,5,0,400,2,5,5
+Near West Side,2019,7,0,6,1,229,5,0,0
+Near West Side,2020,6,0,5,1,158,4,0,2
+Near West Side,2021,10,2,7,1,838,1,1,0
+Near West Side,2022,11,3,7,1,450,8,2,1
+Near West Side,2023,8,1,7,0,221,1,4,4
+Near West Side,2024,5,0,5,0,160,2,9,6
+Near West Side,2025,4,3,1,0,26,1,3,1
+Near West Side,2026,4,0,0,4,93,3,2,0
+Bridgeport,2011,0,0,0,0,0,0,2,2
+Bridgeport,2012,2,1,1,0,15,3,14,11
+Bridgeport,2013,0,0,0,0,0,0,4,4
+Bridgeport,2014,0,0,0,0,0,0,5,2
+Bridgeport,2015,2,1,0,1,9,0,10,7
+Bridgeport,2016,1,0,0,1,30,1,7,2
+Bridgeport,2017,1,0,0,1,42,1,7,1
+Bridgeport,2018,2,1,1,0,10,1,11,10
+Bridgeport,2019,1,1,0,0,54,2,7,3
+Bridgeport,2020,1,0,1,0,2,0,9,3
+Bridgeport,2021,1,0,1,0,8,0,4,6
+Bridgeport,2022,2,1,1,0,6,0,7,1
+Bridgeport,2023,0,0,0,0,0,2,4,0
+Bridgeport,2024,0,0,0,0,0,0,7,7
+Bridgeport,2025,0,0,0,0,0,0,5,0
+Bridgeport,2026,0,0,0,0,0,0,0,2
+McKinley Park,2011,1,0,1,0,6,0,1,2
+McKinley Park,2012,0,0,0,0,0,0,1,3
+McKinley Park,2013,0,0,0,0,0,0,1,0
+McKinley Park,2014,0,0,0,0,0,0,0,2
+McKinley Park,2015,0,0,0,0,0,0,1,3
+McKinley Park,2016,0,0,0,0,0,0,3,4
+McKinley Park,2017,0,0,0,0,0,0,3,3
+McKinley Park,2018,0,0,0,0,0,0,6,4
+McKinley Park,2019,0,0,0,0,0,0,4,1
+McKinley Park,2020,0,0,0,0,0,0,4,0
+McKinley Park,2021,1,0,0,1,3,0,0,0
+McKinley Park,2022,3,0,3,0,21,1,1,0
+McKinley Park,2023,2,0,2,0,104,0,0,1
+McKinley Park,2024,0,0,0,0,0,0,5,3
+McKinley Park,2025,1,0,1,0,56,1,5,1
+McKinley Park,2026,0,0,0,0,0,0,0,0
+Brighton Park,2011,0,0,0,0,0,0,0,4
+Brighton Park,2012,0,0,0,0,0,0,3,12
+Brighton Park,2013,0,0,0,0,0,0,0,4
+Brighton Park,2014,0,0,0,0,0,0,4,9
+Brighton Park,2015,0,0,0,0,0,0,2,3
+Brighton Park,2016,0,0,0,0,0,0,3,3
+Brighton Park,2017,0,0,0,0,0,0,4,4
+Brighton Park,2018,0,0,0,0,0,0,2,3
+Brighton Park,2019,0,0,0,0,0,0,3,1
+Brighton Park,2020,0,0,0,0,0,1,3,0
+Brighton Park,2021,0,0,0,0,0,0,0,3
+Brighton Park,2022,0,0,0,0,0,0,1,1
+Brighton Park,2023,0,0,0,0,0,0,0,1
+Brighton Park,2024,1,1,0,0,3,1,3,5
+Brighton Park,2025,0,0,0,0,0,1,2,1
+Brighton Park,2026,0,0,0,0,0,0,1,1

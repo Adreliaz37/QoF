@@ -84,3 +84,18 @@ Z["significant_fdr10"] = Z.q_bh < 0.10
 Z.to_csv(TAB / "robust_change_fdr_pilsen.csv", index=False)
 print(f"Pilsen change tests: {m}; significant at 90% (unadjusted): {(Z.p < .10).sum()}; after BH FDR 10%: {Z.significant_fdr10.sum()}")
 print(Z.loc[~Z.significant_fdr10, ["indicator", "v0", "v1", "z", "q_bh"]].to_string(index=False))
+
+# 5) Validation of the median-interpolation routine: interpolated tract medians (from distributions) vs the
+#    medians published by the Census Bureau for the same tracts (ACS 2020-24: B25064 gross rent, B19013 income).
+RAWC = ROOT / "data/raw/census"
+def _published(table):
+    d = pd.read_csv(RAWC / f"2024_{table}.csv", dtype=str)
+    v = pd.to_numeric(d[f"{table}_001E"], errors="coerce"); v[v < 0] = np.nan
+    return pd.Series(v.values, index="17031" + d.tract.str.zfill(6))
+val = []
+for lab_, col, tab in [("Median gross rent", "med_rent_24", "B25064"), ("Median household income", "med_income_24", "B19013")]:
+    pub = _published(tab).reindex(T.index); x = T[col]; ok = pub.notna() & x.notna()
+    rel = (x[ok] / pub[ok] - 1).abs()
+    val.append(dict(measure=lab_, table=tab, tracts=int(ok.sum()), pearson_r=round(float(np.corrcoef(x[ok], pub[ok])[0, 1]), 4),
+                    median_abs_rel_error_pct=round(float(rel.median() * 100), 2), p95_abs_rel_error_pct=round(float(rel.quantile(.95) * 100), 2)))
+V = pd.DataFrame(val); V.to_csv(TAB / "robust_median_validation.csv", index=False); print(V.to_string(index=False))

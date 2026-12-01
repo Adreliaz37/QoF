@@ -91,7 +91,7 @@ def counts(year):
     t = load(year, "B25070"); F["rent_den"] = t[[f"B25070_{i:03d}" for i in range(2, 11)]].sum(axis=1)
     F["rent_burd"] = t[[f"B25070_{i:03d}" for i in range(7, 11)]].sum(axis=1)
     t = load(year, "B25063"); lb = lab(year, "B25063")
-    rc = [k for k, l in lb.items() if "With cash rent!!" in l]
+    rc = sorted(k for k, l in lb.items() if "With cash rent!!" in l)  # sorted: the API label JSON is not in bracket order
     for c in rc:
         F["R_" + c] = t[c]
     t = load(year, "B08301"); F["workers"] = t.B08301_001; F["wfh"] = t.B08301_021

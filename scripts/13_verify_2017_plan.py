@@ -86,7 +86,8 @@ pv00 = v("Poverty rate", 2000)[0]; pv15 = v("Poverty rate", 2015)
 row("Income", "Poverty rate, 2000", "24.6%", 10, f"{pv00:.1f}%", "Not reproduced", "Individuals for whom poverty is determined; plan universe undocumented", "Census 2000 SF3 P087")
 row("Income", "Poverty rate, 2011–15", "24.9%", 10, f"{pv15[0]:.1f}% (±{pv15[1]:.1f})", "Not reproduced", "Plan value lies outside the 90% margin of error", "ACS 2011–15 B17001")
 o = v("Owner-occupied households", 2015); oc = v("Owner-occupied households", 2015, ca=0)
-row("Housing", "Owner-occupied: Pilsen vs Chicago, 2011–15", "27% vs 44%", 17, f"{o[0]:.1f}% vs {oc[0]:.1f}%", "Confirmed", "", "ACS 2011–15 B25003")
+row("Housing", "Owner-occupied: Pilsen vs Chicago, 2011–15", "27% vs 44%", 17, f"{o[0]:.1f}% vs {oc[0]:.1f}%", "Confirmed",
+    "ACS estimate reproduced; the 2010 Census complete count was 24.3% vs 44.9%", "ACS 2011–15 B25003")
 row("Housing", "'Pilsen has a lower percentage of homeowners than Chicago by 48 percent'", "48%", 17,
     f"{oc[0] - o[0]:.1f} pp lower; {(1 - o[0] / oc[0]) * 100:.0f}% lower in relative terms", "Corrected", "", "ACS 2011–15 B25003")
 hv = v("Median home value (owner-occupied) (nominal $)", 2015)[0]

@@ -24,7 +24,7 @@ Income,Change in median income 2000 → 2011–15,"−$3,437 (−9%) (p.27); −
 Income,"Households earning < $25k, 2000 → 2011–15",29.7% → 34.3%,10,45.1% → 34.4%,Not reproduced,2011–15 value confirmed; the 2000 value cannot be reproduced in nominal dollars (45%) — the plan likely mixed adjusted and nominal brackets,Census 2000 SF3; ACS B19001
 Income,"Poverty rate, 2000",24.6%,10,27.0%,Not reproduced,Individuals for whom poverty is determined; plan universe undocumented,Census 2000 SF3 P087
 Income,"Poverty rate, 2011–15",24.9%,10,28.6% (±3.3),Not reproduced,Plan value lies outside the 90% margin of error,ACS 2011–15 B17001
-Housing,"Owner-occupied: Pilsen vs Chicago, 2011–15",27% vs 44%,17,26.6% vs 44.3%,Confirmed,,ACS 2011–15 B25003
+Housing,"Owner-occupied: Pilsen vs Chicago, 2011–15",27% vs 44%,17,26.6% vs 44.3%,Confirmed,ACS estimate reproduced; the 2010 Census complete count was 24.3% vs 44.9%,ACS 2011–15 B25003
 Housing,'Pilsen has a lower percentage of homeowners than Chicago by 48 percent',48%,17,17.7 pp lower; 40% lower in relative terms,Corrected,,ACS 2011–15 B25003
 Housing,"Median home value, 2011–15","$198,006",17,"$198,277",Confirmed,Interpolated from B25075 distribution,ACS 2011–15 B25075
 Housing,"Median home value, 2000 (2015 $)","$177,488",17,"$178,599",Confirmed,Plan used specified owner-occupied units? We use all owner-occupied (H084),Census 2000 SF3 H084

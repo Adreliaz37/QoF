@@ -26,11 +26,11 @@
    De los 134 que sí se pueden verificar, **52% sigue operando en Pilsen**.
 
 6. **Mudanzas: el flujo cambió de dirección.** Entre 2006 y 2026 se identificaron **386 mudanzas**: 144 internas, 119 llegadas y 123 salidas.
-   - Las **mudanzas internas bajaron de 100 (2006–2016) a 44 (2017–2026)**. Moverse dentro del barrio es cada vez menos frecuente; los negocios que dejan su local tienden a cerrar o a salir.
-   - **Salidas:** antes del plan, 57% se iba a barrios latinos del suroeste (New City/Back of the Yards, La Villita, Brighton Park, McKinley Park, Bridgeport). Después del plan, **38%**.
-   - **Llegadas:** la proporción que viene de zonas céntricas o del norte (Near West Side, West Town, Loop, Near North, Logan Square, Lincoln Park, Lake View) **subió de 47% a 59%**.
+   - Las **mudanzas internas bajaron de 100 (2006–2016; 9.1 por año) a 44 (2017–2026; 4.4 por año)**. Moverse dentro del barrio es cada vez menos frecuente; los negocios que dejan su local tienden a cerrar o a salir.
+   - **Salidas:** antes del plan, 57% (43 de 75) se iba a áreas del suroeste (New City/Back of the Yards, La Villita, Brighton Park, McKinley Park, Bridgeport y otras; lista completa en §3.8). Después del plan, **38%** (18 de 48). La diferencia es estadísticamente significativa (prueba exacta de Fisher, p = 0.04).
+   - **Llegadas:** la proporción que viene de zonas céntricas o del norte (Near West Side, West Town, Loop, Near North, Logan Square, Lincoln Park, Lake View, Near South Side) pasó de 47% (32 de 68) a 59% (30 de 51). **Esta diferencia no es estadísticamente significativa** (p = 0.27): con tan pocos casos no se puede afirmar que cambió.
 
-   Es consistente con un relevo comercial asociado a la gentrificación. Es una hipótesis que hay que contrastar con los datos del censo.
+   La caída de las salidas hacia el suroeste es consistente con un relevo comercial asociado a la gentrificación. Es una hipótesis que hay que contrastar con los datos del censo. Los conteos y las pruebas están en `outputs/tables/biz_moves_flow_tests.csv`.
 
 7. **Expansiones.** 122 veces un negocio con cuenta en Pilsen abrió un local adicional sin cerrar el original.
 
@@ -122,6 +122,12 @@ Además, dentro de Pilsen se detectan **mudanzas con nueva cuenta**: el mismo no
 - **Llegada:** A está en otra área de Chicago y B en Pilsen; se registra el origen.
 
 Las **expansiones** (un local nuevo que abre mientras el anterior sigue abierto) se reportan aparte y no cuentan como mudanzas.
+
+**Grupos de áreas comunitarias** usados para los destinos y orígenes (definidos en `scripts/02_business_moves.py`):
+- **Suroeste:** New City, South Lawndale, Brighton Park, McKinley Park, Bridgeport, West Lawn, Clearing, Chicago Lawn, Gage Park, Archer Heights, West Elsdon, Garfield Ridge y North Lawndale.
+- **Centro y norte:** Near West Side, West Town, Loop, Near North Side, Logan Square, Lincoln Park, Lake View y Near South Side.
+
+Las proporciones por periodo se comparan con la prueba exacta de Fisher. Los periodos no duran lo mismo (11 años contra casi 10), por lo que las mudanzas internas se reportan también por año.
 
 **Archivos:** `biz_moves.csv` tiene cada mudanza con nombres, direcciones, fechas y coordenadas. `biz_expansions.csv` tiene las expansiones.
 

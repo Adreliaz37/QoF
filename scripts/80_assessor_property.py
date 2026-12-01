@@ -307,6 +307,8 @@ def prep_sales(d, m10, m7):
                  ~tf(s["sale_filter_same_sale_within_365"]) & ~tf(s["is_multisale"]) & (nparc <= 1) &
                  ~s["is_parking"] & s["price"].notna())
     s["distressed"] = s["seller_name"].fillna("").str.upper().str.contains(DISTRESSED)
+    bn = s["buyer_name"].fillna("").str.strip().str.upper()
+    s["buyer_known"] = ~bn.isin(["", "UNKNOWN"])
     s["corp_buyer"] = s["buyer_name"].fillna("").str.upper().str.contains(CORP_BUYER)
     s["real_price"] = s["price"] * CPI[2024] / s["yr"].map(CPI)
     return s
@@ -361,15 +363,21 @@ def sales_tables(s, chars, condo):
                                sqft_coverage=round(len(b) / n_all, 3) if n_all else np.nan,
                                median_ppsf_2024usd=np.nan if len(b) < MIN_N else m, ci_lo=lo, ci_hi=hi))
     # buyer composition (corporate / LLC buyers) - all arm's-length SF + flat + condo purchases
+    # years in which > 10% of buyer names are blank/"UNKNOWN" city-wide (2015, 2016) are suppressed:
+    # in those years the names of entity buyers appear to have been withheld in the source.
+    unk = 1 - s.groupby("yr")["buyer_known"].mean()
     cb = []
     for g, sub in geo_rows(a):
         for y in YEARS:
-            b = sub[sub["yr"] == y]
+            b = sub[(sub["yr"] == y) & sub["buyer_known"]]
             for grp in ["All", "2-6 flat"]:
                 bb = b if grp == "All" else b[b["grp"] == grp]
                 p, lo, hi = wilson(int(bb["corp_buyer"].sum()), len(bb))
-                cb.append(dict(geo=g, year=y, class_group=grp, n_sales=len(bb), corp_buyers=int(bb["corp_buyer"].sum()),
-                               share=p, ci_lo=lo, ci_hi=hi))
+                bad = unk.get(y, 1) > 0.10 or len(bb) < MIN_N
+                cb.append(dict(geo=g, year=y, class_group=grp, n_sales_known_buyer=len(bb),
+                               corp_buyers=int(bb["corp_buyer"].sum()),
+                               share=np.nan if bad else p, ci_lo=np.nan if bad else lo, ci_hi=np.nan if bad else hi,
+                               citywide_unknown_buyer_share=round(unk.get(y, np.nan), 3), suppressed=bad))
     return med, filt, pd.DataFrame(pp), pd.DataFrame(cb), a
 
 
@@ -470,31 +478,45 @@ def stock_tables(av, d):
     return out.sort_values(["geo", "class_group", "year"])
 
 
-def conversion_events(av):
-    """Building-level (PIN10) transitions between consecutive tax years in the AV panel."""
-    p = av.assign(p10=av["pin"].str[:10], condo=av["grp"] == "Condominium", flat=av["grp"] == "2-6 flat",
-                  sf=av["grp"] == "Single-family")
-    p["n_condo"] = p["condo"].astype(int)
-    flags = p.groupby(["ca", "p10", "year"]).agg(condo=("condo", "max"), flat=("flat", "max"), sf=("sf", "max"),
-                                                 n_condo=("n_condo", "sum")).reset_index()
-    flags = flags.sort_values(["p10", "year"])
-    prev = flags.groupby("p10").shift(1)
-    f = flags.assign(pc=prev["condo"], pf=prev["flat"], ps=prev["sf"], py=prev["year"]).dropna(subset=["py"])
-    f = f[f["year"] == f["py"] + 1]
-    for c in ("pc", "pf", "ps"):
-        f[c] = f[c].astype(bool)
-    f["conv"] = (f["pf"] | f["ps"]) & ~f["pc"] & f["condo"]
-    f["deconv"] = f["pc"] & ~f["condo"] & (f["flat"] | f["sf"])
-    f["flat_to_sf"] = f["pf"] & ~f["flat"] & f["sf"] & ~f["condo"]
+def conversion_events(av, condo):
+    """Condo creation / retirement and 2-6 flat <-> single-family reclassification, from the AV panel.
+
+    Condo conversions usually receive NEW PIN10s (the lot is divided and unit PINs 1001+ are issued),
+    so building identity cannot be followed through the PIN. Instead every PIN10 that carries
+    class-299 PINs for the first time in tax year t (t > 2010) is a "new condo building"; it is
+    classed as a CONVERSION of an existing building when the median year built of its units
+    (2025 condo characteristics) is < t - 3, as NEW CONSTRUCTION otherwise. A condo PIN10 whose
+    299 PINs all disappear (last year < 2026) is a "retired condo building" (deconversion or
+    demolition; the two cannot be separated). Class changes 211/212 -> 2xx single-family on the
+    same PIN (and the reverse) are counted separately."""
+    co = condo.copy(); co["p10"] = co["pin"].astype(str).str.zfill(14).str[:10]
+    yb = pd.to_numeric(co["char_yrblt"], errors="coerce").groupby(co["p10"]).median()
+    p = av.assign(p10=av["pin"].str[:10])
+    c = p[p["grp"] == "Condominium"]
+    span = c.groupby(["ca", "p10"])["year"].agg(["min", "max"]).reset_index()
+    units = c.groupby(["p10", "year"]).size()
+    span["units_first_year"] = [units.get((r.p10, r.min), 0) for r in span.itertuples()]
+    span["yrblt"] = span["p10"].map(yb)
+    span["type"] = np.where(span["yrblt"].isna(), "unknown",
+                            np.where(span["yrblt"] < span["min"] - 3, "conversion", "new construction"))
+    pp = p.sort_values(["pin", "year"]); prev = pp.groupby("pin")[["grp", "year"]].shift(1)
+    tr = pp.assign(pg=prev["grp"], py=prev["year"]).dropna(subset=["py"])
+    tr = tr[tr["year"] == tr["py"] + 1]
     ev = []
     for k, g in STUDY.items():
-        sub = f[f["ca"] == k]
+        sk = span[span["ca"] == k]; tk = tr[tr["ca"] == k]
         for y in YEARS[1:]:
-            sy = sub[sub["year"] == y]
-            ev.append(dict(geo=g, year=y, conversions_to_condo=int(sy["conv"].sum()),
-                           units_created_by_conversion=int(sy.loc[sy["conv"], "n_condo"].sum()),
-                           deconversions_from_condo=int(sy["deconv"].sum()),
-                           flat_to_single_family=int(sy["flat_to_sf"].sum())))
+            new = sk[sk["min"] == y]; ret = sk[(sk["max"] == y - 1)]
+            ty = tk[tk["year"] == y]
+            ev.append(dict(geo=g, year=y,
+                           new_condo_buildings=len(new),
+                           new_condo_bldgs_conversion=int((new["type"] == "conversion").sum()),
+                           new_condo_bldgs_new_construction=int((new["type"] == "new construction").sum()),
+                           new_condo_bldgs_unknown_age=int((new["type"] == "unknown").sum()),
+                           new_condo_units=int(new["units_first_year"].sum()),
+                           retired_condo_buildings=len(ret),
+                           flat_to_single_family=int(((ty["pg"] == "2-6 flat") & (ty["grp"] == "Single-family")).sum()),
+                           single_family_to_flat=int(((ty["pg"] == "Single-family") & (ty["grp"] == "2-6 flat")).sum())))
     return pd.DataFrame(ev)
 
 
@@ -628,10 +650,10 @@ def figures(med, rsi, stock, cb, ratio):
     from viz_style import plt, PILSEN, CHICAGO, PEER, BASE, INK, INK2, title, save, short  # noqa: F401
     import matplotlib.ticker as mt
     SRC = ("Source: Cook County Assessor's Office, Parcel Sales (wvhk-k5uv), Parcel Universe (nj4t-kc8j), "
-           "Cook County Open Data portal, accessed 1 Dec 2026. Arm's-length sales; 2024 dollars (CPI-U). "
+           "Cook County Open Data portal, accessed 1 Dec 2026.\nArm's-length sales; 2024 dollars (CPI-U). "
            "Bands = bootstrap 95% CI; cells with n < 20 suppressed.")
     # R1 - median sale prices by class
-    fig, axes = plt.subplots(1, 3, figsize=(7, 2.9), sharey=False)
+    fig, axes = plt.subplots(1, 3, figsize=(7, 3.1), sharey=True)
     m = med[(med["filter"] == "arms_length") & (med["year"] <= 2025)]
     for ax, grp in zip(axes, ["Single-family", "2-6 flat", "Condominium"]):
         for g in GEOS[::-1]:
@@ -645,27 +667,37 @@ def figures(med, rsi, stock, cb, ratio):
         ax.set_title({"2-6 flat": "2–6 flat buildings"}.get(grp, grp), loc="left", fontsize=8.5, color=INK)
         ax.yaxis.set_major_formatter(mt.FuncFormatter(lambda v, _: f"${v:,.0f}k"))
         ax.set_xticks([2010, 2016, 2020, 2025]); ax.set_ylim(bottom=0)
+    axes[0].set_ylim(0, 900)
     axes[0].text(2010.2, axes[0].get_ylim()[1] * 0.93, "Pilsen", color=PILSEN, fontsize=7.5, fontweight="bold")
     axes[0].text(2010.2, axes[0].get_ylim()[1] * 0.84, "Chicago", color=CHICAGO, fontsize=7.5, fontweight="bold")
     axes[0].text(2010.2, axes[0].get_ylim()[1] * 0.75, "Peer areas", color=PEER, fontsize=7.5)
-    title(axes[0], "Median arm's-length sale price, 2010–2025 (2024 $)",
-          "Pilsen (CA 31) vs. City of Chicago and five peer community areas; dotted line = 2016 plan baseline")
-    fig.tight_layout(w_pad=1.2)
+    axes[0].set_ylim(0, 900)
+    fig.text(0.0, 1.06, "Median arm's-length sale price, 2010–2025 (2024 $)", fontsize=10, fontweight="semibold",
+             color=INK, ha="left", va="bottom", transform=fig.transFigure)
+    fig.text(0.0, 1.015, "Pilsen (CA 31) vs. City of Chicago and five peer community areas; dotted line = 2016 plan baseline",
+             fontsize=7.5, color=INK2, ha="left", va="bottom", transform=fig.transFigure)
+    fig.tight_layout(w_pad=0.8)
     save(fig, "R1_median_sale_prices_by_class", SRC)
 
     # R2 - repeat-sales index
     fig, ax = plt.subplots(figsize=(7, 3.2))
+    labels = []
     for g in GEOS[::-1]:
         d = rsi[rsi["geo"] == g].sort_values("year")
         if d.empty: continue
         col = PILSEN if "Pilsen" in g else CHICAGO if g == CHI else PEER
         if col == PEER:
             ax.plot(d["year"], d["index_2016_100"], color=PEER, lw=0.7, alpha=.5)
-            ax.text(2025.2, d["index_2016_100"].iat[-1], short(g), fontsize=6.3, color=PEER, va="center")
         else:
             ax.plot(d["year"], d["index_2016_100"], color=col, lw=2, zorder=3)
             ax.fill_between(d["year"], d["ci_lo"], d["ci_hi"], color=col, alpha=.15, lw=0)
-            ax.text(2025.2, d["index_2016_100"].iat[-1], short(g), fontsize=7.5, color=col, fontweight="bold", va="center")
+        labels.append([d["index_2016_100"].iat[-1], short(g), col])
+    labels.sort(key=lambda x: x[0])                      # nudge end labels apart (min gap 11 index pts)
+    for i in range(1, len(labels)):
+        labels[i][0] = max(labels[i][0], labels[i - 1][0] + 11)
+    for yv, lab, col in labels:
+        ax.text(2025.2, yv, lab, fontsize=7.5 if col != PEER else 6.5, color=col, va="center",
+                fontweight="bold" if col != PEER else "normal")
     ax.axhline(100, color=BASE, lw=0.8); ax.set_xlim(2010, 2027.3); ax.set_xticks(range(2010, 2026, 3))
     ax.set_ylabel("Index, 2016 = 100 (nominal)")
     title(ax, "Repeat-sales price index (same property resold), 2010–2025",
@@ -687,6 +719,9 @@ def figures(med, rsi, stock, cb, ratio):
         b = d.loc[d["year"] == 2010, "n_pins"].iat[0]
         col = PILSEN if "Pilsen" in g else CHICAGO if g == CHI else PEER
         ax.plot(d["year"], 100 * d["n_pins"] / b, color=col, lw=2 if col != PEER else .7, alpha=1 if col != PEER else .5)
+        if col != PEER:
+            ax.text(2026.3, 100 * d["n_pins"].iat[-1] / b, short(g), color=col, fontsize=7.5, fontweight="bold", va="center")
+    ax.set_xlim(2010, 2029.5)
     ax.axhline(100, color=BASE, lw=.8); ax.set_xticks([2010, 2016, 2020, 2026])
     ax.set_ylabel("Class 211/212 PINs, 2010 = 100")
     title(ax, "Stock of 2–6 flat buildings", "Assessor class 211 + 212 PINs per tax year")
@@ -696,14 +731,15 @@ def figures(med, rsi, stock, cb, ratio):
         col = PILSEN if "Pilsen" in g else CHICAGO
         ax.plot(d["year"], 100 * d["share"], color=col, lw=2)
         ax.fill_between(d["year"], 100 * d["ci_lo"], 100 * d["ci_hi"], color=col, alpha=.15, lw=0)
+        ax.plot(d["year"], 100 * d["share"], color=col, lw=0, marker="o", ms=2.5)
         ax.text(2025.3, 100 * d["share"].iat[-1], short(g), color=col, fontsize=7.5, fontweight="bold", va="center")
     ax.set_xlim(2010, 2027.8); ax.set_xticks([2010, 2016, 2020, 2025]); ax.set_ylim(bottom=0)
     ax.yaxis.set_major_formatter(mt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    title(ax, "Purchases by companies (LLC, Inc., etc.)", "Share of arm's-length residential purchases; 95% Wilson CI")
+    title(ax, "Purchases by companies (LLC, Inc., etc.)", "Share of arm's-length purchases; 95% Wilson CI; 2015–16 n/a")
     fig.tight_layout(w_pad=2)
     save(fig, "R3_flat_stock_and_corporate_buyers",
-         "Source: Cook County Assessor's Office, Assessed Values (uzyt-m557) and Parcel Sales (wvhk-k5uv), accessed 1 Dec 2026. "
-         "Buyer type from buyer-name keywords (land trusts counted as individuals).")
+         "Source: Cook County Assessor's Office, Assessed Values (uzyt-m557) and Parcel Sales (wvhk-k5uv), accessed 1 Dec 2026.\n"
+         "Buyer type from buyer-name keywords (land trusts counted as individuals). Left: peers in green. Right: 2015–16 omitted: buyer names withheld for >10% of sales.")
 
     # R4 - assessment ratio study (Pilsen vs peers)
     fig, axes = plt.subplots(1, 2, figsize=(7, 2.9))
@@ -718,17 +754,17 @@ def figures(med, rsi, stock, cb, ratio):
                 ax.errorbar(d["year"], d[col_], yerr=[d[col_] - d[lo_], d[hi_] - d[col_]], fmt="none",
                             ecolor=PILSEN, elinewidth=.7, capsize=0)
         if col_ == "median_ratio":
-            ax.axhspan(0.9, 1.1, color=BASE, alpha=.18, lw=0); ax.text(2010.2, 1.11, "IAAO 0.90–1.10", fontsize=6.3, color=INK2)
+            ax.axhspan(0.9, 1.1, color=BASE, alpha=.18, lw=0); ax.text(2025.4, 1.0, "IAAO\n0.90–1.10", fontsize=6.3, color=INK2, va="center")
         else:
-            ax.axhspan(5, 15, color=BASE, alpha=.18, lw=0); ax.text(2010.2, 15.5, "IAAO 5–15 (older housing)", fontsize=6.3, color=INK2)
+            ax.axhspan(5, 15, color=BASE, alpha=.18, lw=0); ax.text(2025.4, 10, "IAAO\n5–15", fontsize=6.3, color=INK2, va="center")
         for y in (2012, 2015, 2018, 2021, 2024):
             ax.axvline(y, color=BASE, lw=.5, ls=":")
-        ax.set_xticks([2010, 2015, 2018, 2021, 2024]); ax.set_ylabel(lab); ax.set_ylim(bottom=0)
+        ax.set_xticks([2010, 2015, 2018, 2021, 2024]); ax.set_ylabel(lab); ax.set_ylim(bottom=0); ax.set_xlim(2009.5, 2027.5)
     title(axes[0], "Assessment level", "Pilsen (blue, 95% CI) vs. peers; dotted = city reassessment years")
     title(axes[1], "Assessment uniformity", "Coefficient of dispersion; lower = more uniform")
     fig.tight_layout(w_pad=2)
     save(fig, "R4_assessment_ratio_study",
-         "Source: Cook County Assessor's Office, Assessed Values (uzyt-m557) and Parcel Sales (wvhk-k5uv), accessed 1 Dec 2026. "
+         "Source: Cook County Assessor's Office, Assessed Values (uzyt-m557) and Parcel Sales (wvhk-k5uv), accessed 1 Dec 2026.\n"
          "Single-family + 2–6 flat arm's-length, non-distressed sales; certified AV of the sale year; 3×IQR trimming.")
 
 
@@ -749,7 +785,7 @@ def main():
     av = prep_av(d, m10, m7)
     avt = av_tables(av); avt.to_csv(TAB / "property_assessed_values.csv", index=False)
     stock = stock_tables(av, d); stock.to_csv(TAB / "property_stock_by_class.csv", index=False)
-    conv = conversion_events(av); conv.to_csv(TAB / "property_condo_conversions.csv", index=False)
+    conv = conversion_events(av, d["condo"]); conv.to_csv(TAB / "property_condo_conversions.csv", index=False)
     nc = new_construction(d, m10, m7); nc.to_csv(TAB / "property_new_construction.csv", index=False)
     ratio = ratio_study(s, av); ratio.to_csv(TAB / "property_ratio_study.csv", index=False)
     fct = foreclosure_tables(d, m10, m7); fct.to_csv(TAB / "property_foreclosure_taxsale_2011_2014.csv", index=False)
@@ -767,6 +803,7 @@ def verification(med, stock, fct, exe, tri, conv):
     fchi = fct[fct["geo"] == CHI].set_index("year")
     fl = stock[(stock["geo"] == P) & (stock["class_group"] == "2-6 flat")].set_index("year")["n_pins"]
     sup = exe["suppression_flag"].astype(str).eq("1").mean() if len(exe) else np.nan
+    big = exe.sort_values("pilsen_pins_2019").iloc[-1] if len(exe) else None
     rows = [
         dict(indicator="Median home value, Pilsen (ACS 2011-15 owner-reported)", plan_value="$198,006", plan_page=17,
              recomputed=f"ACS $198,277; assessor median arm's-length sale 2011-15 = ${t.median_sale_all:,.0f} "
@@ -778,8 +815,9 @@ def verification(med, stock, fct, exe, tri, conv):
         dict(indicator="Housing 4.5: property tax freezes/exemptions initiated (100 yr1; 240 yr3; 500 yr5)",
              plan_value="100 / 240 / 500", plan_page=23,
              recomputed=f"Not computable: no PIN-level exemption data on the open portal; the archived tax-code table "
-                        f"(a536-gjbq, 2010-19) suppresses {sup:.0%} of the Pilsen tax-code rows and the main tax code "
-                        f"(77001) spans 10 community areas",
+                        f"(a536-gjbq, 2010-19) suppresses {sup:.0%} of the tax-code x year rows covering Pilsen, and the main "
+                        f"tax code ({big.cl_txcd}) holds {big.pilsen_pins_2019:,.0f} Pilsen PINs = only "
+                        f"{big.pilsen_share_of_taxcode:.0%} of its {big.all_pins_in_taxcode_2019:,.0f} PINs",
              status="Not verifiable with public data",
              note="Even with exemption counts, totals would not isolate exemptions/freezes initiated by the program "
                   "(exemptions auto-renew; senior freeze requires annual application).",
@@ -791,7 +829,8 @@ def verification(med, stock, fct, exe, tri, conv):
                         " (Chicago " + "; ".join(f"{y}: {fchi.loc[y, 'filings_per_200_parcels']:.2f}" for y in fchi.index) + ")",
              status="Not verifiable for target year (no public filings after Mar 2015)",
              note="Recorder foreclosure files on the portal end 27 Mar 2015; denominator = all PINs in the CA (2018 universe). "
-                  "Pilsen was already below 1 per 200 by 2013-14.",
+                  "Pilsen fell from ~4 to ~2 filings per 200 parcels in 2011-14 (i.e. 1 per ~50-100), still about twice the "
+                  "Year-5 target; one filing per PIN-year, condo units count as parcels.",
              primary_source="Cook County Recorder epxa-9ihc, 9br9-dhca, nk2q-7kjv"),
         dict(indicator="Housing 3.1 context: stock of 2-6 flat buildings (class 211+212 PINs), Pilsen",
              plan_value="Preserve 75 2-7 unit properties (yr5)", plan_page=22,

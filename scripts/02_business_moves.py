@@ -227,3 +227,31 @@ json.dump(dict(total=len(M), by_period=summ.to_dict(), destinations=dest.head(15
 print(summ); print(dest.head(12)); print(orig.head(12)); print(flow18); print(M.method.value_counts())
 print("expansions", len(E))
 print(M[M.tipo == "Interna"].sample(min(15, len(M)), random_state=3)[["name_from", "addr_from", "addr_to", "closed", "opened", "method"]].to_string())
+
+# ---------------------------------------------------------------- origin/destination shares by period, with tests
+# Community-area groups used in the report (documented in docs/negocios_metodologia_y_hallazgos.md):
+SOUTHWEST = {"NEW CITY", "SOUTH LAWNDALE", "BRIGHTON PARK", "MCKINLEY PARK", "BRIDGEPORT", "WEST LAWN", "CLEARING",
+             "CHICAGO LAWN", "GAGE PARK", "ARCHER HEIGHTS", "WEST ELSDON", "GARFIELD RIDGE", "NORTH LAWNDALE"}
+CENTRAL_NORTH = {"NEAR WEST SIDE", "WEST TOWN", "LOOP", "NEAR NORTH SIDE", "LOGAN SQUARE", "LINCOLN PARK", "LAKE VIEW",
+                 "NEAR SOUTH SIDE"}
+from scipy.stats import fisher_exact
+P0, P1 = "2006–2016 (antes del plan)", "2017–2026 (después del plan)"
+tests = []
+for tipo, col, grp, lab in [("Salida", "ca_to", SOUTHWEST, "Departures to Southwest Side areas"),
+                            ("Llegada", "ca_from", CENTRAL_NORTH, "Arrivals from central/North Side areas")]:
+    sub = M[M.tipo == tipo]
+    a, b = sub[sub.periodo == P0], sub[sub.periodo == P1]
+    k0, n0, k1, n1 = int(a[col].isin(grp).sum()), len(a), int(b[col].isin(grp).sum()), len(b)
+    pp = (k0 + k1) / (n0 + n1)
+    z = (k1 / n1 - k0 / n0) / np.sqrt(pp * (1 - pp) * (1 / n0 + 1 / n1))
+    _, p_f = fisher_exact([[k0, n0 - k0], [k1, n1 - k1]])
+    tests.append(dict(flow=lab, k_2006_16=k0, n_2006_16=n0, share_2006_16=round(k0 / n0 * 100, 1),
+                      k_2017_26=k1, n_2017_26=n1, share_2017_26=round(k1 / n1 * 100, 1),
+                      z=round(float(z), 2), p_fisher=round(float(p_f), 3)))
+# internal moves per year (2006-2016 = 11 years; 2017 to the extraction month of 2026 ~ 9.9 years)
+yrs0, yrs1 = 11.0, 9 + 11 / 12
+n_int0 = int(((M.tipo == "Interna") & (M.periodo == P0)).sum()); n_int1 = int(((M.tipo == "Interna") & (M.periodo == P1)).sum())
+tests.append(dict(flow="Moves within Pilsen (count; per year)", k_2006_16=n_int0, n_2006_16=yrs0, share_2006_16=round(n_int0 / yrs0, 1),
+                  k_2017_26=n_int1, n_2017_26=round(yrs1, 2), share_2017_26=round(n_int1 / yrs1, 1), z=np.nan, p_fisher=np.nan))
+FT = pd.DataFrame(tests); FT.to_csv(TAB / "biz_moves_flow_tests.csv", index=False)
+print(FT.to_string(index=False))
