@@ -1,0 +1,22 @@
+indicator,plan_value,plan_page,recomputed,note
+"Violent rate per 1,000, Lower West Side, 2016",23.1,75,7.8,"Count 270, pop. 34,558. Plan implies ~798 incidents at this pop. Variant rates: V1=7.8; V2=23.5; V3=8.0"
+"Violent rate per 1,000, Chicago, 2016",30.1,75,10.2,Variant rates: V1=10.2; V2=30.6; V3=10.4
+"Violent rate rank of LWS among 77 CAs, 2016 (1 = highest)",36.0,75,37.0,Variant ranks: V1=37; V2=36; V3=38
+"Violent crimes, Pilsen (count), 2007",317.0,75,321.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: V1=321; V2=1148; V3=328"
+"Violent crimes, Pilsen (count), 2011",232.0,75,236.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: V1=236; V2=868; V3=240"
+"Violent crimes, Pilsen (count), 2015",228.0,75,230.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: V1=230; V2=746; V3=235"
+"Violent crime change 2007-2015, Pilsen (%)",-28.0,75,-28.0,Variants: V1=-28%; V2=-35%; V3=-28%
+"Property rate per 1,000, Lower West Side, 2016",24.7,75,24.7,"Count 852, pop. 34,558. Plan implies ~854 incidents at this pop. Variant rates: P1=24.7; P2=24.7; P3=29.6"
+"Property rate per 1,000, Chicago, 2016",32.2,75,32.2,Variant rates: P1=32.2; P2=32.2; P3=39.3
+"Property rate rank of LWS among 77 CAs, 2016 (1 = highest)",44.0,75,46.0,Variant ranks: P1=46; P2=46; P3=46
+"Property crimes, Pilsen (count), 2007",1287.0,75,1360.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: P1=1360; P2=1360; P3=1495"
+"Property crimes, Pilsen (count), 2011",1133.0,75,1206.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: P1=1206; P2=1206; P3=1305"
+"Property crimes, Pilsen (count), 2015",729.0,75,802.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: P1=802; P2=802; P3=920"
+"Property crime change 2007-2015, Pilsen (%)",-43.0,75,-41.0,Variants: P1=-41%; P2=-41%; P3=-38%
+"Quality-of-life rate per 1,000, Lower West Side, 2016",14.0,75,15.7,"Count 544, pop. 34,558. Plan implies ~484 incidents at this pop. Variant rates: Q1=15.7; Q2=4.2; Q3=13.3; Q4=16.8; Q5=13.9; Q6=13.9"
+"Quality-of-life rate per 1,000, Chicago, 2016",16.5,75,19.6,Variant rates: Q1=19.6; Q2=8.2; Q3=14.7; Q4=21.2; Q5=16.3; Q6=16.6
+"Quality-of-life rate rank of LWS among 77 CAs, 2016 (1 = highest)",34.0,75,35.0,Variant ranks: Q1=35; Q2=39; Q3=35; Q4=34; Q5=34; Q6=34
+"Quality-of-life crimes, Pilsen (count), 2007",1049.0,75,1271.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: Q1=1271; Q2=603; Q3=921; Q4=1320; Q5=1018; Q6=1052"
+"Quality-of-life crimes, Pilsen (count), 2011",787.0,75,1005.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: Q1=1005; Q2=511; Q3=700; Q4=1049; Q5=799; Q6=802"
+"Quality-of-life crimes, Pilsen (count), 2015",508.0,75,644.0,"Plan source: Chicago Tribune 'Crime in Chicagoland' (neighborhood boundary, definitions unknown). Variant counts: Q1=644; Q2=249; Q3=513; Q4=687; Q5=526; Q6=528"
+"Quality-of-life crime change 2007-2015, Pilsen (%)",-52.0,75,-49.0,Variants: Q1=-49%; Q2=-59%; Q3=-44%; Q4=-48%; Q5=-48%; Q6=-50%

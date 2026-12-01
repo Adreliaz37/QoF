@@ -1,0 +1,581 @@
+"""
+Build the print report (HTML -> PDF) for the Pilsen QoL 2026 data update.
+Output: report/pilsen_ten_years_on.html and report/Pilsen_Ten_Years_On_2026.pdf (PDF via scripts/41_print_pdf.js)
+Text is written for this edition; tables (verification, scorecards, profiles) are generated from outputs/tables.
+"""
+import html, json
+from pathlib import Path
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+TAB = ROOT / "outputs/tables"
+OUT = ROOT / "report"; OUT.mkdir(exist_ok=True)
+FIG = "../outputs/figures"
+E = html.escape
+
+D = pd.read_csv(TAB / "census_indicators_ca.csv")
+A = D[D.source.str.startswith("ACS")]
+
+
+def v(geo, ind, year):
+    s = A[(A.geo == geo) & (A.indicator == ind) & (A.year == year)]
+    return s.value.iloc[0] if len(s) else float("nan")
+
+
+PILSEN, CHI = "Lower West Side (Pilsen)", "City of Chicago"
+
+# ------------------------------------------------------------------ components
+PAGE_NO = [0]
+SECTION = ["" ]
+
+
+def page(body, cls="", folio=True):
+    PAGE_NO[0] += 1
+    f = (f'<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>{E(SECTION[0])}</span>'
+         f'<span class="pn">{PAGE_NO[0]:02d}</span></div>') if folio else ""
+    return f'<section class="page {cls}">{body}{f}</section>'
+
+
+def opener(num, title_, dek, kicker=""):
+    SECTION[0] = title_
+    return (f'<header class="opener"><div class="onum">{num}</div><div><div class="okick">{E(kicker)}</div>'
+            f'<h1>{E(title_)}</h1><p class="dek">{dek}</p></div></header>')
+
+
+def fig(name, cap, trace, h=None, plan=None):
+    style = f' style="max-height:{h}in"' if h else ""
+    pl = f'<span class="tag plan">2017 Plan p.{plan}</span>' if plan else ""
+    return (f'<figure><img src="{FIG}/{name}.png"{style} alt="{E(cap)}"/>'
+            f'<figcaption><span class="cap">{cap}</span><span class="tags"><span class="tag src">{E(trace)}</span>{pl}</span></figcaption></figure>')
+
+
+def stat(value, label, sub="", tone=""):
+    return f'<div class="stat {tone}"><div class="sv">{value}</div><div class="sl">{label}</div><div class="ss">{sub}</div></div>'
+
+
+def table(df, cls="", widths=None):
+    th = "".join(f"<th>{E(str(c))}</th>" for c in df.columns)
+    rows = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in df.astype(str).values)
+    return f'<table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table>'
+
+
+def pct(x, d=0):
+    return f"{x:.{d}f}%"
+
+
+def money(x):
+    return f"${x/1000:,.1f}k" if x >= 10000 else f"${x:,.0f}"
+
+
+pages = []
+
+# ------------------------------------------------------------------ 1 cover
+pages.append(page(f"""
+<div class="cover-top">
+  <div class="cover-kicker">Lower West Side · Chicago Community Area 31 · 2000–2026</div>
+  <h1 class="cover-title">Pilsen,<br/>Ten Years On</h1>
+  <p class="cover-sub">A data update, verification and extension of the 2017 Pilsen Quality-of-Life Plan</p>
+</div>
+<div class="cover-figures">
+  <div><span class="cn">{v(PILSEN,'Hispanic or Latino',2015):.0f}% → {v(PILSEN,'Hispanic or Latino',2024):.0f}%</span><span class="cl">Latino share of residents<br/>2011–15 → 2020–24</span></div>
+  <div><span class="cn">{money(v(PILSEN,'Median household income (2024 $)',2015))} → {money(v(PILSEN,'Median household income (2024 $)',2024))}</span><span class="cl">Median household income<br/>(2024 dollars)</span></div>
+  <div><span class="cn">7 of 11</span><span class="cl">census tracts show a<br/>Latino displacement signal</span></div>
+</div>
+<div class="cover-foot"><span>December 2026 · Working edition v1.0</span><span>Prepared for the Pilsen community and its partners</span></div>
+""", "cover", folio=False))
+
+# ------------------------------------------------------------------ 2 about + contents
+SECTION[0] = "About this update"
+toc = [("At a glance", 3), ("Executive summary", 4), ("Study area, data and approach", 5), ("01 People", 6),
+       ("02 Income, education & work", 8), ("03 Housing", 9), ("04 Neighborhood change", 10),
+       ("05 Local economy & 18th Street", 12), ("06 Jobs & commuting", 15), ("07 Public safety", 17),
+       ("08 Technology, digital access & AI readiness", 18), ("09 Redline: verifying the 2017 plan", 20),
+       ("10 The 2017 targets, scored", 22), ("11 What to track next", 23), ("Methods & sources", 24)]
+toc_html = "".join(f'<li><span>{E(t)}</span><span class="dots"></span><span>{p:02d}</span></li>' for t, p in toc)
+pages.append(page(f"""
+<div class="grid2 about">
+  <div>
+    <div class="eyebrow">About this update</div>
+    <h2 class="serif">Why revisit the plan now</h2>
+    <p>The 2017 <i>Pilsen Quality-of-Life Plan</i> (UIC Great Cities Institute for the Pilsen Planning Committee) described a
+    community at a turning point: rising housing costs, stagnant incomes and the first signs that Pilsen's role as the center of
+    Mexican life in Chicago was under pressure. Its baseline data came mostly from the 2011–15 American Community Survey.</p>
+    <p>This edition does three things. It <b>verifies</b> every quantitative statement in the 2017 plan against the primary
+    source; it <b>updates</b> the indicators to the latest data (ACS 2020–24, Census 2020, LODES 2024, city records through
+    November 2026); and it <b>extends</b> the analysis with comparisons to neighboring areas, a tract-level typology of
+    neighborhood change, a ten-year follow-up of the businesses on 18th Street, and a first look at technology and AI readiness.</p>
+    <h3>How to read the source tags</h3>
+    <p>Every chart carries a <span class="tag src">source tag</span> naming the dataset and table, and a <span class="tag plan">2017 Plan p.</span>
+    tag where it updates a figure printed in the original. In the Redline section, figures the 2017 plan got wrong are shown as
+    <del>struck through</del> with the <ins>verified value</ins> beside them.</p>
+    <h3>Comparison areas</h3>
+    <p>Pilsen (Lower West Side, CA 31) is compared with the City of Chicago and five neighboring community areas: South Lawndale
+    (Little Village, CA 30), Near West Side (28), Bridgeport (60), McKinley Park (59) and Brighton Park (58).</p>
+  </div>
+  <div>
+    <div class="eyebrow">Contents</div>
+    <ol class="toc">{toc_html}</ol>
+    <div class="note">
+      <b>Reproducibility.</b> All figures are produced by open scripts from public data
+      (project repository). Numbers can be regenerated as new data are released.
+    </div>
+  </div>
+</div>"""))
+
+# ------------------------------------------------------------------ 3 at a glance
+SECTION[0] = "At a glance"
+def g(ind, d=0, m=False):
+    a, b = v(PILSEN, ind, 2015), v(PILSEN, ind, 2024)
+    c = v(CHI, ind, 2024)
+    f = money if m else (lambda x: pct(x, d))
+    return f(a), f(b), f(c)
+
+rows = [("Latino share of residents", "Hispanic or Latino", 0, False),
+        ("Speak Spanish at home (age 5+)", "Speaks Spanish at home (pop. 5+)", 0, False),
+        ("Adults 25+ with a bachelor's degree", "Bachelor's degree or higher (25+)", 0, False),
+        ("Median household income (2024 $)", "Median household income (2024 $)", 0, True),
+        ("Poverty rate", "Poverty rate", 0, False),
+        ("Working-age adults without health insurance", "Uninsured, age working-age (18/19–64)", 0, False),
+        ("Median gross rent (2024 $)", "Median gross rent (2024 $)", 0, True),
+        ("Renters paying 30%+ of income on housing", "Renters cost-burdened (30%+ of income)", 0, False),
+        ("Owner-occupied homes", "Owner-occupied households", 0, False),
+        ("Residents under 18", "Under 18", 0, False),
+        ("Residents in computer, engineering & science jobs", "Computer, engineering & science occupations (employed residents)", 1, False),
+        ("Workers who work from home", "Works from home (workers 16+)", 0, False)]
+tiles = ""
+for lab, ind, d, m in rows:
+    a, b, c = g(ind, d, m)
+    tiles += f'<div class="glance"><div class="gl">{E(lab)}</div><div class="gv"><span class="g0">{a}</span><span class="arrow">→</span><span class="g1">{b}</span></div><div class="gc">Chicago today: {c}</div></div>'
+pages.append(page(f"""
+<div class="eyebrow">At a glance</div>
+<h2 class="serif big">Pilsen changed faster in nine years than in the previous thirty</h2>
+<p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Almost every change
+shown is statistically significant at the 90% level; the population total itself is not.</p>
+<div class="glance-grid">{tiles}</div>
+<div class="grid3 small-stats">
+  {stat("158 → 158", "Licensed storefronts on 18th Street", "2016 → 2026: stable count, new occupants")}
+  {stat("58%", "of Pilsen's businesses today opened after 2016", "475 of 818 fixed establishments")}
+  {stat("3.7%", "of jobs located in Pilsen are held by residents", "798 of 21,611 jobs in 2024 (4.8% in 2014)")}
+</div>
+<p class="srcline">Sources: U.S. Census Bureau ACS 5-year 2011–15 and 2020–24 (tract tables aggregated to CA 31); City of Chicago Business Licenses; LEHD LODES 8.</p>
+"""))
+
+# ------------------------------------------------------------------ 4 executive summary
+SECTION[0] = "Executive summary"
+pages.append(page(f"""
+<div class="eyebrow">Executive summary</div>
+<h2 class="serif big">From a threatened Mexican port of entry to a neighborhood in transition</h2>
+<div class="grid2 exec">
+<div>
+<p class="lede-sm">In 2017 the plan warned that rising housing costs and stagnant wages threatened Pilsen's Latino identity. The
+data since then show that the threat materialized — not through population collapse, but through replacement.</p>
+<h3>1. Fewer Latino residents, more households</h3>
+<p>Pilsen lost 16,300 Latino residents between 2000 and 2020 (39,144 → 23,974, Census). Since the plan's baseline the
+Latino share fell from 80.5% to 68.2% while the number of households grew 23% (11,958 → 14,718) and housing units
+rose 17%. Households are smaller, younger adults and non-Latino White residents are more numerous, and children
+fell from one in four residents to one in six.</p>
+<h3>2. Incomes rose — mostly by composition</h3>
+<p>Median household income jumped 68% in real terms ($47.8k → $80.3k, 2024 dollars), overtaking the city median for the
+first time. Bachelor's-degree attainment almost doubled (23% → 42%). Rent burden fell from 51% to 36% of renters. These are
+not mainly the same families doing better: the tract typology shows newcomers with higher incomes replacing
+lower-income Latino households.</p>
+<h3>3. The typology is unambiguous</h3>
+<p>All 11 Pilsen census tracts are either <b>gentrifying</b> (5) or <b>higher-income and intensifying</b> (4) or stable higher-income (2).
+Seven show a Latino displacement signal (Latino population down ≥10% and share down ≥5 points). Only one Pilsen tract
+still fits the "immigrant Mexican core" profile that describes 14 tracts in Little Village.</p>
+</div>
+<div>
+<h3>4. 18th Street held its count, not its character</h3>
+<p>The corridor still has 158 licensed establishments — exactly as in 2016 — but only 28% of the businesses the plan inventoried
+are still at the same address. Spanish-named businesses fell from 32% to 25% of the corridor; restaurants and cafés grew
+by 31 establishments across Pilsen while manufacturing and food stores declined.</p>
+<h3>5. Jobs grew, but not for residents</h3>
+<p>Jobs located in Pilsen rose 31% (16,504 → 21,611, 2014–2024), nearly three times the city's pace. Yet only 3.7% are held by
+residents, down from 4.8%. Pilsen residents increasingly commute to the Loop and Near West Side.</p>
+<h3>6. Safety improved, but the lead over Chicago narrowed</h3>
+<p>Crime rates in 2025 remain below the city average, but the gap has narrowed since 2007, and property crime in 2024 briefly
+exceeded the city rate.</p>
+<h3>7. The 2017 plan needs a corrected baseline</h3>
+<p>Of 66 figures checked, 34 are confirmed. Fifteen are corrected (including four mislabeled job sectors), 12 crime figures are
+re-defined because the plan mixed definitions, and five could not be reproduced or verified.</p>
+<div class="callout"><b>Implication.</b> The policy question has shifted from <i>preventing</i> gentrification to <i>governing</i> it:
+protecting the remaining Mexican immigrant households, legacy businesses and affordable units, and connecting residents to the jobs
+now located in their own neighborhood.</div>
+</div></div>
+"""))
+
+# ------------------------------------------------------------------ 5 study area & approach
+SECTION[0] = "Study area, data and approach"
+src = pd.DataFrame([
+    ["U.S. Census Bureau — Census 2000, 2010, 2020", "Population, race/ethnicity, tenure, households", "Tract → community area"],
+    ["U.S. Census Bureau — ACS 5-year (2006–10 … 2020–24)", "Income, education, language, housing costs, insurance, internet, occupations", "Tract → community area; MOEs propagated"],
+    ["LEHD LODES 8 (2002–2024)", "Jobs located in Pilsen, commuting flows, sectors", "Block → tract → community area"],
+    ["City of Chicago — Business Licenses (r5kz-chrr)", "Establishments, sectors, survival, relocations", "Address / account + site"],
+    ["City of Chicago — Crimes 2001–present (ijzp-q8t2)", "Violent, property, quality-of-life crime", "Community area"],
+    ["City of Chicago — Affordable Rental Housing (s6ha-ppgi)", "Supported affordable units", "Community area"],
+    ["2017 Pilsen QoL Plan (GCI)", "Baseline figures, targets, 18th St inventory (App. B)", "Printed page cited"],
+], columns=["Source", "Used for", "Geography"])
+pages.append(page(f"""
+<div class="eyebrow">Study area, data and approach</div>
+<h2 class="serif big">Same place, better measurement</h2>
+<div class="grid2">
+<div>
+<p>The study area is <b>Chicago Community Area 31 (Lower West Side)</b>, the geography used by the 2017 plan: 16th Street to
+the north, the Chicago River and I-55 to the south and east, and the rail line west of Western Avenue.</p>
+<p><b>Tracts to community areas.</b> Census tracts changed in 2010 and 2020. Each tract vintage is assigned to community
+areas with the Census Bureau's official relationship files (2000 → 2010 by population, 2010 → 2020 by land area, 2020 tracts
+by their internal point). CA 31 contains 15 tracts in 2000 and 11 in 2010 and 2020.</p>
+<p><b>Medians are recomputed, not averaged.</b> Neighborhood medians of income, rent and home value are interpolated from the
+aggregated distributions — the only correct way to obtain a community-area median. The 2017 plan's inconsistent income
+figures appear to stem from this step.</p>
+<p><b>Uncertainty.</b> ACS margins of error (90%) are propagated with Census Bureau formulas. A change is called significant
+only when it exceeds that uncertainty.</p>
+<p><b>Dollars</b> are expressed in 2024 dollars using the CPI-U.</p>
+</div>
+<div>{table(src, "src-table")}</div>
+</div>
+<div class="callout soft"><b>What this update cannot see.</b> Program outputs promised by the 2017 plan (workshops, units acquired, tax freezes,
+youth served) are recorded by partner organizations, not in public data. Section 10 lists the records needed to close that gap.</div>
+"""))
+
+# ------------------------------------------------------------------ 6-7 people
+demo_inds = [("Population (2020–24)", "Total population", "{:,.0f}"), ("Latino", "Hispanic or Latino", "{:.0f}%"),
+             ("Mexican origin (of Latinos)", "Mexican origin (share of Latino pop.)", "{:.0f}%"),
+             ("Foreign-born", "Foreign-born", "{:.0f}%"), ("Speak Spanish at home", "Speaks Spanish at home (pop. 5+)", "{:.0f}%"),
+             ("Limited-English households", "Limited-English-speaking households", "{:.0f}%"), ("Under 18", "Under 18", "{:.0f}%"),
+             ("Age 65+", "Age 65+", "{:.0f}%"), ("Family households", "Family households", "{:.0f}%")]
+GEOS = [PILSEN, "South Lawndale (Little Village)", "Near West Side", "Bridgeport", "McKinley Park", "Brighton Park", CHI]
+SH = {PILSEN: "Pilsen", "South Lawndale (Little Village)": "Little Village", CHI: "Chicago"}
+dt = pd.DataFrame([[lab] + [fmt.format(v(gg, ind, 2024)) for gg in GEOS] for lab, ind, fmt in demo_inds],
+                  columns=["2020–24"] + [SH.get(gg, gg) for gg in GEOS])
+pages.append(page(opener("01", "People", "Pilsen kept roughly the same number of residents since the plan, but not the same residents.", "Section") + f"""
+<div class="grid-side">
+<div class="side">
+<p><b>Population.</b> After losing 8,300 residents between 2000 and 2010, Pilsen's population has been roughly flat
+(33,751 in 2020; 33,446 ± ACS margin in 2020–24).</p>
+<p><b>Who lives here changed.</b> The Latino share fell from 89% (2000) to 71% (2020) and to 68% in 2020–24. Non-Hispanic White
+residents nearly doubled (3,587 → 7,225).</p>
+<p>Little Village, the plan's natural comparison, remains 81% Latino.</p>
+</div>
+<div>{fig("P1_population", "Population, 1980–2024. Hatched bars are reported, not re-verified.", "Census 2000–2020 SF1/DHC; ACS 2020–24 B01003", 2.45, 8)}
+{fig("P2_latino_share", "Latino share of residents, 2000 → 2020 (decennial counts).", "Census 2000 SF1 P004; Census 2020 DHC P9", 2.75, 8)}</div>
+</div>"""))
+pages.append(page(f"""
+{fig("P3_language", "Spanish at home and limited-English households. Pilsen's Spanish-speaking share fell 13 points since 2011–15; it is now closer to McKinley Park than to Little Village.", "ACS B16004, B16002/C16002", 2.5)}
+<div class="grid-side">
+<div class="side"><p><b>Smaller, older households.</b> Family households fell from 57% to 48% of all households, children from 25% to
+17% of residents, and residents 65+ rose from 8% to 12%. This matters for the plan's school-enrollment goals (Section 10).</p>
+<p><b>Language as a service metric.</b> Even after the decline, one in seven Pilsen households (14%) is limited-English-speaking —
+about 2,100 households who need services in Spanish.</p></div>
+<div>{table(dt, "data-table compact")}<p class="srcline">ACS 5-year 2020–24; tract tables aggregated to community areas. MOEs in outputs/tables/census_indicators_ca.csv.</p></div>
+</div>"""))
+
+# ------------------------------------------------------------------ 8 income
+pages.append(page(opener("02", "Income, education & work", "Incomes rose and poverty fell — mainly because of who moved in.", "Section") + f"""
+{fig("P4_income_poverty", "Median household income (2024 dollars) and poverty rate. Pilsen's median overtook Chicago's in 2020–24.", "Census 2000 SF3 P052/P087; ACS B19001, B17001", 2.4, "9–10, 27")}
+{fig("P5_education", "Bachelor's degree or higher, and adults without a high-school diploma.", "Census 2000 SF3 P037; ACS B15002", 2.4, 9)}
+<div class="grid2 tight"><p>Unemployment fell from 11.4% to 7.0% and working-age adults without health insurance from 41% to 16% (ACA and
+state coverage expansions apply citywide). Households earning $100,000+ rose from 9% to 39% (nominal brackets).</p>
+<p>Little Village shows the same direction but far smaller change (income $40.6k → $54.6k; BA+ 6% → 15%), which suggests that
+Pilsen's change is driven by in-migration rather than by gains for long-time residents.</p></div>
+"""))
+
+# ------------------------------------------------------------------ 9 housing
+pages.append(page(opener("03", "Housing", "Real rents up 24% and home values up 38% since the plan's baseline — far faster than Chicago.", "Section") + f"""
+{fig("P6_housing_costs", "Median gross rent and median home value, 2024 dollars.", "Census 2000 SF3 H062/H084; ACS B25063/B25075", 2.4, "17–18")}
+{fig("P7_burden_ownership", "Cost-burdened renters and owner-occupancy, 2011–15 (grey) to 2020–24.", "ACS B25070, B25003", 2.4, "17–18")}
+<div class="grid2 tight">
+<p><b>Lower burden is not more affordability.</b> The share of renters paying 30%+ of income fell from 51% to 36% — now well below
+Chicago (48%) — because higher-income renters arrived, not because rents fell. Ownership rose from 27% to 32% as
+new condominiums were added (housing units +2,360).</p>
+<div class="callout soft"><b>Affordable inventory.</b> The City's affordable rental list shows <b>352 supported units in 15
+properties</b> in Pilsen, 13 of them owned or managed by The Resurrection Project, and only <b>11 units under the Affordable
+Requirements Ordinance</b> — far from the plan's target of 250 inclusionary units (p.20).</div>
+</div>"""))
+
+# ------------------------------------------------------------------ 10-11 neighborhood change
+thr = json.load(open(TAB / "tract_typology_thresholds.json"))
+ts = pd.read_csv(TAB / "tract_typology_summary.csv").rename(columns={"ca_name": "Area"})
+ts["Area"] = ts["Area"].replace({"Lower West Side": "Pilsen", "South Lawndale": "Little Village", "Mckinley Park": "McKinley Park"})
+cols = ["Area", "Gentrifying", "Higher-income, intensifying", "Early signs of change", "Low-income, not gentrifying", "Higher-income, stable", "Latino displacement signal"]
+ts = ts[[c for c in cols if c in ts.columns]]
+pages.append(page(opener("04", "Neighborhood change", "A tract-level typology classifies every Pilsen tract as gentrifying or higher-income.", "Section · New in this edition") + f"""
+{fig("P10_map_typology", "Neighborhood-change typology, 2011–15 → 2020–24. Hatching marks a Latino displacement signal.", "ACS 5-yr 2011–15 harmonized to 2020 tracts; ACS 2020–24", 4.55)}
+{table(ts, "data-table compact")}
+<p class="srcline">Eligible (low-income) tracts: 2011–15 median household income below the 40th percentile of Chicago tracts (${thr['income_40th_pct_2011_15']:,}).
+Change signals: gain in bachelor's share above the city tract median ({thr['median_gain_ba_pp']} pts) and real rent growth above the city median ({thr['median_real_rent_growth']}%).</p>
+"""))
+sp = pd.read_csv(TAB / "tract_segments_profile.csv")
+sp = sp[["segment_name", "tracts", "pct_latino_24", "pct_fb_24", "pct_ba_24", "med_income_24", "pct_renter_24", "pct_rent_burden_24", "pct_broadband_24"]]
+sp.columns = ["Segment", "Tracts", "% Latino", "% foreign-born", "% BA+", "Median income", "% renters", "% rent-burdened", "% broadband"]
+sp["Median income"] = sp["Median income"].map(lambda x: f"${x/1000:.0f}k")
+for c in ["% Latino", "% foreign-born", "% BA+", "% renters", "% rent-burdened", "% broadband"]:
+    sp[c] = sp[c].map(lambda x: f"{x:.0f}")
+pages.append(page(f"""
+<div class="grid-side">
+<div class="side">
+<div class="eyebrow">Segmentation</div>
+<h3 class="serif">Four kinds of neighborhood</h3>
+<p>To segment the study area, its 74 tracts were clustered on nine 2020–24 indicators (language, nativity, education, income,
+tenure, rent burden, broadband and remote work).</p>
+<p><b>Pilsen today is one segment:</b> 9 of its 11 tracts fall in the <i>Latino–professional transition</i> group — mixed Latino
+and non-Latino, 37% with degrees, $73k median income. Only one tract remains in the <i>Immigrant Mexican core</i> that still
+defines Little Village (14 tracts) and Brighton Park (9).</p>
+<p>The segments are a planning tool: services for limited-English and immigrant households should follow the core segment,
+which increasingly lies west and south of Pilsen.</p>
+</div>
+<div>{fig("P11_map_segments", "Tract segments, 2020–24 (k-means, k = 4).", "ACS 5-yr 2020–24, 9 indicators, standardized", 5.6)}</div>
+</div>
+{table(sp, "data-table compact")}
+<p class="srcline">Segment averages across tracts (unweighted). Full tract table: outputs/tables/tract_segments_study_area.csv.</p>
+"""))
+
+# ------------------------------------------------------------------ 12-14 business
+pages.append(page(opener("05", "Local economy & 18th Street", "The corridor kept its storefront count but replaced most of its businesses.", "Section") + f"""
+{fig("B1_establishments", "Licensed fixed-location establishments, Pilsen and the 18th Street corridor.", "Chicago Business Licenses r5kz-chrr; account+site, July 1", 2.35, 28)}
+{fig("B2_sectors", "Business mix, 2016 vs 2026.", "Chicago Business Licenses; sector from license type, activity and name", 3.0, 28)}
+"""))
+pages.append(page(f"""
+{fig("B3_survival", "Only 36% of the establishments licensed in 2016 still hold a license at the same site in 2026.", "Chicago Business Licenses; same account and site", 2.5)}
+{fig("B4_spanish_names", "Share of establishments with Spanish-language names — a proxy for Mexican/Latino-identified commerce.", "Chicago Business Licenses; name-based indicator (see Methods)", 2.3)}
+{fig("B5_18th_followup", "Follow-up of the 2016 walking inventory of 18th Street (plan Appendix B).", "Plan App. B matched to licenses by address ±4 and name similarity", 2.0, "95–98")}
+"""))
+pages.append(page(f"""
+<div class="grid-side">
+<div class="side">
+<div class="eyebrow">Relocations</div>
+<h3 class="serif">Fewer moves within Pilsen, more arrivals from the center</h3>
+<p>Matching each business's city-wide license history identifies 386 relocations since 2006.</p>
+<p>Moves <i>within</i> Pilsen fell from 100 (2006–16) to 44 (2017–26): a business losing its space now tends to close or leave.</p>
+<p>Among departures, the share going to the Latino southwest (Little Village, Back of the Yards, Brighton Park, McKinley Park,
+Bridgeport) fell from 57% to 38%. Among arrivals, the share coming from central and North Side areas rose from 47% to 59%.</p>
+<p class="small">Counts are a lower bound: moves with a new owner and a new name are not detected.</p>
+</div>
+<div>{fig("B6_relocations", "Business relocations by period.", "Chicago Business Licenses, same accounts citywide (46,483 records)", 2.35)}
+{fig("B7_map_businesses", "Businesses open in 2026, by opening period, and moves within Pilsen since 2017.", "Chicago Business Licenses; geocoded by the City", 4.4)}</div>
+</div>"""))
+
+# ------------------------------------------------------------------ 15-16 jobs
+pages.append(page(opener("06", "Jobs & commuting", "Pilsen gained 5,100 jobs in ten years — and residents hold fewer of them.", "Section") + f"""
+{fig("J1_inflow_outflow_2002_2024", "Jobs located in Pilsen and commuting flows, 2002–2024.", "LEHD LODES 8 OD/WAC/RAC, JT00", 3.7, 28)}
+<div class="grid2 tight"><p>The 2014 inflow/outflow figures in the plan are reproduced exactly (794 / 15,710 / 11,850). By 2024, 20,813 workers commuted
+in and 13,035 residents commuted out; only 798 both lived and worked in Pilsen.</p>
+<p>Caution: a large employer's jobs were re-coded to another address in 2015–2021, which depresses health care and education in
+those years. Comparisons against 2015–19 averages still show ~40% job growth.</p></div>
+"""))
+pages.append(page(f"""
+{fig("J2_sectors_2014_2024", "Jobs located in Pilsen by sector, 2014 and 2024. The plan's 2014 chart mislabeled four of five sectors (see Redline).", "LODES 8 WAC CNS01–CNS20", 3.75, 27)}
+{fig("J3_knowledge_jobs_2010_2024", "Knowledge-economy jobs (Information, Finance, Professional/technical): share of jobs held by residents vs located in Pilsen.", "LODES 8 WAC/RAC", 2.3)}
+{fig("J4_destinations_2014_2024", "Where Pilsen residents work.", "LODES 8 OD", 2.4)}
+"""))
+
+# ------------------------------------------------------------------ 17 crime
+pages.append(page(opener("07", "Public safety", "Still safer than the city average, but the margin has narrowed.", "Section") + f"""
+{fig("C1_rates_lws_vs_chicago_2007_2025", "Crime rates per 1,000 residents, Pilsen vs Chicago, 2007–2025.", "Chicago Crimes ijzp-q8t2; Census 2010/2020 population", 2.35, 75)}
+{fig("C2_rates_2025_lws_peers_chicago", "2025 rates: Pilsen, peers and Chicago. Definitions in Methods; the 2017 plan counted all battery and assault as violent (see Redline).", "Chicago Crimes ijzp-q8t2", 2.15)}
+{fig("C3_ytd_2026_vs_2025", "2026 to date vs the same period of 2025 (Jan 1–Nov 23).", "Chicago Crimes ijzp-q8t2", 2.15)}
+"""))
+
+# ------------------------------------------------------------------ 18-19 tech & AI
+pages.append(page(opener("08", "Technology, digital access & AI readiness", "Pilsen closed its home-internet gap; the next divide is skills and who captures new tech jobs.", "Section · New in this edition") + f"""
+{fig("P8_digital_access", "Household computer and internet access, 2013–17 and 2020–24.", "ACS B28001, B28002", 2.05)}
+{fig("P9_tech_workforce", "Residents in computer, engineering & science occupations, and remote work.", "ACS C24010, B08301", 2.05)}
+<div class="grid3 small-stats">
+  {stat("89%", "of households have broadband", "73% in 2013–17; equal to Chicago")}
+  {stat("1 in 10", "households rely on a smartphone only", "21% in Little Village")}
+  {stat("9.8%", "of employed residents work in computer, engineering & science jobs", "4.4% in 2011–15; Chicago 7.9%")}
+</div>
+<div class="grid2 tight">
+<p><b>Infrastructure is already here.</b> City licenses show a large data-center campus at 2800 S Ashland Avenue — Quality
+Technology Services (licensed since 2015) and Amazon Data Services (since 2022) — inside Pilsen's industrial corridor. Data
+centers are the physical layer of AI, with high power demand and few local jobs; their footprint belongs in the environmental-health
+and land-use agenda.</p>
+<p><b>Remote work arrived.</b> Workers working from home rose from 2% to 19%, tracking Chicago (21%). Yet knowledge-economy jobs are
+only 5.9% of jobs located in Pilsen (Chicago 25.6%), while 16.1% of resident workers hold one — the tech economy lives in
+Pilsen but works elsewhere.</p>
+</div>"""))
+ai = pd.DataFrame([
+    ["AI adoption by businesses", "Census Business Trends & Outlook Survey (BTOS) — biweekly AI-use questions since 2023", "Illinois / Chicago metro; by sector", "Ready to add (needs census.gov access)"],
+    ["AI exposure of residents' jobs", "Occupation-level AI exposure scores (academic indices) × ACS occupations of residents (C24010)", "Community area / tract", "Proposed — method defined"],
+    ["Digital skills & AI use by residents", "Short module in a new Pilsen Quality-of-Life survey (the 2016 survey had none)", "Pilsen", "Proposed — needs survey"],
+    ["Home internet & devices", "ACS B28001/B28002", "Tract", "Included (p.18)"],
+    ["Tech workforce & remote work", "ACS C24010/C24030/B08301; LODES knowledge jobs", "Tract / CA", "Included (pp.16, 18)"],
+    ["Digital infrastructure", "City business licenses, building permits (data centers, telecom)", "Address", "Included (p.18)"],
+    ["Student CS / digital learning", "CPS school-level computer-science and device data", "School", "Proposed"],
+], columns=["Indicator", "Source", "Geography", "Status"])
+pages.append(page(f"""
+<div class="eyebrow">Technology & AI</div>
+<h2 class="serif big">Measuring AI readiness in a neighborhood</h2>
+<div class="grid2">
+<div><p>The decennial census and the ACS do not yet ask about artificial intelligence. Three sources can fill the gap: the Census
+Bureau's <b>Business Trends and Outlook Survey</b>, which since 2023 asks firms whether they use AI to produce goods or
+services; occupation-level <b>AI exposure</b> measures that can be applied to the jobs residents hold; and a
+<b>local survey module</b> on digital skills and AI use.</p>
+<p>The baseline is favorable on access — broadband parity with Chicago — and mixed on opportunity. Management,
+business, science and arts occupations — among the most exposed to generative AI — grew from 27% to 48% of employed residents,
+while production and transportation occupations fell from 19% to 10%. The residents most affected by AI, for better or worse,
+are increasingly the newcomers; long-time residents risk being left out of both its gains and its training.</p></div>
+<div class="callout"><b>Recommended addition to the plan.</b> Adopt an <i>AI & Digital Opportunity</i> indicator set: broadband and
+device access (ACS), residents in tech occupations (ACS), knowledge jobs located in Pilsen (LODES), business AI adoption (BTOS,
+metro), and a survey module on digital skills — reported every two years.</div>
+</div>
+{table(ai, "data-table compact")}
+"""))
+
+# ------------------------------------------------------------------ 20-21 redline
+SECTION[0] = "Redline: verifying the 2017 plan"
+vc = pd.read_csv(TAB / "verification_2017_plan_census.csv")
+crime = pd.read_csv(TAB / "crime_verification_2017.csv")
+lodes = pd.read_csv(TAB / "lodes_verification_2017.csv")
+
+def red(plan, ours, status):
+    if status in ("Corrected", "Not reproduced"):
+        return f"<del>{E(str(plan))}</del>", f"<ins>{E(str(ours))}</ins>"
+    return E(str(plan)), E(str(ours))
+
+R = []
+for r in vc.itertuples():
+    p_, o_ = red(r.plan_2017_value, r.recomputed_value, r.status)
+    R.append([E(r.topic), E(r.indicator), p_, o_, f"p.{r.plan_page}", f'<span class="st {r.status.split()[0].lower()}">{E(r.status)}</span>', E(r.primary_source)])
+def crime_status(r):
+    return "Confirmed" if abs(float(r.recomputed) - float(r.plan_value)) <= max(1, abs(float(r.plan_value)) * 0.03) else "Re-defined"
+for r in crime.itertuples():
+    if "rank" in r.indicator.lower():
+        continue
+    st = crime_status(r)
+    p_, o_ = (f"<del>{r.plan_value:g}</del>", f"<ins>{r.recomputed:g}</ins>") if st != "Confirmed" else (f"{r.plan_value:g}", f"{r.recomputed:g}")
+    R.append(["Public safety", E(r.indicator), p_, o_, f"p.{r.plan_page}", f'<span class="st {"confirmed" if st=="Confirmed" else "corrected"}">{st}</span>', "CPD via Data Portal"])
+for r in lodes.itertuples():
+    if "in-state" in r.note and "incl." not in r.indicator and "other states" not in r.note:
+        pass
+    if r.indicator == "Live in Pilsen, work outside, 2014":
+        continue
+    st = "Confirmed" if r.difference_pct == 0 or str(r.difference_pct) == "nan" else "Corrected"
+    p_, o_ = (f"<del>{r.plan_value}</del>", f"<ins>{r.recomputed}</ins>") if st != "Confirmed" else (E(str(r.plan_value)), E(str(r.recomputed)))
+    R.append(["Jobs", E(r.indicator), p_, o_, E(str(r.plan_page)), f'<span class="st {st.lower()}">{st}</span>', "LEHD LODES 8"])
+RT = pd.DataFrame(R, columns=["Topic", "Indicator", "2017 plan", "Verified", "Page", "Status", "Primary source"])
+counts = RT.Status.str.extract(r">([^<]+)<")[0].value_counts()
+half = 24
+def rt_table(df):
+    th = "".join(f"<th>{c}</th>" for c in df.columns)
+    rows = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in df.values)
+    return f'<table class="data-table redline"><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table>'
+summary_chips = " ".join(f'<span class="chip">{E(k)}: <b>{n}</b></span>' for k, n in counts.items())
+pages.append(page(opener("09", "Redline: verifying the 2017 plan", "Every number the original printed, traced back to its primary source.", "Section · Verification") + f"""
+<p class="lede-sm">{len(RT)} figures checked. {summary_chips}</p>
+{rt_table(RT.iloc[:19])}
+"""))
+pages.append(page(f"""{rt_table(RT.iloc[19:41])}"""))
+if len(RT) > 41:
+    pages.append(page(f"""{rt_table(RT.iloc[41:])}
+<div class="callout soft"><b>Notes.</b> "Re-defined" crime rows: the plan's violent-crime rate (23.1) is reproduced only if all battery and assault are
+counted (23.5); its Tribune counts match the narrower FBI-style definition used here. Quality-of-life rates match criminal damage
+plus narcotics only. LODES sector values were correct but attached to the wrong sector names.</div>"""))
+
+# ------------------------------------------------------------------ targets scorecard
+SECTION[0] = "The 2017 targets, scored"
+sc = pd.DataFrame([
+    ["Housing 1.1", "Develop 75 affordable units with CHA vouchers / LIHTC (5 yrs)", "No public build dates; city lists 352 supported units in CA 31", "Cannot assess — request TRP/SCH records", "na"],
+    ["Housing 1.2", "250 affordable units via 21% inclusionary zoning (3 yrs)", "City ARO inventory lists 11 ARO units in CA 31", "Far below target", "miss"],
+    ["Housing 4.2", "Foreclosure rate 1 per 200 parcels (5 yrs)", "Not in public portal at CA level", "Cannot assess", "na"],
+    ["Housing 4.5", "500 property-tax exemptions/freezes (5 yrs)", "Cook County Assessor exemption data (next phase)", "Not yet assessed", "na"],
+    ["Jobs 3", "Reduce 18th St vacancy rate to 5%", "Licensed storefronts flat at 158; vacancy needs a walking survey", "Cannot assess — repeat survey", "na"],
+    ["Jobs 5", "+5% residents employed in the Pilsen Industrial Corridor", "Residents working in Pilsen: 6.3% (2014) → 5.8% (2024)", "Not met", "miss"],
+    ["Jobs 5", "Industrial vacancy from 11.7% to 9%", "Jobs located in Pilsen +31%; vacancy data not public", "Direction positive", "part"],
+    ["Health 2", "+10% insurance enrollment, ages 18–64", "Uninsured working-age: 40.9% → 15.6%", "Met (policy-driven)", "met"],
+    ["Health 5", "+10% green space", "Not measured in this edition", "Not yet assessed", "na"],
+    ["Education 1", "+20% enrollment at Pilsen schools", "Children fell from 24.7% to 16.7% of residents; CPS data next phase", "At risk", "miss"],
+    ["Arts 4.4", "5 new murals in 5 years", "No public registry used", "Cannot assess", "na"],
+    ["Coordination 1", "100% of resources on a community website", "Qualitative", "Ask PPC", "na"],
+], columns=["Plan ref.", "2017 target", "Evidence 2026", "Assessment", "k"])
+sc["Assessment"] = [f'<span class="st {k}">{E(a)}</span>' for a, k in zip(sc.Assessment, sc.k)]
+sc = sc.drop(columns="k")
+pages.append(page(opener("10", "The 2017 targets, scored", "Public data can score a handful of the plan's five-year targets; most need partner records.", "Section") + f"""
+{table(sc, "data-table scorecard")}
+<div class="callout soft"><b>Records requested from partners</b> to complete this scorecard: affordable units developed and preserved (TRP, SCH, ESDC);
+workshop and counseling participants (SCH, TRP); property-tax exemptions initiated (Alderman's office / Assessor); artists trained
+(ESDC, PACC); murals and public art (PACC, ElevArte); school enrollment by school (CPS).</div>
+"""))
+
+# ------------------------------------------------------------------ what to track
+SECTION[0] = "What to track next"
+track = pd.DataFrame([
+    ["Displacement", "Latino population and share by tract; long-tenure households", "ACS 5-yr (annual)", "Latino share ≥ 65%"],
+    ["Housing", "Real median rent; renters burdened; affordable & ARO units", "ACS; City inventory", "+250 ARO units"],
+    ["Legacy business", "Survival of 2016 inventory; Spanish-named share on 18th St", "City licenses (annual)", "Spanish-named ≥ 30%"],
+    ["Local hiring", "Share of Pilsen jobs held by residents", "LODES (annual)", "≥ 6% by 2030"],
+    ["Language access", "Limited-English households", "ACS", "Service coverage, not a target"],
+    ["Health", "Working-age uninsured", "ACS", "≤ Chicago rate"],
+    ["Digital & AI", "Broadband; smartphone-only; tech occupations; AI module", "ACS; survey; BTOS", "Smartphone-only ≤ 5%"],
+    ["Safety", "Violent & property rates vs Chicago", "CPD (monthly)", "Stay below city rate"],
+], columns=["Domain", "Indicator", "Source & frequency", "Suggested benchmark"])
+pages.append(page(opener("11", "What to track next", "A compact dashboard of indicators that can be refreshed every year from public data.", "Section") + f"""
+{table(track, "data-table")}
+<div class="grid2">
+<div><h3>Five recommendations</h3>
+<ol class="recs">
+<li><b>Re-baseline the plan</b> with the verified figures in the Redline section before setting new targets.</li>
+<li><b>Target the immigrant core where it now lives:</b> language-access and immigrant services should follow the core segment westward.</li>
+<li><b>Protect legacy businesses:</b> track the 70 surviving 2016 businesses and offer lease and succession support.</li>
+<li><b>Local hiring from local growth:</b> pair the 5,100 new jobs in Pilsen (logistics, wholesale, health) with resident hiring agreements.</li>
+<li><b>Add an AI & digital opportunity agenda</b> and repeat the community survey with a digital-skills module.</li>
+</ol></div>
+<div><h3>Next phase of this study</h3>
+<ul class="recs"><li>CPS enrollment and outcomes by school (plan Education section).</li>
+<li>Chicago Health Atlas indicators (life expectancy, chronic disease).</li>
+<li>Cook County Assessor: sales, assessments and exemptions by parcel.</li>
+<li>Building permits and demolitions; repeat of the 18th Street walking survey.</li>
+<li>Business AI adoption (Census BTOS) for Illinois and Chicago.</li></ul></div>
+</div>"""))
+
+# ------------------------------------------------------------------ methods
+SECTION[0] = "Methods & sources"
+pages.append(page(f"""
+<div class="eyebrow">Methods & sources</div>
+<h2 class="serif big">Methods</h2>
+<div class="cols3 methods">
+<p><b>Geography.</b> Tract estimates are allocated to community areas with Census relationship files: 2000→2010 by 2010 population in each part,
+2010→2020 by land area, 2020 tracts by internal point in the community-area polygon. Allocation weights below 0.5% are dropped.</p>
+<p><b>Aggregation and error.</b> Counts are summed; margins of error use the approximation √Σ(MOE²). Proportions use the ACS
+proportion formula; differences are tested with z = Δ / √(SE₁² + SE₂²), SE = MOE/1.645.</p>
+<p><b>Medians.</b> Recomputed from aggregated distributions (B19001, B25063, B25075; 2000: P052, H062, H084) by linear interpolation.</p>
+<p><b>Dollars.</b> CPI-U annual averages (1999 = 166.6; 2000 = 172.2; 2015 = 237.0; 2024 = 313.7).</p>
+<p><b>Typology.</b> 2011–15 ACS counts are allocated to 2020 tracts by land area. Tracts with fewer than 500 residents are excluded. Eligibility,
+signals and the displacement flag are defined on p.10.</p>
+<p><b>Segmentation.</b> k-means (k = 4, 50 starts) on standardized % Latino, % foreign-born, % Spanish at home, % BA+, median income,
+% renters, % rent-burdened, % broadband and % working from home, for the 74 study-area tracts.</p>
+<p><b>Businesses.</b> Unit = account + site. Fixed-location licenses only (mobile, peddler, special-event, home-occupation and similar
+excluded). Active if a license covers July 1 (90-day renewal grace; cancellations honored); renewal gaps ≤ 365 days bridged. Validated
+against the City's current-active file (96% overlap).</p>
+<p><b>Relocations.</b> Same account (≤ 4 sites citywide) closes at A and opens at a different address B within −120/+365 days, with a similar
+name or license type; plus same-name re-registrations within Pilsen. A lower bound.</p>
+<p><b>Spanish-name indicator.</b> Business names containing Spanish words, accents, Mexican place names or common Hispanic surnames. A trend proxy.</p>
+<p><b>Jobs.</b> LODES 8 (2020 blocks), all jobs (JT00), Q2. Out-commuters include jobs in other states (RAC minus in-state OD).</p>
+<p><b>Crime.</b> CPD incidents by year and community area; rates use Census 2010 and 2020 population (interpolated; 2020 held after). Violent = homicide, criminal sexual assault, robbery, aggravated assault and battery; property = burglary, theft, motor-vehicle theft, arson; quality-of-life = narcotics, criminal damage, public peace, liquor law, prostitution, gambling, criminal trespass.</p>
+<p><b>Limitations.</b> ACS 5-year estimates overlap in time and carry sampling error; licenses miss unlicensed and state-regulated
+businesses; LODES excludes the self-employed; crime reflects reporting.</p>
+</div>
+<h3>Data sources</h3>
+<p class="small">U.S. Census Bureau: Census 2000 SF1/SF3, Census 2010 SF1, Census 2020 DHC; American Community Survey 5-year estimates 2006–10, 2011–15,
+2013–17, 2015–19, 2020–24 (api.census.gov); Tract relationship files 2000–2010 and 2010–2020; TIGERweb 2020 tracts; LEHD Origin-Destination
+Employment Statistics, LODES 8 (lehd.ces.census.gov). City of Chicago Data Portal: Business Licenses (r5kz-chrr), Business Licenses – Current
+Active (uupf-x98q), Crimes 2001–Present (ijzp-q8t2), Affordable Rental Housing Developments (s6ha-ppgi), Community Area boundaries
+(igwz-8jzy). UIC Great Cities Institute, <i>Pilsen Quality-of-Life Plan</i> (2017).</p>
+<p class="small">Freeman, L. (2005). Displacement or succession? Residential mobility in gentrifying neighborhoods. <i>Urban Affairs Review</i> 40(4).
+Urban Displacement Project, UC Berkeley — gentrification and displacement typologies. U.S. Census Bureau (2020). <i>Understanding and Using
+American Community Survey Data</i>, ch. 8.</p>
+"""))
+
+# ------------------------------------------------------------------ back cover
+pages.append(page("""
+<div class="back">
+<p class="serif">Pilsen, Ten Years On</p>
+<p>A data update to the 2017 Pilsen Quality-of-Life Plan.<br/>Working edition, December 2026.</p>
+<p class="small">Data, code and tables are available from the project team. All data are public. Figures may be reproduced with attribution.</p>
+</div>""", "backcover", folio=False))
+
+CSS = (ROOT / "report/report.css").read_text()
+doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>Pilsen, Ten Years On</title>
+<style>{CSS}</style></head><body>{''.join(pages)}</body></html>"""
+(OUT / "pilsen_ten_years_on.html").write_text(doc)
+print("pages:", PAGE_NO[0] + 2, "redline rows:", len(RT))

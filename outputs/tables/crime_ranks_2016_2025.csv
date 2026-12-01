@@ -1,0 +1,2311 @@
+year,ca_num,ca_name,category,count,rate_per_1000,rank_of_77
+2016,32,Loop,property,5014,133.86,1
+2016,37,Fuller Park,property,304,115.19,2
+2016,28,Near West Side,property,4277,68.22,3
+2016,44,Chatham,property,1989,63.3,4
+2016,40,Washington Park,property,703,57.1,5
+2016,8,Near North Side,property,5408,56.86,6
+2016,26,West Garfield Park,property,939,53.17,7
+2016,76,Ohare,property,667,51.6,8
+2016,50,Pullman,property,361,51.41,9
+2016,67,West Englewood,property,1638,51.2,10
+2016,69,Greater Grand Crossing,property,1623,50.84,11
+2016,24,West Town,property,4200,49.68,12
+2016,68,Englewood,property,1308,48.66,13
+2016,27,East Garfield Park,property,977,48.31,14
+2016,29,North Lawndale,property,1614,45.8,15
+2016,38,Grand Boulevard,property,1024,43.53,16
+2016,35,Douglas,property,847,43.5,17
+2016,43,South Shore,property,2163,42.46,18
+2016,49,Roseland,property,1732,42.13,19
+2016,71,Auburn Gresham,property,1943,41.85,20
+2016,36,Oakland,property,260,40.33,21
+2016,46,South Chicago,property,1137,39.4,22
+2016,51,South Deering,property,555,38.26,23
+2016,42,Woodlawn,property,1007,38.15,24
+2016,25,Austin,property,3644,37.44,25
+2016,23,Humboldt Park,property,2026,36.81,26
+2016,22,Logan Square,property,2566,35.1,27
+2016,73,Washington Heights,property,901,35.06,28
+2016,47,Burnside,property,94,35.04,29
+2016,45,Avalon Park,property,343,35.03,30
+2016,7,Lincoln Park,property,2365,34.81,31
+2016,54,Riverdale,property,241,34.68,32
+2016,48,Calumet Heights,property,456,34.09,33
+2016,53,West Pullman,property,897,32.58,34
+2016,66,Chicago Lawn,property,1678,30.07,35
+2016,33,Near South Side,property,769,29.77,36
+2016,41,Hyde Park,property,812,29.06,37
+2016,61,New City,property,1274,28.94,38
+2016,6,Lake View,property,2765,27.77,39
+2016,75,Morgan Park,property,587,27.03,40
+2016,39,Kenwood,property,481,25.85,41
+2016,70,Ashburn,property,1050,25.55,42
+2016,57,Archer Heights,property,353,25.44,43
+2016,65,West Lawn,property,847,25.25,44
+2016,21,Avondale,property,934,24.93,45
+2016,31,Lower West Side,property,852,24.65,46
+2016,62,West Elsdon,property,441,24.12,47
+2016,59,Mckinley Park,property,378,23.93,48
+2016,34,Armour Square,property,325,23.72,49
+2016,13,North Park,property,418,23.57,50
+2016,3,Uptown,property,1260,22.16,51
+2016,56,Garfield Ridge,property,769,21.93,52
+2016,1,Rogers Park,property,1212,21.89,53
+2016,20,Hermosa,property,513,20.99,54
+2016,16,Irving Park,property,1074,20.45,55
+2016,19,Belmont Cragin,property,1558,19.88,56
+2016,72,Beverly,property,392,19.63,57
+2016,5,North Center,property,640,18.93,58
+2016,15,Portage Park,property,1169,18.42,59
+2016,4,Lincoln Square,property,728,18.16,60
+2016,63,Gage Park,property,713,17.98,61
+2016,60,Bridgeport,property,569,17.24,62
+2016,14,Albany Park,property,835,16.83,63
+2016,77,Edgewater,property,945,16.76,64
+2016,55,Hegewisch,property,163,16.7,65
+2016,30,South Lawndale,property,1242,16.66,66
+2016,18,Montclare,property,229,16.34,67
+2016,11,Jefferson Park,property,412,15.9,68
+2016,58,Brighton Park,property,701,15.52,69
+2016,52,East Side,property,338,15.17,70
+2016,2,West Ridge,property,1096,14.66,71
+2016,17,Dunning,property,607,14.23,72
+2016,64,Clearing,property,334,13.95,73
+2016,12,Forest Glen,property,252,13.15,74
+2016,10,Norwood Park,property,480,12.8,75
+2016,74,Mount Greenwood,property,203,10.79,76
+2016,9,Edison Park,property,99,8.69,77
+2016,26,West Garfield Park,quality_of_life,2260,127.97,1
+2016,29,North Lawndale,quality_of_life,2532,71.85,2
+2016,27,East Garfield Park,quality_of_life,1428,70.62,3
+2016,37,Fuller Park,quality_of_life,166,62.9,4
+2016,68,Englewood,quality_of_life,1386,51.56,5
+2016,67,West Englewood,quality_of_life,1568,49.02,6
+2016,25,Austin,quality_of_life,4530,46.54,7
+2016,40,Washington Park,quality_of_life,529,42.97,8
+2016,69,Greater Grand Crossing,quality_of_life,1298,40.66,9
+2016,23,Humboldt Park,quality_of_life,2119,38.5,10
+2016,49,Roseland,quality_of_life,1522,37.02,11
+2016,47,Burnside,quality_of_life,97,36.16,12
+2016,76,Ohare,quality_of_life,466,36.05,13
+2016,44,Chatham,quality_of_life,1125,35.8,14
+2016,54,Riverdale,quality_of_life,245,35.25,15
+2016,71,Auburn Gresham,quality_of_life,1545,33.28,16
+2016,46,South Chicago,quality_of_life,942,32.64,17
+2016,50,Pullman,quality_of_life,229,32.61,18
+2016,53,West Pullman,quality_of_life,866,31.45,19
+2016,43,South Shore,quality_of_life,1455,28.56,20
+2016,73,Washington Heights,quality_of_life,691,26.89,21
+2016,51,South Deering,quality_of_life,385,26.54,22
+2016,45,Avalon Park,quality_of_life,253,25.84,23
+2016,42,Woodlawn,quality_of_life,682,25.83,24
+2016,38,Grand Boulevard,quality_of_life,604,25.67,25
+2016,28,Near West Side,quality_of_life,1534,24.47,26
+2016,35,Douglas,quality_of_life,466,23.93,27
+2016,61,New City,quality_of_life,995,22.61,28
+2016,66,Chicago Lawn,quality_of_life,1192,21.36,29
+2016,32,Loop,quality_of_life,800,21.36,30
+2016,36,Oakland,quality_of_life,114,17.68,31
+2016,75,Morgan Park,quality_of_life,383,17.63,32
+2016,48,Calumet Heights,quality_of_life,228,17.04,33
+2016,24,West Town,quality_of_life,1341,15.86,34
+2016,31,Lower West Side,quality_of_life,544,15.74,35
+2016,59,Mckinley Park,quality_of_life,248,15.7,36
+2016,52,East Side,quality_of_life,311,13.96,37
+2016,58,Brighton Park,quality_of_life,619,13.7,38
+2016,56,Garfield Ridge,quality_of_life,471,13.43,39
+2016,65,West Lawn,quality_of_life,432,12.88,40
+2016,63,Gage Park,quality_of_life,501,12.64,41
+2016,62,West Elsdon,quality_of_life,226,12.36,42
+2016,22,Logan Square,quality_of_life,898,12.28,43
+2016,20,Hermosa,quality_of_life,299,12.23,44
+2016,57,Archer Heights,quality_of_life,169,12.18,45
+2016,70,Ashburn,quality_of_life,493,12.0,46
+2016,1,Rogers Park,quality_of_life,663,11.97,47
+2016,30,South Lawndale,quality_of_life,881,11.82,48
+2016,8,Near North Side,quality_of_life,1123,11.81,49
+2016,33,Near South Side,quality_of_life,299,11.57,50
+2016,39,Kenwood,quality_of_life,213,11.45,51
+2016,60,Bridgeport,quality_of_life,374,11.33,52
+2016,55,Hegewisch,quality_of_life,108,11.06,53
+2016,19,Belmont Cragin,quality_of_life,843,10.76,54
+2016,21,Avondale,quality_of_life,400,10.68,55
+2016,34,Armour Square,quality_of_life,142,10.36,56
+2016,16,Irving Park,quality_of_life,544,10.36,57
+2016,3,Uptown,quality_of_life,574,10.1,58
+2016,41,Hyde Park,quality_of_life,279,9.98,59
+2016,15,Portage Park,quality_of_life,595,9.38,60
+2016,13,North Park,quality_of_life,165,9.3,61
+2016,6,Lake View,quality_of_life,917,9.21,62
+2016,72,Beverly,quality_of_life,183,9.16,63
+2016,4,Lincoln Square,quality_of_life,359,8.95,64
+2016,14,Albany Park,quality_of_life,436,8.79,65
+2016,2,West Ridge,quality_of_life,655,8.76,66
+2016,7,Lincoln Park,quality_of_life,585,8.61,67
+2016,18,Montclare,quality_of_life,118,8.42,68
+2016,17,Dunning,quality_of_life,349,8.18,69
+2016,11,Jefferson Park,quality_of_life,195,7.53,70
+2016,64,Clearing,quality_of_life,178,7.44,71
+2016,10,Norwood Park,quality_of_life,267,7.12,72
+2016,5,North Center,quality_of_life,237,7.01,73
+2016,74,Mount Greenwood,quality_of_life,115,6.11,74
+2016,77,Edgewater,quality_of_life,327,5.8,75
+2016,12,Forest Glen,quality_of_life,107,5.58,76
+2016,9,Edison Park,quality_of_life,56,4.92,77
+2016,37,Fuller Park,violent,126,47.74,1
+2016,26,West Garfield Park,violent,767,43.43,2
+2016,29,North Lawndale,violent,1265,35.9,3
+2016,68,Englewood,violent,905,33.66,4
+2016,27,East Garfield Park,violent,654,32.34,5
+2016,40,Washington Park,violent,380,30.87,6
+2016,67,West Englewood,violent,984,30.76,7
+2016,69,Greater Grand Crossing,violent,908,28.44,8
+2016,54,Riverdale,violent,169,24.32,9
+2016,44,Chatham,violent,705,22.44,10
+2016,49,Roseland,violent,903,21.96,11
+2016,25,Austin,violent,2132,21.9,12
+2016,43,South Shore,violent,1064,20.89,13
+2016,71,Auburn Gresham,violent,964,20.77,14
+2016,46,South Chicago,violent,595,20.62,15
+2016,23,Humboldt Park,violent,976,17.73,16
+2016,61,New City,violent,760,17.27,17
+2016,42,Woodlawn,violent,452,17.12,18
+2016,38,Grand Boulevard,violent,395,16.79,19
+2016,53,West Pullman,violent,460,16.71,20
+2016,35,Douglas,violent,305,15.67,21
+2016,47,Burnside,violent,42,15.66,22
+2016,45,Avalon Park,violent,151,15.42,23
+2016,50,Pullman,violent,104,14.81,24
+2016,73,Washington Heights,violent,350,13.62,25
+2016,32,Loop,violent,489,13.05,26
+2016,66,Chicago Lawn,violent,682,12.22,27
+2016,51,South Deering,violent,175,12.06,28
+2016,34,Armour Square,violent,161,11.75,29
+2016,28,Near West Side,violent,713,11.37,30
+2016,48,Calumet Heights,violent,147,10.99,31
+2016,36,Oakland,violent,64,9.93,32
+2016,39,Kenwood,violent,163,8.76,33
+2016,30,South Lawndale,violent,623,8.36,34
+2016,24,West Town,violent,682,8.07,35
+2016,58,Brighton Park,violent,359,7.95,36
+2016,31,Lower West Side,violent,270,7.81,37
+2016,63,Gage Park,violent,301,7.59,38
+2016,70,Ashburn,violent,279,6.79,39
+2016,75,Morgan Park,violent,138,6.35,40
+2016,1,Rogers Park,violent,337,6.09,41
+2016,8,Near North Side,violent,572,6.01,42
+2016,3,Uptown,violent,332,5.84,43
+2016,65,West Lawn,violent,195,5.81,44
+2016,14,Albany Park,violent,288,5.8,45
+2016,22,Logan Square,violent,420,5.74,46
+2016,19,Belmont Cragin,violent,439,5.6,47
+2016,59,Mckinley Park,violent,87,5.51,48
+2016,20,Hermosa,violent,133,5.44,49
+2016,62,West Elsdon,violent,90,4.92,50
+2016,41,Hyde Park,violent,137,4.9,51
+2016,33,Near South Side,violent,122,4.72,52
+2016,21,Avondale,violent,176,4.7,53
+2016,57,Archer Heights,violent,64,4.61,54
+2016,60,Bridgeport,violent,150,4.55,55
+2016,16,Irving Park,violent,236,4.49,56
+2016,55,Hegewisch,violent,42,4.3,57
+2016,6,Lake View,violent,423,4.25,58
+2016,52,East Side,violent,94,4.22,59
+2016,2,West Ridge,violent,265,3.55,60
+2016,56,Garfield Ridge,violent,123,3.51,61
+2016,13,North Park,violent,61,3.44,62
+2016,77,Edgewater,violent,182,3.23,63
+2016,15,Portage Park,violent,201,3.17,64
+2016,7,Lincoln Park,violent,211,3.11,65
+2016,18,Montclare,violent,42,3.0,66
+2016,17,Dunning,violent,126,2.95,67
+2016,76,Ohare,violent,37,2.86,68
+2016,4,Lincoln Square,violent,109,2.72,69
+2016,5,North Center,violent,86,2.54,70
+2016,64,Clearing,violent,55,2.3,71
+2016,72,Beverly,violent,45,2.25,72
+2016,11,Jefferson Park,violent,45,1.74,73
+2016,74,Mount Greenwood,violent,24,1.28,74
+2016,10,Norwood Park,violent,44,1.17,75
+2016,12,Forest Glen,violent,22,1.15,76
+2016,9,Edison Park,violent,12,1.05,77
+2017,32,Loop,property,6140,158.79,1
+2017,37,Fuller Park,property,276,106.16,2
+2017,8,Near North Side,property,6484,66.36,3
+2017,44,Chatham,property,2046,64.98,4
+2017,28,Near West Side,property,4061,63.46,5
+2017,40,Washington Park,property,678,54.63,6
+2017,50,Pullman,property,378,54.22,7
+2017,26,West Garfield Park,property,941,53.46,8
+2017,24,West Town,property,4203,49.4,9
+2017,69,Greater Grand Crossing,property,1555,48.88,10
+2017,68,Englewood,property,1255,47.8,11
+2017,67,West Englewood,property,1471,46.84,12
+2017,29,North Lawndale,property,1608,45.77,13
+2017,76,Ohare,property,592,45.58,14
+2017,27,East Garfield Park,property,914,45.33,15
+2017,35,Douglas,property,881,44.78,16
+2017,43,South Shore,property,2231,43.63,17
+2017,49,Roseland,property,1696,41.84,18
+2017,38,Grand Boulevard,property,989,41.57,19
+2017,71,Auburn Gresham,property,1840,39.97,20
+2017,42,Woodlawn,property,1042,39.37,21
+2017,45,Avalon Park,property,382,39.31,22
+2017,46,South Chicago,property,1112,39.06,23
+2017,7,Lincoln Park,property,2625,38.28,24
+2017,51,South Deering,property,538,37.35,25
+2017,73,Washington Heights,property,953,37.28,26
+2017,54,Riverdale,property,252,35.86,27
+2017,23,Humboldt Park,property,1944,35.46,28
+2017,25,Austin,property,3421,35.22,29
+2017,22,Logan Square,property,2382,32.62,30
+2017,53,West Pullman,property,871,32.05,31
+2017,75,Morgan Park,property,690,31.97,32
+2017,48,Calumet Heights,property,422,31.72,33
+2017,36,Oakland,property,204,31.22,34
+2017,47,Burnside,property,80,30.26,35
+2017,66,Chicago Lawn,property,1590,28.48,36
+2017,61,New City,property,1247,28.38,37
+2017,39,Kenwood,property,528,28.18,38
+2017,41,Hyde Park,property,791,27.93,39
+2017,6,Lake View,property,2787,27.75,40
+2017,1,Rogers Park,property,1518,27.38,41
+2017,33,Near South Side,property,711,26.76,42
+2017,13,North Park,property,459,25.94,43
+2017,34,Armour Square,property,353,25.69,44
+2017,21,Avondale,property,950,25.57,45
+2017,31,Lower West Side,property,840,24.45,46
+2017,16,Irving Park,property,1223,23.36,47
+2017,57,Archer Heights,property,324,23.22,48
+2017,59,Mckinley Park,property,362,22.87,49
+2017,20,Hermosa,property,539,22.14,50
+2017,3,Uptown,property,1234,21.67,51
+2017,65,West Lawn,property,721,21.48,52
+2017,55,Hegewisch,property,209,21.28,53
+2017,5,North Center,property,722,21.15,54
+2017,62,West Elsdon,property,386,21.08,55
+2017,70,Ashburn,property,855,20.81,56
+2017,14,Albany Park,property,1018,20.64,57
+2017,19,Belmont Cragin,property,1607,20.52,58
+2017,4,Lincoln Square,property,813,20.23,59
+2017,15,Portage Park,property,1264,19.95,60
+2017,77,Edgewater,property,1083,19.21,61
+2017,63,Gage Park,property,723,18.25,62
+2017,56,Garfield Ridge,property,641,18.23,63
+2017,30,South Lawndale,property,1304,17.68,64
+2017,60,Bridgeport,property,579,17.45,65
+2017,2,West Ridge,property,1302,17.28,66
+2017,72,Beverly,property,343,17.19,67
+2017,11,Jefferson Park,property,373,14.35,68
+2017,52,East Side,property,291,13.14,69
+2017,18,Montclare,property,181,12.83,70
+2017,58,Brighton Park,property,546,12.09,71
+2017,12,Forest Glen,property,231,11.99,72
+2017,64,Clearing,property,279,11.59,73
+2017,17,Dunning,property,482,11.27,74
+2017,74,Mount Greenwood,property,199,10.6,75
+2017,10,Norwood Park,property,363,9.65,76
+2017,9,Edison Park,property,81,7.09,77
+2017,26,West Garfield Park,quality_of_life,1847,104.92,1
+2017,29,North Lawndale,quality_of_life,2896,82.44,2
+2017,27,East Garfield Park,quality_of_life,1339,66.4,3
+2017,37,Fuller Park,quality_of_life,156,60.0,4
+2017,67,West Englewood,quality_of_life,1705,54.29,5
+2017,68,Englewood,quality_of_life,1223,46.58,6
+2017,23,Humboldt Park,quality_of_life,2212,40.35,7
+2017,40,Washington Park,quality_of_life,482,38.84,8
+2017,25,Austin,quality_of_life,3717,38.26,9
+2017,69,Greater Grand Crossing,quality_of_life,1186,37.28,10
+2017,49,Roseland,quality_of_life,1509,37.22,11
+2017,54,Riverdale,quality_of_life,250,35.57,12
+2017,44,Chatham,quality_of_life,1114,35.38,13
+2017,71,Auburn Gresham,quality_of_life,1519,32.99,14
+2017,46,South Chicago,quality_of_life,906,31.82,15
+2017,53,West Pullman,quality_of_life,860,31.65,16
+2017,76,Ohare,quality_of_life,408,31.42,17
+2017,47,Burnside,quality_of_life,76,28.75,18
+2017,43,South Shore,quality_of_life,1461,28.57,19
+2017,42,Woodlawn,quality_of_life,729,27.54,20
+2017,38,Grand Boulevard,quality_of_life,640,26.9,21
+2017,50,Pullman,quality_of_life,184,26.39,22
+2017,73,Washington Heights,quality_of_life,568,22.22,23
+2017,32,Loop,quality_of_life,819,21.18,24
+2017,45,Avalon Park,quality_of_life,205,21.1,25
+2017,51,South Deering,quality_of_life,301,20.89,26
+2017,28,Near West Side,quality_of_life,1326,20.72,27
+2017,35,Douglas,quality_of_life,404,20.53,28
+2017,36,Oakland,quality_of_life,134,20.51,29
+2017,66,Chicago Lawn,quality_of_life,1136,20.35,30
+2017,48,Calumet Heights,quality_of_life,268,20.14,31
+2017,61,New City,quality_of_life,872,19.85,32
+2017,75,Morgan Park,quality_of_life,389,18.02,33
+2017,59,Mckinley Park,quality_of_life,255,16.11,34
+2017,1,Rogers Park,quality_of_life,853,15.39,35
+2017,31,Lower West Side,quality_of_life,505,14.7,36
+2017,24,West Town,quality_of_life,1174,13.8,37
+2017,52,East Side,quality_of_life,297,13.41,38
+2017,55,Hegewisch,quality_of_life,130,13.24,39
+2017,34,Armour Square,quality_of_life,173,12.59,40
+2017,8,Near North Side,quality_of_life,1208,12.36,41
+2017,39,Kenwood,quality_of_life,228,12.17,42
+2017,30,South Lawndale,quality_of_life,883,11.97,43
+2017,57,Archer Heights,quality_of_life,164,11.75,44
+2017,70,Ashburn,quality_of_life,475,11.56,45
+2017,65,West Lawn,quality_of_life,382,11.38,46
+2017,62,West Elsdon,quality_of_life,208,11.36,47
+2017,56,Garfield Ridge,quality_of_life,398,11.32,48
+2017,63,Gage Park,quality_of_life,430,10.85,49
+2017,58,Brighton Park,quality_of_life,475,10.52,50
+2017,21,Avondale,quality_of_life,376,10.12,51
+2017,33,Near South Side,quality_of_life,268,10.09,52
+2017,19,Belmont Cragin,quality_of_life,784,10.01,53
+2017,22,Logan Square,quality_of_life,694,9.5,54
+2017,3,Uptown,quality_of_life,541,9.5,55
+2017,16,Irving Park,quality_of_life,496,9.47,56
+2017,20,Hermosa,quality_of_life,229,9.41,57
+2017,15,Portage Park,quality_of_life,582,9.19,58
+2017,2,West Ridge,quality_of_life,685,9.09,59
+2017,64,Clearing,quality_of_life,210,8.72,60
+2017,13,North Park,quality_of_life,152,8.59,61
+2017,72,Beverly,quality_of_life,171,8.57,62
+2017,60,Bridgeport,quality_of_life,277,8.35,63
+2017,18,Montclare,quality_of_life,116,8.22,64
+2017,4,Lincoln Square,quality_of_life,312,7.76,65
+2017,7,Lincoln Park,quality_of_life,523,7.63,66
+2017,14,Albany Park,quality_of_life,361,7.32,67
+2017,11,Jefferson Park,quality_of_life,184,7.08,68
+2017,77,Edgewater,quality_of_life,378,6.71,69
+2017,17,Dunning,quality_of_life,279,6.52,70
+2017,6,Lake View,quality_of_life,652,6.49,71
+2017,41,Hyde Park,quality_of_life,175,6.18,72
+2017,5,North Center,quality_of_life,194,5.68,73
+2017,74,Mount Greenwood,quality_of_life,99,5.28,74
+2017,10,Norwood Park,quality_of_life,194,5.16,75
+2017,12,Forest Glen,quality_of_life,93,4.83,76
+2017,9,Edison Park,quality_of_life,52,4.55,77
+2017,37,Fuller Park,violent,125,48.08,1
+2017,26,West Garfield Park,violent,742,42.15,2
+2017,40,Washington Park,violent,406,32.72,3
+2017,29,North Lawndale,violent,1145,32.59,4
+2017,27,East Garfield Park,violent,639,31.69,5
+2017,69,Greater Grand Crossing,violent,954,29.99,6
+2017,68,Englewood,violent,764,29.1,7
+2017,67,West Englewood,violent,900,28.66,8
+2017,43,South Shore,violent,1174,22.96,9
+2017,44,Chatham,violent,720,22.87,10
+2017,25,Austin,violent,2035,20.95,11
+2017,71,Auburn Gresham,violent,959,20.83,12
+2017,49,Roseland,violent,824,20.33,13
+2017,54,Riverdale,violent,138,19.64,14
+2017,46,South Chicago,violent,555,19.49,15
+2017,23,Humboldt Park,violent,1036,18.9,16
+2017,42,Woodlawn,violent,500,18.89,17
+2017,47,Burnside,violent,46,17.4,18
+2017,38,Grand Boulevard,violent,406,17.07,19
+2017,53,West Pullman,violent,444,16.34,20
+2017,45,Avalon Park,violent,148,15.23,21
+2017,32,Loop,violent,587,15.18,22
+2017,61,New City,violent,631,14.36,23
+2017,73,Washington Heights,violent,356,13.92,24
+2017,35,Douglas,violent,267,13.57,25
+2017,28,Near West Side,violent,847,13.24,26
+2017,66,Chicago Lawn,violent,671,12.02,27
+2017,51,South Deering,violent,170,11.8,28
+2017,48,Calumet Heights,violent,153,11.5,29
+2017,34,Armour Square,violent,146,10.63,30
+2017,50,Pullman,violent,70,10.04,31
+2017,39,Kenwood,violent,185,9.88,32
+2017,36,Oakland,violent,60,9.18,33
+2017,24,West Town,violent,733,8.62,34
+2017,31,Lower West Side,violent,295,8.59,35
+2017,75,Morgan Park,violent,165,7.64,36
+2017,63,Gage Park,violent,302,7.62,37
+2017,30,South Lawndale,violent,561,7.61,38
+2017,8,Near North Side,violent,731,7.48,39
+2017,58,Brighton Park,violent,297,6.58,40
+2017,22,Logan Square,violent,460,6.3,41
+2017,20,Hermosa,violent,153,6.28,42
+2017,41,Hyde Park,violent,169,5.97,43
+2017,1,Rogers Park,violent,324,5.84,44
+2017,21,Avondale,violent,216,5.81,45
+2017,59,Mckinley Park,violent,90,5.69,46
+2017,70,Ashburn,violent,233,5.67,47
+2017,33,Near South Side,violent,146,5.49,48
+2017,62,West Elsdon,violent,99,5.41,49
+2017,3,Uptown,violent,304,5.34,50
+2017,19,Belmont Cragin,violent,408,5.21,51
+2017,65,West Lawn,violent,167,4.97,52
+2017,57,Archer Heights,violent,68,4.87,53
+2017,14,Albany Park,violent,234,4.74,54
+2017,52,East Side,violent,103,4.65,55
+2017,16,Irving Park,violent,222,4.24,56
+2017,55,Hegewisch,violent,41,4.18,57
+2017,6,Lake View,violent,384,3.82,58
+2017,60,Bridgeport,violent,125,3.77,59
+2017,18,Montclare,violent,53,3.76,60
+2017,7,Lincoln Park,violent,241,3.51,61
+2017,13,North Park,violent,59,3.33,62
+2017,2,West Ridge,violent,249,3.3,63
+2017,77,Edgewater,violent,185,3.28,64
+2017,56,Garfield Ridge,violent,115,3.27,65
+2017,15,Portage Park,violent,204,3.22,66
+2017,4,Lincoln Square,violent,124,3.09,67
+2017,5,North Center,violent,91,2.67,68
+2017,72,Beverly,violent,47,2.36,69
+2017,11,Jefferson Park,violent,54,2.08,70
+2017,64,Clearing,violent,50,2.08,71
+2017,76,Ohare,violent,25,1.92,72
+2017,17,Dunning,violent,79,1.85,73
+2017,12,Forest Glen,violent,23,1.19,74
+2017,74,Mount Greenwood,violent,22,1.17,75
+2017,10,Norwood Park,violent,44,1.17,76
+2017,9,Edison Park,violent,12,1.05,77
+2018,32,Loop,property,5999,150.43,1
+2018,37,Fuller Park,property,224,87.48,2
+2018,8,Near North Side,property,6687,66.67,3
+2018,28,Near West Side,property,4259,65.23,4
+2018,44,Chatham,property,2042,64.73,5
+2018,50,Pullman,property,392,56.64,6
+2018,26,West Garfield Park,property,952,54.26,7
+2018,40,Washington Park,property,659,52.68,8
+2018,67,West Englewood,property,1596,51.79,9
+2018,76,Ohare,property,669,51.27,10
+2018,68,Englewood,property,1313,51.24,11
+2018,27,East Garfield Park,property,1012,50.33,12
+2018,69,Greater Grand Crossing,property,1480,46.69,13
+2018,29,North Lawndale,property,1624,46.38,14
+2018,43,South Shore,property,2298,44.77,15
+2018,35,Douglas,property,882,44.37,16
+2018,7,Lincoln Park,property,2940,42.48,17
+2018,24,West Town,property,3564,41.63,18
+2018,49,Roseland,property,1562,39.09,19
+2018,51,South Deering,property,551,38.52,20
+2018,71,Auburn Gresham,property,1747,38.27,21
+2018,73,Washington Heights,property,960,37.75,22
+2018,46,South Chicago,property,1058,37.68,23
+2018,38,Grand Boulevard,property,893,37.12,24
+2018,54,Riverdale,property,258,36.31,25
+2018,25,Austin,property,3510,36.2,26
+2018,47,Burnside,property,93,35.7,27
+2018,53,West Pullman,property,927,34.57,28
+2018,75,Morgan Park,property,703,32.78,29
+2018,45,Avalon Park,property,307,31.84,30
+2018,42,Woodlawn,property,832,31.35,31
+2018,22,Logan Square,property,2248,30.82,32
+2018,48,Calumet Heights,property,395,29.85,33
+2018,23,Humboldt Park,property,1618,29.63,34
+2018,34,Armour Square,property,404,29.33,35
+2018,41,Hyde Park,property,829,28.88,36
+2018,66,Chicago Lawn,property,1590,28.46,37
+2018,6,Lake View,property,2864,28.27,38
+2018,39,Kenwood,property,501,26.56,39
+2018,36,Oakland,property,175,26.42,40
+2018,61,New City,property,1155,26.33,41
+2018,21,Avondale,property,967,26.24,42
+2018,33,Near South Side,property,703,25.74,43
+2018,13,North Park,property,435,24.65,44
+2018,1,Rogers Park,property,1356,24.43,45
+2018,62,West Elsdon,property,426,23.23,46
+2018,31,Lower West Side,property,786,23.01,47
+2018,3,Uptown,property,1295,22.71,48
+2018,59,Mckinley Park,property,356,22.45,49
+2018,57,Archer Heights,property,311,22.16,50
+2018,65,West Lawn,property,735,21.87,51
+2018,16,Irving Park,property,1129,21.62,52
+2018,56,Garfield Ridge,property,716,20.31,53
+2018,55,Hegewisch,property,192,19.44,54
+2018,77,Edgewater,property,1091,19.36,55
+2018,5,North Center,property,667,19.35,56
+2018,4,Lincoln Square,property,762,18.91,57
+2018,15,Portage Park,property,1173,18.55,58
+2018,70,Ashburn,property,725,17.64,59
+2018,72,Beverly,property,348,17.45,60
+2018,20,Hermosa,property,420,17.32,61
+2018,14,Albany Park,property,844,17.22,62
+2018,19,Belmont Cragin,property,1327,16.96,63
+2018,30,South Lawndale,property,1235,16.92,64
+2018,2,West Ridge,property,1250,16.46,65
+2018,11,Jefferson Park,property,406,15.58,66
+2018,63,Gage Park,property,615,15.53,67
+2018,18,Montclare,property,211,14.85,68
+2018,60,Bridgeport,property,495,14.83,69
+2018,58,Brighton Park,property,611,13.54,70
+2018,64,Clearing,property,315,13.02,71
+2018,12,Forest Glen,property,237,12.23,72
+2018,17,Dunning,property,510,11.89,73
+2018,10,Norwood Park,property,440,11.66,74
+2018,52,East Side,property,256,11.63,75
+2018,74,Mount Greenwood,property,199,10.63,76
+2018,9,Edison Park,property,76,6.63,77
+2018,26,West Garfield Park,quality_of_life,2129,121.33,1
+2018,29,North Lawndale,quality_of_life,3418,97.61,2
+2018,37,Fuller Park,quality_of_life,175,68.34,3
+2018,27,East Garfield Park,quality_of_life,1283,63.81,4
+2018,40,Washington Park,quality_of_life,626,50.04,5
+2018,68,Englewood,quality_of_life,1279,49.91,6
+2018,67,West Englewood,quality_of_life,1504,48.8,7
+2018,23,Humboldt Park,quality_of_life,2647,48.48,8
+2018,49,Roseland,quality_of_life,1584,39.64,9
+2018,69,Greater Grand Crossing,quality_of_life,1232,38.87,10
+2018,44,Chatham,quality_of_life,1186,37.59,11
+2018,25,Austin,quality_of_life,3492,36.02,12
+2018,54,Riverdale,quality_of_life,248,34.9,13
+2018,47,Burnside,quality_of_life,90,34.55,14
+2018,71,Auburn Gresham,quality_of_life,1483,32.49,15
+2018,43,South Shore,quality_of_life,1652,32.18,16
+2018,53,West Pullman,quality_of_life,840,31.32,17
+2018,46,South Chicago,quality_of_life,810,28.85,18
+2018,42,Woodlawn,quality_of_life,725,27.32,19
+2018,50,Pullman,quality_of_life,169,24.42,20
+2018,73,Washington Heights,quality_of_life,614,24.14,21
+2018,38,Grand Boulevard,quality_of_life,571,23.74,22
+2018,76,Ohare,quality_of_life,308,23.6,23
+2018,32,Loop,quality_of_life,937,23.5,24
+2018,45,Avalon Park,quality_of_life,218,22.61,25
+2018,35,Douglas,quality_of_life,419,21.08,26
+2018,28,Near West Side,quality_of_life,1324,20.28,27
+2018,51,South Deering,quality_of_life,284,19.85,28
+2018,66,Chicago Lawn,quality_of_life,1025,18.35,29
+2018,75,Morgan Park,quality_of_life,384,17.9,30
+2018,61,New City,quality_of_life,766,17.46,31
+2018,36,Oakland,quality_of_life,114,17.21,32
+2018,48,Calumet Heights,quality_of_life,215,16.25,33
+2018,56,Garfield Ridge,quality_of_life,535,15.17,34
+2018,39,Kenwood,quality_of_life,249,13.2,35
+2018,31,Lower West Side,quality_of_life,449,13.15,36
+2018,30,South Lawndale,quality_of_life,937,12.84,37
+2018,1,Rogers Park,quality_of_life,711,12.81,38
+2018,24,West Town,quality_of_life,1065,12.44,39
+2018,57,Archer Heights,quality_of_life,174,12.4,40
+2018,41,Hyde Park,quality_of_life,342,11.92,41
+2018,8,Near North Side,quality_of_life,1187,11.83,42
+2018,59,Mckinley Park,quality_of_life,183,11.54,43
+2018,70,Ashburn,quality_of_life,438,10.66,44
+2018,52,East Side,quality_of_life,231,10.49,45
+2018,63,Gage Park,quality_of_life,414,10.46,46
+2018,55,Hegewisch,quality_of_life,102,10.33,47
+2018,20,Hermosa,quality_of_life,248,10.23,48
+2018,33,Near South Side,quality_of_life,279,10.21,49
+2018,22,Logan Square,quality_of_life,743,10.19,50
+2018,34,Armour Square,quality_of_life,137,9.95,51
+2018,19,Belmont Cragin,quality_of_life,766,9.79,52
+2018,21,Avondale,quality_of_life,354,9.6,53
+2018,58,Brighton Park,quality_of_life,429,9.51,54
+2018,60,Bridgeport,quality_of_life,315,9.44,55
+2018,7,Lincoln Park,quality_of_life,651,9.41,56
+2018,62,West Elsdon,quality_of_life,170,9.27,57
+2018,3,Uptown,quality_of_life,526,9.23,58
+2018,13,North Park,quality_of_life,160,9.07,59
+2018,16,Irving Park,quality_of_life,472,9.04,60
+2018,15,Portage Park,quality_of_life,549,8.68,61
+2018,14,Albany Park,quality_of_life,423,8.63,62
+2018,72,Beverly,quality_of_life,172,8.62,63
+2018,65,West Lawn,quality_of_life,286,8.51,64
+2018,11,Jefferson Park,quality_of_life,208,7.98,65
+2018,2,West Ridge,quality_of_life,593,7.81,66
+2018,77,Edgewater,quality_of_life,435,7.72,67
+2018,64,Clearing,quality_of_life,184,7.6,68
+2018,4,Lincoln Square,quality_of_life,306,7.59,69
+2018,6,Lake View,quality_of_life,724,7.15,70
+2018,18,Montclare,quality_of_life,98,6.9,71
+2018,74,Mount Greenwood,quality_of_life,114,6.09,72
+2018,17,Dunning,quality_of_life,252,5.87,73
+2018,10,Norwood Park,quality_of_life,212,5.62,74
+2018,5,North Center,quality_of_life,189,5.48,75
+2018,9,Edison Park,quality_of_life,46,4.01,76
+2018,12,Forest Glen,quality_of_life,72,3.72,77
+2018,26,West Garfield Park,violent,772,44.0,1
+2018,37,Fuller Park,violent,103,40.22,2
+2018,27,East Garfield Park,violent,714,35.51,3
+2018,29,North Lawndale,violent,1108,31.64,4
+2018,40,Washington Park,violent,361,28.86,5
+2018,68,Englewood,violent,729,28.45,6
+2018,67,West Englewood,violent,876,28.42,7
+2018,69,Greater Grand Crossing,violent,814,25.68,8
+2018,54,Riverdale,violent,163,22.94,9
+2018,47,Burnside,violent,57,21.88,10
+2018,44,Chatham,violent,664,21.05,11
+2018,25,Austin,violent,1967,20.29,12
+2018,71,Auburn Gresham,violent,890,19.5,13
+2018,43,South Shore,violent,983,19.15,14
+2018,49,Roseland,violent,758,18.97,15
+2018,46,South Chicago,violent,475,16.92,16
+2018,23,Humboldt Park,violent,892,16.34,17
+2018,38,Grand Boulevard,violent,392,16.29,18
+2018,53,West Pullman,violent,436,16.26,19
+2018,42,Woodlawn,violent,399,15.04,20
+2018,32,Loop,violent,531,13.32,21
+2018,61,New City,violent,566,12.9,22
+2018,45,Avalon Park,violent,120,12.45,23
+2018,66,Chicago Lawn,violent,676,12.1,24
+2018,35,Douglas,violent,237,11.92,25
+2018,50,Pullman,violent,82,11.85,26
+2018,51,South Deering,violent,168,11.74,27
+2018,28,Near West Side,violent,736,11.27,28
+2018,73,Washington Heights,violent,283,11.13,29
+2018,48,Calumet Heights,violent,135,10.2,30
+2018,36,Oakland,violent,64,9.66,31
+2018,34,Armour Square,violent,113,8.2,32
+2018,39,Kenwood,violent,145,7.69,33
+2018,31,Lower West Side,violent,253,7.41,34
+2018,8,Near North Side,violent,741,7.39,35
+2018,30,South Lawndale,violent,533,7.3,36
+2018,24,West Town,violent,563,6.58,37
+2018,41,Hyde Park,violent,187,6.52,38
+2018,21,Avondale,violent,227,6.16,39
+2018,75,Morgan Park,violent,130,6.06,40
+2018,14,Albany Park,violent,276,5.63,41
+2018,70,Ashburn,violent,225,5.48,42
+2018,1,Rogers Park,violent,289,5.21,43
+2018,63,Gage Park,violent,205,5.18,44
+2018,20,Hermosa,violent,125,5.15,45
+2018,58,Brighton Park,violent,232,5.14,46
+2018,55,Hegewisch,violent,48,4.86,47
+2018,22,Logan Square,violent,352,4.83,48
+2018,52,East Side,violent,102,4.63,49
+2018,19,Belmont Cragin,violent,362,4.63,50
+2018,3,Uptown,violent,260,4.56,51
+2018,57,Archer Heights,violent,64,4.56,52
+2018,59,Mckinley Park,violent,66,4.16,53
+2018,33,Near South Side,violent,111,4.06,54
+2018,16,Irving Park,violent,206,3.94,55
+2018,60,Bridgeport,violent,129,3.87,56
+2018,13,North Park,violent,68,3.85,57
+2018,62,West Elsdon,violent,70,3.82,58
+2018,7,Lincoln Park,violent,264,3.81,59
+2018,2,West Ridge,violent,289,3.81,60
+2018,65,West Lawn,violent,126,3.75,61
+2018,6,Lake View,violent,369,3.64,62
+2018,15,Portage Park,violent,202,3.19,63
+2018,77,Edgewater,violent,179,3.18,64
+2018,4,Lincoln Square,violent,106,2.63,65
+2018,18,Montclare,violent,37,2.6,66
+2018,56,Garfield Ridge,violent,91,2.58,67
+2018,64,Clearing,violent,56,2.31,68
+2018,11,Jefferson Park,violent,57,2.19,69
+2018,5,North Center,violent,67,1.94,70
+2018,17,Dunning,violent,83,1.93,71
+2018,72,Beverly,violent,37,1.86,72
+2018,76,Ohare,violent,23,1.76,73
+2018,12,Forest Glen,violent,22,1.14,74
+2018,10,Norwood Park,violent,42,1.11,75
+2018,74,Mount Greenwood,violent,19,1.01,76
+2018,9,Edison Park,violent,7,0.61,77
+2019,32,Loop,property,5815,141.53,1
+2019,37,Fuller Park,property,233,92.41,2
+2019,44,Chatham,property,1929,61.02,3
+2019,8,Near North Side,property,6192,60.18,4
+2019,28,Near West Side,property,4001,60.09,5
+2019,26,West Garfield Park,property,899,51.4,6
+2019,27,East Garfield Park,property,1006,50.18,7
+2019,68,Englewood,property,1241,49.65,8
+2019,76,Ohare,property,644,49.12,9
+2019,69,Greater Grand Crossing,property,1516,48.0,10
+2019,50,Pullman,property,323,47.01,11
+2019,67,West Englewood,property,1380,45.65,12
+2019,43,South Shore,property,2274,44.13,13
+2019,35,Douglas,property,866,43.12,14
+2019,29,North Lawndale,property,1461,41.86,15
+2019,40,Washington Park,property,524,41.56,16
+2019,51,South Deering,property,584,41.11,17
+2019,24,West Town,property,3443,39.97,18
+2019,38,Grand Boulevard,property,943,38.77,19
+2019,71,Auburn Gresham,property,1722,38.04,20
+2019,49,Roseland,property,1421,36.08,21
+2019,25,Austin,property,3444,35.6,22
+2019,73,Washington Heights,property,884,34.94,23
+2019,54,Riverdale,property,245,34.1,24
+2019,45,Avalon Park,property,322,33.66,25
+2019,7,Lincoln Park,property,2337,33.46,26
+2019,46,South Chicago,property,916,33.08,27
+2019,53,West Pullman,property,850,32.12,28
+2019,22,Logan Square,property,2265,31.09,29
+2019,42,Woodlawn,property,813,30.56,30
+2019,48,Calumet Heights,property,392,29.79,31
+2019,23,Humboldt Park,property,1592,29.27,32
+2019,6,Lake View,property,2852,27.91,33
+2019,1,Rogers Park,property,1540,27.72,34
+2019,47,Burnside,property,71,27.67,35
+2019,34,Armour Square,property,376,27.23,36
+2019,75,Morgan Park,property,550,25.81,37
+2019,66,Chicago Lawn,property,1432,25.62,38
+2019,61,New City,property,1091,24.92,39
+2019,36,Oakland,property,167,24.88,40
+2019,41,Hyde Park,property,723,24.86,41
+2019,39,Kenwood,property,461,24.28,42
+2019,33,Near South Side,property,661,23.56,43
+2019,57,Archer Heights,property,331,23.45,44
+2019,31,Lower West Side,property,769,22.65,45
+2019,21,Avondale,property,814,22.27,46
+2019,3,Uptown,property,1137,19.91,47
+2019,59,Mckinley Park,property,311,19.57,48
+2019,56,Garfield Ridge,property,657,18.59,49
+2019,65,West Lawn,property,618,18.38,50
+2019,16,Irving Park,property,947,18.18,51
+2019,13,North Park,property,311,17.67,52
+2019,77,Edgewater,property,994,17.65,53
+2019,72,Beverly,property,351,17.61,54
+2019,4,Lincoln Square,property,702,17.38,55
+2019,5,North Center,property,600,17.25,56
+2019,70,Ashburn,property,703,17.11,57
+2019,2,West Ridge,property,1271,16.61,58
+2019,14,Albany Park,property,792,16.26,59
+2019,62,West Elsdon,property,295,16.06,60
+2019,19,Belmont Cragin,property,1254,16.04,61
+2019,30,South Lawndale,property,1094,15.15,62
+2019,63,Gage Park,property,595,15.04,63
+2019,20,Hermosa,property,352,14.57,64
+2019,15,Portage Park,property,884,14.0,65
+2019,55,Hegewisch,property,138,13.89,66
+2019,60,Bridgeport,property,460,13.71,67
+2019,11,Jefferson Park,property,358,13.7,68
+2019,58,Brighton Park,property,563,12.49,69
+2019,18,Montclare,property,169,11.82,70
+2019,64,Clearing,property,252,10.36,71
+2019,10,Norwood Park,property,390,10.3,72
+2019,52,East Side,property,214,9.78,73
+2019,12,Forest Glen,property,186,9.54,74
+2019,17,Dunning,property,366,8.51,75
+2019,74,Mount Greenwood,property,140,7.5,76
+2019,9,Edison Park,property,73,6.35,77
+2019,26,West Garfield Park,quality_of_life,2602,148.77,1
+2019,29,North Lawndale,quality_of_life,3260,93.39,2
+2019,37,Fuller Park,quality_of_life,222,88.05,3
+2019,27,East Garfield Park,quality_of_life,1233,61.5,4
+2019,23,Humboldt Park,quality_of_life,2839,52.2,5
+2019,68,Englewood,quality_of_life,1230,49.21,6
+2019,67,West Englewood,quality_of_life,1359,44.95,7
+2019,69,Greater Grand Crossing,quality_of_life,1345,42.58,8
+2019,44,Chatham,quality_of_life,1315,41.6,9
+2019,54,Riverdale,quality_of_life,297,41.34,10
+2019,40,Washington Park,quality_of_life,485,38.47,11
+2019,49,Roseland,quality_of_life,1445,36.68,12
+2019,47,Burnside,quality_of_life,89,34.69,13
+2019,25,Austin,quality_of_life,3347,34.59,14
+2019,71,Auburn Gresham,quality_of_life,1537,33.96,15
+2019,50,Pullman,quality_of_life,228,33.19,16
+2019,46,South Chicago,quality_of_life,903,32.61,17
+2019,43,South Shore,quality_of_life,1636,31.75,18
+2019,53,West Pullman,quality_of_life,779,29.44,19
+2019,42,Woodlawn,quality_of_life,707,26.57,20
+2019,38,Grand Boulevard,quality_of_life,646,26.56,21
+2019,45,Avalon Park,quality_of_life,254,26.55,22
+2019,73,Washington Heights,quality_of_life,661,26.13,23
+2019,32,Loop,quality_of_life,1020,24.82,24
+2019,76,Ohare,quality_of_life,320,24.41,25
+2019,28,Near West Side,quality_of_life,1404,21.09,26
+2019,51,South Deering,quality_of_life,299,21.05,27
+2019,48,Calumet Heights,quality_of_life,277,21.05,28
+2019,35,Douglas,quality_of_life,394,19.62,29
+2019,61,New City,quality_of_life,849,19.39,30
+2019,66,Chicago Lawn,quality_of_life,1052,18.82,31
+2019,36,Oakland,quality_of_life,108,16.09,32
+2019,75,Morgan Park,quality_of_life,342,16.05,33
+2019,30,South Lawndale,quality_of_life,1023,14.17,34
+2019,31,Lower West Side,quality_of_life,442,13.02,35
+2019,1,Rogers Park,quality_of_life,719,12.94,36
+2019,24,West Town,quality_of_life,1075,12.48,37
+2019,56,Garfield Ridge,quality_of_life,435,12.31,38
+2019,8,Near North Side,quality_of_life,1264,12.28,39
+2019,59,Mckinley Park,quality_of_life,188,11.83,40
+2019,34,Armour Square,quality_of_life,163,11.8,41
+2019,39,Kenwood,quality_of_life,212,11.16,42
+2019,19,Belmont Cragin,quality_of_life,832,10.64,43
+2019,63,Gage Park,quality_of_life,419,10.59,44
+2019,62,West Elsdon,quality_of_life,193,10.51,45
+2019,22,Logan Square,quality_of_life,749,10.28,46
+2019,20,Hermosa,quality_of_life,247,10.22,47
+2019,58,Brighton Park,quality_of_life,451,10.0,48
+2019,70,Ashburn,quality_of_life,408,9.93,49
+2019,21,Avondale,quality_of_life,361,9.87,50
+2019,57,Archer Heights,quality_of_life,136,9.63,51
+2019,52,East Side,quality_of_life,204,9.32,52
+2019,60,Bridgeport,quality_of_life,312,9.3,53
+2019,14,Albany Park,quality_of_life,440,9.03,54
+2019,55,Hegewisch,quality_of_life,89,8.96,55
+2019,33,Near South Side,quality_of_life,248,8.84,56
+2019,7,Lincoln Park,quality_of_life,606,8.68,57
+2019,65,West Lawn,quality_of_life,289,8.59,58
+2019,16,Irving Park,quality_of_life,447,8.58,59
+2019,3,Uptown,quality_of_life,480,8.41,60
+2019,15,Portage Park,quality_of_life,512,8.11,61
+2019,2,West Ridge,quality_of_life,609,7.96,62
+2019,64,Clearing,quality_of_life,190,7.81,63
+2019,72,Beverly,quality_of_life,155,7.78,64
+2019,6,Lake View,quality_of_life,728,7.12,65
+2019,4,Lincoln Square,quality_of_life,274,6.78,66
+2019,41,Hyde Park,quality_of_life,190,6.53,67
+2019,13,North Park,quality_of_life,112,6.36,68
+2019,11,Jefferson Park,quality_of_life,162,6.2,69
+2019,5,North Center,quality_of_life,213,6.12,70
+2019,77,Edgewater,quality_of_life,340,6.04,71
+2019,18,Montclare,quality_of_life,86,6.01,72
+2019,17,Dunning,quality_of_life,246,5.72,73
+2019,10,Norwood Park,quality_of_life,210,5.54,74
+2019,74,Mount Greenwood,quality_of_life,91,4.87,75
+2019,9,Edison Park,quality_of_life,52,4.53,76
+2019,12,Forest Glen,quality_of_life,69,3.54,77
+2019,37,Fuller Park,violent,112,44.42,1
+2019,26,West Garfield Park,violent,736,42.08,2
+2019,68,Englewood,violent,741,29.64,3
+2019,29,North Lawndale,violent,1017,29.14,4
+2019,27,East Garfield Park,violent,558,27.83,5
+2019,67,West Englewood,violent,832,27.52,6
+2019,69,Greater Grand Crossing,violent,833,26.37,7
+2019,44,Chatham,violent,728,23.03,8
+2019,40,Washington Park,violent,261,20.7,9
+2019,47,Burnside,violent,53,20.66,10
+2019,54,Riverdale,violent,144,20.04,11
+2019,43,South Shore,violent,1009,19.58,12
+2019,25,Austin,violent,1820,18.81,13
+2019,71,Auburn Gresham,violent,809,17.87,14
+2019,49,Roseland,violent,703,17.85,15
+2019,46,South Chicago,violent,472,17.05,16
+2019,42,Woodlawn,violent,421,15.82,17
+2019,53,West Pullman,violent,408,15.42,18
+2019,23,Humboldt Park,violent,745,13.7,19
+2019,50,Pullman,violent,89,12.95,20
+2019,38,Grand Boulevard,violent,304,12.5,21
+2019,45,Avalon Park,violent,118,12.33,22
+2019,73,Washington Heights,violent,311,12.29,23
+2019,51,South Deering,violent,170,11.97,24
+2019,35,Douglas,violent,235,11.7,25
+2019,32,Loop,violent,476,11.58,26
+2019,66,Chicago Lawn,violent,633,11.32,27
+2019,28,Near West Side,violent,704,10.57,28
+2019,61,New City,violent,454,10.37,29
+2019,36,Oakland,violent,68,10.13,30
+2019,48,Calumet Heights,violent,128,9.73,31
+2019,34,Armour Square,violent,119,8.62,32
+2019,8,Near North Side,violent,766,7.44,33
+2019,75,Morgan Park,violent,145,6.8,34
+2019,39,Kenwood,violent,127,6.69,35
+2019,30,South Lawndale,violent,471,6.52,36
+2019,31,Lower West Side,violent,207,6.1,37
+2019,24,West Town,violent,514,5.97,38
+2019,63,Gage Park,violent,227,5.74,39
+2019,1,Rogers Park,violent,282,5.08,40
+2019,41,Hyde Park,violent,138,4.75,41
+2019,19,Belmont Cragin,violent,364,4.66,42
+2019,58,Brighton Park,violent,204,4.52,43
+2019,3,Uptown,violent,256,4.48,44
+2019,70,Ashburn,violent,183,4.45,45
+2019,21,Avondale,violent,160,4.38,46
+2019,22,Logan Square,violent,315,4.32,47
+2019,14,Albany Park,violent,203,4.17,48
+2019,20,Hermosa,violent,99,4.1,49
+2019,52,East Side,violent,86,3.93,50
+2019,62,West Elsdon,violent,70,3.81,51
+2019,33,Near South Side,violent,106,3.78,52
+2019,59,Mckinley Park,violent,59,3.71,53
+2019,65,West Lawn,violent,121,3.6,54
+2019,6,Lake View,violent,359,3.51,55
+2019,60,Bridgeport,violent,116,3.46,56
+2019,55,Hegewisch,violent,33,3.32,57
+2019,15,Portage Park,violent,206,3.26,58
+2019,7,Lincoln Park,violent,212,3.03,59
+2019,2,West Ridge,violent,228,2.98,60
+2019,77,Edgewater,violent,167,2.97,61
+2019,16,Irving Park,violent,152,2.92,62
+2019,18,Montclare,violent,41,2.87,63
+2019,57,Archer Heights,violent,40,2.83,64
+2019,4,Lincoln Square,violent,113,2.8,65
+2019,13,North Park,violent,43,2.44,66
+2019,64,Clearing,violent,58,2.38,67
+2019,56,Garfield Ridge,violent,80,2.26,68
+2019,76,Ohare,violent,29,2.21,69
+2019,72,Beverly,violent,40,2.01,70
+2019,11,Jefferson Park,violent,41,1.57,71
+2019,5,North Center,violent,54,1.55,72
+2019,17,Dunning,violent,65,1.51,73
+2019,10,Norwood Park,violent,39,1.03,74
+2019,74,Mount Greenwood,violent,15,0.8,75
+2019,9,Edison Park,violent,9,0.78,76
+2019,12,Forest Glen,violent,11,0.56,77
+2020,37,Fuller Park,property,156,62.85,1
+2020,32,Loop,property,2295,54.26,2
+2020,26,West Garfield Park,property,828,47.5,3
+2020,44,Chatham,property,1477,46.63,4
+2020,69,Greater Grand Crossing,property,1376,43.72,5
+2020,68,Englewood,property,986,40.46,6
+2020,67,West Englewood,property,1153,38.89,7
+2020,27,East Garfield Park,property,770,38.52,8
+2020,28,Near West Side,property,2548,37.54,9
+2020,43,South Shore,property,1923,37.18,10
+2020,29,North Lawndale,property,1278,36.73,11
+2020,53,West Pullman,property,944,36.16,12
+2020,49,Roseland,property,1348,34.73,13
+2020,40,Washington Park,property,434,34.15,14
+2020,45,Avalon Park,property,314,33.08,15
+2020,50,Pullman,property,225,32.99,16
+2020,71,Auburn Gresham,property,1469,32.73,17
+2020,38,Grand Boulevard,property,784,31.88,18
+2020,8,Near North Side,property,3317,31.45,19
+2020,35,Douglas,property,618,30.46,20
+2020,51,South Deering,property,413,29.28,21
+2020,25,Austin,property,2781,28.8,22
+2020,46,South Chicago,property,772,28.28,23
+2020,24,West Town,property,2441,28.17,24
+2020,76,Ohare,property,364,27.64,25
+2020,73,Washington Heights,property,683,27.14,26
+2020,23,Humboldt Park,property,1442,26.62,27
+2020,42,Woodlawn,property,692,25.94,28
+2020,48,Calumet Heights,property,337,25.75,29
+2020,47,Burnside,property,65,25.72,30
+2020,54,Riverdale,property,185,25.48,31
+2020,75,Morgan Park,property,468,22.1,32
+2020,66,Chicago Lawn,property,1230,21.99,33
+2020,22,Logan Square,property,1573,21.61,34
+2020,36,Oakland,property,143,21.03,35
+2020,7,Lincoln Park,property,1453,20.61,36
+2020,34,Armour Square,property,280,20.22,37
+2020,6,Lake View,property,2074,20.13,38
+2020,4,Lincoln Square,property,811,20.03,39
+2020,41,Hyde Park,property,582,19.76,40
+2020,1,Rogers Park,property,1074,19.31,41
+2020,39,Kenwood,property,369,19.3,42
+2020,31,Lower West Side,property,644,19.08,43
+2020,61,New City,property,833,19.06,44
+2020,33,Near South Side,property,537,18.65,45
+2020,21,Avondale,property,665,18.34,46
+2020,3,Uptown,property,1042,18.22,47
+2020,57,Archer Heights,property,232,16.34,48
+2020,77,Edgewater,property,902,16.02,49
+2020,13,North Park,property,278,15.83,50
+2020,55,Hegewisch,property,141,14.12,51
+2020,5,North Center,property,495,14.1,52
+2020,2,West Ridge,property,1083,14.04,53
+2020,20,Hermosa,property,336,13.96,54
+2020,16,Irving Park,property,704,13.55,55
+2020,14,Albany Park,property,644,13.31,56
+2020,72,Beverly,property,255,12.8,57
+2020,15,Portage Park,property,804,12.76,58
+2020,59,Mckinley Park,property,202,12.69,59
+2020,65,West Lawn,property,419,12.45,60
+2020,19,Belmont Cragin,property,958,12.26,61
+2020,11,Jefferson Park,property,320,12.21,62
+2020,70,Ashburn,property,498,12.12,63
+2020,60,Bridgeport,property,382,11.32,64
+2020,62,West Elsdon,property,204,11.09,65
+2020,56,Garfield Ridge,property,393,11.09,66
+2020,30,South Lawndale,property,773,10.83,67
+2020,18,Montclare,property,149,10.35,68
+2020,63,Gage Park,property,402,10.17,69
+2020,52,East Side,property,210,9.65,70
+2020,58,Brighton Park,property,409,9.08,71
+2020,10,Norwood Park,property,337,8.87,72
+2020,64,Clearing,property,216,8.83,73
+2020,12,Forest Glen,property,168,8.57,74
+2020,17,Dunning,property,369,8.55,75
+2020,9,Edison Park,property,80,6.94,76
+2020,74,Mount Greenwood,property,102,5.48,77
+2020,26,West Garfield Park,quality_of_life,1613,92.53,1
+2020,37,Fuller Park,quality_of_life,128,51.57,2
+2020,29,North Lawndale,quality_of_life,1756,50.47,3
+2020,27,East Garfield Park,quality_of_life,952,47.62,4
+2020,68,Englewood,quality_of_life,995,40.83,5
+2020,67,West Englewood,quality_of_life,1134,38.25,6
+2020,23,Humboldt Park,quality_of_life,1929,35.61,7
+2020,47,Burnside,quality_of_life,89,35.22,8
+2020,69,Greater Grand Crossing,quality_of_life,1071,34.03,9
+2020,49,Roseland,quality_of_life,1271,32.74,10
+2020,44,Chatham,quality_of_life,923,29.14,11
+2020,53,West Pullman,quality_of_life,740,28.35,12
+2020,43,South Shore,quality_of_life,1421,27.47,13
+2020,40,Washington Park,quality_of_life,348,27.39,14
+2020,71,Auburn Gresham,quality_of_life,1183,26.36,15
+2020,76,Ohare,quality_of_life,329,24.98,16
+2020,54,Riverdale,quality_of_life,181,24.92,17
+2020,25,Austin,quality_of_life,2391,24.76,18
+2020,45,Avalon Park,quality_of_life,232,24.44,19
+2020,50,Pullman,quality_of_life,162,23.75,20
+2020,46,South Chicago,quality_of_life,624,22.86,21
+2020,38,Grand Boulevard,quality_of_life,530,21.55,22
+2020,51,South Deering,quality_of_life,284,20.13,23
+2020,42,Woodlawn,quality_of_life,517,19.38,24
+2020,48,Calumet Heights,quality_of_life,243,18.57,25
+2020,73,Washington Heights,quality_of_life,463,18.4,26
+2020,32,Loop,quality_of_life,712,16.83,27
+2020,35,Douglas,quality_of_life,331,16.31,28
+2020,66,Chicago Lawn,quality_of_life,908,16.23,29
+2020,36,Oakland,quality_of_life,104,15.3,30
+2020,61,New City,quality_of_life,656,15.01,31
+2020,28,Near West Side,quality_of_life,976,14.38,32
+2020,75,Morgan Park,quality_of_life,266,12.56,33
+2020,31,Lower West Side,quality_of_life,379,11.23,34
+2020,1,Rogers Park,quality_of_life,578,10.39,35
+2020,59,Mckinley Park,quality_of_life,152,9.55,36
+2020,56,Garfield Ridge,quality_of_life,325,9.17,37
+2020,33,Near South Side,quality_of_life,259,8.99,38
+2020,55,Hegewisch,quality_of_life,89,8.91,39
+2020,30,South Lawndale,quality_of_life,625,8.75,40
+2020,52,East Side,quality_of_life,189,8.68,41
+2020,19,Belmont Cragin,quality_of_life,676,8.65,42
+2020,24,West Town,quality_of_life,736,8.49,43
+2020,34,Armour Square,quality_of_life,117,8.45,44
+2020,20,Hermosa,quality_of_life,203,8.44,45
+2020,21,Avondale,quality_of_life,304,8.38,46
+2020,14,Albany Park,quality_of_life,398,8.22,47
+2020,39,Kenwood,quality_of_life,157,8.21,48
+2020,22,Logan Square,quality_of_life,573,7.87,49
+2020,63,Gage Park,quality_of_life,310,7.84,50
+2020,18,Montclare,quality_of_life,112,7.78,51
+2020,8,Near North Side,quality_of_life,813,7.71,52
+2020,13,North Park,quality_of_life,135,7.69,53
+2020,70,Ashburn,quality_of_life,305,7.42,54
+2020,57,Archer Heights,quality_of_life,105,7.4,55
+2020,62,West Elsdon,quality_of_life,136,7.39,56
+2020,58,Brighton Park,quality_of_life,319,7.08,57
+2020,3,Uptown,quality_of_life,403,7.05,58
+2020,4,Lincoln Square,quality_of_life,284,7.01,59
+2020,16,Irving Park,quality_of_life,360,6.93,60
+2020,15,Portage Park,quality_of_life,436,6.92,61
+2020,60,Bridgeport,quality_of_life,230,6.82,62
+2020,2,West Ridge,quality_of_life,516,6.69,63
+2020,72,Beverly,quality_of_life,129,6.47,64
+2020,41,Hyde Park,quality_of_life,173,5.87,65
+2020,17,Dunning,quality_of_life,237,5.49,66
+2020,64,Clearing,quality_of_life,133,5.44,67
+2020,65,West Lawn,quality_of_life,181,5.38,68
+2020,77,Edgewater,quality_of_life,294,5.22,69
+2020,11,Jefferson Park,quality_of_life,135,5.15,70
+2020,7,Lincoln Park,quality_of_life,333,4.72,71
+2020,12,Forest Glen,quality_of_life,92,4.69,72
+2020,6,Lake View,quality_of_life,483,4.69,73
+2020,74,Mount Greenwood,quality_of_life,82,4.4,74
+2020,5,North Center,quality_of_life,149,4.24,75
+2020,10,Norwood Park,quality_of_life,131,3.45,76
+2020,9,Edison Park,quality_of_life,29,2.52,77
+2020,37,Fuller Park,violent,132,53.18,1
+2020,26,West Garfield Park,violent,905,51.91,2
+2020,29,North Lawndale,violent,1204,34.6,3
+2020,68,Englewood,violent,839,34.43,4
+2020,67,West Englewood,violent,939,31.67,5
+2020,27,East Garfield Park,violent,571,28.56,6
+2020,69,Greater Grand Crossing,violent,854,27.14,7
+2020,44,Chatham,violent,704,22.23,8
+2020,25,Austin,violent,2045,21.18,9
+2020,54,Riverdale,violent,146,20.1,10
+2020,49,Roseland,violent,772,19.89,11
+2020,40,Washington Park,violent,251,19.75,12
+2020,53,West Pullman,violent,515,19.73,13
+2020,43,South Shore,violent,1010,19.53,14
+2020,47,Burnside,violent,46,18.2,15
+2020,23,Humboldt Park,violent,882,16.28,16
+2020,71,Auburn Gresham,violent,717,15.98,17
+2020,42,Woodlawn,violent,416,15.59,18
+2020,46,South Chicago,violent,417,15.27,19
+2020,51,South Deering,violent,207,14.68,20
+2020,48,Calumet Heights,violent,175,13.37,21
+2020,38,Grand Boulevard,violent,315,12.81,22
+2020,73,Washington Heights,violent,310,12.32,23
+2020,50,Pullman,violent,83,12.17,24
+2020,61,New City,violent,530,12.12,25
+2020,35,Douglas,violent,238,11.73,26
+2020,45,Avalon Park,violent,104,10.96,27
+2020,66,Chicago Lawn,violent,612,10.94,28
+2020,36,Oakland,violent,68,10.0,29
+2020,28,Near West Side,violent,669,9.86,30
+2020,34,Armour Square,violent,133,9.61,31
+2020,32,Loop,violent,398,9.41,32
+2020,75,Morgan Park,violent,173,8.17,33
+2020,30,South Lawndale,violent,490,6.86,34
+2020,31,Lower West Side,violent,227,6.73,35
+2020,39,Kenwood,violent,127,6.64,36
+2020,1,Rogers Park,violent,317,5.7,37
+2020,8,Near North Side,violent,577,5.47,38
+2020,63,Gage Park,violent,215,5.44,39
+2020,57,Archer Heights,violent,77,5.42,40
+2020,41,Hyde Park,violent,159,5.4,41
+2020,24,West Town,violent,466,5.38,42
+2020,21,Avondale,violent,187,5.16,43
+2020,14,Albany Park,violent,249,5.15,44
+2020,20,Hermosa,violent,119,4.95,45
+2020,59,Mckinley Park,violent,77,4.84,46
+2020,3,Uptown,violent,276,4.83,47
+2020,70,Ashburn,violent,197,4.79,48
+2020,19,Belmont Cragin,violent,356,4.56,49
+2020,33,Near South Side,violent,129,4.48,50
+2020,62,West Elsdon,violent,81,4.4,51
+2020,58,Brighton Park,violent,195,4.33,52
+2020,16,Irving Park,violent,219,4.22,53
+2020,55,Hegewisch,violent,40,4.0,54
+2020,60,Bridgeport,violent,130,3.85,55
+2020,52,East Side,violent,83,3.81,56
+2020,22,Logan Square,violent,271,3.72,57
+2020,13,North Park,violent,65,3.7,58
+2020,65,West Lawn,violent,120,3.56,59
+2020,15,Portage Park,violent,212,3.36,60
+2020,2,West Ridge,violent,255,3.31,61
+2020,56,Garfield Ridge,violent,116,3.27,62
+2020,77,Edgewater,violent,172,3.06,63
+2020,18,Montclare,violent,43,2.99,64
+2020,72,Beverly,violent,59,2.96,65
+2020,76,Ohare,violent,36,2.73,66
+2020,6,Lake View,violent,277,2.69,67
+2020,7,Lincoln Park,violent,181,2.57,68
+2020,4,Lincoln Square,violent,103,2.54,69
+2020,64,Clearing,violent,59,2.41,70
+2020,11,Jefferson Park,violent,58,2.21,71
+2020,5,North Center,violent,63,1.79,72
+2020,17,Dunning,violent,71,1.65,73
+2020,12,Forest Glen,violent,30,1.53,74
+2020,74,Mount Greenwood,violent,23,1.23,75
+2020,10,Norwood Park,violent,42,1.11,76
+2020,9,Edison Park,violent,6,0.52,77
+2021,32,Loop,property,2526,59.72,1
+2021,37,Fuller Park,property,125,50.36,2
+2021,44,Chatham,property,1397,44.1,3
+2021,28,Near West Side,property,2764,40.72,4
+2021,69,Greater Grand Crossing,property,1229,39.05,5
+2021,26,West Garfield Park,property,675,38.72,6
+2021,76,Ohare,property,503,38.19,7
+2021,50,Pullman,property,247,36.22,8
+2021,29,North Lawndale,property,1256,36.1,9
+2021,68,Englewood,property,874,35.87,10
+2021,27,East Garfield Park,property,715,35.76,11
+2021,35,Douglas,property,690,34.01,12
+2021,67,West Englewood,property,987,33.29,13
+2021,40,Washington Park,property,423,33.29,14
+2021,8,Near North Side,property,3418,32.4,15
+2021,53,West Pullman,property,831,31.83,16
+2021,43,South Shore,property,1633,31.57,17
+2021,71,Auburn Gresham,property,1377,30.68,18
+2021,54,Riverdale,property,220,30.29,19
+2021,46,South Chicago,property,821,30.07,20
+2021,24,West Town,property,2537,29.28,21
+2021,49,Roseland,property,1132,29.16,22
+2021,38,Grand Boulevard,property,692,28.14,23
+2021,42,Woodlawn,property,717,26.88,24
+2021,51,South Deering,property,371,26.3,25
+2021,45,Avalon Park,property,248,26.13,26
+2021,25,Austin,property,2492,25.81,27
+2021,41,Hyde Park,property,749,25.43,28
+2021,73,Washington Heights,property,618,24.55,29
+2021,48,Calumet Heights,property,321,24.53,30
+2021,23,Humboldt Park,property,1275,23.54,31
+2021,75,Morgan Park,property,482,22.76,32
+2021,47,Burnside,property,57,22.56,33
+2021,34,Armour Square,property,310,22.39,34
+2021,39,Kenwood,property,415,21.71,35
+2021,7,Lincoln Park,property,1510,21.42,36
+2021,33,Near South Side,property,602,20.91,37
+2021,6,Lake View,property,2105,20.43,38
+2021,36,Oakland,property,138,20.3,39
+2021,1,Rogers Park,property,1115,20.04,40
+2021,31,Lower West Side,property,668,19.79,41
+2021,22,Logan Square,property,1357,18.65,42
+2021,66,Chicago Lawn,property,1037,18.54,43
+2021,3,Uptown,property,1025,17.93,44
+2021,77,Edgewater,property,941,16.72,45
+2021,55,Hegewisch,property,166,16.62,46
+2021,61,New City,property,702,16.06,47
+2021,4,Lincoln Square,property,644,15.9,48
+2021,57,Archer Heights,property,216,15.22,49
+2021,21,Avondale,property,540,14.89,50
+2021,16,Irving Park,property,762,14.67,51
+2021,20,Hermosa,property,351,14.59,52
+2021,13,North Park,property,244,13.9,53
+2021,56,Garfield Ridge,property,454,12.81,54
+2021,2,West Ridge,property,973,12.62,55
+2021,59,Mckinley Park,property,200,12.56,56
+2021,14,Albany Park,property,579,11.96,57
+2021,5,North Center,property,420,11.96,58
+2021,15,Portage Park,property,750,11.9,59
+2021,70,Ashburn,property,481,11.7,60
+2021,19,Belmont Cragin,property,911,11.66,61
+2021,62,West Elsdon,property,207,11.25,62
+2021,65,West Lawn,property,373,11.08,63
+2021,72,Beverly,property,220,11.04,64
+2021,18,Montclare,property,157,10.9,65
+2021,63,Gage Park,property,430,10.88,66
+2021,17,Dunning,property,445,10.31,67
+2021,60,Bridgeport,property,347,10.28,68
+2021,52,East Side,property,218,10.02,69
+2021,11,Jefferson Park,property,256,9.77,70
+2021,30,South Lawndale,property,694,9.72,71
+2021,58,Brighton Park,property,408,9.06,72
+2021,64,Clearing,property,215,8.79,73
+2021,10,Norwood Park,property,309,8.13,74
+2021,12,Forest Glen,property,148,7.55,75
+2021,74,Mount Greenwood,property,108,5.8,76
+2021,9,Edison Park,property,61,5.29,77
+2021,26,West Garfield Park,quality_of_life,1377,78.99,1
+2021,27,East Garfield Park,quality_of_life,911,45.57,2
+2021,29,North Lawndale,quality_of_life,1580,45.41,3
+2021,37,Fuller Park,quality_of_life,93,37.47,4
+2021,68,Englewood,quality_of_life,789,32.38,5
+2021,23,Humboldt Park,quality_of_life,1698,31.34,6
+2021,69,Greater Grand Crossing,quality_of_life,980,31.14,7
+2021,67,West Englewood,quality_of_life,894,30.15,8
+2021,54,Riverdale,quality_of_life,217,29.88,9
+2021,44,Chatham,quality_of_life,933,29.45,10
+2021,76,Ohare,quality_of_life,330,25.06,11
+2021,49,Roseland,quality_of_life,957,24.65,12
+2021,47,Burnside,quality_of_life,61,24.14,13
+2021,43,South Shore,quality_of_life,1239,23.96,14
+2021,71,Auburn Gresham,quality_of_life,1069,23.82,15
+2021,53,West Pullman,quality_of_life,619,23.71,16
+2021,46,South Chicago,quality_of_life,626,22.93,17
+2021,40,Washington Park,quality_of_life,291,22.9,18
+2021,50,Pullman,quality_of_life,152,22.29,19
+2021,25,Austin,quality_of_life,2106,21.81,20
+2021,38,Grand Boulevard,quality_of_life,456,18.54,21
+2021,45,Avalon Park,quality_of_life,168,17.7,22
+2021,73,Washington Heights,quality_of_life,420,16.69,23
+2021,42,Woodlawn,quality_of_life,439,16.46,24
+2021,32,Loop,quality_of_life,627,14.82,25
+2021,66,Chicago Lawn,quality_of_life,828,14.8,26
+2021,48,Calumet Heights,quality_of_life,193,14.75,27
+2021,51,South Deering,quality_of_life,206,14.6,28
+2021,28,Near West Side,quality_of_life,985,14.51,29
+2021,61,New City,quality_of_life,625,14.3,30
+2021,35,Douglas,quality_of_life,283,13.95,31
+2021,75,Morgan Park,quality_of_life,273,12.89,32
+2021,36,Oakland,quality_of_life,85,12.5,33
+2021,31,Lower West Side,quality_of_life,370,10.96,34
+2021,34,Armour Square,quality_of_life,142,10.26,35
+2021,1,Rogers Park,quality_of_life,534,9.6,36
+2021,55,Hegewisch,quality_of_life,93,9.31,37
+2021,52,East Side,quality_of_life,195,8.96,38
+2021,24,West Town,quality_of_life,764,8.82,39
+2021,8,Near North Side,quality_of_life,925,8.77,40
+2021,39,Kenwood,quality_of_life,165,8.63,41
+2021,30,South Lawndale,quality_of_life,581,8.14,42
+2021,22,Logan Square,quality_of_life,579,7.96,43
+2021,19,Belmont Cragin,quality_of_life,618,7.91,44
+2021,33,Near South Side,quality_of_life,227,7.88,45
+2021,59,Mckinley Park,quality_of_life,123,7.72,46
+2021,20,Hermosa,quality_of_life,182,7.56,47
+2021,56,Garfield Ridge,quality_of_life,258,7.28,48
+2021,60,Bridgeport,quality_of_life,240,7.11,49
+2021,16,Irving Park,quality_of_life,366,7.05,50
+2021,3,Uptown,quality_of_life,392,6.86,51
+2021,21,Avondale,quality_of_life,245,6.76,52
+2021,58,Brighton Park,quality_of_life,303,6.73,53
+2021,4,Lincoln Square,quality_of_life,269,6.64,54
+2021,14,Albany Park,quality_of_life,319,6.59,55
+2021,63,Gage Park,quality_of_life,260,6.58,56
+2021,62,West Elsdon,quality_of_life,119,6.47,57
+2021,2,West Ridge,quality_of_life,495,6.42,58
+2021,15,Portage Park,quality_of_life,389,6.17,59
+2021,70,Ashburn,quality_of_life,251,6.11,60
+2021,72,Beverly,quality_of_life,117,5.87,61
+2021,57,Archer Heights,quality_of_life,82,5.78,62
+2021,6,Lake View,quality_of_life,590,5.73,63
+2021,13,North Park,quality_of_life,99,5.64,64
+2021,65,West Lawn,quality_of_life,188,5.58,65
+2021,64,Clearing,quality_of_life,134,5.48,66
+2021,41,Hyde Park,quality_of_life,160,5.43,67
+2021,77,Edgewater,quality_of_life,305,5.42,68
+2021,17,Dunning,quality_of_life,211,4.89,69
+2021,11,Jefferson Park,quality_of_life,126,4.81,70
+2021,10,Norwood Park,quality_of_life,181,4.76,71
+2021,18,Montclare,quality_of_life,68,4.72,72
+2021,7,Lincoln Park,quality_of_life,329,4.67,73
+2021,5,North Center,quality_of_life,149,4.24,74
+2021,74,Mount Greenwood,quality_of_life,72,3.87,75
+2021,12,Forest Glen,quality_of_life,56,2.86,76
+2021,9,Edison Park,quality_of_life,31,2.69,77
+2021,37,Fuller Park,violent,107,43.11,1
+2021,26,West Garfield Park,violent,725,41.59,2
+2021,68,Englewood,violent,803,32.95,3
+2021,29,North Lawndale,violent,1089,31.3,4
+2021,69,Greater Grand Crossing,violent,948,30.12,5
+2021,67,West Englewood,violent,822,27.73,6
+2021,27,East Garfield Park,violent,554,27.71,7
+2021,44,Chatham,violent,732,23.11,8
+2021,43,South Shore,violent,1192,23.05,9
+2021,40,Washington Park,violent,284,22.35,10
+2021,47,Burnside,violent,55,21.76,11
+2021,54,Riverdale,violent,151,20.79,12
+2021,46,South Chicago,violent,525,19.23,13
+2021,49,Roseland,violent,739,19.04,14
+2021,53,West Pullman,violent,486,18.62,15
+2021,71,Auburn Gresham,violent,821,18.29,16
+2021,25,Austin,violent,1747,18.09,17
+2021,45,Avalon Park,violent,160,16.86,18
+2021,48,Calumet Heights,violent,219,16.73,19
+2021,50,Pullman,violent,113,16.57,20
+2021,42,Woodlawn,violent,419,15.71,21
+2021,38,Grand Boulevard,violent,355,14.44,22
+2021,23,Humboldt Park,violent,772,14.25,23
+2021,51,South Deering,violent,200,14.18,24
+2021,34,Armour Square,violent,185,13.36,25
+2021,61,New City,violent,573,13.11,26
+2021,35,Douglas,violent,256,12.62,27
+2021,32,Loop,violent,526,12.44,28
+2021,73,Washington Heights,violent,305,12.12,29
+2021,66,Chicago Lawn,violent,656,11.73,30
+2021,36,Oakland,violent,78,11.47,31
+2021,28,Near West Side,violent,740,10.9,32
+2021,31,Lower West Side,violent,325,9.63,33
+2021,39,Kenwood,violent,160,8.37,34
+2021,24,West Town,violent,663,7.65,35
+2021,8,Near North Side,violent,767,7.27,36
+2021,75,Morgan Park,violent,153,7.22,37
+2021,30,South Lawndale,violent,515,7.21,38
+2021,57,Archer Heights,violent,95,6.69,39
+2021,41,Hyde Park,violent,196,6.65,40
+2021,1,Rogers Park,violent,366,6.58,41
+2021,33,Near South Side,violent,181,6.29,42
+2021,59,Mckinley Park,violent,94,5.9,43
+2021,3,Uptown,violent,305,5.33,44
+2021,58,Brighton Park,violent,231,5.13,45
+2021,63,Gage Park,violent,202,5.11,46
+2021,52,East Side,violent,111,5.1,47
+2021,55,Hegewisch,violent,48,4.81,48
+2021,21,Avondale,violent,171,4.72,49
+2021,22,Logan Square,violent,328,4.51,50
+2021,20,Hermosa,violent,107,4.45,51
+2021,19,Belmont Cragin,violent,340,4.35,52
+2021,70,Ashburn,violent,175,4.26,53
+2021,14,Albany Park,violent,203,4.19,54
+2021,62,West Elsdon,violent,77,4.19,55
+2021,76,Ohare,violent,55,4.18,56
+2021,60,Bridgeport,violent,139,4.12,57
+2021,16,Irving Park,violent,210,4.04,58
+2021,6,Lake View,violent,416,4.04,59
+2021,65,West Lawn,violent,135,4.01,60
+2021,56,Garfield Ridge,violent,133,3.75,61
+2021,77,Edgewater,violent,201,3.57,62
+2021,15,Portage Park,violent,195,3.09,63
+2021,2,West Ridge,violent,228,2.96,64
+2021,13,North Park,violent,51,2.9,65
+2021,4,Lincoln Square,violent,115,2.84,66
+2021,7,Lincoln Park,violent,193,2.74,67
+2021,64,Clearing,violent,65,2.66,68
+2021,72,Beverly,violent,50,2.51,69
+2021,11,Jefferson Park,violent,61,2.33,70
+2021,17,Dunning,violent,100,2.32,71
+2021,74,Mount Greenwood,violent,40,2.15,72
+2021,18,Montclare,violent,29,2.01,73
+2021,10,Norwood Park,violent,65,1.71,74
+2021,5,North Center,violent,59,1.68,75
+2021,12,Forest Glen,violent,20,1.02,76
+2021,9,Edison Park,violent,8,0.69,77
+2022,32,Loop,property,4022,95.09,1
+2022,37,Fuller Park,property,191,76.95,2
+2022,28,Near West Side,property,4386,64.61,3
+2022,44,Chatham,property,2037,64.31,4
+2022,69,Greater Grand Crossing,property,1799,57.16,5
+2022,40,Washington Park,property,717,56.43,6
+2022,35,Douglas,property,1102,54.31,7
+2022,76,Ohare,property,699,53.07,8
+2022,43,South Shore,property,2718,52.55,9
+2022,27,East Garfield Park,property,1028,51.42,10
+2022,26,West Garfield Park,property,854,48.99,11
+2022,38,Grand Boulevard,property,1200,48.8,12
+2022,47,Burnside,property,123,48.67,13
+2022,68,Englewood,property,1185,48.63,14
+2022,8,Near North Side,property,5061,47.98,15
+2022,46,South Chicago,property,1280,46.89,16
+2022,29,North Lawndale,property,1580,45.41,17
+2022,49,Roseland,property,1757,45.26,18
+2022,50,Pullman,property,291,42.67,19
+2022,45,Avalon Park,property,405,42.67,20
+2022,54,Riverdale,property,309,42.55,21
+2022,24,West Town,property,3628,41.87,22
+2022,73,Washington Heights,property,1043,41.44,23
+2022,67,West Englewood,property,1216,41.02,24
+2022,36,Oakland,property,275,40.45,25
+2022,42,Woodlawn,property,1065,39.92,26
+2022,71,Auburn Gresham,property,1789,39.86,27
+2022,53,West Pullman,property,1013,38.81,28
+2022,39,Kenwood,property,725,37.93,29
+2022,51,South Deering,property,524,37.15,30
+2022,48,Calumet Heights,property,475,36.29,31
+2022,25,Austin,property,3477,36.01,32
+2022,33,Near South Side,property,1029,35.74,33
+2022,41,Hyde Park,property,1018,34.56,34
+2022,31,Lower West Side,property,1002,29.69,35
+2022,75,Morgan Park,property,626,29.56,36
+2022,23,Humboldt Park,property,1569,28.96,37
+2022,1,Rogers Park,property,1599,28.74,38
+2022,34,Armour Square,property,395,28.53,39
+2022,7,Lincoln Park,property,1999,28.36,40
+2022,3,Uptown,property,1609,28.14,41
+2022,6,Lake View,property,2871,27.86,42
+2022,22,Logan Square,property,1876,25.78,43
+2022,66,Chicago Lawn,property,1421,25.41,44
+2022,57,Archer Heights,property,348,24.51,45
+2022,21,Avondale,property,809,22.31,46
+2022,61,New City,property,975,22.3,47
+2022,77,Edgewater,property,1204,21.39,48
+2022,13,North Park,property,356,20.27,49
+2022,4,Lincoln Square,property,813,20.08,50
+2022,16,Irving Park,property,1032,19.87,51
+2022,55,Hegewisch,property,194,19.42,52
+2022,59,Mckinley Park,property,308,19.34,53
+2022,56,Garfield Ridge,property,669,18.87,54
+2022,20,Hermosa,property,452,18.78,55
+2022,2,West Ridge,property,1439,18.66,56
+2022,5,North Center,property,649,18.48,57
+2022,65,West Lawn,property,616,18.3,58
+2022,72,Beverly,property,355,17.82,59
+2022,60,Bridgeport,property,585,17.33,60
+2022,18,Montclare,property,238,16.53,61
+2022,19,Belmont Cragin,property,1274,16.31,62
+2022,15,Portage Park,property,1013,16.07,63
+2022,70,Ashburn,property,633,15.4,64
+2022,63,Gage Park,property,609,15.4,65
+2022,14,Albany Park,property,724,14.96,66
+2022,64,Clearing,property,361,14.75,67
+2022,62,West Elsdon,property,270,14.68,68
+2022,11,Jefferson Park,property,384,14.65,69
+2022,52,East Side,property,307,14.11,70
+2022,58,Brighton Park,property,557,12.36,71
+2022,30,South Lawndale,property,870,12.19,72
+2022,10,Norwood Park,property,451,11.87,73
+2022,17,Dunning,property,458,10.61,74
+2022,12,Forest Glen,property,204,10.41,75
+2022,74,Mount Greenwood,property,154,8.27,76
+2022,9,Edison Park,property,89,7.72,77
+2022,26,West Garfield Park,quality_of_life,1092,62.64,1
+2022,29,North Lawndale,quality_of_life,1502,43.17,2
+2022,27,East Garfield Park,quality_of_life,786,39.32,3
+2022,37,Fuller Park,quality_of_life,96,38.68,4
+2022,76,Ohare,quality_of_life,497,37.73,5
+2022,44,Chatham,quality_of_life,994,31.38,6
+2022,54,Riverdale,quality_of_life,214,29.47,7
+2022,68,Englewood,quality_of_life,689,28.27,8
+2022,69,Greater Grand Crossing,quality_of_life,876,27.84,9
+2022,67,West Englewood,quality_of_life,825,27.83,10
+2022,46,South Chicago,quality_of_life,750,27.47,11
+2022,43,South Shore,quality_of_life,1359,26.28,12
+2022,49,Roseland,quality_of_life,1001,25.79,13
+2022,51,South Deering,quality_of_life,354,25.1,14
+2022,23,Humboldt Park,quality_of_life,1331,24.57,15
+2022,40,Washington Park,quality_of_life,307,24.16,16
+2022,50,Pullman,quality_of_life,164,24.05,17
+2022,47,Burnside,quality_of_life,60,23.74,18
+2022,25,Austin,quality_of_life,2271,23.52,19
+2022,71,Auburn Gresham,quality_of_life,1035,23.06,20
+2022,32,Loop,quality_of_life,974,23.03,21
+2022,53,West Pullman,quality_of_life,592,22.68,22
+2022,38,Grand Boulevard,quality_of_life,553,22.49,23
+2022,28,Near West Side,quality_of_life,1336,19.68,24
+2022,35,Douglas,quality_of_life,397,19.57,25
+2022,42,Woodlawn,quality_of_life,487,18.26,26
+2022,45,Avalon Park,quality_of_life,171,18.02,27
+2022,73,Washington Heights,quality_of_life,448,17.8,28
+2022,48,Calumet Heights,quality_of_life,200,15.28,29
+2022,36,Oakland,quality_of_life,102,15.0,30
+2022,31,Lower West Side,quality_of_life,488,14.46,31
+2022,39,Kenwood,quality_of_life,276,14.44,32
+2022,75,Morgan Park,quality_of_life,286,13.51,33
+2022,66,Chicago Lawn,quality_of_life,728,13.02,34
+2022,61,New City,quality_of_life,542,12.4,35
+2022,34,Armour Square,quality_of_life,165,11.92,36
+2022,8,Near North Side,quality_of_life,1216,11.53,37
+2022,24,West Town,quality_of_life,977,11.27,38
+2022,33,Near South Side,quality_of_life,323,11.22,39
+2022,1,Rogers Park,quality_of_life,568,10.21,40
+2022,52,East Side,quality_of_life,204,9.37,41
+2022,55,Hegewisch,quality_of_life,92,9.21,42
+2022,56,Garfield Ridge,quality_of_life,318,8.97,43
+2022,30,South Lawndale,quality_of_life,630,8.82,44
+2022,3,Uptown,quality_of_life,499,8.73,45
+2022,57,Archer Heights,quality_of_life,123,8.66,46
+2022,13,North Park,quality_of_life,150,8.54,47
+2022,59,Mckinley Park,quality_of_life,136,8.54,48
+2022,41,Hyde Park,quality_of_life,249,8.45,49
+2022,14,Albany Park,quality_of_life,407,8.41,50
+2022,62,West Elsdon,quality_of_life,147,7.99,51
+2022,2,West Ridge,quality_of_life,616,7.99,52
+2022,4,Lincoln Square,quality_of_life,323,7.98,53
+2022,18,Montclare,quality_of_life,113,7.85,54
+2022,22,Logan Square,quality_of_life,565,7.76,55
+2022,60,Bridgeport,quality_of_life,260,7.7,56
+2022,16,Irving Park,quality_of_life,400,7.7,57
+2022,19,Belmont Cragin,quality_of_life,580,7.42,58
+2022,20,Hermosa,quality_of_life,178,7.4,59
+2022,70,Ashburn,quality_of_life,301,7.32,60
+2022,21,Avondale,quality_of_life,262,7.23,61
+2022,58,Brighton Park,quality_of_life,319,7.08,62
+2022,63,Gage Park,quality_of_life,276,6.98,63
+2022,15,Portage Park,quality_of_life,429,6.81,64
+2022,72,Beverly,quality_of_life,135,6.78,65
+2022,6,Lake View,quality_of_life,689,6.69,66
+2022,77,Edgewater,quality_of_life,364,6.47,67
+2022,65,West Lawn,quality_of_life,208,6.18,68
+2022,11,Jefferson Park,quality_of_life,151,5.76,69
+2022,7,Lincoln Park,quality_of_life,397,5.63,70
+2022,64,Clearing,quality_of_life,131,5.35,71
+2022,5,North Center,quality_of_life,185,5.27,72
+2022,74,Mount Greenwood,quality_of_life,94,5.05,73
+2022,12,Forest Glen,quality_of_life,98,5.0,74
+2022,17,Dunning,quality_of_life,196,4.54,75
+2022,10,Norwood Park,quality_of_life,139,3.66,76
+2022,9,Edison Park,quality_of_life,37,3.21,77
+2022,37,Fuller Park,violent,96,38.68,1
+2022,26,West Garfield Park,violent,638,36.6,2
+2022,68,Englewood,violent,719,29.5,3
+2022,29,North Lawndale,violent,975,28.02,4
+2022,69,Greater Grand Crossing,violent,833,26.47,5
+2022,67,West Englewood,violent,768,25.9,6
+2022,27,East Garfield Park,violent,506,25.31,7
+2022,44,Chatham,violent,752,23.74,8
+2022,54,Riverdale,violent,162,22.31,9
+2022,40,Washington Park,violent,282,22.19,10
+2022,43,South Shore,violent,1101,21.29,11
+2022,46,South Chicago,violent,550,20.15,12
+2022,49,Roseland,violent,723,18.63,13
+2022,71,Auburn Gresham,violent,801,17.85,14
+2022,25,Austin,violent,1598,16.55,15
+2022,23,Humboldt Park,violent,858,15.84,16
+2022,42,Woodlawn,violent,419,15.71,17
+2022,53,West Pullman,violent,397,15.21,18
+2022,32,Loop,violent,633,14.97,19
+2022,51,South Deering,violent,209,14.82,20
+2022,38,Grand Boulevard,violent,359,14.6,21
+2022,61,New City,violent,628,14.37,22
+2022,48,Calumet Heights,violent,186,14.21,23
+2022,45,Avalon Park,violent,134,14.12,24
+2022,34,Armour Square,violent,195,14.08,25
+2022,73,Washington Heights,violent,341,13.55,26
+2022,47,Burnside,violent,34,13.45,27
+2022,50,Pullman,violent,90,13.2,28
+2022,28,Near West Side,violent,839,12.36,29
+2022,35,Douglas,violent,242,11.93,30
+2022,66,Chicago Lawn,violent,645,11.53,31
+2022,36,Oakland,violent,77,11.33,32
+2022,31,Lower West Side,violent,326,9.66,33
+2022,39,Kenwood,violent,166,8.68,34
+2022,41,Hyde Park,violent,252,8.56,35
+2022,30,South Lawndale,violent,579,8.11,36
+2022,24,West Town,violent,685,7.9,37
+2022,8,Near North Side,violent,827,7.84,38
+2022,33,Near South Side,violent,214,7.43,39
+2022,75,Morgan Park,violent,154,7.27,40
+2022,57,Archer Heights,violent,102,7.19,41
+2022,63,Gage Park,violent,259,6.55,42
+2022,58,Brighton Park,violent,294,6.53,43
+2022,59,Mckinley Park,violent,103,6.47,44
+2022,1,Rogers Park,violent,358,6.44,45
+2022,52,East Side,violent,125,5.74,46
+2022,3,Uptown,violent,323,5.65,47
+2022,20,Hermosa,violent,129,5.36,48
+2022,22,Logan Square,violent,369,5.07,49
+2022,21,Avondale,violent,181,4.99,50
+2022,19,Belmont Cragin,violent,378,4.84,51
+2022,55,Hegewisch,violent,48,4.81,52
+2022,13,North Park,violent,83,4.73,53
+2022,65,West Lawn,violent,155,4.6,54
+2022,14,Albany Park,violent,216,4.46,55
+2022,70,Ashburn,violent,182,4.43,56
+2022,60,Bridgeport,violent,149,4.42,57
+2022,77,Edgewater,violent,248,4.41,58
+2022,76,Ohare,violent,57,4.33,59
+2022,6,Lake View,violent,433,4.2,60
+2022,62,West Elsdon,violent,76,4.13,61
+2022,2,West Ridge,violent,316,4.1,62
+2022,16,Irving Park,violent,205,3.95,63
+2022,15,Portage Park,violent,224,3.55,64
+2022,56,Garfield Ridge,violent,114,3.22,65
+2022,4,Lincoln Square,violent,130,3.21,66
+2022,18,Montclare,violent,46,3.19,67
+2022,72,Beverly,violent,60,3.01,68
+2022,7,Lincoln Park,violent,210,2.98,69
+2022,64,Clearing,violent,63,2.57,70
+2022,11,Jefferson Park,violent,67,2.56,71
+2022,5,North Center,violent,85,2.42,72
+2022,10,Norwood Park,violent,70,1.84,73
+2022,74,Mount Greenwood,violent,34,1.83,74
+2022,17,Dunning,violent,74,1.72,75
+2022,9,Edison Park,violent,19,1.65,76
+2022,12,Forest Glen,violent,23,1.17,77
+2023,32,Loop,property,4052,95.8,1
+2023,37,Fuller Park,property,222,89.44,2
+2023,28,Near West Side,property,4588,67.59,3
+2023,69,Greater Grand Crossing,property,2091,66.44,4
+2023,35,Douglas,property,1332,65.64,5
+2023,44,Chatham,property,2058,64.97,6
+2023,40,Washington Park,property,792,62.33,7
+2023,27,East Garfield Park,property,1198,59.92,8
+2023,43,South Shore,property,2968,57.39,9
+2023,68,Englewood,property,1370,56.22,10
+2023,38,Grand Boulevard,property,1349,54.86,11
+2023,76,Ohare,property,721,54.74,12
+2023,36,Oakland,property,365,53.68,13
+2023,50,Pullman,property,360,52.79,14
+2023,51,South Deering,property,731,51.83,15
+2023,26,West Garfield Park,property,865,49.62,16
+2023,42,Woodlawn,property,1323,49.6,17
+2023,29,North Lawndale,property,1704,48.97,18
+2023,46,South Chicago,property,1328,48.64,19
+2023,8,Near North Side,property,5117,48.51,20
+2023,71,Auburn Gresham,property,2158,48.09,21
+2023,73,Washington Heights,property,1174,46.64,22
+2023,49,Roseland,property,1802,46.42,23
+2023,24,West Town,property,3912,45.14,24
+2023,48,Calumet Heights,property,588,44.93,25
+2023,54,Riverdale,property,326,44.89,26
+2023,45,Avalon Park,property,414,43.62,27
+2023,39,Kenwood,property,829,43.37,28
+2023,53,West Pullman,property,1097,42.02,29
+2023,41,Hyde Park,property,1229,41.72,30
+2023,67,West Englewood,property,1229,41.45,31
+2023,47,Burnside,property,101,39.97,32
+2023,33,Near South Side,property,1083,37.61,33
+2023,25,Austin,property,3515,36.4,34
+2023,22,Logan Square,property,2545,34.97,35
+2023,23,Humboldt Park,property,1833,33.84,36
+2023,1,Rogers Park,property,1832,32.93,37
+2023,34,Armour Square,property,455,32.86,38
+2023,3,Uptown,property,1870,32.7,39
+2023,6,Lake View,property,3363,32.63,40
+2023,31,Lower West Side,property,1076,31.88,41
+2023,75,Morgan Park,property,674,31.83,42
+2023,7,Lincoln Park,property,2211,31.37,43
+2023,61,New City,property,1225,28.02,44
+2023,66,Chicago Lawn,property,1546,27.64,45
+2023,77,Edgewater,property,1530,27.18,46
+2023,57,Archer Heights,property,385,27.12,47
+2023,21,Avondale,property,972,26.81,48
+2023,59,Mckinley Park,property,411,25.81,49
+2023,55,Hegewisch,property,236,23.63,50
+2023,56,Garfield Ridge,property,822,23.19,51
+2023,65,West Lawn,property,769,22.84,52
+2023,4,Lincoln Square,property,906,22.37,53
+2023,70,Ashburn,property,905,22.02,54
+2023,16,Irving Park,property,1135,21.85,55
+2023,15,Portage Park,property,1377,21.85,56
+2023,18,Montclare,property,307,21.32,57
+2023,20,Hermosa,property,500,20.78,58
+2023,62,West Elsdon,property,380,20.66,59
+2023,52,East Side,property,449,20.63,60
+2023,13,North Park,property,361,20.56,61
+2023,19,Belmont Cragin,property,1602,20.51,62
+2023,5,North Center,property,715,20.36,63
+2023,2,West Ridge,property,1531,19.85,64
+2023,14,Albany Park,property,907,18.74,65
+2023,72,Beverly,property,371,18.62,66
+2023,63,Gage Park,property,731,18.49,67
+2023,64,Clearing,property,450,18.39,68
+2023,60,Bridgeport,property,587,17.39,69
+2023,11,Jefferson Park,property,445,16.97,70
+2023,30,South Lawndale,property,1153,16.15,71
+2023,17,Dunning,property,649,15.04,72
+2023,58,Brighton Park,property,672,14.92,73
+2023,12,Forest Glen,property,233,11.89,74
+2023,10,Norwood Park,property,438,11.53,75
+2023,74,Mount Greenwood,property,159,8.54,76
+2023,9,Edison Park,property,69,5.99,77
+2023,26,West Garfield Park,quality_of_life,993,56.96,1
+2023,29,North Lawndale,quality_of_life,1522,43.74,2
+2023,27,East Garfield Park,quality_of_life,807,40.37,3
+2023,37,Fuller Park,quality_of_life,96,38.68,4
+2023,69,Greater Grand Crossing,quality_of_life,1071,34.03,5
+2023,76,Ohare,quality_of_life,448,34.01,6
+2023,68,Englewood,quality_of_life,820,33.65,7
+2023,44,Chatham,quality_of_life,1044,32.96,8
+2023,40,Washington Park,quality_of_life,392,30.85,9
+2023,23,Humboldt Park,quality_of_life,1608,29.68,10
+2023,67,West Englewood,quality_of_life,877,29.58,11
+2023,54,Riverdale,quality_of_life,208,28.64,12
+2023,46,South Chicago,quality_of_life,756,27.69,13
+2023,49,Roseland,quality_of_life,1067,27.49,14
+2023,32,Loop,quality_of_life,1160,27.42,15
+2023,43,South Shore,quality_of_life,1348,26.06,16
+2023,38,Grand Boulevard,quality_of_life,617,25.09,17
+2023,51,South Deering,quality_of_life,353,25.03,18
+2023,73,Washington Heights,quality_of_life,609,24.2,19
+2023,42,Woodlawn,quality_of_life,640,23.99,20
+2023,71,Auburn Gresham,quality_of_life,1076,23.98,21
+2023,35,Douglas,quality_of_life,480,23.66,22
+2023,47,Burnside,quality_of_life,59,23.35,23
+2023,53,West Pullman,quality_of_life,607,23.25,24
+2023,36,Oakland,quality_of_life,158,23.24,25
+2023,25,Austin,quality_of_life,2226,23.05,26
+2023,28,Near West Side,quality_of_life,1477,21.76,27
+2023,50,Pullman,quality_of_life,146,21.41,28
+2023,45,Avalon Park,quality_of_life,166,17.49,29
+2023,48,Calumet Heights,quality_of_life,226,17.27,30
+2023,39,Kenwood,quality_of_life,318,16.64,31
+2023,66,Chicago Lawn,quality_of_life,887,15.86,32
+2023,75,Morgan Park,quality_of_life,325,15.35,33
+2023,33,Near South Side,quality_of_life,437,15.18,34
+2023,61,New City,quality_of_life,630,14.41,35
+2023,34,Armour Square,quality_of_life,195,14.08,36
+2023,24,West Town,quality_of_life,1195,13.79,37
+2023,31,Lower West Side,quality_of_life,446,13.21,38
+2023,8,Near North Side,quality_of_life,1387,13.15,39
+2023,1,Rogers Park,quality_of_life,730,13.12,40
+2023,55,Hegewisch,quality_of_life,126,12.62,41
+2023,3,Uptown,quality_of_life,661,11.56,42
+2023,56,Garfield Ridge,quality_of_life,393,11.09,43
+2023,52,East Side,quality_of_life,233,10.71,44
+2023,62,West Elsdon,quality_of_life,193,10.49,45
+2023,41,Hyde Park,quality_of_life,305,10.35,46
+2023,30,South Lawndale,quality_of_life,715,10.01,47
+2023,57,Archer Heights,quality_of_life,137,9.65,48
+2023,65,West Lawn,quality_of_life,324,9.63,49
+2023,20,Hermosa,quality_of_life,227,9.43,50
+2023,22,Logan Square,quality_of_life,664,9.12,51
+2023,63,Gage Park,quality_of_life,353,8.93,52
+2023,4,Lincoln Square,quality_of_life,359,8.87,53
+2023,14,Albany Park,quality_of_life,423,8.74,54
+2023,60,Bridgeport,quality_of_life,291,8.62,55
+2023,21,Avondale,quality_of_life,311,8.58,56
+2023,59,Mckinley Park,quality_of_life,132,8.29,57
+2023,19,Belmont Cragin,quality_of_life,625,8.0,58
+2023,15,Portage Park,quality_of_life,500,7.93,59
+2023,70,Ashburn,quality_of_life,323,7.86,60
+2023,64,Clearing,quality_of_life,192,7.85,61
+2023,72,Beverly,quality_of_life,154,7.73,62
+2023,16,Irving Park,quality_of_life,400,7.7,63
+2023,6,Lake View,quality_of_life,786,7.63,64
+2023,77,Edgewater,quality_of_life,428,7.6,65
+2023,2,West Ridge,quality_of_life,576,7.47,66
+2023,18,Montclare,quality_of_life,107,7.43,67
+2023,7,Lincoln Park,quality_of_life,503,7.14,68
+2023,58,Brighton Park,quality_of_life,320,7.1,69
+2023,11,Jefferson Park,quality_of_life,180,6.87,70
+2023,13,North Park,quality_of_life,119,6.78,71
+2023,5,North Center,quality_of_life,226,6.44,72
+2023,17,Dunning,quality_of_life,245,5.68,73
+2023,74,Mount Greenwood,quality_of_life,101,5.42,74
+2023,10,Norwood Park,quality_of_life,176,4.63,75
+2023,9,Edison Park,quality_of_life,51,4.43,76
+2023,12,Forest Glen,quality_of_life,78,3.98,77
+2023,37,Fuller Park,violent,110,44.32,1
+2023,26,West Garfield Park,violent,626,35.91,2
+2023,27,East Garfield Park,violent,649,32.46,3
+2023,68,Englewood,violent,783,32.13,4
+2023,29,North Lawndale,violent,1054,30.29,5
+2023,54,Riverdale,violent,204,28.09,6
+2023,44,Chatham,violent,885,27.94,7
+2023,69,Greater Grand Crossing,violent,868,27.58,8
+2023,40,Washington Park,violent,333,26.21,9
+2023,67,West Englewood,violent,736,24.83,10
+2023,43,South Shore,violent,1126,21.77,11
+2023,49,Roseland,violent,772,19.89,12
+2023,46,South Chicago,violent,541,19.82,13
+2023,23,Humboldt Park,violent,1068,19.71,14
+2023,25,Austin,violent,1899,19.67,15
+2023,71,Auburn Gresham,violent,809,18.03,16
+2023,61,New City,violent,732,16.75,17
+2023,38,Grand Boulevard,violent,406,16.51,18
+2023,48,Calumet Heights,violent,216,16.5,19
+2023,51,South Deering,violent,227,16.09,20
+2023,32,Loop,violent,679,16.05,21
+2023,53,West Pullman,violent,416,15.94,22
+2023,28,Near West Side,violent,1045,15.39,23
+2023,42,Woodlawn,violent,405,15.18,24
+2023,45,Avalon Park,violent,142,14.96,25
+2023,47,Burnside,violent,36,14.25,26
+2023,31,Lower West Side,violent,474,14.04,27
+2023,35,Douglas,violent,266,13.11,28
+2023,50,Pullman,violent,88,12.9,29
+2023,36,Oakland,violent,87,12.8,30
+2023,73,Washington Heights,violent,310,12.32,31
+2023,34,Armour Square,violent,169,12.21,32
+2023,66,Chicago Lawn,violent,625,11.17,33
+2023,39,Kenwood,violent,204,10.67,34
+2023,30,South Lawndale,violent,731,10.24,35
+2023,20,Hermosa,violent,239,9.93,36
+2023,24,West Town,violent,812,9.37,37
+2023,57,Archer Heights,violent,132,9.3,38
+2023,41,Hyde Park,violent,249,8.45,39
+2023,59,Mckinley Park,violent,133,8.35,40
+2023,75,Morgan Park,violent,172,8.12,41
+2023,8,Near North Side,violent,836,7.93,42
+2023,63,Gage Park,violent,312,7.89,43
+2023,58,Brighton Park,violent,348,7.72,44
+2023,22,Logan Square,violent,538,7.39,45
+2023,33,Near South Side,violent,206,7.15,46
+2023,19,Belmont Cragin,violent,529,6.77,47
+2023,1,Rogers Park,violent,365,6.56,48
+2023,3,Uptown,violent,373,6.52,49
+2023,52,East Side,violent,139,6.39,50
+2023,21,Avondale,violent,218,6.01,51
+2023,55,Hegewisch,violent,59,5.91,52
+2023,70,Ashburn,violent,230,5.6,53
+2023,62,West Elsdon,violent,96,5.22,54
+2023,14,Albany Park,violent,228,4.71,55
+2023,60,Bridgeport,violent,158,4.68,56
+2023,16,Irving Park,violent,240,4.62,57
+2023,4,Lincoln Square,violent,179,4.42,58
+2023,15,Portage Park,violent,276,4.38,59
+2023,2,West Ridge,violent,328,4.25,60
+2023,6,Lake View,violent,425,4.12,61
+2023,56,Garfield Ridge,violent,140,3.95,62
+2023,13,North Park,violent,69,3.93,63
+2023,76,Ohare,violent,50,3.8,64
+2023,65,West Lawn,violent,121,3.59,65
+2023,7,Lincoln Park,violent,246,3.49,66
+2023,11,Jefferson Park,violent,90,3.43,67
+2023,77,Edgewater,violent,185,3.29,68
+2023,72,Beverly,violent,58,2.91,69
+2023,18,Montclare,violent,41,2.85,70
+2023,64,Clearing,violent,67,2.74,71
+2023,5,North Center,violent,93,2.65,72
+2023,17,Dunning,violent,104,2.41,73
+2023,74,Mount Greenwood,violent,33,1.77,74
+2023,10,Norwood Park,violent,62,1.63,75
+2023,12,Forest Glen,violent,28,1.43,76
+2023,9,Edison Park,violent,11,0.95,77
+2024,32,Loop,property,4325,102.25,1
+2024,37,Fuller Park,property,171,68.9,2
+2024,28,Near West Side,property,4652,68.53,3
+2024,50,Pullman,property,420,61.58,4
+2024,69,Greater Grand Crossing,property,1811,57.55,5
+2024,38,Grand Boulevard,property,1401,56.98,6
+2024,44,Chatham,property,1789,56.48,7
+2024,40,Washington Park,property,708,55.72,8
+2024,68,Englewood,property,1265,51.91,9
+2024,35,Douglas,property,1035,51.01,10
+2024,76,Ohare,property,653,49.58,11
+2024,8,Near North Side,property,5206,49.35,12
+2024,43,South Shore,property,2537,49.05,13
+2024,24,West Town,property,4192,48.37,14
+2024,27,East Garfield Park,property,930,46.52,15
+2024,51,South Deering,property,649,46.01,16
+2024,36,Oakland,property,307,45.15,17
+2024,39,Kenwood,property,844,44.15,18
+2024,73,Washington Heights,property,1101,43.74,19
+2024,42,Woodlawn,property,1159,43.45,20
+2024,45,Avalon Park,property,394,41.51,21
+2024,46,South Chicago,property,1119,40.99,22
+2024,49,Roseland,property,1582,40.76,23
+2024,41,Hyde Park,property,1181,40.09,24
+2024,29,North Lawndale,property,1385,39.81,25
+2024,26,West Garfield Park,property,691,39.64,26
+2024,22,Logan Square,property,2882,39.6,27
+2024,53,West Pullman,property,1012,38.77,28
+2024,48,Calumet Heights,property,503,38.43,29
+2024,71,Auburn Gresham,property,1714,38.19,30
+2024,54,Riverdale,property,272,37.46,31
+2024,7,Lincoln Park,property,2617,37.12,32
+2024,57,Archer Heights,property,516,36.35,33
+2024,33,Near South Side,property,1037,36.01,34
+2024,67,West Englewood,property,1063,35.86,35
+2024,25,Austin,property,3448,35.71,36
+2024,6,Lake View,property,3502,33.98,37
+2024,31,Lower West Side,property,1128,33.42,38
+2024,3,Uptown,property,1880,32.88,39
+2024,21,Avondale,property,1173,32.35,40
+2024,1,Rogers Park,property,1749,31.44,41
+2024,23,Humboldt Park,property,1683,31.07,42
+2024,34,Armour Square,property,410,29.61,43
+2024,75,Morgan Park,property,626,29.56,44
+2024,55,Hegewisch,property,295,29.54,45
+2024,59,Mckinley Park,property,462,29.01,46
+2024,47,Burnside,property,71,28.1,47
+2024,77,Edgewater,property,1548,27.5,48
+2024,61,New City,property,1112,25.44,49
+2024,65,West Lawn,property,838,24.89,50
+2024,13,North Park,property,426,24.26,51
+2024,56,Garfield Ridge,property,827,23.33,52
+2024,66,Chicago Lawn,property,1299,23.23,53
+2024,70,Ashburn,property,921,22.41,54
+2024,4,Lincoln Square,property,859,21.21,55
+2024,16,Irving Park,property,1042,20.06,56
+2024,19,Belmont Cragin,property,1564,20.02,57
+2024,15,Portage Park,property,1257,19.95,58
+2024,52,East Side,property,427,19.62,59
+2024,63,Gage Park,property,729,18.44,60
+2024,5,North Center,property,640,18.23,61
+2024,2,West Ridge,property,1396,18.1,62
+2024,14,Albany Park,property,867,17.91,63
+2024,62,West Elsdon,property,324,17.61,64
+2024,60,Bridgeport,property,594,17.6,65
+2024,18,Montclare,property,249,17.29,66
+2024,20,Hermosa,property,416,17.29,67
+2024,72,Beverly,property,332,16.66,68
+2024,58,Brighton Park,property,667,14.8,69
+2024,64,Clearing,property,360,14.71,70
+2024,30,South Lawndale,property,1043,14.61,71
+2024,11,Jefferson Park,property,377,14.38,72
+2024,17,Dunning,property,558,12.93,73
+2024,10,Norwood Park,property,479,12.6,74
+2024,12,Forest Glen,property,229,11.69,75
+2024,74,Mount Greenwood,property,164,8.8,76
+2024,9,Edison Park,property,95,8.24,77
+2024,26,West Garfield Park,quality_of_life,1065,61.09,1
+2024,37,Fuller Park,quality_of_life,108,43.51,2
+2024,29,North Lawndale,quality_of_life,1450,41.67,3
+2024,27,East Garfield Park,quality_of_life,701,35.06,4
+2024,68,Englewood,quality_of_life,854,35.04,5
+2024,23,Humboldt Park,quality_of_life,1863,34.39,6
+2024,32,Loop,quality_of_life,1346,31.82,7
+2024,69,Greater Grand Crossing,quality_of_life,974,30.95,8
+2024,40,Washington Park,quality_of_life,363,28.57,9
+2024,44,Chatham,quality_of_life,900,28.41,10
+2024,54,Riverdale,quality_of_life,203,27.95,11
+2024,71,Auburn Gresham,quality_of_life,1211,26.98,12
+2024,53,West Pullman,quality_of_life,704,26.97,13
+2024,67,West Englewood,quality_of_life,799,26.95,14
+2024,38,Grand Boulevard,quality_of_life,653,26.56,15
+2024,49,Roseland,quality_of_life,1025,26.41,16
+2024,28,Near West Side,quality_of_life,1765,26.0,17
+2024,43,South Shore,quality_of_life,1277,24.69,18
+2024,25,Austin,quality_of_life,2381,24.66,19
+2024,51,South Deering,quality_of_life,332,23.54,20
+2024,35,Douglas,quality_of_life,468,23.06,21
+2024,47,Burnside,quality_of_life,57,22.56,22
+2024,42,Woodlawn,quality_of_life,579,21.7,23
+2024,46,South Chicago,quality_of_life,590,21.61,24
+2024,36,Oakland,quality_of_life,146,21.47,25
+2024,50,Pullman,quality_of_life,145,21.26,26
+2024,73,Washington Heights,quality_of_life,484,19.23,27
+2024,76,Ohare,quality_of_life,250,18.98,28
+2024,39,Kenwood,quality_of_life,319,16.69,29
+2024,66,Chicago Lawn,quality_of_life,904,16.16,30
+2024,33,Near South Side,quality_of_life,462,16.04,31
+2024,45,Avalon Park,quality_of_life,152,16.01,32
+2024,56,Garfield Ridge,quality_of_life,563,15.88,33
+2024,75,Morgan Park,quality_of_life,304,14.36,34
+2024,31,Lower West Side,quality_of_life,472,13.98,35
+2024,48,Calumet Heights,quality_of_life,183,13.98,36
+2024,24,West Town,quality_of_life,1149,13.26,37
+2024,61,New City,quality_of_life,558,12.77,38
+2024,8,Near North Side,quality_of_life,1340,12.7,39
+2024,1,Rogers Park,quality_of_life,664,11.94,40
+2024,55,Hegewisch,quality_of_life,110,11.01,41
+2024,34,Armour Square,quality_of_life,149,10.76,42
+2024,52,East Side,quality_of_life,228,10.48,43
+2024,3,Uptown,quality_of_life,572,10.0,44
+2024,77,Edgewater,quality_of_life,552,9.81,45
+2024,41,Hyde Park,quality_of_life,283,9.61,46
+2024,30,South Lawndale,quality_of_life,645,9.03,47
+2024,22,Logan Square,quality_of_life,650,8.93,48
+2024,65,West Lawn,quality_of_life,291,8.64,49
+2024,21,Avondale,quality_of_life,311,8.58,50
+2024,63,Gage Park,quality_of_life,333,8.42,51
+2024,14,Albany Park,quality_of_life,406,8.39,52
+2024,70,Ashburn,quality_of_life,343,8.35,53
+2024,20,Hermosa,quality_of_life,198,8.23,54
+2024,13,North Park,quality_of_life,143,8.14,55
+2024,4,Lincoln Square,quality_of_life,327,8.08,56
+2024,62,West Elsdon,quality_of_life,147,7.99,57
+2024,18,Montclare,quality_of_life,115,7.99,58
+2024,57,Archer Heights,quality_of_life,113,7.96,59
+2024,59,Mckinley Park,quality_of_life,126,7.91,60
+2024,16,Irving Park,quality_of_life,404,7.78,61
+2024,60,Bridgeport,quality_of_life,261,7.73,62
+2024,19,Belmont Cragin,quality_of_life,603,7.72,63
+2024,6,Lake View,quality_of_life,776,7.53,64
+2024,7,Lincoln Park,quality_of_life,529,7.5,65
+2024,2,West Ridge,quality_of_life,574,7.44,66
+2024,15,Portage Park,quality_of_life,469,7.44,67
+2024,72,Beverly,quality_of_life,148,7.43,68
+2024,64,Clearing,quality_of_life,177,7.23,69
+2024,58,Brighton Park,quality_of_life,271,6.02,70
+2024,5,North Center,quality_of_life,208,5.92,71
+2024,11,Jefferson Park,quality_of_life,155,5.91,72
+2024,17,Dunning,quality_of_life,253,5.86,73
+2024,74,Mount Greenwood,quality_of_life,85,4.56,74
+2024,10,Norwood Park,quality_of_life,163,4.29,75
+2024,12,Forest Glen,quality_of_life,81,4.13,76
+2024,9,Edison Park,quality_of_life,47,4.08,77
+2024,37,Fuller Park,violent,145,58.42,1
+2024,26,West Garfield Park,violent,594,34.07,2
+2024,68,Englewood,violent,789,32.38,3
+2024,29,North Lawndale,violent,1094,31.44,4
+2024,27,East Garfield Park,violent,567,28.36,5
+2024,69,Greater Grand Crossing,violent,878,27.9,6
+2024,40,Washington Park,violent,328,25.81,7
+2024,44,Chatham,violent,817,25.79,8
+2024,67,West Englewood,violent,703,23.71,9
+2024,43,South Shore,violent,1226,23.7,10
+2024,54,Riverdale,violent,170,23.41,11
+2024,46,South Chicago,violent,564,20.66,12
+2024,25,Austin,violent,1850,19.16,13
+2024,71,Auburn Gresham,violent,808,18.0,14
+2024,42,Woodlawn,violent,462,17.32,15
+2024,49,Roseland,violent,663,17.08,16
+2024,47,Burnside,violent,43,17.02,17
+2024,53,West Pullman,violent,438,16.78,18
+2024,23,Humboldt Park,violent,879,16.23,19
+2024,28,Near West Side,violent,1066,15.7,20
+2024,32,Loop,violent,659,15.58,21
+2024,50,Pullman,violent,106,15.54,22
+2024,38,Grand Boulevard,violent,375,15.25,23
+2024,61,New City,violent,659,15.08,24
+2024,51,South Deering,violent,198,14.04,25
+2024,35,Douglas,violent,273,13.45,26
+2024,45,Avalon Park,violent,122,12.85,27
+2024,48,Calumet Heights,violent,161,12.3,28
+2024,36,Oakland,violent,82,12.06,29
+2024,66,Chicago Lawn,violent,666,11.91,30
+2024,34,Armour Square,violent,163,11.77,31
+2024,73,Washington Heights,violent,266,10.57,32
+2024,30,South Lawndale,violent,690,9.66,33
+2024,31,Lower West Side,violent,314,9.3,34
+2024,39,Kenwood,violent,171,8.95,35
+2024,20,Hermosa,violent,200,8.31,36
+2024,63,Gage Park,violent,320,8.09,37
+2024,8,Near North Side,violent,853,8.09,38
+2024,41,Hyde Park,violent,229,7.77,39
+2024,75,Morgan Park,violent,164,7.74,40
+2024,57,Archer Heights,violent,103,7.26,41
+2024,24,West Town,violent,619,7.14,42
+2024,3,Uptown,violent,407,7.12,43
+2024,59,Mckinley Park,violent,111,6.97,44
+2024,33,Near South Side,violent,191,6.63,45
+2024,1,Rogers Park,violent,366,6.58,46
+2024,62,West Elsdon,violent,119,6.47,47
+2024,58,Brighton Park,violent,267,5.93,48
+2024,19,Belmont Cragin,violent,461,5.9,49
+2024,22,Logan Square,violent,407,5.59,50
+2024,55,Hegewisch,violent,55,5.51,51
+2024,52,East Side,violent,119,5.47,52
+2024,14,Albany Park,violent,240,4.96,53
+2024,70,Ashburn,violent,200,4.87,54
+2024,77,Edgewater,violent,272,4.83,55
+2024,6,Lake View,violent,477,4.63,56
+2024,21,Avondale,violent,167,4.61,57
+2024,16,Irving Park,violent,229,4.41,58
+2024,76,Ohare,violent,58,4.4,59
+2024,56,Garfield Ridge,violent,155,4.37,60
+2024,13,North Park,violent,73,4.16,61
+2024,2,West Ridge,violent,309,4.01,62
+2024,60,Bridgeport,violent,131,3.88,63
+2024,15,Portage Park,violent,231,3.67,64
+2024,65,West Lawn,violent,112,3.33,65
+2024,64,Clearing,violent,78,3.19,66
+2024,4,Lincoln Square,violent,120,2.96,67
+2024,7,Lincoln Park,violent,202,2.87,68
+2024,18,Montclare,violent,35,2.43,69
+2024,11,Jefferson Park,violent,61,2.33,70
+2024,5,North Center,violent,80,2.28,71
+2024,17,Dunning,violent,94,2.18,72
+2024,72,Beverly,violent,43,2.16,73
+2024,10,Norwood Park,violent,63,1.66,74
+2024,74,Mount Greenwood,violent,28,1.5,75
+2024,9,Edison Park,violent,13,1.13,76
+2024,12,Forest Glen,violent,19,0.97,77
+2025,32,Loop,property,3950,93.39,1
+2025,37,Fuller Park,property,197,79.37,2
+2025,28,Near West Side,property,4418,65.08,3
+2025,44,Chatham,property,1789,56.48,4
+2025,35,Douglas,property,1119,55.15,5
+2025,50,Pullman,property,366,53.67,6
+2025,40,Washington Park,property,660,51.94,7
+2025,8,Near North Side,property,5337,50.6,8
+2025,76,Ohare,property,652,49.5,9
+2025,69,Greater Grand Crossing,property,1536,48.81,10
+2025,68,Englewood,property,1182,48.5,11
+2025,38,Grand Boulevard,property,1177,47.87,12
+2025,41,Hyde Park,property,1341,45.53,13
+2025,43,South Shore,property,2335,45.15,14
+2025,51,South Deering,property,632,44.81,15
+2025,42,Woodlawn,property,1161,43.52,16
+2025,36,Oakland,property,293,43.09,17
+2025,39,Kenwood,property,796,41.64,18
+2025,27,East Garfield Park,property,812,40.62,19
+2025,24,West Town,property,3493,40.31,20
+2025,71,Auburn Gresham,property,1719,38.3,21
+2025,46,South Chicago,property,1038,38.02,22
+2025,49,Roseland,property,1471,37.9,23
+2025,26,West Garfield Park,property,642,36.83,24
+2025,57,Archer Heights,property,521,36.7,25
+2025,48,Calumet Heights,property,476,36.37,26
+2025,53,West Pullman,property,948,36.32,27
+2025,73,Washington Heights,property,888,35.28,28
+2025,45,Avalon Park,property,328,34.56,29
+2025,29,North Lawndale,property,1189,34.17,30
+2025,25,Austin,property,3198,33.12,31
+2025,47,Burnside,property,83,32.85,32
+2025,67,West Englewood,property,966,32.58,33
+2025,54,Riverdale,property,235,32.36,34
+2025,7,Lincoln Park,property,2201,31.22,35
+2025,22,Logan Square,property,2232,30.67,36
+2025,34,Armour Square,property,415,29.97,37
+2025,3,Uptown,property,1707,29.85,38
+2025,6,Lake View,property,3067,29.76,39
+2025,33,Near South Side,property,850,29.52,40
+2025,21,Avondale,property,1048,28.9,41
+2025,75,Morgan Park,property,608,28.71,42
+2025,31,Lower West Side,property,961,28.47,43
+2025,55,Hegewisch,property,276,27.63,44
+2025,23,Humboldt Park,property,1480,27.32,45
+2025,1,Rogers Park,property,1418,25.49,46
+2025,13,North Park,property,438,24.94,47
+2025,59,Mckinley Park,property,389,24.43,48
+2025,61,New City,property,998,22.83,49
+2025,77,Edgewater,property,1280,22.74,50
+2025,65,West Lawn,property,723,21.48,51
+2025,66,Chicago Lawn,property,1170,20.92,52
+2025,52,East Side,property,452,20.77,53
+2025,63,Gage Park,property,800,20.23,54
+2025,4,Lincoln Square,property,808,19.95,55
+2025,15,Portage Park,property,1192,18.91,56
+2025,18,Montclare,property,271,18.82,57
+2025,60,Bridgeport,property,618,18.31,58
+2025,72,Beverly,property,352,17.67,59
+2025,19,Belmont Cragin,property,1374,17.59,60
+2025,56,Garfield Ridge,property,595,16.79,61
+2025,2,West Ridge,property,1248,16.18,62
+2025,16,Irving Park,property,822,15.83,63
+2025,14,Albany Park,property,743,15.35,64
+2025,5,North Center,property,527,15.01,65
+2025,70,Ashburn,property,614,14.94,66
+2025,62,West Elsdon,property,271,14.73,67
+2025,20,Hermosa,property,353,14.67,68
+2025,58,Brighton Park,property,597,13.25,69
+2025,64,Clearing,property,315,12.87,70
+2025,30,South Lawndale,property,889,12.45,71
+2025,10,Norwood Park,property,423,11.13,72
+2025,17,Dunning,property,453,10.5,73
+2025,11,Jefferson Park,property,252,9.61,74
+2025,12,Forest Glen,property,169,8.62,75
+2025,74,Mount Greenwood,property,155,8.32,76
+2025,9,Edison Park,property,89,7.72,77
+2025,29,North Lawndale,quality_of_life,1768,50.81,1
+2025,27,East Garfield Park,quality_of_life,1010,50.52,2
+2025,26,West Garfield Park,quality_of_life,861,49.39,3
+2025,37,Fuller Park,quality_of_life,109,43.92,4
+2025,68,Englewood,quality_of_life,845,34.68,5
+2025,40,Washington Park,quality_of_life,426,33.52,6
+2025,69,Greater Grand Crossing,quality_of_life,1051,33.4,7
+2025,23,Humboldt Park,quality_of_life,1804,33.3,8
+2025,32,Loop,quality_of_life,1285,30.38,9
+2025,67,West Englewood,quality_of_life,847,28.57,10
+2025,46,South Chicago,quality_of_life,718,26.3,11
+2025,43,South Shore,quality_of_life,1352,26.14,12
+2025,44,Chatham,quality_of_life,813,25.67,13
+2025,71,Auburn Gresham,quality_of_life,1132,25.22,14
+2025,28,Near West Side,quality_of_life,1676,24.69,15
+2025,49,Roseland,quality_of_life,947,24.4,16
+2025,25,Austin,quality_of_life,2354,24.38,17
+2025,76,Ohare,quality_of_life,319,24.22,18
+2025,38,Grand Boulevard,quality_of_life,593,24.12,19
+2025,35,Douglas,quality_of_life,467,23.02,20
+2025,50,Pullman,quality_of_life,155,22.73,21
+2025,54,Riverdale,quality_of_life,165,22.72,22
+2025,53,West Pullman,quality_of_life,587,22.49,23
+2025,51,South Deering,quality_of_life,317,22.47,24
+2025,42,Woodlawn,quality_of_life,591,22.15,25
+2025,36,Oakland,quality_of_life,139,20.44,26
+2025,73,Washington Heights,quality_of_life,503,19.98,27
+2025,39,Kenwood,quality_of_life,379,19.83,28
+2025,45,Avalon Park,quality_of_life,187,19.7,29
+2025,48,Calumet Heights,quality_of_life,240,18.34,30
+2025,55,Hegewisch,quality_of_life,167,16.72,31
+2025,66,Chicago Lawn,quality_of_life,854,15.27,32
+2025,33,Near South Side,quality_of_life,433,15.04,33
+2025,34,Armour Square,quality_of_life,201,14.52,34
+2025,56,Garfield Ridge,quality_of_life,489,13.8,35
+2025,47,Burnside,quality_of_life,34,13.45,36
+2025,75,Morgan Park,quality_of_life,274,12.94,37
+2025,31,Lower West Side,quality_of_life,420,12.44,38
+2025,61,New City,quality_of_life,539,12.33,39
+2025,52,East Side,quality_of_life,268,12.31,40
+2025,8,Near North Side,quality_of_life,1284,12.17,41
+2025,24,West Town,quality_of_life,1029,11.87,42
+2025,41,Hyde Park,quality_of_life,328,11.14,43
+2025,1,Rogers Park,quality_of_life,572,10.28,44
+2025,3,Uptown,quality_of_life,548,9.58,45
+2025,30,South Lawndale,quality_of_life,665,9.31,46
+2025,22,Logan Square,quality_of_life,647,8.89,47
+2025,57,Archer Heights,quality_of_life,124,8.73,48
+2025,14,Albany Park,quality_of_life,419,8.66,49
+2025,60,Bridgeport,quality_of_life,292,8.65,50
+2025,21,Avondale,quality_of_life,307,8.47,51
+2025,59,Mckinley Park,quality_of_life,132,8.29,52
+2025,62,West Elsdon,quality_of_life,148,8.05,53
+2025,72,Beverly,quality_of_life,159,7.98,54
+2025,15,Portage Park,quality_of_life,471,7.47,55
+2025,19,Belmont Cragin,quality_of_life,583,7.46,56
+2025,7,Lincoln Park,quality_of_life,521,7.39,57
+2025,63,Gage Park,quality_of_life,292,7.38,58
+2025,20,Hermosa,quality_of_life,175,7.27,59
+2025,58,Brighton Park,quality_of_life,327,7.26,60
+2025,65,West Lawn,quality_of_life,239,7.1,61
+2025,70,Ashburn,quality_of_life,291,7.08,62
+2025,4,Lincoln Square,quality_of_life,285,7.04,63
+2025,16,Irving Park,quality_of_life,360,6.93,64
+2025,64,Clearing,quality_of_life,167,6.83,65
+2025,5,North Center,quality_of_life,239,6.81,66
+2025,11,Jefferson Park,quality_of_life,177,6.75,67
+2025,13,North Park,quality_of_life,118,6.72,68
+2025,6,Lake View,quality_of_life,684,6.64,69
+2025,18,Montclare,quality_of_life,94,6.53,70
+2025,77,Edgewater,quality_of_life,356,6.32,71
+2025,2,West Ridge,quality_of_life,472,6.12,72
+2025,17,Dunning,quality_of_life,239,5.54,73
+2025,10,Norwood Park,quality_of_life,190,5.0,74
+2025,9,Edison Park,quality_of_life,50,4.34,75
+2025,74,Mount Greenwood,quality_of_life,76,4.08,76
+2025,12,Forest Glen,quality_of_life,63,3.21,77
+2025,37,Fuller Park,violent,128,51.57,1
+2025,26,West Garfield Park,violent,508,29.14,2
+2025,68,Englewood,violent,641,26.3,3
+2025,69,Greater Grand Crossing,violent,803,25.52,4
+2025,27,East Garfield Park,violent,476,23.81,5
+2025,40,Washington Park,violent,292,22.98,6
+2025,29,North Lawndale,violent,787,22.62,7
+2025,44,Chatham,violent,627,19.79,8
+2025,43,South Shore,violent,1022,19.76,9
+2025,54,Riverdale,violent,139,19.14,10
+2025,67,West Englewood,violent,523,17.64,11
+2025,46,South Chicago,violent,451,16.52,12
+2025,71,Auburn Gresham,violent,709,15.8,13
+2025,25,Austin,violent,1504,15.58,14
+2025,49,Roseland,violent,584,15.05,15
+2025,51,South Deering,violent,201,14.25,16
+2025,42,Woodlawn,violent,380,14.25,17
+2025,32,Loop,violent,574,13.57,18
+2025,47,Burnside,violent,33,13.06,19
+2025,50,Pullman,violent,84,12.32,20
+2025,53,West Pullman,violent,309,11.84,21
+2025,28,Near West Side,violent,787,11.59,22
+2025,35,Douglas,violent,233,11.48,23
+2025,38,Grand Boulevard,violent,278,11.31,24
+2025,23,Humboldt Park,violent,611,11.28,25
+2025,45,Avalon Park,violent,107,11.27,26
+2025,34,Armour Square,violent,152,10.98,27
+2025,48,Calumet Heights,violent,137,10.47,28
+2025,61,New City,violent,453,10.36,29
+2025,66,Chicago Lawn,violent,537,9.6,30
+2025,73,Washington Heights,violent,223,8.86,31
+2025,36,Oakland,violent,56,8.24,32
+2025,39,Kenwood,violent,138,7.22,33
+2025,75,Morgan Park,violent,147,6.94,34
+2025,31,Lower West Side,violent,234,6.93,35
+2025,8,Near North Side,violent,715,6.78,36
+2025,30,South Lawndale,violent,474,6.64,37
+2025,1,Rogers Park,violent,313,5.63,38
+2025,41,Hyde Park,violent,163,5.53,39
+2025,63,Gage Park,violent,213,5.39,40
+2025,52,East Side,violent,116,5.33,41
+2025,55,Hegewisch,violent,53,5.31,42
+2025,57,Archer Heights,violent,75,5.28,43
+2025,24,West Town,violent,456,5.26,44
+2025,3,Uptown,violent,299,5.23,45
+2025,33,Near South Side,violent,144,5.0,46
+2025,59,Mckinley Park,violent,76,4.77,47
+2025,20,Hermosa,violent,112,4.65,48
+2025,19,Belmont Cragin,violent,346,4.43,49
+2025,70,Ashburn,violent,169,4.11,50
+2025,62,West Elsdon,violent,73,3.97,51
+2025,14,Albany Park,violent,192,3.97,52
+2025,21,Avondale,violent,143,3.94,53
+2025,22,Logan Square,violent,284,3.9,54
+2025,58,Brighton Park,violent,174,3.86,55
+2025,13,North Park,violent,66,3.76,56
+2025,77,Edgewater,violent,210,3.73,57
+2025,6,Lake View,violent,379,3.68,58
+2025,65,West Lawn,violent,118,3.51,59
+2025,56,Garfield Ridge,violent,122,3.44,60
+2025,60,Bridgeport,violent,115,3.41,61
+2025,2,West Ridge,violent,245,3.18,62
+2025,76,Ohare,violent,41,3.11,63
+2025,16,Irving Park,violent,146,2.81,64
+2025,64,Clearing,violent,67,2.74,65
+2025,15,Portage Park,violent,171,2.71,66
+2025,72,Beverly,violent,52,2.61,67
+2025,4,Lincoln Square,violent,105,2.59,68
+2025,7,Lincoln Park,violent,174,2.47,69
+2025,18,Montclare,violent,30,2.08,70
+2025,11,Jefferson Park,violent,53,2.02,71
+2025,5,North Center,violent,59,1.68,72
+2025,17,Dunning,violent,70,1.62,73
+2025,74,Mount Greenwood,violent,25,1.34,74
+2025,10,Norwood Park,violent,42,1.11,75
+2025,12,Forest Glen,violent,19,0.97,76
+2025,9,Edison Park,violent,9,0.78,77
