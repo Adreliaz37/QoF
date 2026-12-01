@@ -142,3 +142,19 @@ ins { color: var(--green); text-decoration: none; font-weight: 600; }
 .refs p { font-size: 7.3pt; padding-left: 12pt; text-indent: -12pt; margin-bottom: 4pt; break-inside: avoid; }
 
 .tiny td:first-child { white-space: nowrap; }
+
+/* decorative: papel picado + cover art */
+.opener { position: relative; padding-top: 0.75in; }
+.opener::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 0.42in;
+  background: url("img/papel_picado.svg") repeat-x left top / auto 0.42in; opacity: .95; }
+.cover { position: relative; }
+.cover::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 0.5in;
+  background: url("img/papel_picado.svg") repeat-x left top / auto 0.5in; }
+.cover-art { position: absolute; left: 0; right: 0; top: 3.55in; height: 6.2in; background: url("img/cover_buildings.png") center top / cover no-repeat; }
+.cover-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,42,74,0) 45%, rgba(15,42,74,.92) 78%); }
+.cover-top, .cover-figures, .cover-foot { position: relative; z-index: 2; }
+.cover-figures { position: absolute; }
+.cover-foot { position: absolute; }
+.cover-cap { position: absolute; right: 0.75in; top: 4.05in; z-index: 2; font-size: 6.8pt; color: #b9cde6; text-align: right; }
+.cover-cap b { color: #f2a600; }
+.plate h2 { margin-top: 0; }

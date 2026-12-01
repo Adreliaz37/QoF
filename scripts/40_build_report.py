@@ -73,6 +73,8 @@ pages = []
 
 # ------------------------------------------------------------------ 1 cover
 pages.append(page(f"""
+<div class="cover-art"></div>
+<div class="cover-cap">Every building in Pilsen · <b>built since 2000</b></div>
 <div class="cover-top">
   <div class="cover-kicker">Lower West Side · Chicago Community Area 31 · 2000–2026</div>
   <h1 class="cover-title">Pilsen,<br/>Ten Years On</h1>
@@ -241,6 +243,19 @@ only when it exceeds that uncertainty.</p>
 <div class="callout soft"><b>What this update cannot see.</b> Program outputs promised by the 2017 plan (workshops, units acquired, tax freezes,
 youth served) are recorded by partner organizations, not in public data. Section 10 lists the records needed to close that gap.</div>
 """))
+
+# ------------------------------------------------------------------ plate: building by building
+SECTION[0] = "Pilsen, building by building"
+be = pd.read_csv(TAB / "buildings_by_era.csv").set_index("era")
+pages.append(page(f"""
+<div class="plate">
+<div class="eyebrow">Plate</div>
+<h2 class="serif big">Pilsen, building by building</h2>
+<p class="lede-sm">Each of the {int(be.buildings.sum()):,} active buildings in the community area, coloured by recorded year of construction. The
+nineteenth-century worker-cottage grid north of the rail line still defines the neighborhood; most construction since 2000
+({int(be.loc['2000–2026','buildings'])} buildings) sits in the industrial corridor and along the edges of the residential grid.</p>
+{fig("X1_buildings_by_era", "Active buildings by recorded year built. A large share of records lack a year; '1899' is often used by the City for buildings built before 1900.", "City of Chicago Building Footprints syp8-uezg", 7.0)}
+</div>"""))
 
 # ------------------------------------------------------------------ 6-7 people
 demo_inds = [("Population (2020–24)", "Total population", "{:,.0f}"), ("Latino", "Hispanic or Latino", "{:.0f}%"),
