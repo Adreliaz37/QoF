@@ -131,3 +131,14 @@ ins { color: var(--green); text-decoration: none; font-weight: 600; }
 .cover-foot { position: absolute; left: 0.75in; right: 0.75in; bottom: 0.6in; display: flex; justify-content: space-between; font-size: 8pt; color: #9fc3ee; }
 .backcover { background: var(--navy); color: #dbe6f3; display: flex; align-items: flex-end; }
 .back .serif { font-size: 24pt; color: white; }
+
+.methods-ac p, .methods-ac li { font-size: 8pt; }
+.cols2 { column-count: 2; column-gap: 0.3in; }
+.cols2 p { break-inside: avoid; font-size: 8.2pt; }
+.eq { font-family: "Plex Serif"; font-style: italic; background: #f4f6f9; padding: 0 3pt; white-space: nowrap; }
+.tiny td, .tiny th { font-size: 6.4pt; padding: 1.6pt 3pt; }
+.prov td { font-size: 6.8pt; }
+.refs { column-count: 2; column-gap: 0.3in; }
+.refs p { font-size: 7.3pt; padding-left: 12pt; text-indent: -12pt; margin-bottom: 4pt; break-inside: avoid; }
+
+.tiny td:first-child { white-space: nowrap; }

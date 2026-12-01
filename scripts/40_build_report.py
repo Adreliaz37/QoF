@@ -94,7 +94,7 @@ TOC_ORDER = [("At a glance", "At a glance"), ("Executive summary", "Executive su
              ("06 Jobs & commuting", "Jobs & commuting"), ("07 Public safety", "Public safety"),
              ("08 Technology, digital access & AI readiness", "Technology, digital access & AI readiness"),
              ("09 Redline: verifying the 2017 plan", "Redline: verifying the 2017 plan"), ("10 The 2017 targets, scored", "The 2017 targets, scored"),
-             ("11 What to track next", "What to track next"), ("Methods & sources", "Methods & sources")]
+             ("11 What to track next", "What to track next"), ("A  Methodological appendix", "Methodological appendix")]
 toc_html = "%%TOC%%"
 pages.append(page(f"""
 <div class="grid2 about">
@@ -153,8 +153,8 @@ for lab, ind, d, m in rows:
 pages.append(page(f"""
 <div class="eyebrow">At a glance</div>
 <h2 class="serif big">Pilsen changed faster in nine years than in the previous thirty</h2>
-<p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Almost every change
-shown is statistically significant at the 90% level; the population total itself is not.</p>
+<p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Of 43 indicators tested, 32 changed
+significantly (90% level, false-discovery rate controlled at 10%); the population total itself did not.</p>
 <div class="glance-grid">{tiles}</div>
 <div class="grid3 small-stats">
   {stat("158 → 158", "Licensed storefronts on 18th Street", "2016 → 2026: stable count, new occupants")}
@@ -554,43 +554,11 @@ pages.append(page(opener("11", "What to track next", "A compact dashboard of ind
 <li>Business AI adoption (Census BTOS) for Illinois and Chicago.</li></ul></div>
 </div>"""))
 
-# ------------------------------------------------------------------ methods
-SECTION[0] = "Methods & sources"
-pages.append(page(f"""
-<div class="eyebrow">Methods & sources</div>
-<h2 class="serif big">Methods</h2>
-<div class="cols3 methods">
-<p><b>Geography.</b> Tract estimates are allocated to community areas with Census relationship files: 2000→2010 by 2010 population in each part,
-2010→2020 by land area, 2020 tracts by internal point in the community-area polygon. Allocation weights below 0.5% are dropped.</p>
-<p><b>Aggregation and error.</b> Counts are summed; margins of error use the approximation √Σ(MOE²). Proportions use the ACS
-proportion formula; differences are tested with z = Δ / √(SE₁² + SE₂²), SE = MOE/1.645.</p>
-<p><b>Medians.</b> Recomputed from aggregated distributions (B19001, B25063, B25075; 2000: P052, H062, H084) by linear interpolation.</p>
-<p><b>Dollars.</b> CPI-U annual averages (1999 = 166.6; 2000 = 172.2; 2015 = 237.0; 2024 = 313.7).</p>
-<p><b>Typology.</b> 2011–15 ACS counts are allocated to 2020 tracts by land area. Tracts with fewer than 500 residents are excluded. Eligibility,
-signals and the displacement flag are defined on p.10.</p>
-<p><b>Segmentation.</b> k-means (k = 4, 50 starts) on standardized % Latino, % foreign-born, % Spanish at home, % BA+, median income,
-% renters, % rent-burdened, % broadband and % working from home, for the 74 study-area tracts.</p>
-<p><b>Businesses.</b> Unit = account + site. Fixed-location licenses only (mobile, peddler, special-event, home-occupation and similar
-excluded). Active if a license covers July 1 (90-day renewal grace; cancellations honored); renewal gaps ≤ 365 days bridged. Validated
-against the City's current-active file (96% overlap).</p>
-<p><b>Relocations.</b> Same account (≤ 4 sites citywide) closes at A and opens at a different address B within −120/+365 days, with a similar
-name or license type; plus same-name re-registrations within Pilsen. A lower bound.</p>
-<p><b>Spanish-name indicator.</b> Business names containing Spanish words, accents, Mexican place names or common Hispanic surnames. A trend proxy.</p>
-<p><b>Jobs.</b> LODES 8 (2020 blocks), all jobs (JT00), Q2. Out-commuters include jobs in other states (RAC minus in-state OD).</p>
-<p><b>Crime.</b> CPD incidents by year and community area; rates use Census 2010 and 2020 population (interpolated; 2020 held after). Violent = homicide, criminal sexual assault, robbery, aggravated assault and battery; property = burglary, theft, motor-vehicle theft, arson; quality-of-life = narcotics, criminal damage, public peace, liquor law, prostitution, gambling, criminal trespass.</p>
-<p><b>Limitations.</b> ACS 5-year estimates overlap in time and carry sampling error; licenses miss unlicensed and state-regulated
-businesses; LODES excludes the self-employed; crime reflects reporting.</p>
-</div>
-<h3>Data sources</h3>
-<p class="small">U.S. Census Bureau: Census 2000 SF1/SF3, Census 2010 SF1, Census 2020 DHC; American Community Survey 5-year estimates 2006–10, 2011–15,
-2013–17, 2015–19, 2020–24 (api.census.gov); Tract relationship files 2000–2010 and 2010–2020; TIGERweb 2020 tracts; LEHD Origin-Destination
-Employment Statistics, LODES 8 (lehd.ces.census.gov). City of Chicago Data Portal: Business Licenses (r5kz-chrr), Business Licenses – Current
-Active (uupf-x98q), Crimes 2001–Present (ijzp-q8t2), Affordable Rental Housing Developments (s6ha-ppgi), Community Area boundaries
-(igwz-8jzy). UIC Great Cities Institute, <i>Pilsen Quality-of-Life Plan</i> (2017).</p>
-<p class="small">Freeman, L. (2005). Displacement or succession? Residential mobility in gentrifying neighborhoods. <i>Urban Affairs Review</i> 40(4).
-Urban Displacement Project, UC Berkeley — gentrification and displacement typologies. U.S. Census Bureau (2020). <i>Understanding and Using
-American Community Survey Data</i>, ch. 8.</p>
-"""))
+# ------------------------------------------------------------------ methodological appendix
+import sys
+sys.path.insert(0, str(ROOT / "scripts"))
+from report_appendix import appendix_pages
+pages += appendix_pages(page, opener, table, TAB, SECTION, extra_refs=globals().get("EXTRA_REFS", ()))
 
 # ------------------------------------------------------------------ back cover
 pages.append(page("""

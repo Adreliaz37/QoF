@@ -1,0 +1,19 @@
+spec,Gentrifying,"Higher-income, intensifying",Early signs of change,"Low-income, not gentrifying","Higher-income, stable"
+inc≤p30 | signal=median | edu=share_pp,3,6,0,0,2
+inc≤p30 | signal=median | edu=share_ratio,3,6,0,0,2
+inc≤p30 | signal=mean | edu=share_pp,3,4,0,0,4
+inc≤p30 | signal=mean | edu=share_ratio,2,4,1,0,4
+inc≤p30 | signal=p60 | edu=share_pp,3,5,0,0,3
+inc≤p30 | signal=p60 | edu=share_ratio,3,5,0,0,3
+inc≤p40 | signal=median | edu=share_pp,5,4,0,0,2
+inc≤p40 | signal=median | edu=share_ratio,5,4,0,0,2
+inc≤p40 | signal=mean | edu=share_pp,4,3,1,0,3
+inc≤p40 | signal=mean | edu=share_ratio,3,3,2,0,3
+inc≤p40 | signal=p60 | edu=share_pp,5,3,0,0,3
+inc≤p40 | signal=p60 | edu=share_ratio,5,3,0,0,3
+inc≤p50 | signal=median | edu=share_pp,7,2,1,0,1
+inc≤p50 | signal=median | edu=share_ratio,7,2,1,0,1
+inc≤p50 | signal=mean | edu=share_pp,6,1,2,0,2
+inc≤p50 | signal=mean | edu=share_ratio,5,1,2,1,2
+inc≤p50 | signal=p60 | edu=share_pp,7,1,1,0,2
+inc≤p50 | signal=p60 | edu=share_ratio,7,1,1,0,2

@@ -132,6 +132,17 @@ ins { color: var(--green); text-decoration: none; font-weight: 600; }
 .cover-foot { position: absolute; left: 0.75in; right: 0.75in; bottom: 0.6in; display: flex; justify-content: space-between; font-size: 8pt; color: #9fc3ee; }
 .backcover { background: var(--navy); color: #dbe6f3; display: flex; align-items: flex-end; }
 .back .serif { font-size: 24pt; color: white; }
+
+.methods-ac p, .methods-ac li { font-size: 8pt; }
+.cols2 { column-count: 2; column-gap: 0.3in; }
+.cols2 p { break-inside: avoid; font-size: 8.2pt; }
+.eq { font-family: "Plex Serif"; font-style: italic; background: #f4f6f9; padding: 0 3pt; white-space: nowrap; }
+.tiny td, .tiny th { font-size: 6.4pt; padding: 1.6pt 3pt; }
+.prov td { font-size: 6.8pt; }
+.refs { column-count: 2; column-gap: 0.3in; }
+.refs p { font-size: 7.3pt; padding-left: 12pt; text-indent: -12pt; margin-bottom: 4pt; break-inside: avoid; }
+
+.tiny td:first-child { white-space: nowrap; }
 </style></head><body><section class="page cover">
 <div class="cover-top">
   <div class="cover-kicker">Lower West Side · Chicago Community Area 31 · 2000–2026</div>
@@ -166,7 +177,7 @@ ins { color: var(--green); text-decoration: none; font-weight: 600; }
   </div>
   <div>
     <div class="eyebrow">Contents</div>
-    <ol class="toc"><li><span>At a glance</span><span class="dots"></span><span>03</span></li><li><span>Executive summary</span><span class="dots"></span><span>04</span></li><li><span>Study area, data and approach</span><span class="dots"></span><span>05</span></li><li><span>01 People</span><span class="dots"></span><span>06</span></li><li><span>02 Income, education &amp; work</span><span class="dots"></span><span>08</span></li><li><span>03 Housing</span><span class="dots"></span><span>09</span></li><li><span>04 Neighborhood change</span><span class="dots"></span><span>10</span></li><li><span>05 Local economy &amp; 18th Street</span><span class="dots"></span><span>12</span></li><li><span>06 Jobs &amp; commuting</span><span class="dots"></span><span>15</span></li><li><span>07 Public safety</span><span class="dots"></span><span>17</span></li><li><span>08 Technology, digital access &amp; AI readiness</span><span class="dots"></span><span>18</span></li><li><span>09 Redline: verifying the 2017 plan</span><span class="dots"></span><span>21</span></li><li><span>10 The 2017 targets, scored</span><span class="dots"></span><span>24</span></li><li><span>11 What to track next</span><span class="dots"></span><span>25</span></li><li><span>Methods &amp; sources</span><span class="dots"></span><span>26</span></li></ol>
+    <ol class="toc"><li><span>At a glance</span><span class="dots"></span><span>03</span></li><li><span>Executive summary</span><span class="dots"></span><span>04</span></li><li><span>Study area, data and approach</span><span class="dots"></span><span>05</span></li><li><span>01 People</span><span class="dots"></span><span>06</span></li><li><span>02 Income, education &amp; work</span><span class="dots"></span><span>08</span></li><li><span>03 Housing</span><span class="dots"></span><span>09</span></li><li><span>04 Neighborhood change</span><span class="dots"></span><span>10</span></li><li><span>05 Local economy &amp; 18th Street</span><span class="dots"></span><span>12</span></li><li><span>06 Jobs &amp; commuting</span><span class="dots"></span><span>15</span></li><li><span>07 Public safety</span><span class="dots"></span><span>17</span></li><li><span>08 Technology, digital access &amp; AI readiness</span><span class="dots"></span><span>18</span></li><li><span>09 Redline: verifying the 2017 plan</span><span class="dots"></span><span>21</span></li><li><span>10 The 2017 targets, scored</span><span class="dots"></span><span>24</span></li><li><span>11 What to track next</span><span class="dots"></span><span>25</span></li><li><span>A  Methodological appendix</span><span class="dots"></span><span>26</span></li></ol>
     <div class="note">
       <b>Reproducibility.</b> All figures are produced by open scripts from public data
       (project repository). Numbers can be regenerated as new data are released.
@@ -175,8 +186,8 @@ ins { color: var(--green); text-decoration: none; font-weight: 600; }
 </div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>About this update</span><span class="pn">02</span></div></section><section class="page ">
 <div class="eyebrow">At a glance</div>
 <h2 class="serif big">Pilsen changed faster in nine years than in the previous thirty</h2>
-<p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Almost every change
-shown is statistically significant at the 90% level; the population total itself is not.</p>
+<p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Of 43 indicators tested, 32 changed
+significantly (90% level, false-discovery rate controlled at 10%); the population total itself did not.</p>
 <div class="glance-grid"><div class="glance"><div class="gl">Latino share of residents</div><div class="gv"><span class="g0">80%</span><span class="arrow">→</span><span class="g1">68%</span></div><div class="gc">Chicago today: 30%</div></div><div class="glance"><div class="gl">Speak Spanish at home (age 5+)</div><div class="gv"><span class="g0">71%</span><span class="arrow">→</span><span class="g1">58%</span></div><div class="gc">Chicago today: 24%</div></div><div class="glance"><div class="gl">Adults 25+ with a bachelor&#x27;s degree</div><div class="gv"><span class="g0">23%</span><span class="arrow">→</span><span class="g1">42%</span></div><div class="gc">Chicago today: 44%</div></div><div class="glance"><div class="gl">Median household income (2024 $)</div><div class="gv"><span class="g0">$47.8k</span><span class="arrow">→</span><span class="g1">$80.3k</span></div><div class="gc">Chicago today: $78.2k</div></div><div class="glance"><div class="gl">Poverty rate</div><div class="gv"><span class="g0">29%</span><span class="arrow">→</span><span class="g1">17%</span></div><div class="gc">Chicago today: 17%</div></div><div class="glance"><div class="gl">Working-age adults without health insurance</div><div class="gv"><span class="g0">41%</span><span class="arrow">→</span><span class="g1">16%</span></div><div class="gc">Chicago today: 13%</div></div><div class="glance"><div class="gl">Median gross rent (2024 $)</div><div class="gv"><span class="g0">$1,077</span><span class="arrow">→</span><span class="g1">$1,335</span></div><div class="gc">Chicago today: $1,440</div></div><div class="glance"><div class="gl">Renters paying 30%+ of income on housing</div><div class="gv"><span class="g0">51%</span><span class="arrow">→</span><span class="g1">36%</span></div><div class="gc">Chicago today: 48%</div></div><div class="glance"><div class="gl">Owner-occupied homes</div><div class="gv"><span class="g0">27%</span><span class="arrow">→</span><span class="g1">32%</span></div><div class="gc">Chicago today: 46%</div></div><div class="glance"><div class="gl">Residents under 18</div><div class="gv"><span class="g0">25%</span><span class="arrow">→</span><span class="g1">17%</span></div><div class="gc">Chicago today: 19%</div></div><div class="glance"><div class="gl">Residents in computer, engineering &amp; science jobs</div><div class="gv"><span class="g0">4.4%</span><span class="arrow">→</span><span class="g1">9.8%</span></div><div class="gc">Chicago today: 7.9%</div></div><div class="glance"><div class="gl">Workers who work from home</div><div class="gv"><span class="g0">2%</span><span class="arrow">→</span><span class="g1">19%</span></div><div class="gc">Chicago today: 21%</div></div></div>
 <div class="grid3 small-stats">
   <div class="stat "><div class="sv">158 → 158</div><div class="sl">Licensed storefronts on 18th Street</div><div class="ss">2016 → 2026: stable count, new occupants</div></div>
@@ -414,41 +425,134 @@ workshop and counseling participants (SCH, TRP); property-tax exemptions initiat
 <li>Cook County Assessor: sales, assessments and exemptions by parcel.</li>
 <li>Building permits and demolitions; repeat of the 18th Street walking survey.</li>
 <li>Business AI adoption (Census BTOS) for Illinois and Chicago.</li></ul></div>
-</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>What to track next</span><span class="pn">25</span></div></section><section class="page ">
-<div class="eyebrow">Methods & sources</div>
-<h2 class="serif big">Methods</h2>
-<div class="cols3 methods">
-<p><b>Geography.</b> Tract estimates are allocated to community areas with Census relationship files: 2000→2010 by 2010 population in each part,
-2010→2020 by land area, 2020 tracts by internal point in the community-area polygon. Allocation weights below 0.5% are dropped.</p>
-<p><b>Aggregation and error.</b> Counts are summed; margins of error use the approximation √Σ(MOE²). Proportions use the ACS
-proportion formula; differences are tested with z = Δ / √(SE₁² + SE₂²), SE = MOE/1.645.</p>
-<p><b>Medians.</b> Recomputed from aggregated distributions (B19001, B25063, B25075; 2000: P052, H062, H084) by linear interpolation.</p>
-<p><b>Dollars.</b> CPI-U annual averages (1999 = 166.6; 2000 = 172.2; 2015 = 237.0; 2024 = 313.7).</p>
-<p><b>Typology.</b> 2011–15 ACS counts are allocated to 2020 tracts by land area. Tracts with fewer than 500 residents are excluded. Eligibility,
-signals and the displacement flag are defined on p.10.</p>
-<p><b>Segmentation.</b> k-means (k = 4, 50 starts) on standardized % Latino, % foreign-born, % Spanish at home, % BA+, median income,
-% renters, % rent-burdened, % broadband and % working from home, for the 74 study-area tracts.</p>
-<p><b>Businesses.</b> Unit = account + site. Fixed-location licenses only (mobile, peddler, special-event, home-occupation and similar
-excluded). Active if a license covers July 1 (90-day renewal grace; cancellations honored); renewal gaps ≤ 365 days bridged. Validated
-against the City's current-active file (96% overlap).</p>
-<p><b>Relocations.</b> Same account (≤ 4 sites citywide) closes at A and opens at a different address B within −120/+365 days, with a similar
-name or license type; plus same-name re-registrations within Pilsen. A lower bound.</p>
-<p><b>Spanish-name indicator.</b> Business names containing Spanish words, accents, Mexican place names or common Hispanic surnames. A trend proxy.</p>
-<p><b>Jobs.</b> LODES 8 (2020 blocks), all jobs (JT00), Q2. Out-commuters include jobs in other states (RAC minus in-state OD).</p>
-<p><b>Crime.</b> CPD incidents by year and community area; rates use Census 2010 and 2020 population (interpolated; 2020 held after). Violent = homicide, criminal sexual assault, robbery, aggravated assault and battery; property = burglary, theft, motor-vehicle theft, arson; quality-of-life = narcotics, criminal damage, public peace, liquor law, prostitution, gambling, criminal trespass.</p>
-<p><b>Limitations.</b> ACS 5-year estimates overlap in time and carry sampling error; licenses miss unlicensed and state-regulated
-businesses; LODES excludes the self-employed; crime reflects reporting.</p>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>What to track next</span><span class="pn">25</span></div></section><section class="page "><header class="opener"><div class="onum">A</div><div><div class="okick">Appendix</div><h1>Methodological appendix</h1><p class="dek">Research design, data provenance, estimation, robustness, validity and references.</p></div></header>
+<div class="grid2 methods-ac">
+<div>
+<h3>A.1 Research design</h3>
+<p>This study is a <b>longitudinal, multi-source, comparative case study</b> of one Chicago community area. It combines (i) repeated
+cross-sections of census and survey data aggregated to a fixed geography, (ii) administrative panels (business licenses, crime
+reports, employer–employee job records) and (iii) a document audit of the 2017 plan. Comparison with five neighboring
+community areas and the city provides a reference for secular trends; the design is <b>descriptive and diagnostic, not causal</b>:
+no estimate should be read as the effect of the 2017 plan or of any policy (Shadish, Cook & Campbell, 2002).</p>
+<h3>A.2 Research questions</h3>
+<ol class="recs">
+<li><b>RQ1 Verification.</b> Are the quantitative statements in the 2017 plan reproducible from their primary sources?</li>
+<li><b>RQ2 Change.</b> How did Pilsen's population, income, housing, employment, safety and digital access change from the
+plan's baseline (2011–15) to the latest data (2020–24 / 2024 / 2026)?</li>
+<li><b>RQ3 Relative position.</b> Do these changes differ from neighboring areas and from Chicago?</li>
+<li><b>RQ4 Spatial pattern.</b> Which tracts within Pilsen show signals of gentrification and Latino displacement?</li>
+<li><b>RQ5 Commercial succession.</b> How much of the 2016 business stock survived, moved or was replaced?</li>
+<li><b>RQ6 Technology.</b> What is Pilsen's baseline for digital access, technology employment and AI adoption?</li>
+</ol>
 </div>
-<h3>Data sources</h3>
-<p class="small">U.S. Census Bureau: Census 2000 SF1/SF3, Census 2010 SF1, Census 2020 DHC; American Community Survey 5-year estimates 2006–10, 2011–15,
-2013–17, 2015–19, 2020–24 (api.census.gov); Tract relationship files 2000–2010 and 2010–2020; TIGERweb 2020 tracts; LEHD Origin-Destination
-Employment Statistics, LODES 8 (lehd.ces.census.gov). City of Chicago Data Portal: Business Licenses (r5kz-chrr), Business Licenses – Current
-Active (uupf-x98q), Crimes 2001–Present (ijzp-q8t2), Affordable Rental Housing Developments (s6ha-ppgi), Community Area boundaries
-(igwz-8jzy). UIC Great Cities Institute, <i>Pilsen Quality-of-Life Plan</i> (2017).</p>
-<p class="small">Freeman, L. (2005). Displacement or succession? Residential mobility in gentrifying neighborhoods. <i>Urban Affairs Review</i> 40(4).
-Urban Displacement Project, UC Berkeley — gentrification and displacement typologies. U.S. Census Bureau (2020). <i>Understanding and Using
-American Community Survey Data</i>, ch. 8.</p>
-<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methods &amp; sources</span><span class="pn">26</span></div></section><section class="page backcover">
+<div>
+<h3>A.3 Units, geography and time</h3>
+<p><b>Area of interest:</b> Chicago Community Area 31 (Lower West Side), identical to the 2017 plan. <b>Comparators:</b> CAs 30, 28, 60, 59, 58
+and the City of Chicago (all 77 CAs). <b>Periods:</b> 2000 and 2010 (decennial), ACS 2006–10 to 2020–24; administrative series annually
+(licenses 2006–2026, crimes 2007–2026, LODES 2002–2024). ACS 5-year estimates are period estimates; overlapping periods (e.g. 2013–17 and
+2015–19) are not independent and are shown for trend context only; formal change tests use the non-overlapping 2011–15 and 2020–24.</p>
+<h3>A.4 Operational definitions</h3>
+<p>All indicators are defined in the script that produces them (<i>scripts/12</i>, <i>14</i>, <i>01–02</i>, <i>20</i>, <i>30</i>, <i>50</i>) with the
+Census table and line numbers used. Shares are reported with their own universes (e.g., persons for whom poverty status is
+determined; renter households paying cash rent with computed burden). Income, rent and value are converted to 2024 dollars with
+CPI-U annual averages (1999 = 166.6; 2000 = 172.2; 2010 = 218.056; 2015 = 237.017; 2024 = 313.689).</p>
+<h3>A.5 Ethics and data protection</h3>
+<p>All data are public and published in aggregated or business-level form. No individual-level data on residents were used.
+Business names appear only as published in City license records. Results for small areas are reported with their uncertainty.</p>
+</div></div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">26</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.6 Data provenance</div>
+<h2 class="serif big">Every dataset, where it came from and when</h2>
+<p class="lede-sm">All sources were accessed programmatically on 2026-12-01. Raw downloads are cached in <i>data/raw/</i> (Census and LODES files are re-downloadable
+with scripts 11 and 30); every table in <i>outputs/tables/</i> is regenerated from code.</p>
+<table class="data-table compact prov"><thead><tr><th>Dataset</th><th>Publisher</th><th>Tables / identifiers</th><th>Coverage</th><th>Unit</th><th>Access point</th></tr></thead><tbody><tr><td>Decennial Census 2000 (SF1, SF3)</td><td>U.S. Census Bureau</td><td>SF1 P001, P004, PCT011, H004; SF3 P037, P052, P087, H062, H084</td><td>2000</td><td>Tract (2000)</td><td>api.census.gov/data/2000/dec/sf1 · /sf3</td></tr><tr><td>Decennial Census 2010 (SF1)</td><td>U.S. Census Bureau</td><td>P001, P005, PCT011, H004, P018</td><td>2010</td><td>Tract (2010)</td><td>api.census.gov/data/2010/dec/sf1</td></tr><tr><td>Decennial Census 2020 (DHC)</td><td>U.S. Census Bureau</td><td>P1, P9, H4, P16</td><td>2020</td><td>Tract (2020)</td><td>api.census.gov/data/2020/dec/dhc</td></tr><tr><td>American Community Survey, 5-year</td><td>U.S. Census Bureau</td><td>31 detailed tables (B01001 … B28002, C16002, C24010, C24030)</td><td>2006–10, 2011–15, 2013–17, 2015–19, 2020–24</td><td>Tract (2010/2020)</td><td>api.census.gov/data/{year}/acs/acs5</td></tr><tr><td>Tract relationship files</td><td>U.S. Census Bureau</td><td>il17trf.txt (2000–10); tab20_tract20_tract10_st17.txt</td><td>2000→2010→2020</td><td>Tract parts</td><td>www2.census.gov/geo/docs/maps-data/data/rel, rel2020</td></tr><tr><td>Gazetteer & TIGERweb tracts</td><td>U.S. Census Bureau</td><td>2020_gaz_tracts_17; tigerWMS_Census2020 layer 6</td><td>2020</td><td>Tract</td><td>www2.census.gov · tigerweb.geo.census.gov</td></tr><tr><td>LEHD Origin-Destination Employment Statistics (LODES 8)</td><td>U.S. Census Bureau</td><td>OD main/aux, WAC, RAC (JT00, JT01, S000)</td><td>2002–2024</td><td>Block (2020)</td><td>lehd.ces.census.gov/data/lodes/LODES8/il</td></tr><tr><td>Business Trends and Outlook Survey (BTOS)</td><td>U.S. Census Bureau</td><td>National, State, Top 25 MSA, Sector, Employment Size Class; Q7, Q8, Q9, Q10, Q28</td><td>Cycles 202525–202623</td><td>U.S., IL, Chicago MSA</td><td>www.census.gov/hfp/btos/downloads</td></tr><tr><td>Business Licenses</td><td>City of Chicago</td><td>r5kz-chrr (history); uupf-x98q (current active)</td><td>2002–Nov 2026</td><td>Address / CA</td><td>data.cityofchicago.org</td></tr><tr><td>Crimes – 2001 to Present</td><td>City of Chicago / CPD</td><td>ijzp-q8t2</td><td>2007–Nov 2026</td><td>Community area</td><td>data.cityofchicago.org</td></tr><tr><td>Affordable Rental Housing Developments</td><td>City of Chicago / DOH</td><td>s6ha-ppgi</td><td>Current</td><td>Property</td><td>data.cityofchicago.org</td></tr><tr><td>Community Area boundaries</td><td>City of Chicago</td><td>igwz-8jzy</td><td>Current</td><td>77 CAs</td><td>data.cityofchicago.org</td></tr><tr><td>Consumer Price Index (CPI-U, U.S. city average)</td><td>U.S. Bureau of Labor Statistics</td><td>CUUR0000SA0, annual averages</td><td>1999–2024</td><td>National</td><td>bls.gov (values documented in code)</td></tr><tr><td>Pilsen Quality-of-Life Plan</td><td>UIC Great Cities Institute</td><td>Report v2.3 (printed pages cited)</td><td>2017</td><td>Pilsen</td><td>Provided by the project team</td></tr></tbody></table>
+<p class="small"><b>Software.</b> Python 3.13 (pandas 3.0, shapely 2.2, scikit-learn 1.9, matplotlib 3.11); Playwright 1.63/Chromium for typesetting. Random seeds fixed (7)
+for clustering and bootstrap. Census API key held outside the repository.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">27</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.7 Estimation</div>
+<h2 class="serif big">Statistical methods</h2>
+<div class="grid2 methods-ac">
+<div>
+<h3>Geographic harmonization</h3>
+<p>For tract <i>t</i> and community area <i>c</i>, counts are allocated as <span class="eq">X<sub>c</sub> = Σ<sub>t</sub> w<sub>tc</sub> x<sub>t</sub></span>. For 2020 tracts
+w<sub>tc</sub> ∈ {0,1} (internal point in polygon). For 2010 tracts w<sub>tc</sub> is the share of the tract's land area in 2020 tracts belonging to <i>c</i>;
+for 2000 tracts, the share of the 2010 population in each 2000/2010 part (cf. Logan, Xu & Stults, 2014). Weights below 0.005 are dropped.
+Areal weighting assumes uniform density within tract parts; because Chicago tracts nest almost perfectly in community areas
+(CA 31: Σw = 11.0 of 11 tracts), allocation error is negligible for CA totals but not for tract-to-tract harmonization (A.8).</p>
+<h3>Uncertainty of ACS aggregates</h3>
+<p>MOE of a sum: <span class="eq">MOE<sub>c</sub> = √ Σ<sub>t</sub> (w<sub>tc</sub> MOE<sub>t</sub>)²</span>. Proportion <i>p = X/Y</i>:
+<span class="eq">MOE<sub>p</sub> = √(MOE<sub>X</sub>² − p² MOE<sub>Y</sub>²) / Y</span>, using the ratio form (+) when the radicand is negative (U.S. Census Bureau, 2020, ch. 8).
+These approximations ignore covariance between tracts and are conservative for sums of many tracts (Spielman, Folch & Nagle, 2014).</p>
+<h3>Medians</h3>
+<p>Community-area medians are computed from aggregated frequency distributions by linear interpolation in the median bracket:
+<span class="eq">m = L + (N/2 − F) / f × h</span>, with lower bound <i>L</i>, cumulative count below the bracket <i>F</i>, bracket count <i>f</i> and width <i>h</i>.
+Averaging tract medians is invalid and is the likely source of inconsistent income figures in the 2017 plan. Medians carry no MOE here;
+their uncertainty is discussed qualitatively.</p>
+</div>
+<div>
+<h3>Testing change</h3>
+<p>For ACS estimates in non-overlapping periods: <span class="eq">z = (x̂<sub>2</sub> − x̂<sub>1</sub>) / √(SE<sub>1</sub>² + SE<sub>2</sub>²)</span>, SE = MOE / 1.645.
+With 43 indicators tested for Pilsen, the false discovery rate is controlled with the Benjamini–Hochberg (1995) procedure at q = 0.10:
+32 of 43 changes are significant at 90% and all 32 remain significant after adjustment (<i>robust_change_fdr_pilsen.csv</i>).
+Decennial counts are treated as fixed, although 2020 counts include disclosure-avoidance noise (Abowd, 2018; Kenny et al., 2021).</p>
+<h3>Typology</h3>
+<p>Adapted from Freeman (2005), Ding, Hwang & Divringi (2016) and the Urban Displacement Project. A tract is <i>eligible</i> if its 2011–15 median
+household income is ≤ the 40th percentile of Chicago tracts. Signals: Δ BA+ share and real growth of median gross rent above the citywide
+tract median. Latino displacement signal: Latino count −10% or more and share −5 points or more. 2011–15 counts are areal-weighted onto 2020 tracts.</p>
+<h3>Segmentation</h3>
+<p>k-means (MacQueen, 1967) on nine z-standardized 2020–24 indicators for the 74 study-area tracts; 50 random starts. Model selection
+uses the silhouette coefficient (Rousseeuw, 1987) and bootstrap stability measured by the adjusted Rand index (Hubert & Arabie, 1985; Hennig, 2007).</p>
+<h3>Administrative panels</h3>
+<p>Businesses: account + site panel with interval merging (gaps ≤ 365 days) and 90-day renewal grace; validated against the City's
+current-active file (96% overlap). Relocations: same-account close/open at a distinct normalized address within −120/+365 days (lower bound).
+Crimes: FBI-style category definitions; rates per 1,000 using interpolated census population. LODES: Q2 primary and all jobs; out-of-state
+jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al., 2024); sector-weighted index = Σ<sub>s</sub> j<sub>s</sub> r<sub>s</sub> / Σ<sub>s</sub> j<sub>s</sub>.</p>
+</div></div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">28</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.8 Robustness</div>
+<h2 class="serif big">Do the conclusions survive other specifications?</h2>
+<p class="small">Specification = income-eligibility percentile · change threshold (median, mean or 60th percentile) · education signal (change in BA+ share in points, or ratio).</p>
+<div class="grid2">
+<div><h3>Typology sensitivity — Pilsen's 11 tracts under 18 specifications</h3>
+<table class="data-table compact tiny"><thead><tr><th>Specification</th><th>Gentrifying</th><th>Higher-inc. intensifying</th><th>Early signs</th><th>Higher-inc. stable</th><th>Gent. + intens.</th></tr></thead><tbody><tr><td>p30 · median · Δpp</td><td>3</td><td>6</td><td>0</td><td>2</td><td>9</td></tr><tr><td>p30 · median · ratio</td><td>3</td><td>6</td><td>0</td><td>2</td><td>9</td></tr><tr><td>p30 · mean · Δpp</td><td>3</td><td>4</td><td>0</td><td>4</td><td>7</td></tr><tr><td>p30 · mean · ratio</td><td>2</td><td>4</td><td>1</td><td>4</td><td>6</td></tr><tr><td>p30 · p60 · Δpp</td><td>3</td><td>5</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p30 · p60 · ratio</td><td>3</td><td>5</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p40 · median · Δpp</td><td>5</td><td>4</td><td>0</td><td>2</td><td>9</td></tr><tr><td>p40 · median · ratio</td><td>5</td><td>4</td><td>0</td><td>2</td><td>9</td></tr><tr><td>p40 · mean · Δpp</td><td>4</td><td>3</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p40 · mean · ratio</td><td>3</td><td>3</td><td>2</td><td>3</td><td>6</td></tr><tr><td>p40 · p60 · Δpp</td><td>5</td><td>3</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p40 · p60 · ratio</td><td>5</td><td>3</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p50 · median · Δpp</td><td>7</td><td>2</td><td>1</td><td>1</td><td>9</td></tr><tr><td>p50 · median · ratio</td><td>7</td><td>2</td><td>1</td><td>1</td><td>9</td></tr><tr><td>p50 · mean · Δpp</td><td>6</td><td>1</td><td>2</td><td>2</td><td>7</td></tr><tr><td>p50 · mean · ratio</td><td>5</td><td>1</td><td>2</td><td>2</td><td>6</td></tr><tr><td>p50 · p60 · Δpp</td><td>7</td><td>1</td><td>1</td><td>2</td><td>8</td></tr><tr><td>p50 · p60 · ratio</td><td>7</td><td>1</td><td>1</td><td>2</td><td>8</td></tr></tbody></table>
+<p class="small">Across all specifications, 6 to 9 of Pilsen's 11 tracts (median 8) are classified as gentrifying or higher-income intensifying, and
+none is classified as low-income and stable. The qualitative conclusion is robust; the split between "gentrifying" and "intensifying" depends on
+the income threshold.</p></div>
+<div><h3>Displacement-signal thresholds</h3>
+<table class="data-table compact tiny"><thead><tr><th>Latino loss</th><th>Share drop</th><th>Pilsen tracts</th><th>Little Village</th><th>Chicago tracts</th></tr></thead><tbody><tr><td>≥5%</td><td>≥3 pp</td><td>7</td><td>5</td><td>185</td></tr><tr><td>≥5%</td><td>≥5 pp</td><td>7</td><td>4</td><td>152</td></tr><tr><td>≥5%</td><td>≥8 pp</td><td>6</td><td>4</td><td>107</td></tr><tr><td>≥10%</td><td>≥3 pp</td><td>7</td><td>5</td><td>174</td></tr><tr><td>≥10%</td><td>≥5 pp</td><td>7</td><td>4</td><td>147</td></tr><tr><td>≥10%</td><td>≥8 pp</td><td>6</td><td>4</td><td>105</td></tr><tr><td>≥15%</td><td>≥3 pp</td><td>6</td><td>4</td><td>163</td></tr><tr><td>≥15%</td><td>≥5 pp</td><td>6</td><td>4</td><td>140</td></tr><tr><td>≥15%</td><td>≥8 pp</td><td>5</td><td>4</td><td>100</td></tr></tbody></table>
+<p class="small">The number of Pilsen tracts flagged ranges from 5 to 7 of 11.</p>
+<h3>Cluster diagnostics</h3>
+<table class="data-table compact tiny"><thead><tr><th>k</th><th>Silhouette</th><th>Bootstrap ARI (mean)</th><th>ARI 5th pct.</th><th>Inertia</th></tr></thead><tbody><tr><td>2</td><td>0.266</td><td>0.73</td><td>0.565</td><td>457.5</td></tr><tr><td>3</td><td>0.269</td><td>0.585</td><td>0.324</td><td>383.0</td></tr><tr><td>4</td><td>0.219</td><td>0.588</td><td>0.293</td><td>323.2</td></tr><tr><td>5</td><td>0.207</td><td>0.523</td><td>0.344</td><td>287.3</td></tr><tr><td>6</td><td>0.215</td><td>0.541</td><td>0.357</td><td>257.1</td></tr><tr><td>7</td><td>0.215</td><td>0.582</td><td>0.412</td><td>227.8</td></tr></tbody></table>
+<p class="small"><b>Interpretation.</b> Cluster structure is weak to moderate (silhouette ≈ 0.2–0.27) and the k = 4 solution is moderately stable
+(mean ARI 0.59). Segments are therefore reported as an <i>exploratory, descriptive</i> device for service planning, not as natural types.
+k = 4 was retained for interpretability; k = 2 separates the immigrant-Latino core from the rest with higher stability.</p></div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">29</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.9 Validity and limitations</div>
+<h2 class="serif big">Threats to validity</h2>
+<div class="cols2 methods-ac">
+<p><b>Construct validity.</b> Several constructs are proxies: Spanish-language business names for Latino-identified commerce; license
+non-renewal for closure; LODES jobs for employment (excludes self-employment and informal work); BTOS firm shares for AI adoption
+(not worker exposure). Each proxy is labeled as such where used.</p>
+<p><b>Internal validity.</b> Compositional change (in- and out-migration) and change among stable residents cannot be separated with
+cross-sectional data. Rising median incomes therefore describe the neighborhood, not the trajectory of long-time households.
+Policy shocks common to all areas (ACA coverage expansion, the COVID-19 pandemic, remote work) are visible in comparators.</p>
+<p><b>Statistical conclusion validity.</b> ACS sampling error is propagated and tested with FDR control; administrative counts are
+treated as complete enumerations, but are subject to reporting and classification changes (e.g., CPD categories, license types).
+Small counts (e.g., 165 information jobs) are volatile.</p>
+<p><b>Measurement and geography.</b> Areal-weighting and the modifiable areal unit problem (Openshaw, 1984) affect tract harmonization; the 2020
+census applies differential privacy (Kenny et al., 2021); ACS 2020 data collection was disrupted by the pandemic; LODES reassigns
+employer addresses (a 2015–2021 health/education relocation is documented).</p>
+<p><b>Ecological inference.</b> Area-level associations do not describe individuals (Robinson, 1950). Tract typologies flag places,
+not households.</p>
+<p><b>External validity.</b> Findings describe Pilsen and its comparators; Chicago's Latino gateway neighborhoods have followed
+divergent paths (Betancur, 2011; Hwang & Sampson, 2014).</p>
+<p><b>Plan audit.</b> Where the 2017 plan did not document methods, its figures were reverse-engineered; a figure labeled "Not reproduced"
+may reflect undocumented choices rather than error.</p>
+<p><b>Not covered.</b> Program outputs recorded by partner organizations; resident perceptions (the 2016 survey was not repeated);
+qualitative evidence. These are priorities for the next phase.</p>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">30</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · References</div>
+<h2 class="serif big">References</h2>
+<div class="refs"><p>Abowd, J. M. (2018). The U.S. Census Bureau adopts differential privacy. In <i>Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining</i> (p. 2867). ACM.</p><p>Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. <i>Journal of the Royal Statistical Society: Series B, 57</i>(1), 289–300.</p><p>Betancur, J. J. (2011). Gentrification and community fabric in Chicago. <i>Urban Studies, 48</i>(2), 383–406.</p><p>Bonney, K., Breaux, C., Buffington, C., Dinlersoz, E., Foster, L., Goldschlag, N., Haltiwanger, J., Kroff, Z., & Savage, K. (2024). <i>Tracking firm use of AI in real time: A snapshot from the Business Trends and Outlook Survey</i> (NBER Working Paper No. 32319). National Bureau of Economic Research.</p><p>City of Chicago. (2026). <i>Business Licenses</i> [r5kz-chrr]; <i>Crimes – 2001 to Present</i> [ijzp-q8t2]; <i>Affordable Rental Housing Developments</i> [s6ha-ppgi]; <i>Boundaries – Community Areas</i> [igwz-8jzy]. Chicago Data Portal. Retrieved December 1, 2026.</p><p>Ding, L., Hwang, J., & Divringi, E. (2016). Gentrification and residential mobility in Philadelphia. <i>Regional Science and Urban Economics, 61</i>, 38–51.</p><p>Efron, B., & Tibshirani, R. J. (1993). <i>An introduction to the bootstrap</i>. Chapman & Hall.</p><p>Eloundou, T., Manning, S., Mishkin, P., & Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. <i>Science, 384</i>(6702), 1306–1308.</p><p>Felten, E., Raj, M., & Seamans, R. (2021). Occupational, industry, and geographic exposure to artificial intelligence: A novel dataset and its potential uses. <i>Strategic Management Journal, 42</i>(12), 2195–2217.</p><p>Freeman, L. (2005). Displacement or succession? Residential mobility in gentrifying neighborhoods. <i>Urban Affairs Review, 40</i>(4), 463–491.</p><p>Hennig, C. (2007). Cluster-wise assessment of cluster stability. <i>Computational Statistics & Data Analysis, 52</i>(1), 258–271.</p><p>Hubert, L., & Arabie, P. (1985). Comparing partitions. <i>Journal of Classification, 2</i>(1), 193–218.</p><p>Hwang, J., & Sampson, R. J. (2014). Divergent pathways of gentrification: Racial inequality and the social order of renewal in Chicago neighborhoods. <i>American Sociological Review, 79</i>(4), 726–751.</p><p>Kenny, C. T., Kuriwaki, S., McCartan, C., Rosenman, E. T. R., Simko, T., & Imai, K. (2021). The use of differential privacy for census data and its impact on redistricting: The case of the 2020 U.S. Census. <i>Science Advances, 7</i>(41), eabk3283.</p><p>Logan, J. R., Xu, Z., & Stults, B. J. (2014). Interpolating U.S. decennial census tract data from as early as 1970 to 2010: A longitudinal tract database. <i>The Professional Geographer, 66</i>(3), 412–420.</p><p>MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. In <i>Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability</i> (Vol. 1, pp. 281–297). University of California Press.</p><p>Openshaw, S. (1984). <i>The modifiable areal unit problem</i> (CATMOG 38). Geo Books.</p><p>Robinson, W. S. (1950). Ecological correlations and the behavior of individuals. <i>American Sociological Review, 15</i>(3), 351–357.</p><p>Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. <i>Journal of Computational and Applied Mathematics, 20</i>, 53–65.</p><p>Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). <i>Experimental and quasi-experimental designs for generalized causal inference</i>. Houghton Mifflin.</p><p>Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. <i>Applied Geography, 46</i>, 147–157.</p><p>U.S. Census Bureau. (2020). <i>Understanding and using American Community Survey data: What all data users need to know</i>. U.S. Government Publishing Office.</p><p>U.S. Census Bureau. (n.d.). <i>Business Trends and Outlook Survey: Methodology</i>. Retrieved December 1, 2026, from www.census.gov/hfp/btos.</p><p>U.S. Census Bureau. (n.d.). <i>LEHD Origin-Destination Employment Statistics (LODES) dataset structure, version 8</i>. Center for Economic Studies.</p><p>UIC Great Cities Institute. (2017). <i>Pilsen quality-of-life plan</i> (v2.3). University of Illinois at Chicago, for the Pilsen Planning Committee.</p><p>Urban Displacement Project. (n.d.). <i>Gentrification and displacement typology: Methodology</i>. University of California, Berkeley.</p><p>Wilson, D., Wouters, J., & Grammenos, D. (2004). Successful protect-community discourse: Spatiality and politics in Chicago's Pilsen neighborhood. <i>Environment and Planning A, 36</i>(7), 1173–1190.</p></div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">31</span></div></section><section class="page backcover">
 <div class="back">
 <p class="serif">Pilsen, Ten Years On</p>
 <p>A data update to the 2017 Pilsen Quality-of-Life Plan.<br/>Working edition, December 2026.</p>
