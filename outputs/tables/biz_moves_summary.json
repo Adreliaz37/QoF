@@ -1,0 +1,63 @@
+{
+ "total": 386,
+ "by_period": {
+  "Interna": {
+   "2006–2016 (antes del plan)": 100,
+   "2017–2026 (después del plan)": 44
+  },
+  "Llegada": {
+   "2006–2016 (antes del plan)": 68,
+   "2017–2026 (después del plan)": 51
+  },
+  "Salida": {
+   "2006–2016 (antes del plan)": 75,
+   "2017–2026 (después del plan)": 48
+  }
+ },
+ "destinations": {
+  "NEW CITY": 14,
+  "SOUTH LAWNDALE": 13,
+  "NEAR WEST SIDE": 12,
+  "BRIDGEPORT": 8,
+  "BRIGHTON PARK": 6,
+  "MCKINLEY PARK": 6,
+  "WEST LAWN": 4,
+  "LOOP": 4,
+  "EAST GARFIELD PARK": 4,
+  "WEST GARFIELD PARK": 4,
+  "CLEARING": 3,
+  "LAKE VIEW": 3,
+  "AUSTIN": 3,
+  "CHICAGO LAWN": 3,
+  "UPTOWN": 2
+ },
+ "origins": {
+  "NEAR WEST SIDE": 20,
+  "WEST TOWN": 14,
+  "LOOP": 9,
+  "NEAR NORTH SIDE": 8,
+  "BRIDGEPORT": 7,
+  "MCKINLEY PARK": 6,
+  "LOGAN SQUARE": 6,
+  "SOUTH LAWNDALE": 5,
+  "BRIGHTON PARK": 5,
+  "ARMOUR SQUARE": 5,
+  "NEW CITY": 4,
+  "AVONDALE": 2,
+  "IRVING PARK": 2,
+  "LINCOLN PARK": 2,
+  "AUSTIN": 2
+ },
+ "internal_18th": {
+  "fuera de 18th St": 94,
+  "dentro de 18th St": 23,
+  "de 18th St a otra calle": 14,
+  "de otra calle a 18th St": 13
+ },
+ "by_method": {
+  "misma cuenta": 377,
+  "mismo nombre, nueva cuenta": 9
+ },
+ "expansions": 122,
+ "chains_excluded_accounts": 149
+}

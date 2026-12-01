@@ -1,0 +1,188 @@
+{
+ "records": 23505,
+ "fixed_records": 19386,
+ "locations": 3976,
+ "annual": {
+  "2006": {
+   "establishments": 938,
+   "corridor18": 168,
+   "spanish_name_share": 17.5,
+   "spanish_name_share_18th": 32.7,
+   "entries": NaN,
+   "exits": NaN
+  },
+  "2007": {
+   "establishments": 925,
+   "corridor18": 170,
+   "spanish_name_share": 16.6,
+   "spanish_name_share_18th": 30.6,
+   "entries": 136.0,
+   "exits": 149.0
+  },
+  "2008": {
+   "establishments": 933,
+   "corridor18": 159,
+   "spanish_name_share": 16.2,
+   "spanish_name_share_18th": 30.8,
+   "entries": 133.0,
+   "exits": 125.0
+  },
+  "2009": {
+   "establishments": 997,
+   "corridor18": 172,
+   "spanish_name_share": 16.8,
+   "spanish_name_share_18th": 29.1,
+   "entries": 122.0,
+   "exits": 58.0
+  },
+  "2010": {
+   "establishments": 923,
+   "corridor18": 153,
+   "spanish_name_share": 16.7,
+   "spanish_name_share_18th": 31.4,
+   "entries": 134.0,
+   "exits": 208.0
+  },
+  "2011": {
+   "establishments": 991,
+   "corridor18": 184,
+   "spanish_name_share": 16.9,
+   "spanish_name_share_18th": 28.3,
+   "entries": 125.0,
+   "exits": 57.0
+  },
+  "2012": {
+   "establishments": 956,
+   "corridor18": 174,
+   "spanish_name_share": 16.0,
+   "spanish_name_share_18th": 28.7,
+   "entries": 142.0,
+   "exits": 177.0
+  },
+  "2013": {
+   "establishments": 1063,
+   "corridor18": 182,
+   "spanish_name_share": 14.7,
+   "spanish_name_share_18th": 29.1,
+   "entries": 201.0,
+   "exits": 94.0
+  },
+  "2014": {
+   "establishments": 1017,
+   "corridor18": 174,
+   "spanish_name_share": 14.8,
+   "spanish_name_share_18th": 30.5,
+   "entries": 128.0,
+   "exits": 174.0
+  },
+  "2015": {
+   "establishments": 1018,
+   "corridor18": 169,
+   "spanish_name_share": 14.8,
+   "spanish_name_share_18th": 31.4,
+   "entries": 125.0,
+   "exits": 124.0
+  },
+  "2016": {
+   "establishments": 962,
+   "corridor18": 158,
+   "spanish_name_share": 15.3,
+   "spanish_name_share_18th": 31.6,
+   "entries": 114.0,
+   "exits": 170.0
+  },
+  "2017": {
+   "establishments": 964,
+   "corridor18": 155,
+   "spanish_name_share": 14.8,
+   "spanish_name_share_18th": 29.7,
+   "entries": 97.0,
+   "exits": 95.0
+  },
+  "2018": {
+   "establishments": 959,
+   "corridor18": 157,
+   "spanish_name_share": 13.9,
+   "spanish_name_share_18th": 26.8,
+   "entries": 97.0,
+   "exits": 102.0
+  },
+  "2019": {
+   "establishments": 978,
+   "corridor18": 160,
+   "spanish_name_share": 14.0,
+   "spanish_name_share_18th": 25.0,
+   "entries": 124.0,
+   "exits": 105.0
+  },
+  "2020": {
+   "establishments": 928,
+   "corridor18": 157,
+   "spanish_name_share": 13.6,
+   "spanish_name_share_18th": 22.3,
+   "entries": 119.0,
+   "exits": 169.0
+  },
+  "2021": {
+   "establishments": 974,
+   "corridor18": 173,
+   "spanish_name_share": 13.0,
+   "spanish_name_share_18th": 20.2,
+   "entries": 80.0,
+   "exits": 34.0
+  },
+  "2022": {
+   "establishments": 906,
+   "corridor18": 152,
+   "spanish_name_share": 12.5,
+   "spanish_name_share_18th": 21.7,
+   "entries": 109.0,
+   "exits": 177.0
+  },
+  "2023": {
+   "establishments": 907,
+   "corridor18": 155,
+   "spanish_name_share": 13.2,
+   "spanish_name_share_18th": 23.2,
+   "entries": 73.0,
+   "exits": 72.0
+  },
+  "2024": {
+   "establishments": 877,
+   "corridor18": 154,
+   "spanish_name_share": 12.7,
+   "spanish_name_share_18th": 22.7,
+   "entries": 78.0,
+   "exits": 108.0
+  },
+  "2025": {
+   "establishments": 869,
+   "corridor18": 161,
+   "spanish_name_share": 13.0,
+   "spanish_name_share_18th": 23.0,
+   "entries": 77.0,
+   "exits": 85.0
+  },
+  "2026": {
+   "establishments": 818,
+   "corridor18": 158,
+   "spanish_name_share": 13.4,
+   "spanish_name_share_18th": 24.7,
+   "entries": 75.0,
+   "exits": 126.0
+  }
+ },
+ "fate_total": {
+  "activos_2016": 962.0,
+  "siguen_2026": 343.0,
+  "supervivencia_%": 35.7
+ },
+ "appendixB_rows": 335,
+ "appendixB_businesses": 199,
+ "appendixB_status": {
+  "Sin licencia municipal identificable": 65,
+  "Cerró o dejó de renovar licencia": 64,
+  "Sigue activo en la misma dirección": 56,
+  "Se mudó (activo en otra dirección de Pilsen)": 14
+ }
+}
