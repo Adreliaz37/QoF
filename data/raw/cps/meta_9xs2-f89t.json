@@ -1,0 +1,5735 @@
+{
+  "id" : "9xs2-f89t",
+  "name" : "Chicago Public Schools - Progress Report Cards (2011-2012)",
+  "assetType" : "dataset",
+  "attribution" : "Chicago Public Schools",
+  "attributionLink" : "http://www.cps.edu",
+  "averageRating" : 0,
+  "category" : "Education",
+  "createdAt" : 1321041264,
+  "description" : "This dataset shows all school level performance data used to create CPS School Report Cards for the 2011-2012 school year. Metrics are described as follows (also available for download at http://bit.ly/uhbzah): NDA indicates \"No Data Available.\" SAFETY ICON: Student Perception/Safety category from 5 Essentials survey // SAFETY SCORE: Student Perception/Safety score from 5 Essentials survey // FAMILY INVOLVEMENT ICON: Involved Families category from 5 Essentials survey // FAMILY INVOLVEMENT SCORE: Involved Families score from 5 Essentials survey // ENVIRONMENT ICON: Supportive Environment category from 5 Essentials survey // ENVIRONMENT SCORE: Supportive Environment score from 5 Essentials survey // INSTRUCTION ICON: Ambitious Instruction category from 5 Essentials survey // INSTRUCTION SCORE: Ambitious Instruction score from 5 Essentials survey // LEADERS ICON: Effective Leaders category from 5 Essentials survey // LEADERS SCORE: Effective Leaders score from 5 Essentials survey // TEACHERS ICON: Collaborative Teachers category from 5 Essentials survey // TEACHERS SCORE: Collaborative Teachers score from 5 Essentials survey // PARENT ENGAGEMENT ICON: Parent Perception/Engagement category from parent survey // PARENT ENGAGEMENT SCORE: Parent Perception/Engagement score from parent survey // AVERAGE STUDENT ATTENDANCE: Average daily student attendance // RATE OF MISCONDUCTS (PER 100 STUDENTS): # of misconducts per 100 students//AVERAGE TEACHER ATTENDANCE: Average daily teacher attendance // INDIVIDUALIZED EDUCATION PROGRAM COMPLIANCE RATE: % of IEPs and 504 plans completed by due date // PK-2 LITERACY: % of students at benchmark on DIBELS or IDEL // PK-2 MATH: % of students at benchmark on mClass // GR3-5 GRADE LEVEL MATH: % of students at grade level, math, grades 3-5 // GR3-5 GRADE LEVEL READ: % of students at grade level, reading, grades 3-5 // GR3-5 KEEP PACE READ: % of students meeting growth targets, reading, grades 3-5 // GR3-5 KEEP PACE MATH: % of students meeting growth targets, math, grades 3-5 // GR6-8 GRADE LEVEL MATH: % of students at grade level, math, grades 6-8 // GR6-8 GRADE LEVEL READ: % of students at grade level, reading, grades 6-8 // GR6-8 KEEP PACE MATH: % of students meeting growth targets, math, grades 6-8 // GR6-8 KEEP PACE READ: % of students meeting growth targets, reading, grades 6-8 // GR-8 EXPLORE MATH: % of students at college readiness benchmark, math // GR-8 EXPLORE READ: % of students at college readiness benchmark, reading // ISAT EXCEEDING MATH: % of students exceeding on ISAT, math // ISAT EXCEEDING READ: % of students exceeding on ISAT, reading // ISAT VALUE ADD MATH: ISAT value-add value, math // ISAT VALUE ADD READ: ISAT value-add value, reading // ISAT VALUE ADD COLOR MATH: ISAT value-add color, math // ISAT VALUE ADD COLOR READ: ISAT value-add color, reading // STUDENTS TAKING ALGEBRA: % of students taking algebra // STUDENTS PASSING ALGEBRA: % of students passing algebra // 9TH GRADE EXPLORE (2009): Average EXPLORE score, 9th graders who tested in fall 2009 // 9TH GRADE EXPLORE (2010): Average EXPLORE score, 9th graders who tested in fall 2010 // 10TH GRADE PLAN (2009): Average PLAN score, 10th graders who tested in fall 2009 // 10TH GRADE PLAN (2010): Average PLAN score, 10th graders who tested in fall 2010 // NET CHANGE EXPLORE AND PLAN: Difference between Grade 9 Explore (2009) and Grade 10 Plan (2010) // 11TH GRADE AVERAGE ACT (2011): Average ACT score, 11th graders who tested in fall 2011 // NET CHANGE PLAN AND ACT: Difference between Grade 10 Plan (2009) and Grade 11 ACT (2011) // COLLEGE ELIGIBILITY: % of graduates eligible for a selective four-year college // GRADUATION RATE: % of students who have graduated within five years // COLLEGE/ ENROLLMENT RATE: % of students enrolled in college // COLLEGE ENROLLMENT (NUMBER OF STUDENTS): Total school enrollment // FRESHMAN ON TRACK RATE: Freshmen On-Track rate // RCDTS: Region County District Type Schools Code",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 54009,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1536961230,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 29702570,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1536961134,
+  "publicationGroup" : 251958,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1536960246,
+  "tableId" : 15517175,
+  "totalTimesRated" : 0,
+  "viewCount" : 234659,
+  "viewLastModified" : 1536961134,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1536961134,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 951069,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1536961134,
+    "targetAudience" : "public",
+    "workflowId" : 2226,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "scy9-9wg4",
+      "displayName" : "cocadmin"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 375083885,
+    "name" : "School ID",
+    "dataTypeName" : "number",
+    "fieldName" : "school_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1679778,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "610544",
+      "non_null" : "566",
+      "average" : "609681.7915194346",
+      "null" : "0",
+      "top" : [ {
+        "item" : "609805",
+        "count" : "1"
+      }, {
+        "item" : "609921",
+        "count" : "1"
+      }, {
+        "item" : "610174",
+        "count" : "1"
+      }, {
+        "item" : "610131",
+        "count" : "1"
+      }, {
+        "item" : "610010",
+        "count" : "1"
+      }, {
+        "item" : "609952",
+        "count" : "1"
+      }, {
+        "item" : "610253",
+        "count" : "1"
+      }, {
+        "item" : "609963",
+        "count" : "1"
+      }, {
+        "item" : "610000",
+        "count" : "1"
+      }, {
+        "item" : "609715",
+        "count" : "1"
+      }, {
+        "item" : "610199",
+        "count" : "1"
+      }, {
+        "item" : "610529",
+        "count" : "1"
+      }, {
+        "item" : "609830",
+        "count" : "1"
+      }, {
+        "item" : "609875",
+        "count" : "1"
+      }, {
+        "item" : "609799",
+        "count" : "1"
+      }, {
+        "item" : "610357",
+        "count" : "1"
+      }, {
+        "item" : "610369",
+        "count" : "1"
+      }, {
+        "item" : "609753",
+        "count" : "1"
+      }, {
+        "item" : "610145",
+        "count" : "1"
+      }, {
+        "item" : "609884",
+        "count" : "1"
+      } ],
+      "smallest" : "400018",
+      "count" : "566",
+      "sum" : "345079894",
+      "cardinality" : "566"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083886,
+    "name" : "Name of School",
+    "dataTypeName" : "text",
+    "fieldName" : "name_of_school",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674764,
+    "width" : 268,
+    "cachedContents" : {
+      "largest" : "World Language Academy High School",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Carrie Jacobs Bond Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Ogden International High School",
+        "count" : "1"
+      }, {
+        "item" : "Parkside Elementary Community Academy",
+        "count" : "1"
+      }, {
+        "item" : "Franz Peter Schubert Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Everett McKinley Dirksen Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Norwood Park Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Edward White Elementary Career Academy",
+        "count" : "1"
+      }, {
+        "item" : "Mount Vernon Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "George H Corliss High School",
+        "count" : "1"
+      }, {
+        "item" : "John F Kennedy High School",
+        "count" : "1"
+      }, {
+        "item" : "Stephen Decatur Classical Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Oliver Wendell Holmes Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Ambrose Plamondon Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Alessandro Volta Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Thomas A Hendricks Elementary Community Academy",
+        "count" : "1"
+      }, {
+        "item" : "Rachel Carson Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Jordan Elementary Community School",
+        "count" : "1"
+      }, {
+        "item" : "Benjamin Banneker Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Infinity Math Science and Technology High School",
+        "count" : "1"
+      }, {
+        "item" : "John Greenleaf Whittier Elementary School",
+        "count" : "1"
+      } ],
+      "smallest" : "Abraham Lincoln Elementary School",
+      "count" : "566",
+      "cardinality" : "566"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083887,
+    "name" : "Elementary, Middle, or High School",
+    "dataTypeName" : "text",
+    "description" : "ES indicates elementary school; MS indicates middle school; and HS indicates high school",
+    "fieldName" : "elementary_or_high_school",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674765,
+    "width" : 213,
+    "cachedContents" : {
+      "largest" : "MS",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ES",
+        "count" : "462"
+      }, {
+        "item" : "HS",
+        "count" : "93"
+      }, {
+        "item" : "MS",
+        "count" : "11"
+      } ],
+      "smallest" : "ES",
+      "count" : "566",
+      "cardinality" : "3"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083888,
+    "name" : "Street Address",
+    "dataTypeName" : "text",
+    "fieldName" : "street_address",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674766,
+    "width" : 132,
+    "cachedContents" : {
+      "largest" : "9928 S Crandon Ave ",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3120 S Kostner Ave ",
+        "count" : "4"
+      }, {
+        "item" : "231 N Pine Ave ",
+        "count" : "3"
+      }, {
+        "item" : "4929 N Sawyer Ave ",
+        "count" : "2"
+      }, {
+        "item" : "2710 S Dearborn St ",
+        "count" : "2"
+      }, {
+        "item" : "244 E Pershing Rd ",
+        "count" : "2"
+      }, {
+        "item" : "1415 E 70th St ",
+        "count" : "2"
+      }, {
+        "item" : "4217 W 18th St ",
+        "count" : "2"
+      }, {
+        "item" : "145 S Campbell Ave ",
+        "count" : "2"
+      }, {
+        "item" : "3400 N Austin Ave ",
+        "count" : "2"
+      }, {
+        "item" : "4934 S Wabash Ave ",
+        "count" : "2"
+      }, {
+        "item" : "2620 W Hirsch St ",
+        "count" : "2"
+      }, {
+        "item" : "5900 N Glenwood Ave ",
+        "count" : "2"
+      }, {
+        "item" : "2400 S Marshall Blvd ",
+        "count" : "2"
+      }, {
+        "item" : "3501 W Potomac Ave ",
+        "count" : "1"
+      }, {
+        "item" : "4420 N Beacon St ",
+        "count" : "1"
+      }, {
+        "item" : "3849 W 69th Pl ",
+        "count" : "1"
+      }, {
+        "item" : "6657 S Kimbark Ave ",
+        "count" : "1"
+      }, {
+        "item" : "4320 W 5th Ave ",
+        "count" : "1"
+      }, {
+        "item" : "2001 N Orchard St ",
+        "count" : "1"
+      }, {
+        "item" : "4619 S Wolcott Ave ",
+        "count" : "1"
+      } ],
+      "smallest" : "1000 W 52nd St ",
+      "count" : "566",
+      "cardinality" : "550"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083889,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "fieldName" : "city",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674876,
+    "width" : 53,
+    "cachedContents" : {
+      "largest" : "Chicago",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Chicago",
+        "count" : "566"
+      } ],
+      "smallest" : "Chicago",
+      "count" : "566",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083890,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674959,
+    "width" : 50,
+    "cachedContents" : {
+      "largest" : "IL",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "IL",
+        "count" : "566"
+      } ],
+      "smallest" : "IL",
+      "count" : "566",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083891,
+    "name" : "ZIP Code",
+    "dataTypeName" : "number",
+    "fieldName" : "zip_code",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674767,
+    "width" : 50,
+    "cachedContents" : {
+      "largest" : "60827",
+      "non_null" : "566",
+      "average" : "60629.72791519435",
+      "null" : "0",
+      "top" : [ {
+        "item" : "60623",
+        "count" : "35"
+      }, {
+        "item" : "60628",
+        "count" : "24"
+      }, {
+        "item" : "60609",
+        "count" : "23"
+      }, {
+        "item" : "60617",
+        "count" : "22"
+      }, {
+        "item" : "60612",
+        "count" : "20"
+      }, {
+        "item" : "60624",
+        "count" : "18"
+      }, {
+        "item" : "60622",
+        "count" : "18"
+      }, {
+        "item" : "60608",
+        "count" : "18"
+      }, {
+        "item" : "60621",
+        "count" : "18"
+      }, {
+        "item" : "60620",
+        "count" : "18"
+      }, {
+        "item" : "60629",
+        "count" : "17"
+      }, {
+        "item" : "60637",
+        "count" : "17"
+      }, {
+        "item" : "60619",
+        "count" : "17"
+      }, {
+        "item" : "60643",
+        "count" : "16"
+      }, {
+        "item" : "60632",
+        "count" : "16"
+      }, {
+        "item" : "60644",
+        "count" : "16"
+      }, {
+        "item" : "60618",
+        "count" : "15"
+      }, {
+        "item" : "60636",
+        "count" : "14"
+      }, {
+        "item" : "60625",
+        "count" : "14"
+      }, {
+        "item" : "60616",
+        "count" : "13"
+      } ],
+      "smallest" : "60605",
+      "count" : "566",
+      "sum" : "34316426",
+      "cardinality" : "51"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083892,
+    "name" : "Phone Number",
+    "dataTypeName" : "text",
+    "fieldName" : "phone_number",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674768,
+    "width" : 95,
+    "cachedContents" : {
+      "largest" : "(773) 697-2216",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "(773) 534-1530",
+        "count" : "2"
+      }, {
+        "item" : "(773) 534-0146",
+        "count" : "2"
+      }, {
+        "item" : "(773) 534-5108",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-2440",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-7252",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-6050",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-7806",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-7395",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-5040",
+        "count" : "1"
+      }, {
+        "item" : "(773) 697-2216",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-7295",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-6361",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-3151",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-6585",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-0829",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-3030",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-0660",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-3576",
+        "count" : "1"
+      }, {
+        "item" : "(773) 534-5140",
+        "count" : "1"
+      }, {
+        "item" : "(773) 535-5500",
+        "count" : "1"
+      } ],
+      "smallest" : "(773) 534-0034",
+      "count" : "566",
+      "cardinality" : "564"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083893,
+    "name" : "Link ",
+    "dataTypeName" : "url",
+    "fieldName" : "link_",
+    "position" : 9,
+    "renderTypeName" : "url",
+    "tableColumnId" : 1679779,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : {
+        "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610544.pdf"
+      },
+      "non_null" : 565,
+      "null" : 1,
+      "top" : [ {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610109.pdf"
+        },
+        "count" : 20
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610101.pdf"
+        },
+        "count" : 19
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609945.pdf"
+        },
+        "count" : 18
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610143.pdf"
+        },
+        "count" : 17
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610364.pdf"
+        },
+        "count" : 16
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609884.pdf"
+        },
+        "count" : 15
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609967.pdf"
+        },
+        "count" : 14
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609994.pdf"
+        },
+        "count" : 13
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609812.pdf"
+        },
+        "count" : 12
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610023.pdf"
+        },
+        "count" : 11
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609734.pdf"
+        },
+        "count" : 10
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610136.pdf"
+        },
+        "count" : 9
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610142.pdf"
+        },
+        "count" : 8
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610153.pdf"
+        },
+        "count" : 7
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610167.pdf"
+        },
+        "count" : 6
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609698.pdf"
+        },
+        "count" : 5
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610061.pdf"
+        },
+        "count" : 4
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610104.pdf"
+        },
+        "count" : 3
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609678.pdf"
+        },
+        "count" : 2
+      }, {
+        "item" : {
+          "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_610193.pdf"
+        },
+        "count" : 1
+      } ],
+      "smallest" : {
+        "url" : "http://schoolreports.cps.edu/SchoolProgressReport_Eng/Spring2011Eng_609674.pdf"
+      }
+    },
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 375083894,
+    "name" : "Network Manager",
+    "dataTypeName" : "text",
+    "fieldName" : "network_manager",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674769,
+    "width" : 151,
+    "cachedContents" : {
+      "largest" : "West Side High School Network",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "O'Hare Elementary Network",
+        "count" : "41"
+      }, {
+        "item" : "Ravenswood-Ridge Elementary Network",
+        "count" : "41"
+      }, {
+        "item" : "Fullerton Elementary Network",
+        "count" : "41"
+      }, {
+        "item" : "Skyway Elementary Network",
+        "count" : "36"
+      }, {
+        "item" : "Burnham Park Elementary Network",
+        "count" : "36"
+      }, {
+        "item" : "Midway Elementary Network",
+        "count" : "35"
+      }, {
+        "item" : "Englewood-Gresham Elementary Network",
+        "count" : "34"
+      }, {
+        "item" : "Austin-North Lawndale Elementary Network",
+        "count" : "30"
+      }, {
+        "item" : "Pershing Elementary Network",
+        "count" : "30"
+      }, {
+        "item" : "Fulton Elementary Network",
+        "count" : "29"
+      }, {
+        "item" : "Rock Island Elementary Network",
+        "count" : "28"
+      }, {
+        "item" : "Lake Calumet Elementary Network",
+        "count" : "27"
+      }, {
+        "item" : "Pilsen-Little Village Elementary Network",
+        "count" : "26"
+      }, {
+        "item" : "Garfield-Humboldt Elementary Network",
+        "count" : "25"
+      }, {
+        "item" : "North-Northwest Side High School Network",
+        "count" : "24"
+      }, {
+        "item" : "West Side High School Network",
+        "count" : "24"
+      }, {
+        "item" : "AUSL Schools",
+        "count" : "19"
+      }, {
+        "item" : "Southwest Side High School Network",
+        "count" : "16"
+      }, {
+        "item" : "South Side High School Network",
+        "count" : "15"
+      }, {
+        "item" : "Far South Side High School Network",
+        "count" : "9"
+      } ],
+      "smallest" : "AUSL Schools",
+      "count" : "566",
+      "cardinality" : "20"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083895,
+    "name" : "Collaborative Name",
+    "dataTypeName" : "text",
+    "fieldName" : "collaborative_name",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674770,
+    "width" : 168,
+    "cachedContents" : {
+      "largest" : "WEST SIDE COLLABORATIVE",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NORTH-NORTHWEST SIDE COLLABORATIVE",
+        "count" : "149"
+      }, {
+        "item" : "WEST SIDE COLLABORATIVE",
+        "count" : "141"
+      }, {
+        "item" : "SOUTHWEST SIDE COLLABORATIVE",
+        "count" : "118"
+      }, {
+        "item" : "SOUTH SIDE COLLABORATIVE",
+        "count" : "93"
+      }, {
+        "item" : "FAR SOUTH SIDE COLLABORATIVE",
+        "count" : "65"
+      } ],
+      "smallest" : "FAR SOUTH SIDE COLLABORATIVE",
+      "count" : "566",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083896,
+    "name" : "Adequate Yearly Progress Made? ",
+    "dataTypeName" : "text",
+    "fieldName" : "adequate_yearly_progress_made_",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674771,
+    "width" : 238,
+    "cachedContents" : {
+      "largest" : "Yes",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "476"
+      }, {
+        "item" : "Yes",
+        "count" : "72"
+      }, {
+        "item" : "NDA",
+        "count" : "18"
+      } ],
+      "smallest" : "NDA",
+      "count" : "566",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083897,
+    "name" : "Track Schedule",
+    "dataTypeName" : "text",
+    "fieldName" : "track_schedule",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674772,
+    "width" : 142,
+    "cachedContents" : {
+      "largest" : "Track_E",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Standard",
+        "count" : "325"
+      }, {
+        "item" : "Track_E",
+        "count" : "240"
+      }, {
+        "item" : "Non_Standard",
+        "count" : "1"
+      } ],
+      "smallest" : "Non_Standard",
+      "count" : "566",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083898,
+    "name" : "CPS Performance Policy Status",
+    "dataTypeName" : "text",
+    "description" : "This refl ects whether or not your school is on probation \nthis year. More information on the CPS Performance \nPolicy may be found online at www.cps.edu.\nN/A: Not applicable\nNDA: No data available",
+    "fieldName" : "cps_performance_policy_status",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674773,
+    "width" : 232,
+    "cachedContents" : {
+      "largest" : "Probation",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Not on Probation",
+        "count" : "303"
+      }, {
+        "item" : "Probation",
+        "count" : "249"
+      }, {
+        "item" : "Not Applicable",
+        "count" : "9"
+      }, {
+        "item" : "NDA",
+        "count" : "5"
+      } ],
+      "smallest" : "NDA",
+      "count" : "566",
+      "cardinality" : "4"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083899,
+    "name" : "CPS Performance Policy Level",
+    "dataTypeName" : "text",
+    "description" : "Level 1 indicates the highest performing schools. \nLevel 2 indicates a middle-performing school that \nneeds improvement.\nLevel 3 indicates the lowest performing schools.\nNDA indicates no data available.",
+    "fieldName" : "cps_performance_policy_level",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674774,
+    "width" : 222,
+    "cachedContents" : {
+      "largest" : "Not Enough Data",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Level 2",
+        "count" : "215"
+      }, {
+        "item" : "Level 3",
+        "count" : "187"
+      }, {
+        "item" : "Level 1",
+        "count" : "139"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "20"
+      }, {
+        "item" : "NDA",
+        "count" : "5"
+      } ],
+      "smallest" : "Level 1",
+      "count" : "566",
+      "cardinality" : "5"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083900,
+    "name" : "Healthy Schools Certified?",
+    "dataTypeName" : "text",
+    "fieldName" : "healthy_schools_certified_",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674775,
+    "width" : 198,
+    "cachedContents" : {
+      "largest" : "Yes",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "550"
+      }, {
+        "item" : "Yes",
+        "count" : "16"
+      } ],
+      "smallest" : "No",
+      "count" : "566",
+      "cardinality" : "2"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083901,
+    "name" : "Safety Icon ",
+    "dataTypeName" : "text",
+    "description" : "Student Perception/Safety category from 5 Essentials survey",
+    "fieldName" : "safety_icon_",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674776,
+    "width" : 111,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Average",
+        "count" : "192"
+      }, {
+        "item" : "Weak",
+        "count" : "155"
+      }, {
+        "item" : "Strong",
+        "count" : "100"
+      }, {
+        "item" : "NDA",
+        "count" : "53"
+      }, {
+        "item" : "Very Strong",
+        "count" : "44"
+      }, {
+        "item" : "Very Weak",
+        "count" : "22"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083902,
+    "name" : "Safety Score",
+    "dataTypeName" : "number",
+    "description" : "Student Perception/Safety score from 5 Essentials survey. These scores range from 1 to 99. For more information on these scores,   \n please see the My Voice, My School survey available at \n www.ccsrsurvey.uchicago.edu/2011.",
+    "fieldName" : "safety_score",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674777,
+    "width" : 130,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "513",
+      "average" : "49.50487329434698",
+      "null" : "53",
+      "top" : [ {
+        "item" : "99",
+        "count" : "19"
+      }, {
+        "item" : "42",
+        "count" : "15"
+      }, {
+        "item" : "48",
+        "count" : "14"
+      }, {
+        "item" : "67",
+        "count" : "14"
+      }, {
+        "item" : "36",
+        "count" : "13"
+      }, {
+        "item" : "44",
+        "count" : "13"
+      }, {
+        "item" : "43",
+        "count" : "12"
+      }, {
+        "item" : "31",
+        "count" : "12"
+      }, {
+        "item" : "50",
+        "count" : "12"
+      }, {
+        "item" : "32",
+        "count" : "11"
+      }, {
+        "item" : "28",
+        "count" : "11"
+      }, {
+        "item" : "49",
+        "count" : "11"
+      }, {
+        "item" : "35",
+        "count" : "11"
+      }, {
+        "item" : "46",
+        "count" : "11"
+      }, {
+        "item" : "55",
+        "count" : "10"
+      }, {
+        "item" : "64",
+        "count" : "10"
+      }, {
+        "item" : "38",
+        "count" : "10"
+      }, {
+        "item" : "51",
+        "count" : "10"
+      }, {
+        "item" : "27",
+        "count" : "10"
+      }, {
+        "item" : "30",
+        "count" : "10"
+      } ],
+      "smallest" : "1",
+      "count" : "566",
+      "sum" : "25396",
+      "cardinality" : "85"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083903,
+    "name" : "Family Involvement Icon",
+    "dataTypeName" : "text",
+    "description" : "Involved Families category from 5 Essentials survey",
+    "fieldName" : "family_involvement_icon",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674778,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "269"
+      }, {
+        "item" : "Average",
+        "count" : "120"
+      }, {
+        "item" : "Weak",
+        "count" : "87"
+      }, {
+        "item" : "Strong",
+        "count" : "64"
+      }, {
+        "item" : "Very Strong",
+        "count" : "22"
+      }, {
+        "item" : "Very Weak",
+        "count" : "4"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083904,
+    "name" : "Family Involvement Score",
+    "dataTypeName" : "text",
+    "description" : "Involved Families score from 5 Essentials survey. These scores range from 1 to 99. For more information on these scores,   \n please see the My Voice, My School survey available at \n www.ccsrsurvey.uchicago.edu/2011.",
+    "fieldName" : "family_involvement_score",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674779,
+    "width" : 199,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "269"
+      }, {
+        "item" : "61",
+        "count" : "10"
+      }, {
+        "item" : "43",
+        "count" : "9"
+      }, {
+        "item" : "53",
+        "count" : "9"
+      }, {
+        "item" : "49",
+        "count" : "9"
+      }, {
+        "item" : "66",
+        "count" : "8"
+      }, {
+        "item" : "99",
+        "count" : "8"
+      }, {
+        "item" : "24",
+        "count" : "8"
+      }, {
+        "item" : "31",
+        "count" : "8"
+      }, {
+        "item" : "39",
+        "count" : "8"
+      }, {
+        "item" : "44",
+        "count" : "8"
+      }, {
+        "item" : "52",
+        "count" : "8"
+      }, {
+        "item" : "50",
+        "count" : "7"
+      }, {
+        "item" : "35",
+        "count" : "7"
+      }, {
+        "item" : "47",
+        "count" : "7"
+      }, {
+        "item" : "42",
+        "count" : "7"
+      }, {
+        "item" : "64",
+        "count" : "7"
+      }, {
+        "item" : "58",
+        "count" : "7"
+      }, {
+        "item" : "41",
+        "count" : "7"
+      }, {
+        "item" : "56",
+        "count" : "6"
+      } ],
+      "smallest" : "16",
+      "count" : "566",
+      "cardinality" : "72"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083905,
+    "name" : "Environment Icon ",
+    "dataTypeName" : "text",
+    "description" : "upportive Environment category from 5 Essentials survey. ",
+    "fieldName" : "environment_icon_",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674780,
+    "width" : 155,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Average",
+        "count" : "233"
+      }, {
+        "item" : "Weak",
+        "count" : "150"
+      }, {
+        "item" : "Strong",
+        "count" : "96"
+      }, {
+        "item" : "NDA",
+        "count" : "53"
+      }, {
+        "item" : "Very Strong",
+        "count" : "19"
+      }, {
+        "item" : "Very Weak",
+        "count" : "15"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083906,
+    "name" : "Environment Score",
+    "dataTypeName" : "number",
+    "description" : "Supportive Environment score from 5 Essentials survey. These scores range from 1 to 99. For more information on these scores,   \n please see the My Voice, My School survey available at \n www.ccsrsurvey.uchicago.edu/2011.",
+    "fieldName" : "environment_score",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674781,
+    "width" : 155,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "513",
+      "average" : "47.76608187134503",
+      "null" : "53",
+      "top" : [ {
+        "item" : "49",
+        "count" : "21"
+      }, {
+        "item" : "42",
+        "count" : "20"
+      }, {
+        "item" : "37",
+        "count" : "18"
+      }, {
+        "item" : "34",
+        "count" : "17"
+      }, {
+        "item" : "47",
+        "count" : "16"
+      }, {
+        "item" : "39",
+        "count" : "15"
+      }, {
+        "item" : "44",
+        "count" : "14"
+      }, {
+        "item" : "48",
+        "count" : "13"
+      }, {
+        "item" : "41",
+        "count" : "13"
+      }, {
+        "item" : "32",
+        "count" : "13"
+      }, {
+        "item" : "57",
+        "count" : "13"
+      }, {
+        "item" : "33",
+        "count" : "12"
+      }, {
+        "item" : "43",
+        "count" : "12"
+      }, {
+        "item" : "51",
+        "count" : "12"
+      }, {
+        "item" : "50",
+        "count" : "12"
+      }, {
+        "item" : "64",
+        "count" : "11"
+      }, {
+        "item" : "45",
+        "count" : "11"
+      }, {
+        "item" : "53",
+        "count" : "11"
+      }, {
+        "item" : "35",
+        "count" : "11"
+      }, {
+        "item" : "66",
+        "count" : "10"
+      } ],
+      "smallest" : "1",
+      "count" : "566",
+      "sum" : "24504",
+      "cardinality" : "79"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083907,
+    "name" : "Instruction Icon ",
+    "dataTypeName" : "text",
+    "description" : "Ambitious Instruction category from 5 Essentials survey",
+    "fieldName" : "instruction_icon_",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674782,
+    "width" : 143,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Average",
+        "count" : "228"
+      }, {
+        "item" : "Weak",
+        "count" : "146"
+      }, {
+        "item" : "Strong",
+        "count" : "99"
+      }, {
+        "item" : "NDA",
+        "count" : "53"
+      }, {
+        "item" : "Very Strong",
+        "count" : "23"
+      }, {
+        "item" : "Very Weak",
+        "count" : "17"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083908,
+    "name" : "Instruction Score",
+    "dataTypeName" : "number",
+    "description" : "Ambitious Instruction score from 5 Essentials survey. These scores range from 1 to 99. For more information on these scores,   \n please see the My Voice, My School survey available at \n www.ccsrsurvey.uchicago.edu/2011.",
+    "fieldName" : "instruction_score",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674783,
+    "width" : 149,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "513",
+      "average" : "48.28849902534113",
+      "null" : "53",
+      "top" : [ {
+        "item" : "46",
+        "count" : "15"
+      }, {
+        "item" : "34",
+        "count" : "14"
+      }, {
+        "item" : "58",
+        "count" : "14"
+      }, {
+        "item" : "40",
+        "count" : "14"
+      }, {
+        "item" : "52",
+        "count" : "14"
+      }, {
+        "item" : "38",
+        "count" : "14"
+      }, {
+        "item" : "37",
+        "count" : "13"
+      }, {
+        "item" : "53",
+        "count" : "13"
+      }, {
+        "item" : "42",
+        "count" : "13"
+      }, {
+        "item" : "43",
+        "count" : "13"
+      }, {
+        "item" : "48",
+        "count" : "13"
+      }, {
+        "item" : "51",
+        "count" : "13"
+      }, {
+        "item" : "63",
+        "count" : "12"
+      }, {
+        "item" : "35",
+        "count" : "11"
+      }, {
+        "item" : "55",
+        "count" : "11"
+      }, {
+        "item" : "39",
+        "count" : "11"
+      }, {
+        "item" : "47",
+        "count" : "11"
+      }, {
+        "item" : "54",
+        "count" : "11"
+      }, {
+        "item" : "56",
+        "count" : "11"
+      }, {
+        "item" : "28",
+        "count" : "10"
+      } ],
+      "smallest" : "1",
+      "count" : "566",
+      "sum" : "24772",
+      "cardinality" : "82"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083909,
+    "name" : "Leaders Icon ",
+    "dataTypeName" : "text",
+    "description" : "Effective Leaders category from 5 Essentials survey",
+    "fieldName" : "leaders_icon_",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674784,
+    "width" : 129,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "271"
+      }, {
+        "item" : "Average",
+        "count" : "119"
+      }, {
+        "item" : "Weak",
+        "count" : "76"
+      }, {
+        "item" : "Strong",
+        "count" : "68"
+      }, {
+        "item" : "Very Strong",
+        "count" : "21"
+      }, {
+        "item" : "Very Weak",
+        "count" : "11"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083910,
+    "name" : "Leaders Score ",
+    "dataTypeName" : "text",
+    "description" : "Effective Leaders score from 5 Essentials survey. These scores range from 1 to 99. For more information on these scores,   \n please see the My Voice, My School survey available at \n www.ccsrsurvey.uchicago.edu/2011.",
+    "fieldName" : "leaders_score_",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674785,
+    "width" : 138,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "271"
+      }, {
+        "item" : "49",
+        "count" : "10"
+      }, {
+        "item" : "32",
+        "count" : "9"
+      }, {
+        "item" : "53",
+        "count" : "9"
+      }, {
+        "item" : "47",
+        "count" : "8"
+      }, {
+        "item" : "42",
+        "count" : "8"
+      }, {
+        "item" : "43",
+        "count" : "8"
+      }, {
+        "item" : "45",
+        "count" : "8"
+      }, {
+        "item" : "57",
+        "count" : "8"
+      }, {
+        "item" : "65",
+        "count" : "8"
+      }, {
+        "item" : "52",
+        "count" : "8"
+      }, {
+        "item" : "31",
+        "count" : "7"
+      }, {
+        "item" : "62",
+        "count" : "7"
+      }, {
+        "item" : "51",
+        "count" : "7"
+      }, {
+        "item" : "48",
+        "count" : "7"
+      }, {
+        "item" : "41",
+        "count" : "6"
+      }, {
+        "item" : "37",
+        "count" : "6"
+      }, {
+        "item" : "30",
+        "count" : "6"
+      }, {
+        "item" : "66",
+        "count" : "6"
+      }, {
+        "item" : "61",
+        "count" : "6"
+      } ],
+      "smallest" : "10",
+      "count" : "566",
+      "cardinality" : "79"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083911,
+    "name" : "Teachers Icon ",
+    "dataTypeName" : "text",
+    "description" : "Collaborative Teachers category from 5 Essentials survey",
+    "fieldName" : "teachers_icon_",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674786,
+    "width" : 134,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "271"
+      }, {
+        "item" : "Average",
+        "count" : "135"
+      }, {
+        "item" : "Weak",
+        "count" : "76"
+      }, {
+        "item" : "Strong",
+        "count" : "52"
+      }, {
+        "item" : "Very Strong",
+        "count" : "19"
+      }, {
+        "item" : "Very Weak",
+        "count" : "13"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083912,
+    "name" : "Teachers Score",
+    "dataTypeName" : "text",
+    "description" : "Collaborative Teachers score from 5 Essentials survey. These scores range from 1 to 99. For more information on these scores,   \n please see the My Voice, My School survey available at \n www.ccsrsurvey.uchicago.edu/2011.",
+    "fieldName" : "teachers_score",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674787,
+    "width" : 142,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "271"
+      }, {
+        "item" : "54",
+        "count" : "11"
+      }, {
+        "item" : "42",
+        "count" : "10"
+      }, {
+        "item" : "41",
+        "count" : "9"
+      }, {
+        "item" : "32",
+        "count" : "9"
+      }, {
+        "item" : "48",
+        "count" : "9"
+      }, {
+        "item" : "36",
+        "count" : "8"
+      }, {
+        "item" : "59",
+        "count" : "8"
+      }, {
+        "item" : "56",
+        "count" : "8"
+      }, {
+        "item" : "50",
+        "count" : "8"
+      }, {
+        "item" : "46",
+        "count" : "8"
+      }, {
+        "item" : "45",
+        "count" : "7"
+      }, {
+        "item" : "31",
+        "count" : "7"
+      }, {
+        "item" : "53",
+        "count" : "7"
+      }, {
+        "item" : "44",
+        "count" : "7"
+      }, {
+        "item" : "51",
+        "count" : "6"
+      }, {
+        "item" : "47",
+        "count" : "6"
+      }, {
+        "item" : "34",
+        "count" : "6"
+      }, {
+        "item" : "43",
+        "count" : "6"
+      }, {
+        "item" : "57",
+        "count" : "6"
+      } ],
+      "smallest" : "13",
+      "count" : "566",
+      "cardinality" : "77"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083913,
+    "name" : "Parent Engagement Icon ",
+    "dataTypeName" : "text",
+    "description" : "Parent Perception/Engagement category from parent survey",
+    "fieldName" : "parent_engagement_icon_",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674788,
+    "width" : 197,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Average",
+        "count" : "248"
+      }, {
+        "item" : "NDA",
+        "count" : "134"
+      }, {
+        "item" : "Weak",
+        "count" : "96"
+      }, {
+        "item" : "Strong",
+        "count" : "88"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "4"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083914,
+    "name" : "Parent Engagement Score",
+    "dataTypeName" : "text",
+    "description" : "Parent Perception/Engagement score from parent survey. These scores range from 30 to 70. For more information on these scores,   \n please see the parent survey information available at www.cps.edu.",
+    "fieldName" : "parent_engagement_score",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674789,
+    "width" : 200,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "134"
+      }, {
+        "item" : "52",
+        "count" : "40"
+      }, {
+        "item" : "50",
+        "count" : "40"
+      }, {
+        "item" : "47",
+        "count" : "38"
+      }, {
+        "item" : "49",
+        "count" : "36"
+      }, {
+        "item" : "48",
+        "count" : "35"
+      }, {
+        "item" : "46",
+        "count" : "33"
+      }, {
+        "item" : "51",
+        "count" : "30"
+      }, {
+        "item" : "53",
+        "count" : "29"
+      }, {
+        "item" : "45",
+        "count" : "18"
+      }, {
+        "item" : "55",
+        "count" : "18"
+      }, {
+        "item" : "56",
+        "count" : "17"
+      }, {
+        "item" : "44",
+        "count" : "15"
+      }, {
+        "item" : "58",
+        "count" : "11"
+      }, {
+        "item" : "43",
+        "count" : "11"
+      }, {
+        "item" : "54",
+        "count" : "9"
+      }, {
+        "item" : "57",
+        "count" : "9"
+      }, {
+        "item" : "42",
+        "count" : "8"
+      }, {
+        "item" : "59",
+        "count" : "5"
+      }, {
+        "item" : "40",
+        "count" : "4"
+      } ],
+      "smallest" : "37",
+      "count" : "566",
+      "cardinality" : "32"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083915,
+    "name" : "Parent Environment Icon",
+    "dataTypeName" : "text",
+    "description" : "Parent Perception/Environment category from parent survey",
+    "fieldName" : "parent_environment_icon",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674790,
+    "width" : 197,
+    "cachedContents" : {
+      "largest" : "Weak",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Average",
+        "count" : "239"
+      }, {
+        "item" : "NDA",
+        "count" : "134"
+      }, {
+        "item" : "Strong",
+        "count" : "102"
+      }, {
+        "item" : "Weak",
+        "count" : "91"
+      } ],
+      "smallest" : "Average",
+      "count" : "566",
+      "cardinality" : "4"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083916,
+    "name" : "Parent Environment Score",
+    "dataTypeName" : "text",
+    "description" : "Parent Perception/Environment score from parent survey. These scores range from 30 to 70. For more information on these scores,   \n please see the parent survey information available at www.cps.edu.",
+    "fieldName" : "parent_environment_score",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674791,
+    "width" : 191,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "134"
+      }, {
+        "item" : "47",
+        "count" : "42"
+      }, {
+        "item" : "49",
+        "count" : "40"
+      }, {
+        "item" : "51",
+        "count" : "38"
+      }, {
+        "item" : "50",
+        "count" : "32"
+      }, {
+        "item" : "46",
+        "count" : "32"
+      }, {
+        "item" : "48",
+        "count" : "31"
+      }, {
+        "item" : "52",
+        "count" : "30"
+      }, {
+        "item" : "53",
+        "count" : "26"
+      }, {
+        "item" : "54",
+        "count" : "25"
+      }, {
+        "item" : "55",
+        "count" : "25"
+      }, {
+        "item" : "45",
+        "count" : "17"
+      }, {
+        "item" : "44",
+        "count" : "15"
+      }, {
+        "item" : "43",
+        "count" : "12"
+      }, {
+        "item" : "58",
+        "count" : "11"
+      }, {
+        "item" : "57",
+        "count" : "11"
+      }, {
+        "item" : "56",
+        "count" : "10"
+      }, {
+        "item" : "60",
+        "count" : "6"
+      }, {
+        "item" : "41",
+        "count" : "5"
+      }, {
+        "item" : "59",
+        "count" : "4"
+      } ],
+      "smallest" : "31",
+      "count" : "566",
+      "cardinality" : "33"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083917,
+    "name" : "Average Student Attendance",
+    "dataTypeName" : "number",
+    "description" : "Average daily student attendance %",
+    "fieldName" : "average_student_attendance",
+    "position" : 33,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674792,
+    "width" : 212,
+    "cachedContents" : {
+      "largest" : "98.4",
+      "non_null" : "565",
+      "average" : "92.31380530973451",
+      "null" : "1",
+      "top" : [ {
+        "item" : "95.5",
+        "count" : "25"
+      }, {
+        "item" : "95.1",
+        "count" : "22"
+      }, {
+        "item" : "95.6",
+        "count" : "17"
+      }, {
+        "item" : "96.3",
+        "count" : "14"
+      }, {
+        "item" : "96.2",
+        "count" : "14"
+      }, {
+        "item" : "94.9",
+        "count" : "14"
+      }, {
+        "item" : "95.9",
+        "count" : "14"
+      }, {
+        "item" : "95.2",
+        "count" : "13"
+      }, {
+        "item" : "92.1",
+        "count" : "12"
+      }, {
+        "item" : "95.8",
+        "count" : "12"
+      }, {
+        "item" : "95",
+        "count" : "12"
+      }, {
+        "item" : "95.4",
+        "count" : "12"
+      }, {
+        "item" : "94.7",
+        "count" : "11"
+      }, {
+        "item" : "95.3",
+        "count" : "10"
+      }, {
+        "item" : "96.1",
+        "count" : "9"
+      }, {
+        "item" : "93.8",
+        "count" : "9"
+      }, {
+        "item" : "92.9",
+        "count" : "9"
+      }, {
+        "item" : "93.4",
+        "count" : "9"
+      }, {
+        "item" : "93.9",
+        "count" : "8"
+      }, {
+        "item" : "96.4",
+        "count" : "8"
+      } ],
+      "smallest" : "57.9",
+      "count" : "566",
+      "sum" : "52157.3",
+      "cardinality" : "148"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083918,
+    "name" : "Rate of Misconducts (per 100 students) ",
+    "dataTypeName" : "number",
+    "description" : "# of misconducts per 100 students",
+    "fieldName" : "rate_of_misconducts_per_100_students_",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674793,
+    "width" : 276,
+    "cachedContents" : {
+      "largest" : "251.6",
+      "non_null" : "566",
+      "average" : "21.08586572438163",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "14"
+      }, {
+        "item" : "2.1",
+        "count" : "9"
+      }, {
+        "item" : "3.7",
+        "count" : "8"
+      }, {
+        "item" : "0.3",
+        "count" : "7"
+      }, {
+        "item" : "5.6",
+        "count" : "6"
+      }, {
+        "item" : "6",
+        "count" : "6"
+      }, {
+        "item" : "5.3",
+        "count" : "5"
+      }, {
+        "item" : "10.3",
+        "count" : "5"
+      }, {
+        "item" : "3.2",
+        "count" : "5"
+      }, {
+        "item" : "1.2",
+        "count" : "5"
+      }, {
+        "item" : "23.4",
+        "count" : "5"
+      }, {
+        "item" : "3",
+        "count" : "5"
+      }, {
+        "item" : "4.3",
+        "count" : "5"
+      }, {
+        "item" : "2.9",
+        "count" : "5"
+      }, {
+        "item" : "0.7",
+        "count" : "5"
+      }, {
+        "item" : "5.9",
+        "count" : "4"
+      }, {
+        "item" : "8.1",
+        "count" : "4"
+      }, {
+        "item" : "3.9",
+        "count" : "4"
+      }, {
+        "item" : "5.7",
+        "count" : "4"
+      }, {
+        "item" : "9.2",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "sum" : "11934.6",
+      "cardinality" : "323"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083919,
+    "name" : "Average Teacher Attendance",
+    "dataTypeName" : "number",
+    "description" : "Average daily teacher attendance %",
+    "fieldName" : "average_teacher_attendance",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674794,
+    "width" : 211,
+    "cachedContents" : {
+      "largest" : "98.5",
+      "non_null" : "566",
+      "average" : "94.37844522968198",
+      "null" : "0",
+      "top" : [ {
+        "item" : "96",
+        "count" : "28"
+      }, {
+        "item" : "95.9",
+        "count" : "28"
+      }, {
+        "item" : "96.2",
+        "count" : "24"
+      }, {
+        "item" : "95.6",
+        "count" : "24"
+      }, {
+        "item" : "96.3",
+        "count" : "23"
+      }, {
+        "item" : "95.2",
+        "count" : "23"
+      }, {
+        "item" : "95.8",
+        "count" : "22"
+      }, {
+        "item" : "95.4",
+        "count" : "22"
+      }, {
+        "item" : "94.7",
+        "count" : "20"
+      }, {
+        "item" : "95.3",
+        "count" : "19"
+      }, {
+        "item" : "96.1",
+        "count" : "18"
+      }, {
+        "item" : "96.4",
+        "count" : "18"
+      }, {
+        "item" : "96.9",
+        "count" : "18"
+      }, {
+        "item" : "96.7",
+        "count" : "17"
+      }, {
+        "item" : "95.7",
+        "count" : "17"
+      }, {
+        "item" : "95.5",
+        "count" : "16"
+      }, {
+        "item" : "95",
+        "count" : "16"
+      }, {
+        "item" : "94.8",
+        "count" : "16"
+      }, {
+        "item" : "95.1",
+        "count" : "15"
+      }, {
+        "item" : "97",
+        "count" : "15"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "sum" : "53418.2",
+      "cardinality" : "55"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083920,
+    "name" : "Individualized Education Program Compliance Rate ",
+    "dataTypeName" : "number",
+    "description" : "% of  Individualized Education Programs (IEPs) and 504 plans completed by due date",
+    "fieldName" : "individualized_education_program_compliance_rate_",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674795,
+    "width" : 345,
+    "cachedContents" : {
+      "largest" : "100",
+      "non_null" : "566",
+      "average" : "98.91537102473498",
+      "null" : "0",
+      "top" : [ {
+        "item" : "100",
+        "count" : "351"
+      }, {
+        "item" : "98.6",
+        "count" : "14"
+      }, {
+        "item" : "98.9",
+        "count" : "10"
+      }, {
+        "item" : "99.1",
+        "count" : "10"
+      }, {
+        "item" : "98.4",
+        "count" : "8"
+      }, {
+        "item" : "97.9",
+        "count" : "8"
+      }, {
+        "item" : "99.6",
+        "count" : "7"
+      }, {
+        "item" : "99.5",
+        "count" : "7"
+      }, {
+        "item" : "98.1",
+        "count" : "7"
+      }, {
+        "item" : "98.7",
+        "count" : "7"
+      }, {
+        "item" : "98.5",
+        "count" : "7"
+      }, {
+        "item" : "99.3",
+        "count" : "6"
+      }, {
+        "item" : "97.7",
+        "count" : "6"
+      }, {
+        "item" : "98",
+        "count" : "6"
+      }, {
+        "item" : "99.4",
+        "count" : "6"
+      }, {
+        "item" : "99",
+        "count" : "5"
+      }, {
+        "item" : "98.3",
+        "count" : "4"
+      }, {
+        "item" : "97.6",
+        "count" : "4"
+      }, {
+        "item" : "98.8",
+        "count" : "4"
+      }, {
+        "item" : "96.7",
+        "count" : "4"
+      } ],
+      "smallest" : "72.7",
+      "count" : "566",
+      "sum" : "55986.1",
+      "cardinality" : "69"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083921,
+    "name" : "Pk-2 Literacy %",
+    "dataTypeName" : "text",
+    "description" : "% of students at benchmark on DIBELS or IDEL, tests that help teachers measure literacy skills development \nin younger students (grades K-2); given in most, but not all, CPS schools; IDEL is \ngiven to students who are learning to read in Spanish.",
+    "fieldName" : "pk_2_literacy",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674796,
+    "width" : 140,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "163"
+      }, {
+        "item" : "57.1",
+        "count" : "4"
+      }, {
+        "item" : "67.8",
+        "count" : "4"
+      }, {
+        "item" : "62.7",
+        "count" : "4"
+      }, {
+        "item" : "64.7",
+        "count" : "4"
+      }, {
+        "item" : "64.4",
+        "count" : "3"
+      }, {
+        "item" : "72.4",
+        "count" : "3"
+      }, {
+        "item" : "76.2",
+        "count" : "3"
+      }, {
+        "item" : "68.5",
+        "count" : "3"
+      }, {
+        "item" : "100",
+        "count" : "3"
+      }, {
+        "item" : "44.4",
+        "count" : "3"
+      }, {
+        "item" : "77.3",
+        "count" : "3"
+      }, {
+        "item" : "63",
+        "count" : "3"
+      }, {
+        "item" : "67.6",
+        "count" : "3"
+      }, {
+        "item" : "84.6",
+        "count" : "3"
+      }, {
+        "item" : "49",
+        "count" : "3"
+      }, {
+        "item" : "72.6",
+        "count" : "3"
+      }, {
+        "item" : "52",
+        "count" : "3"
+      }, {
+        "item" : "42.1",
+        "count" : "3"
+      }, {
+        "item" : "81.6",
+        "count" : "3"
+      } ],
+      "smallest" : "100",
+      "count" : "566",
+      "cardinality" : "292"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083922,
+    "name" : "Pk-2 Math %",
+    "dataTypeName" : "text",
+    "description" : "% of students at benchmark on mClass. \nmClass is a test that helps teachers measure math skills in younger students \n(grades K-2); given in some, but not all, CPS schools.",
+    "fieldName" : "pk_2_math_",
+    "position" : 38,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674797,
+    "width" : 101,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "225"
+      }, {
+        "item" : "42.6",
+        "count" : "4"
+      }, {
+        "item" : "35.9",
+        "count" : "3"
+      }, {
+        "item" : "47",
+        "count" : "3"
+      }, {
+        "item" : "60.7",
+        "count" : "3"
+      }, {
+        "item" : "46.3",
+        "count" : "3"
+      }, {
+        "item" : "54",
+        "count" : "3"
+      }, {
+        "item" : "47.4",
+        "count" : "3"
+      }, {
+        "item" : "55.8",
+        "count" : "3"
+      }, {
+        "item" : "12",
+        "count" : "3"
+      }, {
+        "item" : "47.2",
+        "count" : "3"
+      }, {
+        "item" : "35.5",
+        "count" : "3"
+      }, {
+        "item" : "35.3",
+        "count" : "3"
+      }, {
+        "item" : "41.9",
+        "count" : "3"
+      }, {
+        "item" : "36.8",
+        "count" : "3"
+      }, {
+        "item" : "44.4",
+        "count" : "3"
+      }, {
+        "item" : "52.9",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "46.8",
+        "count" : "2"
+      }, {
+        "item" : "48.8",
+        "count" : "2"
+      } ],
+      "smallest" : "10",
+      "count" : "566",
+      "cardinality" : "264"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083923,
+    "name" : "Gr3-5 Grade Level Math %",
+    "dataTypeName" : "text",
+    "description" : "% of students at grade level, math, grades 3-5",
+    "fieldName" : "gr3_5_grade_level_math",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674798,
+    "width" : 185,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "114"
+      }, {
+        "item" : "35.3",
+        "count" : "4"
+      }, {
+        "item" : "43.2",
+        "count" : "4"
+      }, {
+        "item" : "23.6",
+        "count" : "4"
+      }, {
+        "item" : "34.4",
+        "count" : "4"
+      }, {
+        "item" : "34",
+        "count" : "4"
+      }, {
+        "item" : "39.1",
+        "count" : "4"
+      }, {
+        "item" : "22.5",
+        "count" : "3"
+      }, {
+        "item" : "21.9",
+        "count" : "3"
+      }, {
+        "item" : "32.5",
+        "count" : "3"
+      }, {
+        "item" : "20",
+        "count" : "3"
+      }, {
+        "item" : "13.8",
+        "count" : "3"
+      }, {
+        "item" : "21.8",
+        "count" : "3"
+      }, {
+        "item" : "47.7",
+        "count" : "3"
+      }, {
+        "item" : "34.5",
+        "count" : "3"
+      }, {
+        "item" : "21.6",
+        "count" : "3"
+      }, {
+        "item" : "26.7",
+        "count" : "3"
+      }, {
+        "item" : "38.3",
+        "count" : "3"
+      }, {
+        "item" : "44.1",
+        "count" : "3"
+      }, {
+        "item" : "25.3",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "cardinality" : "314"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083924,
+    "name" : "Gr3-5 Grade Level Read % ",
+    "dataTypeName" : "text",
+    "description" : "% of students at grade level, reading, grades 3-5",
+    "fieldName" : "gr3_5_grade_level_read_",
+    "position" : 40,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674799,
+    "width" : 186,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "114"
+      }, {
+        "item" : "28.2",
+        "count" : "5"
+      }, {
+        "item" : "24",
+        "count" : "4"
+      }, {
+        "item" : "22.6",
+        "count" : "4"
+      }, {
+        "item" : "16.2",
+        "count" : "4"
+      }, {
+        "item" : "17.1",
+        "count" : "4"
+      }, {
+        "item" : "34.9",
+        "count" : "4"
+      }, {
+        "item" : "26.8",
+        "count" : "4"
+      }, {
+        "item" : "26.1",
+        "count" : "4"
+      }, {
+        "item" : "27",
+        "count" : "4"
+      }, {
+        "item" : "26.3",
+        "count" : "4"
+      }, {
+        "item" : "25.2",
+        "count" : "4"
+      }, {
+        "item" : "20.8",
+        "count" : "3"
+      }, {
+        "item" : "22.3",
+        "count" : "3"
+      }, {
+        "item" : "19.8",
+        "count" : "3"
+      }, {
+        "item" : "17.6",
+        "count" : "3"
+      }, {
+        "item" : "11.8",
+        "count" : "3"
+      }, {
+        "item" : "24.3",
+        "count" : "3"
+      }, {
+        "item" : "22.4",
+        "count" : "3"
+      }, {
+        "item" : "39.7",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "cardinality" : "313"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083925,
+    "name" : "Gr3-5 Keep Pace Read %",
+    "dataTypeName" : "text",
+    "description" : "% of students meeting growth targets, reading, grades 3-5",
+    "fieldName" : "gr3_5_keep_pace_read_",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674800,
+    "width" : 177,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "114"
+      }, {
+        "item" : "50",
+        "count" : "6"
+      }, {
+        "item" : "56.3",
+        "count" : "5"
+      }, {
+        "item" : "41.2",
+        "count" : "5"
+      }, {
+        "item" : "52.8",
+        "count" : "5"
+      }, {
+        "item" : "51.8",
+        "count" : "5"
+      }, {
+        "item" : "44.4",
+        "count" : "5"
+      }, {
+        "item" : "50.7",
+        "count" : "5"
+      }, {
+        "item" : "53.2",
+        "count" : "4"
+      }, {
+        "item" : "55",
+        "count" : "4"
+      }, {
+        "item" : "51.6",
+        "count" : "4"
+      }, {
+        "item" : "66.9",
+        "count" : "4"
+      }, {
+        "item" : "45.9",
+        "count" : "4"
+      }, {
+        "item" : "47.4",
+        "count" : "4"
+      }, {
+        "item" : "51.2",
+        "count" : "4"
+      }, {
+        "item" : "43.1",
+        "count" : "4"
+      }, {
+        "item" : "52",
+        "count" : "4"
+      }, {
+        "item" : "40",
+        "count" : "4"
+      }, {
+        "item" : "51.3",
+        "count" : "4"
+      }, {
+        "item" : "59.8",
+        "count" : "3"
+      } ],
+      "smallest" : "27.3",
+      "count" : "566",
+      "cardinality" : "256"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083926,
+    "name" : "Gr3-5 Keep Pace Math %",
+    "dataTypeName" : "text",
+    "description" : "% of students meeting growth targets, math, grades 3-5",
+    "fieldName" : "gr3_5_keep_pace_math",
+    "position" : 42,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674801,
+    "width" : 177,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "114"
+      }, {
+        "item" : "58.5",
+        "count" : "6"
+      }, {
+        "item" : "49.5",
+        "count" : "5"
+      }, {
+        "item" : "52.2",
+        "count" : "5"
+      }, {
+        "item" : "55.3",
+        "count" : "4"
+      }, {
+        "item" : "63.3",
+        "count" : "4"
+      }, {
+        "item" : "55.1",
+        "count" : "4"
+      }, {
+        "item" : "50",
+        "count" : "4"
+      }, {
+        "item" : "63.7",
+        "count" : "4"
+      }, {
+        "item" : "59.8",
+        "count" : "4"
+      }, {
+        "item" : "61.5",
+        "count" : "4"
+      }, {
+        "item" : "48.3",
+        "count" : "4"
+      }, {
+        "item" : "40",
+        "count" : "4"
+      }, {
+        "item" : "70",
+        "count" : "4"
+      }, {
+        "item" : "44.2",
+        "count" : "3"
+      }, {
+        "item" : "47.4",
+        "count" : "3"
+      }, {
+        "item" : "63.1",
+        "count" : "3"
+      }, {
+        "item" : "40.9",
+        "count" : "3"
+      }, {
+        "item" : "49.7",
+        "count" : "3"
+      }, {
+        "item" : "61.3",
+        "count" : "3"
+      } ],
+      "smallest" : "12.8",
+      "count" : "566",
+      "cardinality" : "274"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083927,
+    "name" : "Gr6-8 Grade Level Math %",
+    "dataTypeName" : "text",
+    "description" : "% of students at grade level, math, grades 6-8",
+    "fieldName" : "gr6_8_grade_level_math",
+    "position" : 43,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674802,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "122"
+      }, {
+        "item" : "44.2",
+        "count" : "7"
+      }, {
+        "item" : "43.6",
+        "count" : "6"
+      }, {
+        "item" : "36.8",
+        "count" : "5"
+      }, {
+        "item" : "33.3",
+        "count" : "5"
+      }, {
+        "item" : "45.5",
+        "count" : "4"
+      }, {
+        "item" : "31.9",
+        "count" : "4"
+      }, {
+        "item" : "48.8",
+        "count" : "4"
+      }, {
+        "item" : "24.8",
+        "count" : "3"
+      }, {
+        "item" : "35.8",
+        "count" : "3"
+      }, {
+        "item" : "37.7",
+        "count" : "3"
+      }, {
+        "item" : "15.7",
+        "count" : "3"
+      }, {
+        "item" : "22.1",
+        "count" : "3"
+      }, {
+        "item" : "0",
+        "count" : "3"
+      }, {
+        "item" : "72",
+        "count" : "3"
+      }, {
+        "item" : "46.7",
+        "count" : "3"
+      }, {
+        "item" : "37.6",
+        "count" : "3"
+      }, {
+        "item" : "39.2",
+        "count" : "3"
+      }, {
+        "item" : "26.9",
+        "count" : "3"
+      }, {
+        "item" : "55.2",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "cardinality" : "313"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083928,
+    "name" : "Gr6-8 Grade Level Read %",
+    "dataTypeName" : "text",
+    "description" : "% of students at grade level, reading, grades 6-8",
+    "fieldName" : "gr6_8_grade_level_read",
+    "position" : 44,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674803,
+    "width" : 185,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "121"
+      }, {
+        "item" : "50",
+        "count" : "4"
+      }, {
+        "item" : "21.6",
+        "count" : "4"
+      }, {
+        "item" : "25",
+        "count" : "4"
+      }, {
+        "item" : "26.8",
+        "count" : "4"
+      }, {
+        "item" : "34.7",
+        "count" : "4"
+      }, {
+        "item" : "17.1",
+        "count" : "4"
+      }, {
+        "item" : "39.7",
+        "count" : "3"
+      }, {
+        "item" : "34.2",
+        "count" : "3"
+      }, {
+        "item" : "29.6",
+        "count" : "3"
+      }, {
+        "item" : "33",
+        "count" : "3"
+      }, {
+        "item" : "22.1",
+        "count" : "3"
+      }, {
+        "item" : "28.4",
+        "count" : "3"
+      }, {
+        "item" : "29.2",
+        "count" : "3"
+      }, {
+        "item" : "44.2",
+        "count" : "3"
+      }, {
+        "item" : "45.5",
+        "count" : "3"
+      }, {
+        "item" : "30",
+        "count" : "3"
+      }, {
+        "item" : "26.5",
+        "count" : "3"
+      }, {
+        "item" : "27.3",
+        "count" : "3"
+      }, {
+        "item" : "31.3",
+        "count" : "3"
+      } ],
+      "smallest" : "100",
+      "count" : "566",
+      "cardinality" : "313"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083929,
+    "name" : "Gr6-8 Keep Pace Math%",
+    "dataTypeName" : "text",
+    "description" : "% of students meeting growth targets, math, grades 6-8",
+    "fieldName" : "gr6_8_keep_pace_math",
+    "position" : 45,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674804,
+    "width" : 181,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "122"
+      }, {
+        "item" : "56.3",
+        "count" : "8"
+      }, {
+        "item" : "51.3",
+        "count" : "6"
+      }, {
+        "item" : "57.5",
+        "count" : "5"
+      }, {
+        "item" : "61",
+        "count" : "5"
+      }, {
+        "item" : "50",
+        "count" : "5"
+      }, {
+        "item" : "57",
+        "count" : "5"
+      }, {
+        "item" : "57.8",
+        "count" : "4"
+      }, {
+        "item" : "54.5",
+        "count" : "4"
+      }, {
+        "item" : "45.1",
+        "count" : "4"
+      }, {
+        "item" : "49.1",
+        "count" : "4"
+      }, {
+        "item" : "57.3",
+        "count" : "4"
+      }, {
+        "item" : "57.6",
+        "count" : "4"
+      }, {
+        "item" : "56.6",
+        "count" : "4"
+      }, {
+        "item" : "64.8",
+        "count" : "4"
+      }, {
+        "item" : "48.1",
+        "count" : "3"
+      }, {
+        "item" : "54.8",
+        "count" : "3"
+      }, {
+        "item" : "55.3",
+        "count" : "3"
+      }, {
+        "item" : "56.9",
+        "count" : "3"
+      }, {
+        "item" : "60.5",
+        "count" : "3"
+      } ],
+      "smallest" : "22.4",
+      "count" : "566",
+      "cardinality" : "287"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083930,
+    "name" : "Gr6-8 Keep Pace Read %",
+    "dataTypeName" : "text",
+    "description" : "% of students meeting growth targets, reading, grades 6-8",
+    "fieldName" : "gr6_8_keep_pace_read",
+    "position" : 46,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674805,
+    "width" : 179,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "121"
+      }, {
+        "item" : "50",
+        "count" : "8"
+      }, {
+        "item" : "51.2",
+        "count" : "6"
+      }, {
+        "item" : "60.7",
+        "count" : "5"
+      }, {
+        "item" : "50.8",
+        "count" : "5"
+      }, {
+        "item" : "51",
+        "count" : "5"
+      }, {
+        "item" : "54.9",
+        "count" : "5"
+      }, {
+        "item" : "58.7",
+        "count" : "5"
+      }, {
+        "item" : "59.8",
+        "count" : "5"
+      }, {
+        "item" : "60",
+        "count" : "4"
+      }, {
+        "item" : "52.8",
+        "count" : "4"
+      }, {
+        "item" : "57.6",
+        "count" : "4"
+      }, {
+        "item" : "51.1",
+        "count" : "4"
+      }, {
+        "item" : "51.3",
+        "count" : "4"
+      }, {
+        "item" : "54.3",
+        "count" : "4"
+      }, {
+        "item" : "61.3",
+        "count" : "4"
+      }, {
+        "item" : "55.1",
+        "count" : "4"
+      }, {
+        "item" : "38.8",
+        "count" : "4"
+      }, {
+        "item" : "54.2",
+        "count" : "4"
+      }, {
+        "item" : "53.6",
+        "count" : "3"
+      } ],
+      "smallest" : "20.2",
+      "count" : "566",
+      "cardinality" : "256"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083931,
+    "name" : "Gr-8 Explore Math %",
+    "dataTypeName" : "text",
+    "description" : "% of students at college readiness benchmark, math",
+    "fieldName" : "gr_8_explore_math",
+    "position" : 47,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674806,
+    "width" : 154,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "141"
+      }, {
+        "item" : "0",
+        "count" : "30"
+      }, {
+        "item" : "12.5",
+        "count" : "8"
+      }, {
+        "item" : "3.6",
+        "count" : "8"
+      }, {
+        "item" : "7.7",
+        "count" : "8"
+      }, {
+        "item" : "9.1",
+        "count" : "8"
+      }, {
+        "item" : "14.3",
+        "count" : "7"
+      }, {
+        "item" : "7.5",
+        "count" : "6"
+      }, {
+        "item" : "11.1",
+        "count" : "5"
+      }, {
+        "item" : "6.3",
+        "count" : "5"
+      }, {
+        "item" : "10",
+        "count" : "5"
+      }, {
+        "item" : "4.5",
+        "count" : "5"
+      }, {
+        "item" : "9.2",
+        "count" : "4"
+      }, {
+        "item" : "12.1",
+        "count" : "4"
+      }, {
+        "item" : "4.3",
+        "count" : "4"
+      }, {
+        "item" : "8",
+        "count" : "4"
+      }, {
+        "item" : "4",
+        "count" : "4"
+      }, {
+        "item" : "16.7",
+        "count" : "4"
+      }, {
+        "item" : "3.4",
+        "count" : "4"
+      }, {
+        "item" : "10.2",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "cardinality" : "223"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083932,
+    "name" : "Gr-8 Explore Read %",
+    "dataTypeName" : "text",
+    "description" : " % of students at college readiness benchmark, reading ",
+    "fieldName" : "gr_8_explore_read",
+    "position" : 48,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674807,
+    "width" : 152,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "141"
+      }, {
+        "item" : "25",
+        "count" : "8"
+      }, {
+        "item" : "12.5",
+        "count" : "8"
+      }, {
+        "item" : "33.3",
+        "count" : "7"
+      }, {
+        "item" : "20",
+        "count" : "7"
+      }, {
+        "item" : "11.5",
+        "count" : "5"
+      }, {
+        "item" : "28.6",
+        "count" : "5"
+      }, {
+        "item" : "6.9",
+        "count" : "5"
+      }, {
+        "item" : "37.5",
+        "count" : "5"
+      }, {
+        "item" : "0",
+        "count" : "5"
+      }, {
+        "item" : "16.7",
+        "count" : "5"
+      }, {
+        "item" : "14.8",
+        "count" : "4"
+      }, {
+        "item" : "18.2",
+        "count" : "4"
+      }, {
+        "item" : "31.4",
+        "count" : "4"
+      }, {
+        "item" : "5.3",
+        "count" : "4"
+      }, {
+        "item" : "11.1",
+        "count" : "4"
+      }, {
+        "item" : "10.7",
+        "count" : "3"
+      }, {
+        "item" : "13.6",
+        "count" : "3"
+      }, {
+        "item" : "30",
+        "count" : "3"
+      }, {
+        "item" : "27.7",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "cardinality" : "262"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083933,
+    "name" : "ISAT Exceeding Math %",
+    "dataTypeName" : "number",
+    "description" : "% of students exceeding on ISAT, math",
+    "fieldName" : "isat_exceeding_math_",
+    "position" : 49,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674808,
+    "width" : 171,
+    "cachedContents" : {
+      "largest" : "100",
+      "non_null" : "476",
+      "average" : "20.35630252100840",
+      "null" : "90",
+      "top" : [ {
+        "item" : "22",
+        "count" : "6"
+      }, {
+        "item" : "7.9",
+        "count" : "6"
+      }, {
+        "item" : "9.4",
+        "count" : "5"
+      }, {
+        "item" : "7.6",
+        "count" : "5"
+      }, {
+        "item" : "9.8",
+        "count" : "5"
+      }, {
+        "item" : "4.8",
+        "count" : "4"
+      }, {
+        "item" : "9.1",
+        "count" : "4"
+      }, {
+        "item" : "15.5",
+        "count" : "4"
+      }, {
+        "item" : "8.9",
+        "count" : "4"
+      }, {
+        "item" : "8.2",
+        "count" : "4"
+      }, {
+        "item" : "5",
+        "count" : "4"
+      }, {
+        "item" : "24.2",
+        "count" : "4"
+      }, {
+        "item" : "11.3",
+        "count" : "4"
+      }, {
+        "item" : "17.1",
+        "count" : "4"
+      }, {
+        "item" : "4",
+        "count" : "3"
+      }, {
+        "item" : "27.5",
+        "count" : "3"
+      }, {
+        "item" : "7.8",
+        "count" : "3"
+      }, {
+        "item" : "18",
+        "count" : "3"
+      }, {
+        "item" : "17.4",
+        "count" : "3"
+      }, {
+        "item" : "23.1",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "sum" : "9689.6",
+      "cardinality" : "287"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083934,
+    "name" : "ISAT Exceeding Reading % ",
+    "dataTypeName" : "number",
+    "description" : "% of students exceeding on ISAT, reading",
+    "fieldName" : "isat_exceeding_reading_",
+    "position" : 50,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674809,
+    "width" : 192,
+    "cachedContents" : {
+      "largest" : "100",
+      "non_null" : "476",
+      "average" : "15.66701680672269",
+      "null" : "90",
+      "top" : [ {
+        "item" : "5.7",
+        "count" : "9"
+      }, {
+        "item" : "11",
+        "count" : "7"
+      }, {
+        "item" : "5.6",
+        "count" : "7"
+      }, {
+        "item" : "5.8",
+        "count" : "5"
+      }, {
+        "item" : "9.6",
+        "count" : "5"
+      }, {
+        "item" : "4.6",
+        "count" : "5"
+      }, {
+        "item" : "15.6",
+        "count" : "5"
+      }, {
+        "item" : "5.9",
+        "count" : "5"
+      }, {
+        "item" : "4.3",
+        "count" : "5"
+      }, {
+        "item" : "4",
+        "count" : "5"
+      }, {
+        "item" : "7.5",
+        "count" : "5"
+      }, {
+        "item" : "3.2",
+        "count" : "5"
+      }, {
+        "item" : "7.8",
+        "count" : "5"
+      }, {
+        "item" : "0",
+        "count" : "4"
+      }, {
+        "item" : "11.4",
+        "count" : "4"
+      }, {
+        "item" : "6.8",
+        "count" : "4"
+      }, {
+        "item" : "21.3",
+        "count" : "4"
+      }, {
+        "item" : "8.4",
+        "count" : "4"
+      }, {
+        "item" : "8.2",
+        "count" : "4"
+      }, {
+        "item" : "6.9",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "sum" : "7457.5",
+      "cardinality" : "253"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083935,
+    "name" : "ISAT Value Add Math",
+    "dataTypeName" : "number",
+    "description" : " ISAT value-add value, math",
+    "fieldName" : "isat_value_add_math",
+    "position" : 51,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674810,
+    "width" : 178,
+    "cachedContents" : {
+      "largest" : "3.6",
+      "non_null" : "468",
+      "average" : "0.06858974358974359",
+      "null" : "98",
+      "top" : [ {
+        "item" : "-0.3",
+        "count" : "24"
+      }, {
+        "item" : "0.7",
+        "count" : "24"
+      }, {
+        "item" : "0.2",
+        "count" : "23"
+      }, {
+        "item" : "-0.2",
+        "count" : "23"
+      }, {
+        "item" : "0.4",
+        "count" : "21"
+      }, {
+        "item" : "-0.8",
+        "count" : "19"
+      }, {
+        "item" : "-0.4",
+        "count" : "19"
+      }, {
+        "item" : "0.5",
+        "count" : "18"
+      }, {
+        "item" : "0.3",
+        "count" : "17"
+      }, {
+        "item" : "0",
+        "count" : "17"
+      }, {
+        "item" : "1",
+        "count" : "16"
+      }, {
+        "item" : "-0.5",
+        "count" : "15"
+      }, {
+        "item" : "-0.6",
+        "count" : "14"
+      }, {
+        "item" : "-0.7",
+        "count" : "14"
+      }, {
+        "item" : "0.6",
+        "count" : "14"
+      }, {
+        "item" : "0.1",
+        "count" : "13"
+      }, {
+        "item" : "-0.1",
+        "count" : "13"
+      }, {
+        "item" : "1.1",
+        "count" : "13"
+      }, {
+        "item" : "0.9",
+        "count" : "12"
+      }, {
+        "item" : "-1.1",
+        "count" : "11"
+      } ],
+      "smallest" : "-3.5",
+      "count" : "566",
+      "sum" : "32.1",
+      "cardinality" : "56"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083936,
+    "name" : "ISAT Value Add Read",
+    "dataTypeName" : "number",
+    "description" : " ISAT value-add value, reading",
+    "fieldName" : "isat_value_add_read",
+    "position" : 52,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674811,
+    "width" : 168,
+    "cachedContents" : {
+      "largest" : "4.9",
+      "non_null" : "468",
+      "average" : "0.02264957264957265",
+      "null" : "98",
+      "top" : [ {
+        "item" : "-0.2",
+        "count" : "22"
+      }, {
+        "item" : "0",
+        "count" : "21"
+      }, {
+        "item" : "0.3",
+        "count" : "21"
+      }, {
+        "item" : "0.1",
+        "count" : "20"
+      }, {
+        "item" : "0.5",
+        "count" : "20"
+      }, {
+        "item" : "-0.8",
+        "count" : "19"
+      }, {
+        "item" : "-0.4",
+        "count" : "19"
+      }, {
+        "item" : "-0.1",
+        "count" : "18"
+      }, {
+        "item" : "-0.6",
+        "count" : "18"
+      }, {
+        "item" : "-0.3",
+        "count" : "18"
+      }, {
+        "item" : "0.2",
+        "count" : "18"
+      }, {
+        "item" : "0.7",
+        "count" : "17"
+      }, {
+        "item" : "0.9",
+        "count" : "16"
+      }, {
+        "item" : "0.6",
+        "count" : "14"
+      }, {
+        "item" : "-0.5",
+        "count" : "14"
+      }, {
+        "item" : "1",
+        "count" : "14"
+      }, {
+        "item" : "0.4",
+        "count" : "13"
+      }, {
+        "item" : "-0.7",
+        "count" : "12"
+      }, {
+        "item" : "-1",
+        "count" : "12"
+      }, {
+        "item" : "-1.2",
+        "count" : "10"
+      } ],
+      "smallest" : "-5",
+      "count" : "566",
+      "sum" : "10.6",
+      "cardinality" : "59"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083937,
+    "name" : "ISAT Value Add Color Math",
+    "dataTypeName" : "text",
+    "description" : "ISAT value-add color, math",
+    "fieldName" : "isat_value_add_color_math",
+    "position" : 53,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674812,
+    "width" : 198,
+    "cachedContents" : {
+      "largest" : "Yellow",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Yellow",
+        "count" : "214"
+      }, {
+        "item" : "Green",
+        "count" : "136"
+      }, {
+        "item" : "Red",
+        "count" : "118"
+      }, {
+        "item" : "NDA",
+        "count" : "98"
+      } ],
+      "smallest" : "Green",
+      "count" : "566",
+      "cardinality" : "4"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083938,
+    "name" : "ISAT Value Add Color Read",
+    "dataTypeName" : "text",
+    "description" : "ISAT value-add color, reading",
+    "fieldName" : "isat_value_add_color_read",
+    "position" : 54,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674813,
+    "width" : 204,
+    "cachedContents" : {
+      "largest" : "Yellow",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Yellow",
+        "count" : "289"
+      }, {
+        "item" : "NDA",
+        "count" : "98"
+      }, {
+        "item" : "Green",
+        "count" : "90"
+      }, {
+        "item" : "Red",
+        "count" : "89"
+      } ],
+      "smallest" : "Green",
+      "count" : "566",
+      "cardinality" : "4"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083939,
+    "name" : "Students Taking  Algebra %",
+    "dataTypeName" : "text",
+    "description" : "% of students taking algebra",
+    "fieldName" : "students_taking_algebra",
+    "position" : 55,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674814,
+    "width" : 183,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "408"
+      }, {
+        "item" : "50",
+        "count" : "4"
+      }, {
+        "item" : "28.8",
+        "count" : "3"
+      }, {
+        "item" : "48.1",
+        "count" : "3"
+      }, {
+        "item" : "100",
+        "count" : "3"
+      }, {
+        "item" : "30.8",
+        "count" : "3"
+      }, {
+        "item" : "42.2",
+        "count" : "2"
+      }, {
+        "item" : "10.5",
+        "count" : "2"
+      }, {
+        "item" : "20.9",
+        "count" : "2"
+      }, {
+        "item" : "44.6",
+        "count" : "2"
+      }, {
+        "item" : "33.3",
+        "count" : "2"
+      }, {
+        "item" : "14",
+        "count" : "2"
+      }, {
+        "item" : "25",
+        "count" : "2"
+      }, {
+        "item" : "16.5",
+        "count" : "2"
+      }, {
+        "item" : "43.1",
+        "count" : "2"
+      }, {
+        "item" : "19.1",
+        "count" : "2"
+      }, {
+        "item" : "36.8",
+        "count" : "2"
+      }, {
+        "item" : "35.7",
+        "count" : "2"
+      }, {
+        "item" : "27.5",
+        "count" : "2"
+      }, {
+        "item" : "37.3",
+        "count" : "2"
+      } ],
+      "smallest" : "100",
+      "count" : "566",
+      "cardinality" : "133"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083940,
+    "name" : "Students Passing  Algebra %",
+    "dataTypeName" : "text",
+    "description" : "% of students passing algebra",
+    "fieldName" : "students_passing_algebra",
+    "position" : 56,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674815,
+    "width" : 192,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "436"
+      }, {
+        "item" : "50",
+        "count" : "7"
+      }, {
+        "item" : "100",
+        "count" : "6"
+      }, {
+        "item" : "80",
+        "count" : "3"
+      }, {
+        "item" : "53.3",
+        "count" : "3"
+      }, {
+        "item" : "45.5",
+        "count" : "3"
+      }, {
+        "item" : "25",
+        "count" : "3"
+      }, {
+        "item" : "36.4",
+        "count" : "2"
+      }, {
+        "item" : "66.7",
+        "count" : "2"
+      }, {
+        "item" : "44.4",
+        "count" : "2"
+      }, {
+        "item" : "78.9",
+        "count" : "2"
+      }, {
+        "item" : "70.6",
+        "count" : "2"
+      }, {
+        "item" : "42.9",
+        "count" : "2"
+      }, {
+        "item" : "52.9",
+        "count" : "2"
+      }, {
+        "item" : "84.6",
+        "count" : "2"
+      }, {
+        "item" : "83.3",
+        "count" : "2"
+      }, {
+        "item" : "56.3",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "3.8",
+        "count" : "2"
+      }, {
+        "item" : "31.8",
+        "count" : "2"
+      } ],
+      "smallest" : "100",
+      "count" : "566",
+      "cardinality" : "94"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083941,
+    "name" : "9th Grade EXPLORE (2009) ",
+    "dataTypeName" : "text",
+    "description" : "Average EXPLORE score, 9th graders tested in fall 2009. Test taken in 8th and 9th grades and provides baseline information \nabout students’ college readiness; helps prepare students for their high school \ncoursework and their post-high school choices.",
+    "fieldName" : "_th_grade_explore_2009_",
+    "position" : 57,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674816,
+    "width" : 186,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "477"
+      }, {
+        "item" : "12",
+        "count" : "6"
+      }, {
+        "item" : "13",
+        "count" : "5"
+      }, {
+        "item" : "12.8",
+        "count" : "5"
+      }, {
+        "item" : "11.5",
+        "count" : "4"
+      }, {
+        "item" : "12.6",
+        "count" : "4"
+      }, {
+        "item" : "14.8",
+        "count" : "3"
+      }, {
+        "item" : "11.6",
+        "count" : "3"
+      }, {
+        "item" : "11.7",
+        "count" : "3"
+      }, {
+        "item" : "14.3",
+        "count" : "3"
+      }, {
+        "item" : "14.5",
+        "count" : "3"
+      }, {
+        "item" : "13.4",
+        "count" : "3"
+      }, {
+        "item" : "14.6",
+        "count" : "3"
+      }, {
+        "item" : "14.7",
+        "count" : "3"
+      }, {
+        "item" : "12.2",
+        "count" : "2"
+      }, {
+        "item" : "13.2",
+        "count" : "2"
+      }, {
+        "item" : "16.1",
+        "count" : "2"
+      }, {
+        "item" : "12.5",
+        "count" : "2"
+      }, {
+        "item" : "13.6",
+        "count" : "2"
+      }, {
+        "item" : "14",
+        "count" : "2"
+      } ],
+      "smallest" : "11.5",
+      "count" : "566",
+      "cardinality" : "45"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083942,
+    "name" : "9th Grade EXPLORE (2010) ",
+    "dataTypeName" : "text",
+    "description" : "Average EXPLORE score, 9th graders tested in fall 2010. Test taken in 8th and 9th grades and provides baseline information \nabout students’ college readiness; helps prepare students for their high school \ncoursework and their post-high school choices.",
+    "fieldName" : "_th_grade_explore_2010_",
+    "position" : 58,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674817,
+    "width" : 194,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "478"
+      }, {
+        "item" : "12",
+        "count" : "5"
+      }, {
+        "item" : "12.8",
+        "count" : "4"
+      }, {
+        "item" : "14.4",
+        "count" : "3"
+      }, {
+        "item" : "13.8",
+        "count" : "3"
+      }, {
+        "item" : "13",
+        "count" : "3"
+      }, {
+        "item" : "12.9",
+        "count" : "3"
+      }, {
+        "item" : "13.9",
+        "count" : "3"
+      }, {
+        "item" : "11.9",
+        "count" : "3"
+      }, {
+        "item" : "14.2",
+        "count" : "3"
+      }, {
+        "item" : "13.4",
+        "count" : "3"
+      }, {
+        "item" : "12.3",
+        "count" : "3"
+      }, {
+        "item" : "15.1",
+        "count" : "3"
+      }, {
+        "item" : "12.7",
+        "count" : "2"
+      }, {
+        "item" : "12.1",
+        "count" : "2"
+      }, {
+        "item" : "13.3",
+        "count" : "2"
+      }, {
+        "item" : "15.7",
+        "count" : "2"
+      }, {
+        "item" : "14.1",
+        "count" : "2"
+      }, {
+        "item" : "12.5",
+        "count" : "2"
+      }, {
+        "item" : "12.4",
+        "count" : "2"
+      } ],
+      "smallest" : "11",
+      "count" : "566",
+      "cardinality" : "51"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083943,
+    "name" : "10th Grade PLAN (2009) ",
+    "dataTypeName" : "text",
+    "description" : "Average PLAN score, 10th graders tested fall 2009; serves as the midpoint check of academic \nprogress in high school; similar to ACT",
+    "fieldName" : "_th_grade_plan_2009_",
+    "position" : 59,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674818,
+    "width" : 190,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "484"
+      }, {
+        "item" : "14.3",
+        "count" : "7"
+      }, {
+        "item" : "13.8",
+        "count" : "6"
+      }, {
+        "item" : "14.1",
+        "count" : "4"
+      }, {
+        "item" : "14.4",
+        "count" : "4"
+      }, {
+        "item" : "15.9",
+        "count" : "3"
+      }, {
+        "item" : "14.2",
+        "count" : "3"
+      }, {
+        "item" : "13.1",
+        "count" : "3"
+      }, {
+        "item" : "15.3",
+        "count" : "3"
+      }, {
+        "item" : "13.6",
+        "count" : "3"
+      }, {
+        "item" : "12.9",
+        "count" : "3"
+      }, {
+        "item" : "14.6",
+        "count" : "2"
+      }, {
+        "item" : "13.9",
+        "count" : "2"
+      }, {
+        "item" : "13.4",
+        "count" : "2"
+      }, {
+        "item" : "15.6",
+        "count" : "2"
+      }, {
+        "item" : "15.1",
+        "count" : "2"
+      }, {
+        "item" : "16.3",
+        "count" : "2"
+      }, {
+        "item" : "14.9",
+        "count" : "2"
+      }, {
+        "item" : "15",
+        "count" : "2"
+      }, {
+        "item" : "13",
+        "count" : "2"
+      } ],
+      "smallest" : "12.7",
+      "count" : "566",
+      "cardinality" : "45"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083944,
+    "name" : "10th Grade PLAN (2010) ",
+    "dataTypeName" : "text",
+    "description" : "Average PLAN score, 10th graders tested fall 2010; serves as the midpoint check of academic \nprogress in high school; similar to ACT",
+    "fieldName" : "_th_grade_plan_2010_",
+    "position" : 60,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674819,
+    "width" : 185,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "479"
+      }, {
+        "item" : "12.9",
+        "count" : "5"
+      }, {
+        "item" : "14.1",
+        "count" : "5"
+      }, {
+        "item" : "13.9",
+        "count" : "4"
+      }, {
+        "item" : "13.3",
+        "count" : "4"
+      }, {
+        "item" : "13.6",
+        "count" : "4"
+      }, {
+        "item" : "13.2",
+        "count" : "3"
+      }, {
+        "item" : "14",
+        "count" : "3"
+      }, {
+        "item" : "15.9",
+        "count" : "3"
+      }, {
+        "item" : "13.5",
+        "count" : "3"
+      }, {
+        "item" : "16",
+        "count" : "3"
+      }, {
+        "item" : "19",
+        "count" : "2"
+      }, {
+        "item" : "14.8",
+        "count" : "2"
+      }, {
+        "item" : "13.8",
+        "count" : "2"
+      }, {
+        "item" : "15.6",
+        "count" : "2"
+      }, {
+        "item" : "13.7",
+        "count" : "2"
+      }, {
+        "item" : "14.3",
+        "count" : "2"
+      }, {
+        "item" : "15.3",
+        "count" : "2"
+      }, {
+        "item" : "13.1",
+        "count" : "2"
+      }, {
+        "item" : "14.5",
+        "count" : "2"
+      } ],
+      "smallest" : "12.4",
+      "count" : "566",
+      "cardinality" : "49"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083945,
+    "name" : "Net Change EXPLORE and PLAN",
+    "dataTypeName" : "text",
+    "description" : "Difference between Grade 9 Explore (2009) and Grade 10 Plan (2010)",
+    "fieldName" : "net_change_explore_and_plan",
+    "position" : 61,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674820,
+    "width" : 233,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "479"
+      }, {
+        "item" : "1.3",
+        "count" : "14"
+      }, {
+        "item" : "0.9",
+        "count" : "10"
+      }, {
+        "item" : "1.1",
+        "count" : "8"
+      }, {
+        "item" : "1.2",
+        "count" : "8"
+      }, {
+        "item" : "1",
+        "count" : "8"
+      }, {
+        "item" : "0.7",
+        "count" : "7"
+      }, {
+        "item" : "0.8",
+        "count" : "7"
+      }, {
+        "item" : "1.6",
+        "count" : "5"
+      }, {
+        "item" : "1.4",
+        "count" : "5"
+      }, {
+        "item" : "0.5",
+        "count" : "4"
+      }, {
+        "item" : "1.5",
+        "count" : "4"
+      }, {
+        "item" : "0.4",
+        "count" : "3"
+      }, {
+        "item" : "2",
+        "count" : "2"
+      }, {
+        "item" : "2.3",
+        "count" : "1"
+      }, {
+        "item" : "0.6",
+        "count" : "1"
+      } ],
+      "smallest" : "0.4",
+      "count" : "566",
+      "cardinality" : "16"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083946,
+    "name" : "11th Grade Average ACT (2011) ",
+    "dataTypeName" : "text",
+    "description" : "Average ACT score, 11th graders who tested in fall 2011; measures high school students’ general \neducational development and their ability to complete college level work; \nadministered as part of the Prairie State Achievement Exam (PSAE).",
+    "fieldName" : "_th_grade_average_act_2011_",
+    "position" : 62,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674821,
+    "width" : 224,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "483"
+      }, {
+        "item" : "15.6",
+        "count" : "4"
+      }, {
+        "item" : "14",
+        "count" : "4"
+      }, {
+        "item" : "14.4",
+        "count" : "4"
+      }, {
+        "item" : "14.8",
+        "count" : "3"
+      }, {
+        "item" : "14.7",
+        "count" : "3"
+      }, {
+        "item" : "15.8",
+        "count" : "3"
+      }, {
+        "item" : "15.7",
+        "count" : "3"
+      }, {
+        "item" : "15.4",
+        "count" : "3"
+      }, {
+        "item" : "16.9",
+        "count" : "3"
+      }, {
+        "item" : "15",
+        "count" : "2"
+      }, {
+        "item" : "16.2",
+        "count" : "2"
+      }, {
+        "item" : "17.9",
+        "count" : "2"
+      }, {
+        "item" : "15.2",
+        "count" : "2"
+      }, {
+        "item" : "17.8",
+        "count" : "2"
+      }, {
+        "item" : "14.9",
+        "count" : "2"
+      }, {
+        "item" : "14.3",
+        "count" : "2"
+      }, {
+        "item" : "15.3",
+        "count" : "2"
+      }, {
+        "item" : "20.4",
+        "count" : "2"
+      }, {
+        "item" : "14.1",
+        "count" : "2"
+      } ],
+      "smallest" : "13.5",
+      "count" : "566",
+      "cardinality" : "53"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083947,
+    "name" : "Net Change PLAN and ACT",
+    "dataTypeName" : "text",
+    "description" : "Difference between Grade 10 Plan (2009) and Grade 11 ACT (2011)",
+    "fieldName" : "net_change_plan_and_act",
+    "position" : 63,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674822,
+    "width" : 199,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "484"
+      }, {
+        "item" : "1.3",
+        "count" : "9"
+      }, {
+        "item" : "1.2",
+        "count" : "9"
+      }, {
+        "item" : "0.9",
+        "count" : "5"
+      }, {
+        "item" : "1.6",
+        "count" : "5"
+      }, {
+        "item" : "0.8",
+        "count" : "4"
+      }, {
+        "item" : "2",
+        "count" : "4"
+      }, {
+        "item" : "1.1",
+        "count" : "4"
+      }, {
+        "item" : "1.4",
+        "count" : "4"
+      }, {
+        "item" : "1",
+        "count" : "4"
+      }, {
+        "item" : "3.5",
+        "count" : "3"
+      }, {
+        "item" : "0.6",
+        "count" : "3"
+      }, {
+        "item" : "2.2",
+        "count" : "3"
+      }, {
+        "item" : "1.8",
+        "count" : "3"
+      }, {
+        "item" : "3.1",
+        "count" : "2"
+      }, {
+        "item" : "1.5",
+        "count" : "2"
+      }, {
+        "item" : "2.3",
+        "count" : "2"
+      }, {
+        "item" : "1.7",
+        "count" : "2"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "0.5",
+        "count" : "2"
+      } ],
+      "smallest" : "0.1",
+      "count" : "566",
+      "cardinality" : "30"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083948,
+    "name" : "College Eligibility %",
+    "dataTypeName" : "text",
+    "description" : "% of graduates eligible for a selective four-year college",
+    "fieldName" : "college_eligibility_",
+    "position" : 64,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674823,
+    "width" : 147,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "480"
+      }, {
+        "item" : "16.7",
+        "count" : "3"
+      }, {
+        "item" : "14.8",
+        "count" : "3"
+      }, {
+        "item" : "12.5",
+        "count" : "2"
+      }, {
+        "item" : "5.9",
+        "count" : "2"
+      }, {
+        "item" : "24.4",
+        "count" : "2"
+      }, {
+        "item" : "7.9",
+        "count" : "2"
+      }, {
+        "item" : "12.2",
+        "count" : "2"
+      }, {
+        "item" : "16.3",
+        "count" : "1"
+      }, {
+        "item" : "66.7",
+        "count" : "1"
+      }, {
+        "item" : "3.7",
+        "count" : "1"
+      }, {
+        "item" : "5.5",
+        "count" : "1"
+      }, {
+        "item" : "6.9",
+        "count" : "1"
+      }, {
+        "item" : "2.5",
+        "count" : "1"
+      }, {
+        "item" : "6.5",
+        "count" : "1"
+      }, {
+        "item" : "2.9",
+        "count" : "1"
+      }, {
+        "item" : "19.6",
+        "count" : "1"
+      }, {
+        "item" : "22.9",
+        "count" : "1"
+      }, {
+        "item" : "10.6",
+        "count" : "1"
+      }, {
+        "item" : "33.9",
+        "count" : "1"
+      } ],
+      "smallest" : "10.5",
+      "count" : "566",
+      "cardinality" : "78"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083949,
+    "name" : "Graduation Rate %",
+    "dataTypeName" : "text",
+    "description" : "% of students who have graduated within five years",
+    "fieldName" : "graduation_rate_",
+    "position" : 65,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674824,
+    "width" : 140,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "487"
+      }, {
+        "item" : "52.8",
+        "count" : "2"
+      }, {
+        "item" : "56.2",
+        "count" : "2"
+      }, {
+        "item" : "78.7",
+        "count" : "2"
+      }, {
+        "item" : "67.4",
+        "count" : "2"
+      }, {
+        "item" : "49.5",
+        "count" : "2"
+      }, {
+        "item" : "73.7",
+        "count" : "1"
+      }, {
+        "item" : "88.1",
+        "count" : "1"
+      }, {
+        "item" : "69.5",
+        "count" : "1"
+      }, {
+        "item" : "64.6",
+        "count" : "1"
+      }, {
+        "item" : "71.7",
+        "count" : "1"
+      }, {
+        "item" : "65.3",
+        "count" : "1"
+      }, {
+        "item" : "42.8",
+        "count" : "1"
+      }, {
+        "item" : "69.4",
+        "count" : "1"
+      }, {
+        "item" : "0",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "33.7",
+        "count" : "1"
+      }, {
+        "item" : "40.1",
+        "count" : "1"
+      }, {
+        "item" : "47.9",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "566",
+      "cardinality" : "75"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083950,
+    "name" : "College Enrollment Rate %",
+    "dataTypeName" : "text",
+    "description" : "% of students enrolled in college",
+    "fieldName" : "college_enrollment_rate",
+    "position" : 66,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674825,
+    "width" : 178,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "489"
+      }, {
+        "item" : "51.3",
+        "count" : "3"
+      }, {
+        "item" : "64.2",
+        "count" : "2"
+      }, {
+        "item" : "55.7",
+        "count" : "2"
+      }, {
+        "item" : "51.9",
+        "count" : "2"
+      }, {
+        "item" : "40.3",
+        "count" : "2"
+      }, {
+        "item" : "57.4",
+        "count" : "2"
+      }, {
+        "item" : "78.5",
+        "count" : "2"
+      }, {
+        "item" : "46.4",
+        "count" : "1"
+      }, {
+        "item" : "57.6",
+        "count" : "1"
+      }, {
+        "item" : "48.1",
+        "count" : "1"
+      }, {
+        "item" : "52.4",
+        "count" : "1"
+      }, {
+        "item" : "87.9",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "63.5",
+        "count" : "1"
+      }, {
+        "item" : "58.5",
+        "count" : "1"
+      }, {
+        "item" : "68.8",
+        "count" : "1"
+      }, {
+        "item" : "42.9",
+        "count" : "1"
+      } ],
+      "smallest" : "31.3",
+      "count" : "566",
+      "cardinality" : "70"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083951,
+    "name" : "College Enrollment (number of students) ",
+    "dataTypeName" : "number",
+    "description" : "Number of students enrolled in college",
+    "fieldName" : "college_enrollment_number_of_students_",
+    "position" : 67,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674826,
+    "width" : 273,
+    "cachedContents" : {
+      "largest" : "4368",
+      "non_null" : "566",
+      "average" : "626.0530035335689",
+      "null" : "0",
+      "top" : [ {
+        "item" : "363",
+        "count" : "4"
+      }, {
+        "item" : "302",
+        "count" : "3"
+      }, {
+        "item" : "371",
+        "count" : "3"
+      }, {
+        "item" : "398",
+        "count" : "3"
+      }, {
+        "item" : "549",
+        "count" : "3"
+      }, {
+        "item" : "359",
+        "count" : "3"
+      }, {
+        "item" : "590",
+        "count" : "3"
+      }, {
+        "item" : "269",
+        "count" : "3"
+      }, {
+        "item" : "266",
+        "count" : "3"
+      }, {
+        "item" : "365",
+        "count" : "3"
+      }, {
+        "item" : "352",
+        "count" : "3"
+      }, {
+        "item" : "504",
+        "count" : "3"
+      }, {
+        "item" : "328",
+        "count" : "3"
+      }, {
+        "item" : "285",
+        "count" : "3"
+      }, {
+        "item" : "283",
+        "count" : "3"
+      }, {
+        "item" : "556",
+        "count" : "3"
+      }, {
+        "item" : "321",
+        "count" : "3"
+      }, {
+        "item" : "1139",
+        "count" : "3"
+      }, {
+        "item" : "558",
+        "count" : "2"
+      }, {
+        "item" : "254",
+        "count" : "2"
+      } ],
+      "smallest" : "21",
+      "count" : "566",
+      "sum" : "354346",
+      "cardinality" : "434"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083952,
+    "name" : "General Services Route ",
+    "dataTypeName" : "number",
+    "fieldName" : "general_services_route_",
+    "position" : 68,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674827,
+    "width" : 179,
+    "cachedContents" : {
+      "largest" : "49",
+      "non_null" : "566",
+      "average" : "39.08480565371025",
+      "null" : "0",
+      "top" : [ {
+        "item" : "36",
+        "count" : "34"
+      }, {
+        "item" : "45",
+        "count" : "34"
+      }, {
+        "item" : "44",
+        "count" : "31"
+      }, {
+        "item" : "37",
+        "count" : "31"
+      }, {
+        "item" : "49",
+        "count" : "30"
+      }, {
+        "item" : "39",
+        "count" : "30"
+      }, {
+        "item" : "31",
+        "count" : "29"
+      }, {
+        "item" : "32",
+        "count" : "29"
+      }, {
+        "item" : "46",
+        "count" : "29"
+      }, {
+        "item" : "30",
+        "count" : "28"
+      }, {
+        "item" : "43",
+        "count" : "28"
+      }, {
+        "item" : "34",
+        "count" : "28"
+      }, {
+        "item" : "48",
+        "count" : "28"
+      }, {
+        "item" : "40",
+        "count" : "27"
+      }, {
+        "item" : "47",
+        "count" : "27"
+      }, {
+        "item" : "42",
+        "count" : "27"
+      }, {
+        "item" : "33",
+        "count" : "26"
+      }, {
+        "item" : "35",
+        "count" : "26"
+      }, {
+        "item" : "29",
+        "count" : "23"
+      }, {
+        "item" : "38",
+        "count" : "21"
+      } ],
+      "smallest" : "29",
+      "count" : "566",
+      "sum" : "22122",
+      "cardinality" : "20"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083953,
+    "name" : "Freshman on Track Rate %",
+    "dataTypeName" : "text",
+    "fieldName" : "freshman_on_track_rate",
+    "position" : 69,
+    "renderTypeName" : "text",
+    "tableColumnId" : 1674828,
+    "width" : 188,
+    "cachedContents" : {
+      "largest" : "NDA",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NDA",
+        "count" : "479"
+      }, {
+        "item" : "90.7",
+        "count" : "3"
+      }, {
+        "item" : "87.4",
+        "count" : "2"
+      }, {
+        "item" : "68.6",
+        "count" : "2"
+      }, {
+        "item" : "71.1",
+        "count" : "2"
+      }, {
+        "item" : "40.9",
+        "count" : "2"
+      }, {
+        "item" : "70.3",
+        "count" : "2"
+      }, {
+        "item" : "92.8",
+        "count" : "2"
+      }, {
+        "item" : "88.1",
+        "count" : "2"
+      }, {
+        "item" : "65.3",
+        "count" : "1"
+      }, {
+        "item" : "76.8",
+        "count" : "1"
+      }, {
+        "item" : "76",
+        "count" : "1"
+      }, {
+        "item" : "78.6",
+        "count" : "1"
+      }, {
+        "item" : "56.9",
+        "count" : "1"
+      }, {
+        "item" : "63.5",
+        "count" : "1"
+      }, {
+        "item" : "77.3",
+        "count" : "1"
+      }, {
+        "item" : "96.7",
+        "count" : "1"
+      }, {
+        "item" : "68.5",
+        "count" : "1"
+      }, {
+        "item" : "79.5",
+        "count" : "1"
+      }, {
+        "item" : "76.2",
+        "count" : "1"
+      } ],
+      "smallest" : "32.1",
+      "count" : "566",
+      "cardinality" : "79"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 375083954,
+    "name" : "RCDTS Code",
+    "dataTypeName" : "number",
+    "description" : "Illinois State Board of Education Region County District Type Schools Codes (ISBE RCDTS codes)",
+    "fieldName" : "rcdts_code",
+    "position" : 70,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1712215,
+    "width" : 131,
+    "cachedContents" : {
+      "largest" : "150000000000000",
+      "non_null" : "566",
+      "average" : "150000000000000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "150000000000000",
+        "count" : "566"
+      } ],
+      "smallest" : "150000000000000",
+      "count" : "566",
+      "sum" : "84900000000000000",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083955,
+    "name" : "X_COORDINATE",
+    "dataTypeName" : "number",
+    "fieldName" : "x_coordinate",
+    "position" : 71,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674829,
+    "width" : 140,
+    "cachedContents" : {
+      "largest" : "1202811.36",
+      "non_null" : "566",
+      "average" : "1163015.922192580",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1147521.302",
+        "count" : "4"
+      }, {
+        "item" : "1139494.763",
+        "count" : "3"
+      }, {
+        "item" : "1165871.81",
+        "count" : "2"
+      }, {
+        "item" : "1186924.786",
+        "count" : "2"
+      }, {
+        "item" : "1177513.255",
+        "count" : "2"
+      }, {
+        "item" : "1159815.389",
+        "count" : "2"
+      }, {
+        "item" : "1135740.091",
+        "count" : "2"
+      }, {
+        "item" : "1178735.106",
+        "count" : "2"
+      }, {
+        "item" : "1148477.255",
+        "count" : "2"
+      }, {
+        "item" : "1158554.232",
+        "count" : "2"
+      }, {
+        "item" : "1153858.196",
+        "count" : "2"
+      }, {
+        "item" : "1176275.784",
+        "count" : "2"
+      }, {
+        "item" : "1157044.911",
+        "count" : "2"
+      }, {
+        "item" : "1165892.869",
+        "count" : "1"
+      }, {
+        "item" : "1181644.805",
+        "count" : "1"
+      }, {
+        "item" : "1175917.983",
+        "count" : "1"
+      }, {
+        "item" : "1164474.274",
+        "count" : "1"
+      }, {
+        "item" : "1158904.877",
+        "count" : "1"
+      }, {
+        "item" : "1179742.916",
+        "count" : "1"
+      }, {
+        "item" : "1151795.4",
+        "count" : "1"
+      } ],
+      "smallest" : "1118113.731",
+      "count" : "566",
+      "sum" : "658267011.961",
+      "cardinality" : "550"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083956,
+    "name" : "Y_COORDINATE",
+    "dataTypeName" : "number",
+    "fieldName" : "y_coordinate",
+    "position" : 72,
+    "renderTypeName" : "number",
+    "tableColumnId" : 1674830,
+    "width" : 156,
+    "cachedContents" : {
+      "largest" : "1950960.205",
+      "non_null" : "566",
+      "average" : "1885663.039001767",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1883405.128",
+        "count" : "4"
+      }, {
+        "item" : "1901274.258",
+        "count" : "3"
+      }, {
+        "item" : "1872170.444",
+        "count" : "2"
+      }, {
+        "item" : "1899102.492",
+        "count" : "2"
+      }, {
+        "item" : "1939308.369",
+        "count" : "2"
+      }, {
+        "item" : "1922002.941",
+        "count" : "2"
+      }, {
+        "item" : "1932691.891",
+        "count" : "2"
+      }, {
+        "item" : "1909250.021",
+        "count" : "2"
+      }, {
+        "item" : "1886545.486",
+        "count" : "2"
+      }, {
+        "item" : "1891003.441",
+        "count" : "2"
+      }, {
+        "item" : "1858826.102",
+        "count" : "2"
+      }, {
+        "item" : "1887895.675",
+        "count" : "2"
+      }, {
+        "item" : "1879229.78",
+        "count" : "2"
+      }, {
+        "item" : "1835867.534",
+        "count" : "1"
+      }, {
+        "item" : "1869433.427",
+        "count" : "1"
+      }, {
+        "item" : "1833818.906",
+        "count" : "1"
+      }, {
+        "item" : "1913569.392",
+        "count" : "1"
+      }, {
+        "item" : "1860550.724",
+        "count" : "1"
+      }, {
+        "item" : "1822184.059",
+        "count" : "1"
+      }, {
+        "item" : "1922284.759",
+        "count" : "1"
+      } ],
+      "smallest" : "1817242.153",
+      "count" : "566",
+      "sum" : "1067285280.075",
+      "cardinality" : "550"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 375083957,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "fieldName" : "latitude",
+    "position" : 73,
+    "renderTypeName" : "number",
+    "tableColumnId" : 3589916,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "42.02106425",
+      "non_null" : "566",
+      "average" : "41.84188965137809",
+      "null" : "0",
+      "top" : [ {
+        "item" : "41.83601953",
+        "count" : "4"
+      }, {
+        "item" : "41.88520477",
+        "count" : "3"
+      }, {
+        "item" : "41.80456384",
+        "count" : "2"
+      }, {
+        "item" : "41.87885054",
+        "count" : "2"
+      }, {
+        "item" : "41.94215439",
+        "count" : "2"
+      }, {
+        "item" : "41.94001885",
+        "count" : "2"
+      }, {
+        "item" : "41.90672216",
+        "count" : "2"
+      }, {
+        "item" : "41.84815451",
+        "count" : "2"
+      }, {
+        "item" : "41.82390751",
+        "count" : "2"
+      }, {
+        "item" : "41.85685194",
+        "count" : "2"
+      }, {
+        "item" : "41.9711433",
+        "count" : "2"
+      }, {
+        "item" : "41.84403809",
+        "count" : "2"
+      }, {
+        "item" : "41.98905063",
+        "count" : "2"
+      }, {
+        "item" : "41.76772772",
+        "count" : "2"
+      }, {
+        "item" : "41.9051367",
+        "count" : "1"
+      }, {
+        "item" : "41.94509808",
+        "count" : "1"
+      }, {
+        "item" : "41.87576191",
+        "count" : "1"
+      }, {
+        "item" : "41.9520147",
+        "count" : "1"
+      }, {
+        "item" : "41.79852501",
+        "count" : "1"
+      }, {
+        "item" : "41.82998962",
+        "count" : "1"
+      } ],
+      "smallest" : "41.65367428",
+      "count" : "566",
+      "sum" : "23682.50954268",
+      "cardinality" : "549"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083958,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "fieldName" : "longitude",
+    "position" : 74,
+    "renderTypeName" : "number",
+    "tableColumnId" : 3589917,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "-87.5330074",
+      "non_null" : "566",
+      "average" : "-87.67732257549470",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-87.73419465",
+        "count" : "4"
+      }, {
+        "item" : "-87.76321191",
+        "count" : "3"
+      }, {
+        "item" : "-87.62448408",
+        "count" : "2"
+      }, {
+        "item" : "-87.66526222",
+        "count" : "2"
+      }, {
+        "item" : "-87.69300325",
+        "count" : "2"
+      }, {
+        "item" : "-87.69912725",
+        "count" : "2"
+      }, {
+        "item" : "-87.68865058",
+        "count" : "2"
+      }, {
+        "item" : "-87.70962725",
+        "count" : "2"
+      }, {
+        "item" : "-87.59039017",
+        "count" : "2"
+      }, {
+        "item" : "-87.62859008",
+        "count" : "2"
+      }, {
+        "item" : "-87.73049117",
+        "count" : "2"
+      }, {
+        "item" : "-87.61978794",
+        "count" : "2"
+      }, {
+        "item" : "-87.77650575",
+        "count" : "2"
+      }, {
+        "item" : "-87.67373263",
+        "count" : "1"
+      }, {
+        "item" : "-87.706336",
+        "count" : "1"
+      }, {
+        "item" : "-87.70866954",
+        "count" : "1"
+      }, {
+        "item" : "-87.69750011",
+        "count" : "1"
+      }, {
+        "item" : "-87.6833397",
+        "count" : "1"
+      }, {
+        "item" : "-87.70325179",
+        "count" : "1"
+      }, {
+        "item" : "-87.67145551",
+        "count" : "1"
+      } ],
+      "smallest" : "-87.84105162",
+      "count" : "566",
+      "sum" : "-49625.36457773",
+      "cardinality" : "550"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083959,
+    "name" : "Community Area Number",
+    "dataTypeName" : "number",
+    "fieldName" : "community_area_number",
+    "position" : 75,
+    "renderTypeName" : "number",
+    "tableColumnId" : 3589932,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "77",
+      "non_null" : "566",
+      "average" : "37.70671378091873",
+      "null" : "0",
+      "top" : [ {
+        "item" : "25",
+        "count" : "23"
+      }, {
+        "item" : "30",
+        "count" : "22"
+      }, {
+        "item" : "24",
+        "count" : "20"
+      }, {
+        "item" : "68",
+        "count" : "17"
+      }, {
+        "item" : "29",
+        "count" : "16"
+      }, {
+        "item" : "28",
+        "count" : "16"
+      }, {
+        "item" : "23",
+        "count" : "13"
+      }, {
+        "item" : "61",
+        "count" : "13"
+      }, {
+        "item" : "49",
+        "count" : "13"
+      }, {
+        "item" : "27",
+        "count" : "13"
+      }, {
+        "item" : "67",
+        "count" : "13"
+      }, {
+        "item" : "19",
+        "count" : "12"
+      }, {
+        "item" : "22",
+        "count" : "11"
+      }, {
+        "item" : "35",
+        "count" : "11"
+      }, {
+        "item" : "6",
+        "count" : "11"
+      }, {
+        "item" : "31",
+        "count" : "11"
+      }, {
+        "item" : "63",
+        "count" : "10"
+      }, {
+        "item" : "71",
+        "count" : "10"
+      }, {
+        "item" : "69",
+        "count" : "10"
+      }, {
+        "item" : "53",
+        "count" : "10"
+      } ],
+      "smallest" : "1",
+      "count" : "566",
+      "sum" : "21342",
+      "cardinality" : "77"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083960,
+    "name" : "Community Area Name",
+    "dataTypeName" : "text",
+    "fieldName" : "community_area_name",
+    "position" : 76,
+    "renderTypeName" : "text",
+    "tableColumnId" : 3589933,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "WOODLAWN",
+      "non_null" : "566",
+      "null" : "0",
+      "top" : [ {
+        "item" : "AUSTIN",
+        "count" : "23"
+      }, {
+        "item" : "SOUTH LAWNDALE",
+        "count" : "22"
+      }, {
+        "item" : "WEST TOWN",
+        "count" : "20"
+      }, {
+        "item" : "ENGLEWOOD",
+        "count" : "17"
+      }, {
+        "item" : "NORTH LAWNDALE",
+        "count" : "16"
+      }, {
+        "item" : "NEAR WEST SIDE",
+        "count" : "16"
+      }, {
+        "item" : "WEST ENGLEWOOD",
+        "count" : "13"
+      }, {
+        "item" : "ROSELAND",
+        "count" : "13"
+      }, {
+        "item" : "HUMBOLDT PARK",
+        "count" : "13"
+      }, {
+        "item" : "EAST GARFIELD PARK",
+        "count" : "13"
+      }, {
+        "item" : "NEW CITY",
+        "count" : "13"
+      }, {
+        "item" : "BELMONT CRAGIN",
+        "count" : "12"
+      }, {
+        "item" : "DOUGLAS",
+        "count" : "11"
+      }, {
+        "item" : "LOWER WEST SIDE",
+        "count" : "11"
+      }, {
+        "item" : "LAKE VIEW",
+        "count" : "11"
+      }, {
+        "item" : "LOGAN SQUARE",
+        "count" : "11"
+      }, {
+        "item" : "WEST PULLMAN",
+        "count" : "10"
+      }, {
+        "item" : "GREATER GRAND CROSSING",
+        "count" : "10"
+      }, {
+        "item" : "AUBURN GRESHAM",
+        "count" : "10"
+      }, {
+        "item" : "GAGE PARK",
+        "count" : "10"
+      } ],
+      "smallest" : "ALBANY PARK",
+      "count" : "566",
+      "cardinality" : "77"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083961,
+    "name" : "Ward",
+    "dataTypeName" : "number",
+    "fieldName" : "ward",
+    "position" : 77,
+    "renderTypeName" : "number",
+    "tableColumnId" : 3589934,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "50",
+      "non_null" : "566",
+      "average" : "22.06007067137809",
+      "null" : "0",
+      "top" : [ {
+        "item" : "28",
+        "count" : "21"
+      }, {
+        "item" : "2",
+        "count" : "21"
+      }, {
+        "item" : "24",
+        "count" : "20"
+      }, {
+        "item" : "3",
+        "count" : "19"
+      }, {
+        "item" : "20",
+        "count" : "18"
+      }, {
+        "item" : "34",
+        "count" : "17"
+      }, {
+        "item" : "22",
+        "count" : "16"
+      }, {
+        "item" : "6",
+        "count" : "16"
+      }, {
+        "item" : "21",
+        "count" : "16"
+      }, {
+        "item" : "4",
+        "count" : "15"
+      }, {
+        "item" : "27",
+        "count" : "15"
+      }, {
+        "item" : "14",
+        "count" : "14"
+      }, {
+        "item" : "1",
+        "count" : "14"
+      }, {
+        "item" : "25",
+        "count" : "14"
+      }, {
+        "item" : "9",
+        "count" : "14"
+      }, {
+        "item" : "29",
+        "count" : "14"
+      }, {
+        "item" : "8",
+        "count" : "14"
+      }, {
+        "item" : "16",
+        "count" : "13"
+      }, {
+        "item" : "10",
+        "count" : "13"
+      }, {
+        "item" : "11",
+        "count" : "13"
+      } ],
+      "smallest" : "1",
+      "count" : "566",
+      "sum" : "12486",
+      "cardinality" : "50"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083962,
+    "name" : "Police District",
+    "dataTypeName" : "number",
+    "fieldName" : "police_district",
+    "position" : 78,
+    "renderTypeName" : "number",
+    "tableColumnId" : 3589939,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "25",
+      "non_null" : "566",
+      "average" : "11.71024734982332",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8",
+        "count" : "41"
+      }, {
+        "item" : "10",
+        "count" : "40"
+      }, {
+        "item" : "9",
+        "count" : "37"
+      }, {
+        "item" : "4",
+        "count" : "31"
+      }, {
+        "item" : "2",
+        "count" : "31"
+      }, {
+        "item" : "7",
+        "count" : "31"
+      }, {
+        "item" : "25",
+        "count" : "29"
+      }, {
+        "item" : "16",
+        "count" : "28"
+      }, {
+        "item" : "19",
+        "count" : "27"
+      }, {
+        "item" : "22",
+        "count" : "27"
+      }, {
+        "item" : "11",
+        "count" : "27"
+      }, {
+        "item" : "5",
+        "count" : "27"
+      }, {
+        "item" : "17",
+        "count" : "26"
+      }, {
+        "item" : "6",
+        "count" : "22"
+      }, {
+        "item" : "3",
+        "count" : "21"
+      }, {
+        "item" : "13",
+        "count" : "20"
+      }, {
+        "item" : "15",
+        "count" : "19"
+      }, {
+        "item" : "14",
+        "count" : "19"
+      }, {
+        "item" : "12",
+        "count" : "17"
+      }, {
+        "item" : "24",
+        "count" : "14"
+      } ],
+      "smallest" : "1",
+      "count" : "566",
+      "sum" : "6628",
+      "cardinality" : "23"
+    },
+    "format" : { }
+  }, {
+    "id" : 375083963,
+    "name" : "Location",
+    "dataTypeName" : "location",
+    "fieldName" : "location",
+    "position" : 79,
+    "renderTypeName" : "location",
+    "tableColumnId" : 3590164,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 424021007,
+    "name" : "Boundaries - ZIP Codes",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_rpca_8um6",
+    "position" : 84,
+    "renderTypeName" : "number",
+    "tableColumnId" : 86060551,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_rpca-8um6",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 424021008,
+    "name" : "Community Areas",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_vrxf_vc4k",
+    "position" : 85,
+    "renderTypeName" : "number",
+    "tableColumnId" : 86060552,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_vrxf-vc4k",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 424021009,
+    "name" : "Zip Codes",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_6mkv_f3dw",
+    "position" : 86,
+    "renderTypeName" : "number",
+    "tableColumnId" : 86060553,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_6mkv-f3dw",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 424021010,
+    "name" : "Census Tracts",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_bdys_3d7i",
+    "position" : 87,
+    "renderTypeName" : "number",
+    "tableColumnId" : 86060554,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_bdys-3d7i",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 424021011,
+    "name" : "Wards",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_43wa_7qmu",
+    "position" : 88,
+    "renderTypeName" : "number",
+    "tableColumnId" : 86060555,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_43wa-7qmu",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 424021012,
+    "name" : "Historical Wards 2003-2015",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_awaf_s7ux",
+    "position" : 89,
+    "renderTypeName" : "number",
+    "tableColumnId" : 86060556,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_awaf-s7ux",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "attachments" : [ {
+      "filename" : "cps_reportcard_data_description.pdf",
+      "assetId" : "",
+      "blobId" : "AAD41A13-BE8A-4E67-B1F5-86E711E09D5F",
+      "name" : "cps_reportcard_data_description.pdf"
+    } ],
+    "custom_fields" : {
+      "Metadata" : {
+        "Time Period" : "2011 - 2012 School Year",
+        "Frequency" : "Data is updated annually",
+        "Data Owner" : "Chicago Public Schools"
+      }
+    },
+    "rowIdentifier" : "0",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "rowLabel" : "School",
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "scy9-9wg4",
+    "displayName" : "cocadmin",
+    "profileImageUrlLarge" : "/api/users/scy9-9wg4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/scy9-9wg4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/scy9-9wg4/profile_images/TINY",
+    "screenName" : "cocadmin",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : true,
+      "expression" : {
+        "columnId" : 375083886,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "scy9-9wg4",
+    "displayName" : "cocadmin",
+    "profileImageUrlLarge" : "/api/users/scy9-9wg4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/scy9-9wg4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/scy9-9wg4/profile_images/TINY",
+    "screenName" : "cocadmin",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "report cards", "cps" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

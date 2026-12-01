@@ -38,8 +38,16 @@ def page(body, cls="", folio=True):
     return f'<section class="page {cls}">{body}{f}</section>'
 
 
+SECNUM = [0]
+TOCLIST = []
+
+
 def opener(num, title_, dek, kicker=""):
     SECTION[0] = title_
+    if num != "A":
+        SECNUM[0] += 1
+        num = f"{SECNUM[0]:02d}"
+    TOCLIST.append((f"{num} {title_}" if num != "A" else f"A  {title_}", title_))
     return (f'<header class="opener"><div class="onum">{num}</div><div><div class="okick">{E(kicker)}</div>'
             f'<h1>{E(title_)}</h1><p class="dek">{dek}</p></div></header>')
 
@@ -241,7 +249,7 @@ only when it exceeds that uncertainty.</p>
 <div>{table(src, "src-table")}</div>
 </div>
 <div class="callout soft"><b>What this update cannot see.</b> Program outputs promised by the 2017 plan (workshops, units acquired, tax freezes,
-youth served) are recorded by partner organizations, not in public data. Section 10 lists the records needed to close that gap.</div>
+youth served) are recorded by partner organizations, not in public data. The targets section lists the records needed to close that gap.</div>
 """))
 
 # ------------------------------------------------------------------ plate: building by building
@@ -283,7 +291,7 @@ pages.append(page(f"""
 {fig("P3_language", "Spanish at home and limited-English households. Pilsen's Spanish-speaking share fell 13 points since 2011–15; it is now closer to McKinley Park than to Little Village.", "ACS B16004, B16002/C16002", 2.5)}
 <div class="grid-side">
 <div class="side"><p><b>Smaller, older households.</b> Family households fell from 57% to 48% of all households, children from 25% to
-17% of residents, and residents 65+ rose from 8% to 12%. This matters for the plan's school-enrollment goals (Section 10).</p>
+17% of residents, and residents 65+ rose from 8% to 12%. This matters for the plan's school-enrollment goals (see “The 2017 targets, scored”).</p>
 <p><b>Language as a service metric.</b> Even after the decline, one in seven Pilsen households (14%) is limited-English-speaking —
 about 2,100 households who need services in Spanish.</p></div>
 <div>{table(dt, "data-table compact")}<p class="srcline">ACS 5-year 2020–24; tract tables aggregated to community areas. MOEs in outputs/tables/census_indicators_ca.csv.</p></div>
@@ -388,6 +396,42 @@ pages.append(page(f"""
 {fig("J4_destinations_2014_2024", "Where Pilsen residents work.", "LODES 8 OD", 2.4)}
 """))
 
+# ------------------------------------------------------------------ health (module 70)
+EXTRA_REFS = []
+if (TAB / "health_change_baseline_latest.csv").exists():
+    EXTRA_REFS += [
+        "Chicago Department of Public Health. (2026). <i>Chicago Health Atlas</i> [Data set; API v1]. Retrieved December 1, 2026, from chicagohealthatlas.org.",
+        "Chicago Department of Public Health. (various years). <i>Healthy Chicago Survey</i>. City of Chicago.",
+        "Markides, K. S., & Coreil, J. (1986). The health of Hispanics in the southwestern United States: An epidemiologic paradox. <i>Public Health Reports, 101</i>(3), 253–265.",
+        "Chicago Park District. (2016–2022). <i>Parks – Locations</i> [wwy2-k7b3] and <i>Park Boundaries</i> [ejsh-fztr]. Chicago Data Portal. Retrieved December 1, 2026.",
+    ]
+    pages.append(page(opener("", "Health", "Pilsen still outlives Chicago by four years — but chronic-disease, mental-health and environmental burdens persist.", "Section · New in this edition") + f"""
+{fig("H1_life_expectancy", "Life expectancy at birth, Pilsen vs peers and Chicago. Three-year means smooth single-year noise in small populations.", "IDPH death certificates via Chicago Health Atlas (VRLE); CDPH 1990–2010", 3.2)}
+<div class="grid2 tight">
+<p><b>Mortality.</b> Age-adjusted all-cause mortality in 2020–24 was 561 per 100,000 (95% CI 485–638), 27% below Chicago (771; 761–780).
+The four-year life-expectancy advantage (82.5 vs 78.5) dates back to 1990 and is consistent with the documented Latino mortality advantage
+(Markides & Coreil, 1986). Causes are shifting: coronary deaths fell (84 → 55 over five years) while injury (79 → 109), overdose (27 → 41) and
+diabetes-related deaths (77 → 103) rose — none significantly, given small counts.</p>
+<p><b>Uncertainty rule.</b> Differences are called significant only when a two-sided z-test on published standard errors gives p &lt; 0.05;
+infant deaths use exact Poisson tests. Indicators without published error (life expectancy, EPA models, canopy, composite indices) are described,
+never tested. About 280 births and 160 deaths occur each year, so most within-Pilsen changes are not statistically distinguishable.</p>
+</div>"""))
+    pages.append(page(f"""
+{fig("H2_healthy_chicago_survey", "Healthy Chicago Survey measures, baseline (2014–17) and latest (2023–24), with 95% confidence intervals.", "CDPH Healthy Chicago Survey via Chicago Health Atlas", 4.3)}
+{fig("H4_environment_green_space", "Environmental burden and green space relative to Chicago.", "EPA EJScreen/AirToxScreen via Health Atlas; Chicago tree canopy; Park District acreage", 2.75, 41)}
+<p class="small"><b>Reading the evidence.</b> No chronic-disease measure changed significantly in Pilsen (obesity 28.7%, 95% CI 20.0–37.4, vs 34.3% citywide), while
+citywide obesity, diabetes and hypertension rose. Psychological distress (56.7% vs 47.9%, p = 0.08), food worry and fair/poor health are higher than the city
+but not significantly. Diesel particulate exposure is 1.4–1.8× the city, proximity to chemical-accident facilities about 2.2×, tree canopy 8.4% (lowest of the
+seven areas) and park land 1.18 acres per 1,000 residents (city 3.2). Survey mode changed in 2020; EPA methods change between vintages, so only same-year ratios are interpreted.</p>
+"""))
+    pages.append(page(f"""
+{fig("H3_mortality_birth_outcomes", "Mortality and birth outcomes, 2012–16 vs 2020–24.", "IDPH vital records via Chicago Health Atlas", 3.4)}
+<div class="callout soft"><b>Composition, again.</b> Economic hardship fell (index 87.7 → 66.1) and the Child Opportunity Index rose (7 → 33), largely because
+the population turned over. Births fell 40% between 2012–16 and 2020–24. Health gains measured at the neighborhood level therefore partly reflect who lives
+in Pilsen now rather than improved health for long-time residents — the same caution that applies to income (see “Income, education & work”).</div>
+<p class="small">Full methods, provenance and verification: docs/health_methods_findings.md.</p>
+"""))
+
 # ------------------------------------------------------------------ 17 crime
 pages.append(page(opener("07", "Public safety", "Still safer than the city average, but the margin has narrowed.", "Section") + f"""
 {fig("C1_rates_lws_vs_chicago_2007_2025", "Crime rates per 1,000 residents, Pilsen vs Chicago, 2007–2025.", "Chicago Crimes ijzp-q8t2; Census 2010/2020 population", 2.35, 75)}
@@ -417,9 +461,9 @@ ai = pd.DataFrame([
     ["AI adoption by businesses", "Census Business Trends & Outlook Survey (BTOS) — biweekly AI-use questions since 2023", "U.S., Illinois, Chicago metro; sector; firm size", "Included (next page)"],
     ["AI exposure of residents' jobs", "Occupation-level AI exposure scores (academic indices) × ACS occupations of residents (C24010)", "Community area / tract", "Proposed — method defined"],
     ["Digital skills & AI use by residents", "Short module in a new Pilsen Quality-of-Life survey (the 2016 survey had none)", "Pilsen", "Proposed — needs survey"],
-    ["Home internet & devices", "ACS B28001/B28002", "Tract", "Included (p.18)"],
-    ["Tech workforce & remote work", "ACS C24010/C24030/B08301; LODES knowledge jobs", "Tract / CA", "Included (pp.16, 18)"],
-    ["Digital infrastructure", "City business licenses, building permits (data centers, telecom)", "Address", "Included (p.18)"],
+    ["Home internet & devices", "ACS B28001/B28002", "Tract", "Included (this section)"],
+    ["Tech workforce & remote work", "ACS C24010/C24030/B08301; LODES knowledge jobs", "Tract / CA", "Included (Jobs; this section)"],
+    ["Digital infrastructure", "City business licenses, building permits (data centers, telecom)", "Address", "Included (this section)"],
     ["Student CS / digital learning", "CPS school-level computer-science and device data", "School", "Proposed"],
 ], columns=["Indicator", "Source", "Geography", "Status"])
 pages.append(page(f"""
@@ -494,6 +538,13 @@ for r in lodes.itertuples():
     st = "Confirmed" if r.difference_pct == 0 or str(r.difference_pct) == "nan" else "Corrected"
     p_, o_ = (f"<del>{r.plan_value}</del>", f"<ins>{r.recomputed}</ins>") if st != "Confirmed" else (E(str(r.plan_value)), E(str(r.recomputed)))
     R.append(["Jobs", E(r.indicator), p_, o_, E(str(r.plan_page)), f'<span class="st {st.lower()}">{st}</span>', "LEHD LODES 8"])
+for fn, topic in [("health_verification_2017.csv", "Health"), ("cps_verification_2017.csv", "Education"), ("property_verification_2017.csv", "Property")]:
+    if (TAB / fn).exists():
+        for r in pd.read_csv(TAB / fn).itertuples():
+            st = str(r.status)
+            k = "confirmed" if st.startswith(("Confirmed", "Met")) else "corrected" if st.startswith(("Corrected", "Not met", "Not reproduced")) else "not"
+            p_, o_ = (f"<del>{E(str(r.plan_value))}</del>", f"<ins>{E(str(r.recomputed))[:140]}</ins>") if k == "corrected" else (E(str(r.plan_value)), E(str(r.recomputed))[:140])
+            R.append([topic, E(str(r.indicator)), p_, o_, E(str(r.plan_page)), f'<span class="st {k}">{E(st)}</span>', E(str(r.primary_source))[:80]])
 RT = pd.DataFrame(R, columns=["Topic", "Indicator", "2017 plan", "Verified", "Page", "Status", "Primary source"])
 counts = RT.Status.str.extract(r">([^<]+)<")[0].value_counts()
 half = 24
@@ -504,14 +555,33 @@ def rt_table(df):
 summary_chips = " ".join(f'<span class="chip">{E(k)}: <b>{n}</b></span>' for k, n in counts.items())
 pages.append(page(opener("09", "Redline: verifying the 2017 plan", "Every number the original printed, traced back to its primary source.", "Section · Verification") + f"""
 <p class="lede-sm">{len(RT)} figures checked. {summary_chips}</p>
-{rt_table(RT.iloc[:19])}
+{rt_table(RT.iloc[:17])}
 """))
-pages.append(page(f"""{rt_table(RT.iloc[19:41])}"""))
-if len(RT) > 41:
-    pages.append(page(f"""{rt_table(RT.iloc[41:])}
-<div class="callout soft"><b>Notes.</b> "Re-defined" crime rows: the plan's violent-crime rate (23.1) is reproduced only if all battery and assault are
+NOTES = """<div class="callout soft"><b>Notes.</b> "Re-defined" crime rows: the plan's violent-crime rate (23.1) is reproduced only if all battery and assault are
 counted (23.5); its Tribune counts match the narrower FBI-style definition used here. Quality-of-life rates match criminal damage
-plus narcotics only. LODES sector values were correct but attached to the wrong sector names.</div>"""))
+plus narcotics only. LODES sector values were correct but attached to the wrong sector names. Module rows (health, education, property)
+use the status vocabulary of their own methods notes.</div>"""
+def _lines(row):
+    txt = [re.sub("<[^>]+>", "", str(x)) for x in row]
+    widths = [12, 40, 22, 26, 6, 14, 18]  # approx characters per line per column
+    return max(1, max(-(-len(t) // w) for t, w in zip(txt, widths)))
+import re
+rest = RT.iloc[17:]
+BUDGET = 52
+chunks, cur, used = [], [], 0
+for _, r in rest.iterrows():
+    h = _lines(r.values) + 0.6
+    if used + h > BUDGET and cur:
+        chunks.append(pd.DataFrame(cur)); cur, used = [], 0
+    cur.append(r); used += h
+if cur:
+    chunks.append(pd.DataFrame(cur))
+for i, ch in enumerate(chunks):
+    last = i == len(chunks) - 1
+    fits = last and sum(_lines(r.values) + 0.6 for _, r in ch.iterrows()) <= BUDGET - 12
+    pages.append(page(rt_table(ch) + (NOTES if fits else "")))
+    if last and not fits:
+        pages.append(page(NOTES))
 
 # ------------------------------------------------------------------ targets scorecard
 SECTION[0] = "The 2017 targets, scored"
@@ -584,7 +654,9 @@ pages.append(page("""
 </div>""", "backcover", folio=False))
 
 CSS = (ROOT / "report/report.css").read_text()
-toc_real = "".join(f'<li><span>{E(t)}</span><span class="dots"></span><span>{TOCMAP.get(k, 0):02d}</span></li>' for t, k in TOC_ORDER)
+TOC_FULL = [("At a glance", "At a glance"), ("Executive summary", "Executive summary"),
+            ("Study area, data and approach", "Study area, data and approach"), ("Pilsen, building by building", "Pilsen, building by building")] + TOCLIST
+toc_real = "".join(f'<li><span>{E(t)}</span><span class="dots"></span><span>{TOCMAP.get(k, 0):02d}</span></li>' for t, k in TOC_FULL)
 pages = [pg.replace("%%TOC%%", toc_real) for pg in pages]
 doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>Pilsen, Ten Years On</title>
 <style>{CSS}</style></head><body>{''.join(pages)}</body></html>"""

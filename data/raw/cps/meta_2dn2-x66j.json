@@ -1,0 +1,6326 @@
+{
+  "id" : "2dn2-x66j",
+  "name" : "Chicago Public Schools - School Progress Reports SY2324",
+  "assetType" : "dataset",
+  "attribution" : "Chicago Public Schools",
+  "attributionLink" : "https://cps.edu",
+  "averageRating" : 0,
+  "category" : "Education",
+  "createdAt" : 1694532704,
+  "description" : "2023-2024 school progress report ratings for all Chicago Public Schools, based on 2022-2023 data.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 5866,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39949322,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1694532735,
+  "publicationGroup" : 19284662,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1729550414,
+  "tableId" : 19284662,
+  "totalTimesRated" : 0,
+  "viewCount" : 5429,
+  "viewLastModified" : 1706559740,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1706553797,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6112658,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1706553781,
+    "targetAudience" : "public",
+    "workflowId" : 2226,
+    "reviewer" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    },
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1706553797,
+      "failureCount" : 0,
+      "startedAt" : 1706553797,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 580773639,
+    "name" : "School_ID",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404917,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "610599",
+      "null" : "0",
+      "top" : [ {
+        "item" : "609805",
+        "count" : "1"
+      }, {
+        "item" : "610570",
+        "count" : "1"
+      }, {
+        "item" : "610174",
+        "count" : "1"
+      }, {
+        "item" : "609921",
+        "count" : "1"
+      }, {
+        "item" : "610131",
+        "count" : "1"
+      }, {
+        "item" : "610010",
+        "count" : "1"
+      }, {
+        "item" : "609952",
+        "count" : "1"
+      }, {
+        "item" : "609963",
+        "count" : "1"
+      }, {
+        "item" : "610000",
+        "count" : "1"
+      }, {
+        "item" : "609715",
+        "count" : "1"
+      }, {
+        "item" : "400139",
+        "count" : "1"
+      }, {
+        "item" : "610199",
+        "count" : "1"
+      }, {
+        "item" : "610529",
+        "count" : "1"
+      }, {
+        "item" : "609830",
+        "count" : "1"
+      }, {
+        "item" : "609875",
+        "count" : "1"
+      }, {
+        "item" : "609799",
+        "count" : "1"
+      }, {
+        "item" : "610357",
+        "count" : "1"
+      }, {
+        "item" : "610369",
+        "count" : "1"
+      }, {
+        "item" : "609753",
+        "count" : "1"
+      }, {
+        "item" : "610145",
+        "count" : "1"
+      } ],
+      "smallest" : "400009",
+      "count" : "650",
+      "cardinality" : "650"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773640,
+    "name" : "Short_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "short_name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404918,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "ZAPATA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DOOLITTLE",
+        "count" : "1"
+      }, {
+        "item" : "HAMLINE",
+        "count" : "1"
+      }, {
+        "item" : "DENEEN",
+        "count" : "1"
+      }, {
+        "item" : "ACERO - GARCIA HS",
+        "count" : "1"
+      }, {
+        "item" : "MCCUTCHEON",
+        "count" : "1"
+      }, {
+        "item" : "WEBSTER",
+        "count" : "1"
+      }, {
+        "item" : "FULTON",
+        "count" : "1"
+      }, {
+        "item" : "BRIGHT",
+        "count" : "1"
+      }, {
+        "item" : "YCCS - SULLIVAN",
+        "count" : "1"
+      }, {
+        "item" : "MONROE",
+        "count" : "1"
+      }, {
+        "item" : "MASON",
+        "count" : "1"
+      }, {
+        "item" : "DIRKSEN",
+        "count" : "1"
+      }, {
+        "item" : "LEE",
+        "count" : "1"
+      }, {
+        "item" : "JULIAN HS",
+        "count" : "1"
+      }, {
+        "item" : "ACERO - FUENTES",
+        "count" : "1"
+      }, {
+        "item" : "HAINES",
+        "count" : "1"
+      }, {
+        "item" : "PILSEN",
+        "count" : "1"
+      }, {
+        "item" : "MATHER HS",
+        "count" : "1"
+      }, {
+        "item" : "PALMER",
+        "count" : "1"
+      }, {
+        "item" : "GRISSOM",
+        "count" : "1"
+      } ],
+      "smallest" : "ACERO - BRIGHTON PARK",
+      "count" : "650",
+      "cardinality" : "650"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773641,
+    "name" : "Long_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "long_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404919,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "YCCS-Youth Connection Leadership Acad HS",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Carrie Jacobs Bond Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Ogden International High School",
+        "count" : "1"
+      }, {
+        "item" : "Parkside Elementary Community Academy",
+        "count" : "1"
+      }, {
+        "item" : "Noble - UIC College Prep",
+        "count" : "1"
+      }, {
+        "item" : "Franz Peter Schubert Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "YCCS-Community Youth Development Institute HS",
+        "count" : "1"
+      }, {
+        "item" : "Consuella B York Alternative HS",
+        "count" : "1"
+      }, {
+        "item" : "Everett McKinley Dirksen Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Norwood Park Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Edward White Elementary Career Academy",
+        "count" : "1"
+      }, {
+        "item" : "ASPIRA Charter School - Early College High School",
+        "count" : "1"
+      }, {
+        "item" : "Mount Vernon Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "George H Corliss High School",
+        "count" : "1"
+      }, {
+        "item" : "John F Kennedy High School",
+        "count" : "1"
+      }, {
+        "item" : "Stephen Decatur Classical Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Oliver Wendell Holmes Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Ambrose Plamondon Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Alessandro Volta Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Thomas A Hendricks Elementary Community Academy",
+        "count" : "1"
+      }, {
+        "item" : "Rachel Carson Elementary School",
+        "count" : "1"
+      } ],
+      "smallest" : "Abraham Lincoln Elementary School",
+      "count" : "650",
+      "cardinality" : "650"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773642,
+    "name" : "School_Type",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_type",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404920,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Virtual",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Neighborhood",
+        "count" : "397"
+      }, {
+        "item" : "Charter",
+        "count" : "114"
+      }, {
+        "item" : "Magnet",
+        "count" : "43"
+      }, {
+        "item" : "Small",
+        "count" : "25"
+      }, {
+        "item" : "Citywide-Option",
+        "count" : "19"
+      }, {
+        "item" : "Selective enrollment",
+        "count" : "11"
+      }, {
+        "item" : "Regional gifted center",
+        "count" : "10"
+      }, {
+        "item" : "Special Education",
+        "count" : "8"
+      }, {
+        "item" : "Classical",
+        "count" : "6"
+      }, {
+        "item" : "Military academy",
+        "count" : "6"
+      }, {
+        "item" : "Career academy",
+        "count" : "4"
+      }, {
+        "item" : "Contract",
+        "count" : "3"
+      }, {
+        "item" : "Virtual",
+        "count" : "2"
+      } ],
+      "smallest" : "Career academy",
+      "count" : "650",
+      "cardinality" : "13"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773643,
+    "name" : "Primary_Category",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "primary_category",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404921,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "MS",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ES",
+        "count" : "471"
+      }, {
+        "item" : "HS",
+        "count" : "171"
+      }, {
+        "item" : "MS",
+        "count" : "8"
+      } ],
+      "smallest" : "ES",
+      "count" : "650",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773644,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "address",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404922,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "9928 S CRANDON AVE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3120 S KOSTNER AVE",
+        "count" : "4"
+      }, {
+        "item" : "3021 W CARROLL AVE",
+        "count" : "3"
+      }, {
+        "item" : "4248 W 47TH ST",
+        "count" : "3"
+      }, {
+        "item" : "3400 N AUSTIN AVE",
+        "count" : "2"
+      }, {
+        "item" : "1326 W 14TH",
+        "count" : "2"
+      }, {
+        "item" : "1616 S AVERS AVE",
+        "count" : "2"
+      }, {
+        "item" : "2400 S MARSHALL BLVD",
+        "count" : "2"
+      }, {
+        "item" : "3729 W LELAND AVE",
+        "count" : "2"
+      }, {
+        "item" : "1119 E 46TH ST",
+        "count" : "2"
+      }, {
+        "item" : "821 E 103RD ST",
+        "count" : "2"
+      }, {
+        "item" : "4929 N SAWYER AVE",
+        "count" : "2"
+      }, {
+        "item" : "4934 S WABASH AVE",
+        "count" : "2"
+      }, {
+        "item" : "1313 S SACRAMENTO DR",
+        "count" : "2"
+      }, {
+        "item" : "1814 S UNION AVE",
+        "count" : "2"
+      }, {
+        "item" : "8914 S BUFFALO AVE",
+        "count" : "2"
+      }, {
+        "item" : "2710 E 89TH ST",
+        "count" : "2"
+      }, {
+        "item" : "7877 S COLES AVE",
+        "count" : "2"
+      }, {
+        "item" : "8522 S LAFAYETTE AVE",
+        "count" : "2"
+      }, {
+        "item" : "8130 S CALIFORNIA AVE",
+        "count" : "1"
+      }, {
+        "item" : "4747 S MARSHFIELD AVE",
+        "count" : "1"
+      } ],
+      "smallest" : "10001 S WOODLAWN AVE",
+      "count" : "650",
+      "cardinality" : "628"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773645,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "city",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404923,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "Chicago",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Chicago",
+        "count" : "650"
+      } ],
+      "smallest" : "Chicago",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773646,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "state",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404924,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "Illinois",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Illinois",
+        "count" : "647"
+      }, {
+        "item" : "IL",
+        "count" : "3"
+      } ],
+      "smallest" : "IL",
+      "count" : "650",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773647,
+    "name" : "Zip",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "zip",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404925,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "60827",
+      "null" : "0",
+      "top" : [ {
+        "item" : "60623",
+        "count" : "34"
+      }, {
+        "item" : "60608",
+        "count" : "28"
+      }, {
+        "item" : "60632",
+        "count" : "28"
+      }, {
+        "item" : "60609",
+        "count" : "27"
+      }, {
+        "item" : "60617",
+        "count" : "27"
+      }, {
+        "item" : "60628",
+        "count" : "25"
+      }, {
+        "item" : "60612",
+        "count" : "23"
+      }, {
+        "item" : "60620",
+        "count" : "22"
+      }, {
+        "item" : "60643",
+        "count" : "20"
+      }, {
+        "item" : "60629",
+        "count" : "20"
+      }, {
+        "item" : "60618",
+        "count" : "19"
+      }, {
+        "item" : "60624",
+        "count" : "19"
+      }, {
+        "item" : "60619",
+        "count" : "19"
+      }, {
+        "item" : "60622",
+        "count" : "16"
+      }, {
+        "item" : "60616",
+        "count" : "16"
+      }, {
+        "item" : "60639",
+        "count" : "16"
+      }, {
+        "item" : "60637",
+        "count" : "16"
+      }, {
+        "item" : "60651",
+        "count" : "15"
+      }, {
+        "item" : "60621",
+        "count" : "15"
+      }, {
+        "item" : "60644",
+        "count" : "15"
+      } ],
+      "smallest" : "60602",
+      "count" : "650",
+      "cardinality" : "51"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773648,
+    "name" : "Phone",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "phone",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404926,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "773-993-1770",
+      "null" : "0",
+      "top" : [ {
+        "item" : "773-553-2020",
+        "count" : "2"
+      }, {
+        "item" : "773-584-4300",
+        "count" : "2"
+      }, {
+        "item" : "773-902-2487",
+        "count" : "2"
+      }, {
+        "item" : "773-534-1300",
+        "count" : "1"
+      }, {
+        "item" : "773-535-8850",
+        "count" : "1"
+      }, {
+        "item" : "773-535-0690",
+        "count" : "1"
+      }, {
+        "item" : "773-535-1603",
+        "count" : "1"
+      }, {
+        "item" : "773-534-1770",
+        "count" : "1"
+      }, {
+        "item" : "773-534-3520",
+        "count" : "1"
+      }, {
+        "item" : "773-535-0880",
+        "count" : "1"
+      }, {
+        "item" : "773-534-7250",
+        "count" : "1"
+      }, {
+        "item" : "773-890-8060",
+        "count" : "1"
+      }, {
+        "item" : "773-534-6192",
+        "count" : "1"
+      }, {
+        "item" : "773-535-0570",
+        "count" : "1"
+      }, {
+        "item" : "773-534-2350",
+        "count" : "1"
+      }, {
+        "item" : "773-535-4050",
+        "count" : "1"
+      }, {
+        "item" : "773-535-3260",
+        "count" : "1"
+      }, {
+        "item" : "773-224-2273",
+        "count" : "1"
+      }, {
+        "item" : "773-534-5970",
+        "count" : "1"
+      }, {
+        "item" : "773-534-9200",
+        "count" : "1"
+      } ],
+      "smallest" : "312-225-4668",
+      "count" : "650",
+      "cardinality" : "647"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773649,
+    "name" : "Fax",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fax",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404927,
+    "cachedContents" : {
+      "non_null" : "644",
+      "largest" : "773-993-1771",
+      "null" : "6",
+      "top" : [ {
+        "item" : "773-902-7961",
+        "count" : "2"
+      }, {
+        "item" : "773-267-3568",
+        "count" : "2"
+      }, {
+        "item" : "773-534-4163",
+        "count" : "1"
+      }, {
+        "item" : "773-534-9971",
+        "count" : "1"
+      }, {
+        "item" : "773-535-9110",
+        "count" : "1"
+      }, {
+        "item" : "773-535-2049",
+        "count" : "1"
+      }, {
+        "item" : "773-535-9428",
+        "count" : "1"
+      }, {
+        "item" : "773-534-2330",
+        "count" : "1"
+      }, {
+        "item" : "773-534-5776",
+        "count" : "1"
+      }, {
+        "item" : "773-534-6722",
+        "count" : "1"
+      }, {
+        "item" : "773-534-0969",
+        "count" : "1"
+      }, {
+        "item" : "773-535-5606",
+        "count" : "1"
+      }, {
+        "item" : "773-535-3434",
+        "count" : "1"
+      }, {
+        "item" : "773-534-1544",
+        "count" : "1"
+      }, {
+        "item" : "773-534-9182",
+        "count" : "1"
+      }, {
+        "item" : "773-535-1424",
+        "count" : "1"
+      }, {
+        "item" : "773-534-4945",
+        "count" : "1"
+      }, {
+        "item" : "773-534-8021",
+        "count" : "1"
+      }, {
+        "item" : "773-535-9590",
+        "count" : "1"
+      }, {
+        "item" : "773-535-2299",
+        "count" : "1"
+      } ],
+      "smallest" : "224-304-2218",
+      "count" : "650",
+      "cardinality" : "642"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773650,
+    "name" : "CPS_School_Profile",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "cps_school_profile",
+    "position" : 12,
+    "renderTypeName" : "url",
+    "tableColumnId" : 148404928,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 580773651,
+    "name" : "Website",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "website",
+    "position" : 13,
+    "renderTypeName" : "url",
+    "tableColumnId" : 148404929,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 580773652,
+    "name" : "Progress_Report_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "progress_report_year",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404930,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "2022",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "650"
+      } ],
+      "smallest" : "2022",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773653,
+    "name" : "Blue_Ribbon_Award_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "blue_ribbon_award_year",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404931,
+    "cachedContents" : {
+      "non_null" : "24",
+      "largest" : "2021",
+      "null" : "626",
+      "top" : [ {
+        "item" : "2020",
+        "count" : "6"
+      }, {
+        "item" : "2021",
+        "count" : "3"
+      }, {
+        "item" : "2017",
+        "count" : "2"
+      }, {
+        "item" : "2018",
+        "count" : "2"
+      }, {
+        "item" : "2013",
+        "count" : "2"
+      }, {
+        "item" : "2012",
+        "count" : "1"
+      }, {
+        "item" : "2004",
+        "count" : "1"
+      }, {
+        "item" : "2016",
+        "count" : "1"
+      }, {
+        "item" : "2019",
+        "count" : "1"
+      }, {
+        "item" : "2015",
+        "count" : "1"
+      }, {
+        "item" : "2007",
+        "count" : "1"
+      }, {
+        "item" : "2008",
+        "count" : "1"
+      }, {
+        "item" : "2010",
+        "count" : "1"
+      }, {
+        "item" : "2011",
+        "count" : "1"
+      } ],
+      "smallest" : "2004",
+      "count" : "650",
+      "cardinality" : "14"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773654,
+    "name" : "Excelerate_Award_Gold_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "excelerate_award_gold_year",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404932,
+    "cachedContents" : {
+      "non_null" : "294",
+      "largest" : "2022",
+      "null" : "356",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "294"
+      } ],
+      "smallest" : "2022",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773655,
+    "name" : "Spot_Light_Award_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "spot_light_award_year",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404933,
+    "cachedContents" : {
+      "non_null" : "22",
+      "largest" : "2013",
+      "null" : "628",
+      "top" : [ {
+        "item" : "2012",
+        "count" : "11"
+      }, {
+        "item" : "2013",
+        "count" : "11"
+      } ],
+      "smallest" : "2012",
+      "count" : "650",
+      "cardinality" : "2"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773656,
+    "name" : "Improvement_Award_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "improvement_award_year",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404934,
+    "cachedContents" : {
+      "non_null" : "62",
+      "largest" : "2013",
+      "null" : "588",
+      "top" : [ {
+        "item" : "2013",
+        "count" : "39"
+      }, {
+        "item" : "2012",
+        "count" : "23"
+      } ],
+      "smallest" : "2012",
+      "count" : "650",
+      "cardinality" : "2"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773657,
+    "name" : "Excellence_Award_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "excellence_award_year",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404935,
+    "cachedContents" : {
+      "non_null" : "30",
+      "largest" : "2013",
+      "null" : "620",
+      "top" : [ {
+        "item" : "2012",
+        "count" : "18"
+      }, {
+        "item" : "2013",
+        "count" : "12"
+      } ],
+      "smallest" : "2012",
+      "count" : "650",
+      "cardinality" : "2"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773658,
+    "name" : "Student_Growth_Rating",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "student_growth_rating",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404936,
+    "cachedContents" : {
+      "non_null" : "611",
+      "largest" : "NO DATA AVAILABLE",
+      "null" : "39",
+      "top" : [ {
+        "item" : "NO DATA AVAILABLE",
+        "count" : "611"
+      } ],
+      "smallest" : "NO DATA AVAILABLE",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773659,
+    "name" : "Student_Growth_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "student_growth_description",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404937,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Student Growth measures the change in standardized test scores between two points in time. This growth is compared to the average national growth for schools that started in the same place. A 50th percentile score means the school grew at the same rate as the national average.",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Student Growth measures the change in standardized test scores between two points in time. This growth is compared to the average national growth for schools that started in the same place. A 50th percentile score means the school grew at the same rate as the national average.",
+        "count" : "478"
+      }, {
+        "item" : "Student Growth measures the change in standardized test scores between two points in time compared other CPS school and schools nationwide. The score is based on an average of the available PSAT and SAT growth measures listed below.",
+        "count" : "133"
+      }, {
+        "item" : "Average fall-to-spring, fall-to-winter, or winter-to-spring growth percentile of students on the STAR reading and math assessments.",
+        "count" : "37"
+      } ],
+      "smallest" : "Average fall-to-spring, fall-to-winter, or winter-to-spring growth percentile of students on the STAR reading and math assessments.",
+      "count" : "650",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773660,
+    "name" : "Growth_Reading_Grades_Tested_Pct_ES",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_reading_grades_tested",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404938,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773661,
+    "name" : "Growth_Reading_Grades_Tested_Label_ES",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_reading_grades_tested_1",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404939,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773662,
+    "name" : "Growth_Math_Grades_Tested_Pct_ES",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_math_grades_tested",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404940,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773663,
+    "name" : "Growth_Math_Grades_Tested_Label_ES",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_math_grades_tested_1",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404941,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773664,
+    "name" : "Student_Attainment_Rating",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "student_attainment_rating",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404942,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "NO DATA AVAILABLE",
+      "null" : "2",
+      "top" : [ {
+        "item" : "NO DATA AVAILABLE",
+        "count" : "491"
+      }, {
+        "item" : "FAR BELOW EXPECTATIONS",
+        "count" : "103"
+      }, {
+        "item" : "BELOW EXPECTATIONS",
+        "count" : "37"
+      }, {
+        "item" : "MET EXPECTATIONS",
+        "count" : "8"
+      }, {
+        "item" : "FAR ABOVE EXPECTATIONS",
+        "count" : "6"
+      }, {
+        "item" : "ABOVE EXPECTATIONS",
+        "count" : "3"
+      } ],
+      "smallest" : "ABOVE EXPECTATIONS",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773665,
+    "name" : "Student_Attainment_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "student_attainment_description",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404943,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Student Attainment measures how well the school performed on standardized tests at a single point in time. This school’s scores are compared to national average scores. A 50th percentile score means the school is performing at the same level as the national average school.",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Student Attainment measures how well the school performed on standardized tests at a single point in time. This school’s scores are compared to national average scores. A 50th percentile score means the school is performing at the same level as the national average school.",
+        "count" : "479"
+      }, {
+        "item" : "Student Attainment measures how well the school performed on standardized tests at a single point in time. This school's score is based on attainment relative to the combined College Readiness Benchmark scores, set by College Board. To learn more, visit  https://collegereadiness.collegeboard.org .",
+        "count" : "169"
+      } ],
+      "smallest" : "Student Attainment measures how well the school performed on standardized tests at a single point in time. This school's score is based on attainment relative to the combined College Readiness Benchmark scores, set by College Board. To learn more, visit  https://collegereadiness.collegeboard.org .",
+      "count" : "650",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773666,
+    "name" : "Attainment_Reading_Pct_ES",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_reading_pct_es",
+    "position" : 28,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404944,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773667,
+    "name" : "Attainment_Reading_Lbl_ES",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "attainment_reading_lbl_es",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404945,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773668,
+    "name" : "Attainment_Math_Pct_ES",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_math_pct_es",
+    "position" : 30,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404946,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773669,
+    "name" : "Attainment_Math_Lbl_ES",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "attainment_math_lbl_es",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404947,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773670,
+    "name" : "Culture_Climate_Rating",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "culture_climate_rating",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404948,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WELL ORGANIZED",
+      "null" : "2",
+      "top" : [ {
+        "item" : "ORGANIZED",
+        "count" : "164"
+      }, {
+        "item" : "WELL ORGANIZED",
+        "count" : "146"
+      }, {
+        "item" : "PARTIALLY ORGANIZED",
+        "count" : "142"
+      }, {
+        "item" : "MODERATELY ORGANIZED",
+        "count" : "97"
+      }, {
+        "item" : "NOT YET ORGANIZED",
+        "count" : "69"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "30"
+      } ],
+      "smallest" : "MODERATELY ORGANIZED",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773671,
+    "name" : "Culture_Climate_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "culture_climate_description",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404949,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Results are based on student and teacher responses to the My Voice, My School 5Essentials survey. For more information on this survey and other measures of school culture and climate visit  https://www.5-essentials.org/ .",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Results are based on student and teacher responses to the My Voice, My School 5Essentials survey. For more information on this survey and other measures of school culture and climate visit  https://www.5-essentials.org/ .",
+        "count" : "648"
+      } ],
+      "smallest" : "Results are based on student and teacher responses to the My Voice, My School 5Essentials survey. For more information on this survey and other measures of school culture and climate visit  https://www.5-essentials.org/ .",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773672,
+    "name" : "School_Survey_Student_Response_Rate_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_survey_student_response",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404950,
+    "cachedContents" : {
+      "non_null" : "628",
+      "largest" : "99.9",
+      "null" : "22",
+      "top" : [ {
+        "item" : "86.8",
+        "count" : "6"
+      }, {
+        "item" : "99.9",
+        "count" : "6"
+      }, {
+        "item" : "92.8",
+        "count" : "6"
+      }, {
+        "item" : "75",
+        "count" : "5"
+      }, {
+        "item" : "86.1",
+        "count" : "5"
+      }, {
+        "item" : "96.8",
+        "count" : "5"
+      }, {
+        "item" : "71.8",
+        "count" : "4"
+      }, {
+        "item" : "83.8",
+        "count" : "4"
+      }, {
+        "item" : "90.8",
+        "count" : "4"
+      }, {
+        "item" : "87.4",
+        "count" : "4"
+      }, {
+        "item" : "88.5",
+        "count" : "4"
+      }, {
+        "item" : "97.7",
+        "count" : "4"
+      }, {
+        "item" : "55",
+        "count" : "4"
+      }, {
+        "item" : "89.9",
+        "count" : "4"
+      }, {
+        "item" : "96",
+        "count" : "4"
+      }, {
+        "item" : "87.6",
+        "count" : "4"
+      }, {
+        "item" : "91.1",
+        "count" : "4"
+      }, {
+        "item" : "92.4",
+        "count" : "4"
+      }, {
+        "item" : "99.3",
+        "count" : "4"
+      }, {
+        "item" : "90.7",
+        "count" : "4"
+      } ],
+      "smallest" : "0.2",
+      "count" : "650",
+      "cardinality" : "363"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773673,
+    "name" : "School_Survey_Student_Response_Rate_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_survey_student_response_1",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404951,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "73",
+      "null" : "2",
+      "top" : [ {
+        "item" : "73",
+        "count" : "648"
+      } ],
+      "smallest" : "73",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773674,
+    "name" : "School_Survey_Teacher_Response_Rate_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_survey_teacher_response",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404952,
+    "cachedContents" : {
+      "non_null" : "643",
+      "largest" : "99.9",
+      "null" : "7",
+      "top" : [ {
+        "item" : "99.9",
+        "count" : "28"
+      }, {
+        "item" : "66.7",
+        "count" : "10"
+      }, {
+        "item" : "50",
+        "count" : "9"
+      }, {
+        "item" : "75",
+        "count" : "8"
+      }, {
+        "item" : "80",
+        "count" : "8"
+      }, {
+        "item" : "72.7",
+        "count" : "8"
+      }, {
+        "item" : "60",
+        "count" : "7"
+      }, {
+        "item" : "70",
+        "count" : "7"
+      }, {
+        "item" : "79",
+        "count" : "7"
+      }, {
+        "item" : "83.3",
+        "count" : "7"
+      }, {
+        "item" : "88.9",
+        "count" : "6"
+      }, {
+        "item" : "58.8",
+        "count" : "6"
+      }, {
+        "item" : "77.8",
+        "count" : "6"
+      }, {
+        "item" : "55.6",
+        "count" : "6"
+      }, {
+        "item" : "67.7",
+        "count" : "5"
+      }, {
+        "item" : "73.3",
+        "count" : "5"
+      }, {
+        "item" : "93.3",
+        "count" : "5"
+      }, {
+        "item" : "90.9",
+        "count" : "5"
+      }, {
+        "item" : "77.1",
+        "count" : "5"
+      }, {
+        "item" : "59.5",
+        "count" : "5"
+      } ],
+      "smallest" : "24.4",
+      "count" : "650",
+      "cardinality" : "313"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773675,
+    "name" : "School_Survey_Teacher_Response_Rate_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_survey_teacher_response_1",
+    "position" : 37,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404953,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "71",
+      "null" : "2",
+      "top" : [ {
+        "item" : "71",
+        "count" : "648"
+      } ],
+      "smallest" : "71",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773676,
+    "name" : "School_Survey_Parent_Response_Rate_Pct",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_parent_response",
+    "position" : 38,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404954,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773677,
+    "name" : "School_Survey_Parent_Response_Rate_Avg_Pct",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_parent_response_1",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404955,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773678,
+    "name" : "Healthy_School_Certification",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "healthy_school_certification",
+    "position" : 40,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404956,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "Not Achieved",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Not Achieved",
+        "count" : "650"
+      } ],
+      "smallest" : "Not Achieved",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773679,
+    "name" : "Healthy_School_Certification_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "healthy_school_certification_1",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404957,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Students learn better at healthy schools! This school is working towards achieving Healthy CPS. Schools must earn 90% of all criteria to become Healthy CPS. Learn more by visiting  cps.edu/healthycps .",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Students learn better at healthy schools! This school is working towards achieving Healthy CPS. Schools must earn 90% of all criteria to become Healthy CPS. Learn more by visiting  cps.edu/healthycps .",
+        "count" : "648"
+      } ],
+      "smallest" : "Students learn better at healthy schools! This school is working towards achieving Healthy CPS. Schools must earn 90% of all criteria to become Healthy CPS. Learn more by visiting  cps.edu/healthycps .",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773680,
+    "name" : "Creative_School_Certification",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "creative_school_certification",
+    "position" : 42,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404958,
+    "cachedContents" : {
+      "non_null" : "646",
+      "largest" : "STRONG",
+      "null" : "4",
+      "top" : [ {
+        "item" : "STRONG",
+        "count" : "215"
+      }, {
+        "item" : "EXCELLING",
+        "count" : "195"
+      }, {
+        "item" : "DEVELOPING",
+        "count" : "117"
+      }, {
+        "item" : "EMERGING",
+        "count" : "64"
+      }, {
+        "item" : "INCOMPLETE DATA",
+        "count" : "55"
+      } ],
+      "smallest" : "DEVELOPING",
+      "count" : "650",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773681,
+    "name" : "Creative_School_Certification_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "creative_school_certification_1",
+    "position" : 43,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404959,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "This school is Strong in the arts. It nearly meets the goals and priorities outlined in the CPS Arts Education Plan, including Staffing & Instruction, Partnerships, Community & Culture, and Budget & Planning. To learn more, visit  http://www.cpsarts.org/ .",
+      "null" : "2",
+      "top" : [ {
+        "item" : "This school is Strong in the arts. It nearly meets the goals and priorities outlined in the CPS Arts Education Plan, including Staffing & Instruction, Partnerships, Community & Culture, and Budget & Planning. To learn more, visit  http://www.cpsarts.org/ .",
+        "count" : "215"
+      }, {
+        "item" : "This school is Excelling in the arts. It meets the goals and priorities outlined in the CPS Arts Education Plan, including Staffing & Instruction, Partnerships, Community & Culture, and Budget & Planning. To learn more, visit  http://www.cpsarts.org/ .",
+        "count" : "195"
+      }, {
+        "item" : "This school is Developing in the arts. It occasionally meets the goals and priorities of the CPS Arts Education Plan including Staffing & Instruction, Partnerships, Community & Culture and Budget & Planning. To learn more, visit  http://www.cpsarts.org/ .",
+        "count" : "117"
+      }, {
+        "item" : "This school is Emerging in the arts. It rarely meets the goals and priorities outlined in the CPS Arts Education Plan including Staffing & Instruction, Partnerships, Community & Culture, and Budget & Planning. To learn more, visit  http://www.cpsarts.org/ .",
+        "count" : "64"
+      }, {
+        "item" : "This school has an arts designation of Incomplete Data, and may or may not meet the goals and priorities of the CPS Arts Education Plan, but the school has insufficient data available to complete an assessment. To learn more, visit  http://www.cpsarts.org/ .",
+        "count" : "55"
+      }, {
+        "item" : "This school has an arts designation of Incomplete Data, meaning it may or may not meet the goals and priorities of the CPS Arts Education Plan, but has insufficient data available to complete an assessment.  To learn more, visit:  http://www.cpsarts.org/ .",
+        "count" : "2"
+      } ],
+      "smallest" : "This school has an arts designation of Incomplete Data, and may or may not meet the goals and priorities of the CPS Arts Education Plan, but the school has insufficient data available to complete an assessment. To learn more, visit  http://www.cpsarts.org/ .",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773682,
+    "name" : "NWEA_Reading_Growth_Grade_3_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade",
+    "position" : 44,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404960,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773683,
+    "name" : "NWEA_Reading_Growth_Grade_3_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_1",
+    "position" : 45,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404961,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773684,
+    "name" : "NWEA_Reading_Growth_Grade_4_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_2",
+    "position" : 46,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404962,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773685,
+    "name" : "NWEA_Reading_Growth_Grade_4_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_3",
+    "position" : 47,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404963,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773686,
+    "name" : "NWEA_Reading_Growth_Grade_5_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_4",
+    "position" : 48,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404964,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773687,
+    "name" : "NWEA_Reading_Growth_Grade_5_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_5",
+    "position" : 49,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404965,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773688,
+    "name" : "NWEA_Reading_Growth_Grade_6_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_6",
+    "position" : 50,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404966,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773689,
+    "name" : "NWEA_Reading_Growth_Grade_6_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_7",
+    "position" : 51,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404967,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773690,
+    "name" : "NWEA_Reading_Growth_Grade_7_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_8",
+    "position" : 52,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404968,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773691,
+    "name" : "NWEA_Reading_Growth_Grade_7_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_9",
+    "position" : 53,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404969,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773692,
+    "name" : "NWEA_Reading_Growth_Grade_8_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_10",
+    "position" : 54,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404970,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773693,
+    "name" : "NWEA_Reading_Growth_Grade_8_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_growth_grade_11",
+    "position" : 55,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404971,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773694,
+    "name" : "NWEA_Math_Growth_Grade_3_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_3",
+    "position" : 56,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404972,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773695,
+    "name" : "NWEA_Math_Growth_Grade_3_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_3_1",
+    "position" : 57,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404973,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773696,
+    "name" : "NWEA_Math_Growth_Grade_4_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_4",
+    "position" : 58,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404974,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773697,
+    "name" : "NWEA_Math_Growth_Grade_4_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_4_1",
+    "position" : 59,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404975,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773698,
+    "name" : "NWEA_Math_Growth_Grade_5_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_5",
+    "position" : 60,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404976,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773699,
+    "name" : "NWEA_Math_Growth_Grade_5_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_5_1",
+    "position" : 61,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404977,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773700,
+    "name" : "NWEA_Math_Growth_Grade_6_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_6",
+    "position" : 62,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404978,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773701,
+    "name" : "NWEA_Math_Growth_Grade_6_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_6_1",
+    "position" : 63,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404979,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773702,
+    "name" : "NWEA_Math_Growth_Grade_7_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_7",
+    "position" : 64,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404980,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773703,
+    "name" : "NWEA_Math_Growth_Grade_7_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_7_1",
+    "position" : 65,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404981,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773704,
+    "name" : "NWEA_Math_Growth_Grade_8_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_8",
+    "position" : 66,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404982,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773705,
+    "name" : "NWEA_Math_Growth_Grade_8_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_growth_grade_8_1",
+    "position" : 67,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404983,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773706,
+    "name" : "NWEA_Reading_Attainment_Grade_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade",
+    "position" : 68,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404984,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773707,
+    "name" : "NWEA_Reading_Attainment_Grade_2_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_1",
+    "position" : 69,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404985,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773708,
+    "name" : "NWEA_Reading_Attainment_Grade_3_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_2",
+    "position" : 70,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404986,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773709,
+    "name" : "NWEA_Reading_Attainment_Grade_3_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_3",
+    "position" : 71,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404987,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773710,
+    "name" : "NWEA_Reading_Attainment_Grade_4_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_4",
+    "position" : 72,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404988,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773711,
+    "name" : "NWEA_Reading_Attainment_Grade_4_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_5",
+    "position" : 73,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404989,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773712,
+    "name" : "NWEA_Reading_Attainment_Grade_5_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_6",
+    "position" : 74,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404990,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773713,
+    "name" : "NWEA_Reading_Attainment_Grade_5_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_7",
+    "position" : 75,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404991,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773714,
+    "name" : "NWEA_Reading_Attainment_Grade_6_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_8",
+    "position" : 76,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404992,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773715,
+    "name" : "NWEA_Reading_Attainment_Grade_6_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_9",
+    "position" : 77,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404993,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773716,
+    "name" : "NWEA_Reading_Attainment_Grade_7_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_10",
+    "position" : 78,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404994,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773717,
+    "name" : "NWEA_Reading_Attainment_Grade_7_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_11",
+    "position" : 79,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404995,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773718,
+    "name" : "NWEA_Reading_Attainment_Grade_8_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_12",
+    "position" : 80,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404996,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773719,
+    "name" : "NWEA_Reading_Attainment_Grade_8_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_reading_attainment_grade_13",
+    "position" : 81,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404997,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773720,
+    "name" : "NWEA_Math_Attainment_Grade_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade",
+    "position" : 82,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148404998,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773721,
+    "name" : "NWEA_Math_Attainment_Grade_2_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_1",
+    "position" : 83,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148404999,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773722,
+    "name" : "NWEA_Math_Attainment_Grade_3_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_2",
+    "position" : 84,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405000,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773723,
+    "name" : "NWEA_Math_Attainment_Grade_3_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_3",
+    "position" : 85,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405001,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773724,
+    "name" : "NWEA_Math_Attainment_Grade_4_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_4",
+    "position" : 86,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405002,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773725,
+    "name" : "NWEA_Math_Attainment_Grade_4_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_5",
+    "position" : 87,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405003,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773726,
+    "name" : "NWEA_Math_Attainment_Grade_5_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_6",
+    "position" : 88,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405004,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773727,
+    "name" : "NWEA_Math_Attainment_Grade_5_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_7",
+    "position" : 89,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405005,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773728,
+    "name" : "NWEA_Math_Attainment_Grade_6_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_8",
+    "position" : 90,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405006,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773729,
+    "name" : "NWEA_Math_Attainment_Grade_6_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_9",
+    "position" : 91,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405007,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773730,
+    "name" : "NWEA_Math_Attainment_Grade_7_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_10",
+    "position" : 92,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405008,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773731,
+    "name" : "NWEA_Math_Attainment_Grade_7_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_11",
+    "position" : 93,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405009,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773732,
+    "name" : "NWEA_Math_Attainment_Grade_8_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_12",
+    "position" : 94,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405010,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773733,
+    "name" : "NWEA_Math_Attainment_Grade_8_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "nwea_math_attainment_grade_13",
+    "position" : 95,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405011,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773734,
+    "name" : "School_Survey_Involved_Families",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_involved",
+    "position" : 96,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405012,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WEAK",
+      "null" : "2",
+      "top" : [ {
+        "item" : "NEUTRAL",
+        "count" : "231"
+      }, {
+        "item" : "STRONG",
+        "count" : "177"
+      }, {
+        "item" : "WEAK",
+        "count" : "108"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "77"
+      }, {
+        "item" : "VERY STRONG",
+        "count" : "42"
+      }, {
+        "item" : "VERY WEAK",
+        "count" : "13"
+      } ],
+      "smallest" : "NEUTRAL",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773735,
+    "name" : "School_Survey_Supportive_Environment",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_supportive",
+    "position" : 97,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405013,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WEAK",
+      "null" : "2",
+      "top" : [ {
+        "item" : "NEUTRAL",
+        "count" : "344"
+      }, {
+        "item" : "STRONG",
+        "count" : "140"
+      }, {
+        "item" : "WEAK",
+        "count" : "74"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "65"
+      }, {
+        "item" : "VERY STRONG",
+        "count" : "22"
+      }, {
+        "item" : "VERY WEAK",
+        "count" : "3"
+      } ],
+      "smallest" : "NEUTRAL",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773736,
+    "name" : "School_Survey_Ambitious_Instruction",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_ambitious",
+    "position" : 98,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405014,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WEAK",
+      "null" : "2",
+      "top" : [ {
+        "item" : "NEUTRAL",
+        "count" : "243"
+      }, {
+        "item" : "STRONG",
+        "count" : "226"
+      }, {
+        "item" : "VERY STRONG",
+        "count" : "75"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "65"
+      }, {
+        "item" : "WEAK",
+        "count" : "36"
+      }, {
+        "item" : "VERY WEAK",
+        "count" : "3"
+      } ],
+      "smallest" : "NEUTRAL",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773737,
+    "name" : "School_Survey_Effective_Leaders",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_effective",
+    "position" : 99,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405015,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WEAK",
+      "null" : "2",
+      "top" : [ {
+        "item" : "NEUTRAL",
+        "count" : "265"
+      }, {
+        "item" : "WEAK",
+        "count" : "142"
+      }, {
+        "item" : "STRONG",
+        "count" : "132"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "61"
+      }, {
+        "item" : "VERY WEAK",
+        "count" : "33"
+      }, {
+        "item" : "VERY STRONG",
+        "count" : "15"
+      } ],
+      "smallest" : "NEUTRAL",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773738,
+    "name" : "School_Survey_Collaborative_Teachers",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_collaborative",
+    "position" : 100,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405016,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WEAK",
+      "null" : "2",
+      "top" : [ {
+        "item" : "NEUTRAL",
+        "count" : "246"
+      }, {
+        "item" : "WEAK",
+        "count" : "169"
+      }, {
+        "item" : "STRONG",
+        "count" : "116"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "64"
+      }, {
+        "item" : "VERY WEAK",
+        "count" : "30"
+      }, {
+        "item" : "VERY STRONG",
+        "count" : "23"
+      } ],
+      "smallest" : "NEUTRAL",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773739,
+    "name" : "School_Survey_Safety",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_safety",
+    "position" : 101,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405017,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "WEAK",
+      "null" : "2",
+      "top" : [ {
+        "item" : "WEAK",
+        "count" : "274"
+      }, {
+        "item" : "NEUTRAL",
+        "count" : "193"
+      }, {
+        "item" : "NOT ENOUGH DATA",
+        "count" : "65"
+      }, {
+        "item" : "STRONG",
+        "count" : "49"
+      }, {
+        "item" : "VERY WEAK",
+        "count" : "48"
+      }, {
+        "item" : "VERY STRONG",
+        "count" : "19"
+      } ],
+      "smallest" : "NEUTRAL",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773740,
+    "name" : "Suspensions_Per_100_Students_Year_1_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "suspensions_per_100_students",
+    "position" : 102,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405018,
+    "cachedContents" : {
+      "non_null" : "29",
+      "largest" : "1.8",
+      "null" : "621",
+      "top" : [ {
+        "item" : "0.1",
+        "count" : "9"
+      }, {
+        "item" : "0.2",
+        "count" : "7"
+      }, {
+        "item" : "0.4",
+        "count" : "2"
+      }, {
+        "item" : "0.5",
+        "count" : "2"
+      }, {
+        "item" : "0",
+        "count" : "2"
+      }, {
+        "item" : "0.3",
+        "count" : "2"
+      }, {
+        "item" : "0.9",
+        "count" : "2"
+      }, {
+        "item" : "1.8",
+        "count" : "1"
+      }, {
+        "item" : "1",
+        "count" : "1"
+      }, {
+        "item" : "0.8",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "10"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773741,
+    "name" : "Suspensions_Per_100_Students_Year_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "suspensions_per_100_students_1",
+    "position" : 103,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405019,
+    "cachedContents" : {
+      "non_null" : "380",
+      "largest" : "113.2",
+      "null" : "270",
+      "top" : [ {
+        "item" : "0.3",
+        "count" : "27"
+      }, {
+        "item" : "0.4",
+        "count" : "21"
+      }, {
+        "item" : "0.6",
+        "count" : "18"
+      }, {
+        "item" : "0.2",
+        "count" : "18"
+      }, {
+        "item" : "0.5",
+        "count" : "16"
+      }, {
+        "item" : "0.8",
+        "count" : "11"
+      }, {
+        "item" : "1.3",
+        "count" : "10"
+      }, {
+        "item" : "0.9",
+        "count" : "10"
+      }, {
+        "item" : "0.7",
+        "count" : "8"
+      }, {
+        "item" : "0.1",
+        "count" : "8"
+      }, {
+        "item" : "1.2",
+        "count" : "8"
+      }, {
+        "item" : "1.6",
+        "count" : "7"
+      }, {
+        "item" : "1.8",
+        "count" : "7"
+      }, {
+        "item" : "1.4",
+        "count" : "6"
+      }, {
+        "item" : "2.5",
+        "count" : "6"
+      }, {
+        "item" : "1",
+        "count" : "5"
+      }, {
+        "item" : "1.1",
+        "count" : "5"
+      }, {
+        "item" : "4.9",
+        "count" : "5"
+      }, {
+        "item" : "2.6",
+        "count" : "5"
+      }, {
+        "item" : "1.5",
+        "count" : "4"
+      } ],
+      "smallest" : "0.1",
+      "count" : "650",
+      "cardinality" : "127"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773742,
+    "name" : "Suspensions_Per_100_Students_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "suspensions_per_100_students_2",
+    "position" : 104,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405020,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "5.4",
+      "null" : "2",
+      "top" : [ {
+        "item" : "5.4",
+        "count" : "648"
+      } ],
+      "smallest" : "5.4",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773743,
+    "name" : "Misconducts_To_Suspensions_Year_1_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "misconducts_to_suspensions",
+    "position" : 105,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405021,
+    "cachedContents" : {
+      "non_null" : "29",
+      "largest" : "100",
+      "null" : "621",
+      "top" : [ {
+        "item" : "100",
+        "count" : "5"
+      }, {
+        "item" : "8.3",
+        "count" : "3"
+      }, {
+        "item" : "66.7",
+        "count" : "3"
+      }, {
+        "item" : "20",
+        "count" : "2"
+      }, {
+        "item" : "50",
+        "count" : "2"
+      }, {
+        "item" : "5",
+        "count" : "1"
+      }, {
+        "item" : "9.1",
+        "count" : "1"
+      }, {
+        "item" : "11.8",
+        "count" : "1"
+      }, {
+        "item" : "0.9",
+        "count" : "1"
+      }, {
+        "item" : "14.3",
+        "count" : "1"
+      }, {
+        "item" : "15.4",
+        "count" : "1"
+      }, {
+        "item" : "33.3",
+        "count" : "1"
+      }, {
+        "item" : "42.9",
+        "count" : "1"
+      }, {
+        "item" : "60",
+        "count" : "1"
+      }, {
+        "item" : "12.5",
+        "count" : "1"
+      }, {
+        "item" : "1.6",
+        "count" : "1"
+      }, {
+        "item" : "2.2",
+        "count" : "1"
+      }, {
+        "item" : "2.4",
+        "count" : "1"
+      }, {
+        "item" : "4.3",
+        "count" : "1"
+      } ],
+      "smallest" : "0.9",
+      "count" : "650",
+      "cardinality" : "19"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773744,
+    "name" : "Misconducts_To_Suspensions_Year_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "misconducts_to_suspensions_1",
+    "position" : 106,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405022,
+    "cachedContents" : {
+      "non_null" : "380",
+      "largest" : "100",
+      "null" : "270",
+      "top" : [ {
+        "item" : "33.3",
+        "count" : "8"
+      }, {
+        "item" : "20",
+        "count" : "8"
+      }, {
+        "item" : "25",
+        "count" : "6"
+      }, {
+        "item" : "12.5",
+        "count" : "6"
+      }, {
+        "item" : "50",
+        "count" : "6"
+      }, {
+        "item" : "9.1",
+        "count" : "5"
+      }, {
+        "item" : "66.7",
+        "count" : "5"
+      }, {
+        "item" : "40",
+        "count" : "5"
+      }, {
+        "item" : "16.7",
+        "count" : "5"
+      }, {
+        "item" : "3.6",
+        "count" : "5"
+      }, {
+        "item" : "42.9",
+        "count" : "5"
+      }, {
+        "item" : "13.8",
+        "count" : "4"
+      }, {
+        "item" : "12.1",
+        "count" : "4"
+      }, {
+        "item" : "4.9",
+        "count" : "4"
+      }, {
+        "item" : "5",
+        "count" : "4"
+      }, {
+        "item" : "7.1",
+        "count" : "4"
+      }, {
+        "item" : "2.9",
+        "count" : "3"
+      }, {
+        "item" : "5.9",
+        "count" : "3"
+      }, {
+        "item" : "36.7",
+        "count" : "3"
+      }, {
+        "item" : "10.5",
+        "count" : "3"
+      } ],
+      "smallest" : "0.5",
+      "count" : "650",
+      "cardinality" : "221"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773745,
+    "name" : "Misconducts_To_Suspensions_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "misconducts_to_suspensions_2",
+    "position" : 107,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405023,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "13.8",
+      "null" : "2",
+      "top" : [ {
+        "item" : "13.8",
+        "count" : "648"
+      } ],
+      "smallest" : "13.8",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773746,
+    "name" : "Average_Length_Suspension_Year_1_Pct",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "average_length_suspension",
+    "position" : 108,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405024,
+    "cachedContents" : {
+      "non_null" : "29",
+      "largest" : "5.0 days",
+      "null" : "621",
+      "top" : [ {
+        "item" : "1.0 days",
+        "count" : "12"
+      }, {
+        "item" : "2.0 days",
+        "count" : "12"
+      }, {
+        "item" : "3.0 days",
+        "count" : "2"
+      }, {
+        "item" : "1.3 days",
+        "count" : "1"
+      }, {
+        "item" : "1.7 days",
+        "count" : "1"
+      }, {
+        "item" : "5.0 days",
+        "count" : "1"
+      } ],
+      "smallest" : "1.0 days",
+      "count" : "650",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773747,
+    "name" : "Average_Length_Suspension_Year_2_Pct",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "average_length_suspension_1",
+    "position" : 109,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405025,
+    "cachedContents" : {
+      "non_null" : "380",
+      "largest" : "5.5 days",
+      "null" : "270",
+      "top" : [ {
+        "item" : "2.0 days",
+        "count" : "58"
+      }, {
+        "item" : "1.0 days",
+        "count" : "40"
+      }, {
+        "item" : "1.8 days",
+        "count" : "30"
+      }, {
+        "item" : "1.7 days",
+        "count" : "26"
+      }, {
+        "item" : "1.5 days",
+        "count" : "25"
+      }, {
+        "item" : "2.3 days",
+        "count" : "23"
+      }, {
+        "item" : "3.0 days",
+        "count" : "21"
+      }, {
+        "item" : "2.2 days",
+        "count" : "17"
+      }, {
+        "item" : "1.6 days",
+        "count" : "17"
+      }, {
+        "item" : "1.3 days",
+        "count" : "16"
+      }, {
+        "item" : "1.9 days",
+        "count" : "14"
+      }, {
+        "item" : "2.4 days",
+        "count" : "12"
+      }, {
+        "item" : "2.5 days",
+        "count" : "11"
+      }, {
+        "item" : "1.4 days",
+        "count" : "9"
+      }, {
+        "item" : "2.1 days",
+        "count" : "9"
+      }, {
+        "item" : "1.2 days",
+        "count" : "9"
+      }, {
+        "item" : "2.9 days",
+        "count" : "7"
+      }, {
+        "item" : "2.8 days",
+        "count" : "6"
+      }, {
+        "item" : "2.7 days",
+        "count" : "6"
+      }, {
+        "item" : "2.6 days",
+        "count" : "5"
+      } ],
+      "smallest" : "1.0 days",
+      "count" : "650",
+      "cardinality" : "28"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773748,
+    "name" : "Average_Length_Suspension_Avg_Pct",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "average_length_suspension_2",
+    "position" : 110,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405026,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2.2 days",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2.2 days",
+        "count" : "648"
+      } ],
+      "smallest" : "2.2 days",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773749,
+    "name" : "Behavior_Discipline_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "behavior_discipline_year",
+    "position" : 111,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405027,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2021",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2021",
+        "count" : "648"
+      } ],
+      "smallest" : "2021",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773750,
+    "name" : "Behavior_Discipline_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "behavior_discipline_year_1",
+    "position" : 112,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405028,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2022",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "648"
+      } ],
+      "smallest" : "2022",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773751,
+    "name" : "School_Survey_School_Community",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_school_community",
+    "position" : 113,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405029,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773752,
+    "name" : "School_Survey_Parent_Teacher_Partnership",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_parent_teacher",
+    "position" : 114,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405030,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773753,
+    "name" : "School_Survey_Quality_Of_Facilities",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_quality_of",
+    "position" : 115,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405031,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773754,
+    "name" : "Student_Attendance_Year_1_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_attendance_year_1",
+    "position" : 116,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405032,
+    "cachedContents" : {
+      "non_null" : "640",
+      "largest" : "98.9",
+      "null" : "10",
+      "top" : [ {
+        "item" : "95.7",
+        "count" : "11"
+      }, {
+        "item" : "89.6",
+        "count" : "10"
+      }, {
+        "item" : "94.7",
+        "count" : "9"
+      }, {
+        "item" : "93.2",
+        "count" : "9"
+      }, {
+        "item" : "92.9",
+        "count" : "9"
+      }, {
+        "item" : "92.2",
+        "count" : "9"
+      }, {
+        "item" : "91",
+        "count" : "8"
+      }, {
+        "item" : "95.3",
+        "count" : "8"
+      }, {
+        "item" : "93.6",
+        "count" : "7"
+      }, {
+        "item" : "96.7",
+        "count" : "7"
+      }, {
+        "item" : "93",
+        "count" : "7"
+      }, {
+        "item" : "94",
+        "count" : "7"
+      }, {
+        "item" : "91.3",
+        "count" : "7"
+      }, {
+        "item" : "90.7",
+        "count" : "7"
+      }, {
+        "item" : "95",
+        "count" : "7"
+      }, {
+        "item" : "96.2",
+        "count" : "6"
+      }, {
+        "item" : "93.7",
+        "count" : "6"
+      }, {
+        "item" : "84.4",
+        "count" : "6"
+      }, {
+        "item" : "94.4",
+        "count" : "6"
+      }, {
+        "item" : "82.8",
+        "count" : "6"
+      } ],
+      "smallest" : "36.3",
+      "count" : "650",
+      "cardinality" : "251"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773755,
+    "name" : "Student_Attendance_Year_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_attendance_year_2",
+    "position" : 117,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405033,
+    "cachedContents" : {
+      "non_null" : "641",
+      "largest" : "96.5",
+      "null" : "9",
+      "top" : [ {
+        "item" : "88.5",
+        "count" : "11"
+      }, {
+        "item" : "90.4",
+        "count" : "11"
+      }, {
+        "item" : "90.7",
+        "count" : "10"
+      }, {
+        "item" : "90.3",
+        "count" : "9"
+      }, {
+        "item" : "88.6",
+        "count" : "9"
+      }, {
+        "item" : "87.8",
+        "count" : "9"
+      }, {
+        "item" : "91.2",
+        "count" : "9"
+      }, {
+        "item" : "90.9",
+        "count" : "8"
+      }, {
+        "item" : "88.3",
+        "count" : "8"
+      }, {
+        "item" : "91",
+        "count" : "8"
+      }, {
+        "item" : "91.3",
+        "count" : "8"
+      }, {
+        "item" : "87.9",
+        "count" : "8"
+      }, {
+        "item" : "93.1",
+        "count" : "8"
+      }, {
+        "item" : "84.6",
+        "count" : "7"
+      }, {
+        "item" : "89.7",
+        "count" : "7"
+      }, {
+        "item" : "90.8",
+        "count" : "7"
+      }, {
+        "item" : "86.6",
+        "count" : "7"
+      }, {
+        "item" : "85.7",
+        "count" : "7"
+      }, {
+        "item" : "89.6",
+        "count" : "7"
+      }, {
+        "item" : "90",
+        "count" : "7"
+      } ],
+      "smallest" : "39.1",
+      "count" : "650",
+      "cardinality" : "218"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773756,
+    "name" : "Student_Attendance_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_attendance_avg_pct",
+    "position" : 118,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405034,
+    "cachedContents" : {
+      "non_null" : "641",
+      "largest" : "86.9",
+      "null" : "9",
+      "top" : [ {
+        "item" : "86.9",
+        "count" : "641"
+      } ],
+      "smallest" : "86.9",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773757,
+    "name" : "Teacher_Attendance_Year_1_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "teacher_attendance_year_1",
+    "position" : 119,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405035,
+    "cachedContents" : {
+      "non_null" : "511",
+      "largest" : "96.5",
+      "null" : "139",
+      "top" : [ {
+        "item" : "89.3",
+        "count" : "10"
+      }, {
+        "item" : "89.9",
+        "count" : "10"
+      }, {
+        "item" : "90.2",
+        "count" : "10"
+      }, {
+        "item" : "90.1",
+        "count" : "10"
+      }, {
+        "item" : "92.3",
+        "count" : "9"
+      }, {
+        "item" : "88.9",
+        "count" : "9"
+      }, {
+        "item" : "89",
+        "count" : "9"
+      }, {
+        "item" : "90.8",
+        "count" : "8"
+      }, {
+        "item" : "89.1",
+        "count" : "8"
+      }, {
+        "item" : "88.5",
+        "count" : "8"
+      }, {
+        "item" : "90.6",
+        "count" : "8"
+      }, {
+        "item" : "87.4",
+        "count" : "8"
+      }, {
+        "item" : "90.9",
+        "count" : "7"
+      }, {
+        "item" : "89.2",
+        "count" : "7"
+      }, {
+        "item" : "93.3",
+        "count" : "7"
+      }, {
+        "item" : "90.4",
+        "count" : "7"
+      }, {
+        "item" : "88.6",
+        "count" : "7"
+      }, {
+        "item" : "85.8",
+        "count" : "7"
+      }, {
+        "item" : "90.7",
+        "count" : "6"
+      }, {
+        "item" : "85.5",
+        "count" : "6"
+      } ],
+      "smallest" : "46.6",
+      "count" : "650",
+      "cardinality" : "160"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773758,
+    "name" : "Teacher_Attendance_Year_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "teacher_attendance_year_2",
+    "position" : 120,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405036,
+    "cachedContents" : {
+      "non_null" : "512",
+      "largest" : "96.2",
+      "null" : "138",
+      "top" : [ {
+        "item" : "92.6",
+        "count" : "23"
+      }, {
+        "item" : "92.2",
+        "count" : "22"
+      }, {
+        "item" : "93.1",
+        "count" : "22"
+      }, {
+        "item" : "92.8",
+        "count" : "21"
+      }, {
+        "item" : "92.5",
+        "count" : "20"
+      }, {
+        "item" : "92.3",
+        "count" : "20"
+      }, {
+        "item" : "92",
+        "count" : "19"
+      }, {
+        "item" : "93.5",
+        "count" : "18"
+      }, {
+        "item" : "91.8",
+        "count" : "16"
+      }, {
+        "item" : "91.9",
+        "count" : "16"
+      }, {
+        "item" : "92.1",
+        "count" : "15"
+      }, {
+        "item" : "92.4",
+        "count" : "15"
+      }, {
+        "item" : "93.4",
+        "count" : "14"
+      }, {
+        "item" : "93",
+        "count" : "14"
+      }, {
+        "item" : "93.2",
+        "count" : "14"
+      }, {
+        "item" : "91.7",
+        "count" : "13"
+      }, {
+        "item" : "91",
+        "count" : "12"
+      }, {
+        "item" : "92.7",
+        "count" : "12"
+      }, {
+        "item" : "92.9",
+        "count" : "12"
+      }, {
+        "item" : "93.7",
+        "count" : "12"
+      } ],
+      "smallest" : "52.3",
+      "count" : "650",
+      "cardinality" : "63"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773759,
+    "name" : "Teacher_Attendance_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "teacher_attendance_avg_pct",
+    "position" : 121,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405037,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "92.5",
+      "null" : "2",
+      "top" : [ {
+        "item" : "92.5",
+        "count" : "648"
+      } ],
+      "smallest" : "92.5",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773760,
+    "name" : "One_Year_Dropout_Rate_Year_1_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "one_year_dropout_rate_year",
+    "position" : 122,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405038,
+    "cachedContents" : {
+      "non_null" : "161",
+      "largest" : "35.5",
+      "null" : "489",
+      "top" : [ {
+        "item" : "3.8",
+        "count" : "6"
+      }, {
+        "item" : "0.3",
+        "count" : "6"
+      }, {
+        "item" : "1.5",
+        "count" : "5"
+      }, {
+        "item" : "0.4",
+        "count" : "5"
+      }, {
+        "item" : "1.2",
+        "count" : "5"
+      }, {
+        "item" : "3.7",
+        "count" : "5"
+      }, {
+        "item" : "0.9",
+        "count" : "5"
+      }, {
+        "item" : "0.2",
+        "count" : "4"
+      }, {
+        "item" : "2.1",
+        "count" : "4"
+      }, {
+        "item" : "1.3",
+        "count" : "4"
+      }, {
+        "item" : "1.8",
+        "count" : "4"
+      }, {
+        "item" : "0.1",
+        "count" : "4"
+      }, {
+        "item" : "0.6",
+        "count" : "4"
+      }, {
+        "item" : "2.2",
+        "count" : "4"
+      }, {
+        "item" : "2.9",
+        "count" : "3"
+      }, {
+        "item" : "0.7",
+        "count" : "3"
+      }, {
+        "item" : "4.1",
+        "count" : "3"
+      }, {
+        "item" : "1.4",
+        "count" : "3"
+      }, {
+        "item" : "1.6",
+        "count" : "3"
+      }, {
+        "item" : "2.3",
+        "count" : "3"
+      } ],
+      "smallest" : "0.1",
+      "count" : "650",
+      "cardinality" : "87"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773761,
+    "name" : "One_Year_Dropout_Rate_Year_2_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "one_year_dropout_rate_year_1",
+    "position" : 123,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405039,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "52.7",
+      "null" : "486",
+      "top" : [ {
+        "item" : "0.5",
+        "count" : "6"
+      }, {
+        "item" : "1.9",
+        "count" : "5"
+      }, {
+        "item" : "1.2",
+        "count" : "5"
+      }, {
+        "item" : "2.8",
+        "count" : "4"
+      }, {
+        "item" : "4",
+        "count" : "4"
+      }, {
+        "item" : "2",
+        "count" : "4"
+      }, {
+        "item" : "1",
+        "count" : "4"
+      }, {
+        "item" : "0.7",
+        "count" : "4"
+      }, {
+        "item" : "1.5",
+        "count" : "4"
+      }, {
+        "item" : "1.6",
+        "count" : "4"
+      }, {
+        "item" : "6.1",
+        "count" : "3"
+      }, {
+        "item" : "5.7",
+        "count" : "3"
+      }, {
+        "item" : "1.4",
+        "count" : "3"
+      }, {
+        "item" : "1.1",
+        "count" : "3"
+      }, {
+        "item" : "0.4",
+        "count" : "3"
+      }, {
+        "item" : "0.6",
+        "count" : "3"
+      }, {
+        "item" : "4.9",
+        "count" : "3"
+      }, {
+        "item" : "0.2",
+        "count" : "2"
+      }, {
+        "item" : "1.8",
+        "count" : "2"
+      }, {
+        "item" : "5.1",
+        "count" : "2"
+      } ],
+      "smallest" : "0.2",
+      "count" : "650",
+      "cardinality" : "99"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773762,
+    "name" : "One_Year_Dropout_Rate_Avg_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "one_year_dropout_rate_avg",
+    "position" : 124,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405040,
+    "cachedContents" : {
+      "non_null" : "168",
+      "largest" : "6.1",
+      "null" : "482",
+      "top" : [ {
+        "item" : "6.1",
+        "count" : "168"
+      } ],
+      "smallest" : "6.1",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773763,
+    "name" : "Other_Metrics_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "other_metrics_year_1",
+    "position" : 125,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405041,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2021",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2021",
+        "count" : "648"
+      } ],
+      "smallest" : "2021",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773764,
+    "name" : "Other_Metrics_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "other_metrics_year_2",
+    "position" : 126,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405042,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2022",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "648"
+      } ],
+      "smallest" : "2022",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773765,
+    "name" : "Freshmen_On_Track_School_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "freshmen_on_track_school",
+    "position" : 127,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405043,
+    "cachedContents" : {
+      "non_null" : "130",
+      "largest" : "100",
+      "null" : "520",
+      "top" : [ {
+        "item" : "81.3",
+        "count" : "4"
+      }, {
+        "item" : "100",
+        "count" : "3"
+      }, {
+        "item" : "96.8",
+        "count" : "2"
+      }, {
+        "item" : "87.2",
+        "count" : "2"
+      }, {
+        "item" : "91.9",
+        "count" : "2"
+      }, {
+        "item" : "97.4",
+        "count" : "2"
+      }, {
+        "item" : "93.5",
+        "count" : "2"
+      }, {
+        "item" : "92",
+        "count" : "2"
+      }, {
+        "item" : "96.3",
+        "count" : "2"
+      }, {
+        "item" : "81",
+        "count" : "2"
+      }, {
+        "item" : "94.4",
+        "count" : "2"
+      }, {
+        "item" : "92.6",
+        "count" : "2"
+      }, {
+        "item" : "90.6",
+        "count" : "2"
+      }, {
+        "item" : "93",
+        "count" : "2"
+      }, {
+        "item" : "95.8",
+        "count" : "2"
+      }, {
+        "item" : "99.2",
+        "count" : "2"
+      }, {
+        "item" : "89.7",
+        "count" : "2"
+      }, {
+        "item" : "77.3",
+        "count" : "1"
+      }, {
+        "item" : "77.6",
+        "count" : "1"
+      }, {
+        "item" : "78.4",
+        "count" : "1"
+      } ],
+      "smallest" : "34.6",
+      "count" : "650",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773766,
+    "name" : "Freshmen_On_Track_CPS_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "freshmen_on_track_cps_pct",
+    "position" : 128,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405044,
+    "cachedContents" : {
+      "non_null" : "130",
+      "largest" : "88.8",
+      "null" : "520",
+      "top" : [ {
+        "item" : "88.8",
+        "count" : "130"
+      } ],
+      "smallest" : "88.8",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773767,
+    "name" : "Freshmen_On_Track_School_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "freshmen_on_track_school_1",
+    "position" : 129,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405045,
+    "cachedContents" : {
+      "non_null" : "129",
+      "largest" : "100",
+      "null" : "521",
+      "top" : [ {
+        "item" : "89",
+        "count" : "3"
+      }, {
+        "item" : "100",
+        "count" : "3"
+      }, {
+        "item" : "94.5",
+        "count" : "2"
+      }, {
+        "item" : "88.2",
+        "count" : "2"
+      }, {
+        "item" : "88.6",
+        "count" : "2"
+      }, {
+        "item" : "80.8",
+        "count" : "2"
+      }, {
+        "item" : "89.2",
+        "count" : "2"
+      }, {
+        "item" : "73",
+        "count" : "2"
+      }, {
+        "item" : "86.2",
+        "count" : "2"
+      }, {
+        "item" : "92.6",
+        "count" : "2"
+      }, {
+        "item" : "96.3",
+        "count" : "2"
+      }, {
+        "item" : "96.5",
+        "count" : "2"
+      }, {
+        "item" : "92.9",
+        "count" : "2"
+      }, {
+        "item" : "66.7",
+        "count" : "2"
+      }, {
+        "item" : "72.7",
+        "count" : "2"
+      }, {
+        "item" : "88",
+        "count" : "2"
+      }, {
+        "item" : "92.5",
+        "count" : "2"
+      }, {
+        "item" : "90.2",
+        "count" : "2"
+      }, {
+        "item" : "71.7",
+        "count" : "1"
+      }, {
+        "item" : "71.8",
+        "count" : "1"
+      } ],
+      "smallest" : "0.6",
+      "count" : "650",
+      "cardinality" : "109"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773768,
+    "name" : "Freshmen_On_Track_CPS_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "freshmen_on_track_cps_pct_1",
+    "position" : 130,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405046,
+    "cachedContents" : {
+      "non_null" : "131",
+      "largest" : "86.7",
+      "null" : "519",
+      "top" : [ {
+        "item" : "86.7",
+        "count" : "131"
+      } ],
+      "smallest" : "86.7",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773769,
+    "name" : "Graduation_4_Year_School_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_4_year_school",
+    "position" : 131,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405047,
+    "cachedContents" : {
+      "non_null" : "138",
+      "largest" : "98.4",
+      "null" : "512",
+      "top" : [ {
+        "item" : "76.3",
+        "count" : "4"
+      }, {
+        "item" : "74.5",
+        "count" : "4"
+      }, {
+        "item" : "89.2",
+        "count" : "3"
+      }, {
+        "item" : "88.2",
+        "count" : "3"
+      }, {
+        "item" : "50",
+        "count" : "3"
+      }, {
+        "item" : "91",
+        "count" : "3"
+      }, {
+        "item" : "83.8",
+        "count" : "3"
+      }, {
+        "item" : "87.7",
+        "count" : "3"
+      }, {
+        "item" : "81.6",
+        "count" : "2"
+      }, {
+        "item" : "82.1",
+        "count" : "2"
+      }, {
+        "item" : "82.2",
+        "count" : "2"
+      }, {
+        "item" : "70",
+        "count" : "2"
+      }, {
+        "item" : "93.5",
+        "count" : "2"
+      }, {
+        "item" : "87",
+        "count" : "2"
+      }, {
+        "item" : "73",
+        "count" : "2"
+      }, {
+        "item" : "71.6",
+        "count" : "2"
+      }, {
+        "item" : "79.5",
+        "count" : "2"
+      }, {
+        "item" : "64.2",
+        "count" : "1"
+      }, {
+        "item" : "65",
+        "count" : "1"
+      }, {
+        "item" : "67.5",
+        "count" : "1"
+      } ],
+      "smallest" : "3.4",
+      "count" : "650",
+      "cardinality" : "111"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773770,
+    "name" : "Graduation_4_Year_CPS_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_4_year_cps_pct",
+    "position" : 132,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405048,
+    "cachedContents" : {
+      "non_null" : "140",
+      "largest" : "82.9",
+      "null" : "510",
+      "top" : [ {
+        "item" : "82.9",
+        "count" : "140"
+      } ],
+      "smallest" : "82.9",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773771,
+    "name" : "Graduation_4_Year_School_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_4_year_school_1",
+    "position" : 133,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405049,
+    "cachedContents" : {
+      "non_null" : "139",
+      "largest" : "97.9",
+      "null" : "511",
+      "top" : [ {
+        "item" : "50",
+        "count" : "3"
+      }, {
+        "item" : "73.2",
+        "count" : "2"
+      }, {
+        "item" : "86.1",
+        "count" : "2"
+      }, {
+        "item" : "86.7",
+        "count" : "2"
+      }, {
+        "item" : "92",
+        "count" : "2"
+      }, {
+        "item" : "86.8",
+        "count" : "2"
+      }, {
+        "item" : "86.9",
+        "count" : "2"
+      }, {
+        "item" : "81.8",
+        "count" : "2"
+      }, {
+        "item" : "71.8",
+        "count" : "2"
+      }, {
+        "item" : "75",
+        "count" : "2"
+      }, {
+        "item" : "66.7",
+        "count" : "2"
+      }, {
+        "item" : "79.1",
+        "count" : "2"
+      }, {
+        "item" : "79.4",
+        "count" : "2"
+      }, {
+        "item" : "80.3",
+        "count" : "2"
+      }, {
+        "item" : "84.8",
+        "count" : "2"
+      }, {
+        "item" : "81.1",
+        "count" : "2"
+      }, {
+        "item" : "89.7",
+        "count" : "2"
+      }, {
+        "item" : "85.1",
+        "count" : "2"
+      }, {
+        "item" : "91.2",
+        "count" : "2"
+      }, {
+        "item" : "85.6",
+        "count" : "2"
+      } ],
+      "smallest" : "0.7",
+      "count" : "650",
+      "cardinality" : "118"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773772,
+    "name" : "Graduation_4_Year_CPS_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_4_year_cps_pct_1",
+    "position" : 134,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405050,
+    "cachedContents" : {
+      "non_null" : "143",
+      "largest" : "80.2",
+      "null" : "507",
+      "top" : [ {
+        "item" : "80.2",
+        "count" : "143"
+      } ],
+      "smallest" : "80.2",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773773,
+    "name" : "Graduation_5_Year_School_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_5_year_school",
+    "position" : 135,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405051,
+    "cachedContents" : {
+      "non_null" : "141",
+      "largest" : "97.7",
+      "null" : "509",
+      "top" : [ {
+        "item" : "90.4",
+        "count" : "4"
+      }, {
+        "item" : "80.2",
+        "count" : "3"
+      }, {
+        "item" : "93.5",
+        "count" : "2"
+      }, {
+        "item" : "93.6",
+        "count" : "2"
+      }, {
+        "item" : "88.7",
+        "count" : "2"
+      }, {
+        "item" : "88.9",
+        "count" : "2"
+      }, {
+        "item" : "94.4",
+        "count" : "2"
+      }, {
+        "item" : "94.5",
+        "count" : "2"
+      }, {
+        "item" : "76.9",
+        "count" : "2"
+      }, {
+        "item" : "95",
+        "count" : "2"
+      }, {
+        "item" : "58.7",
+        "count" : "2"
+      }, {
+        "item" : "96.1",
+        "count" : "2"
+      }, {
+        "item" : "84",
+        "count" : "2"
+      }, {
+        "item" : "81.4",
+        "count" : "2"
+      }, {
+        "item" : "79.7",
+        "count" : "2"
+      }, {
+        "item" : "87.8",
+        "count" : "2"
+      }, {
+        "item" : "88",
+        "count" : "2"
+      }, {
+        "item" : "71.4",
+        "count" : "2"
+      }, {
+        "item" : "85.3",
+        "count" : "2"
+      }, {
+        "item" : "70.7",
+        "count" : "2"
+      } ],
+      "smallest" : "2.2",
+      "count" : "650",
+      "cardinality" : "117"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773774,
+    "name" : "Graduation_5_Year_CPS_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_5_year_cps_pct",
+    "position" : 136,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405052,
+    "cachedContents" : {
+      "non_null" : "143",
+      "largest" : "84",
+      "null" : "507",
+      "top" : [ {
+        "item" : "84",
+        "count" : "143"
+      } ],
+      "smallest" : "84",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773775,
+    "name" : "Graduation_5_Year_School_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_5_year_school_1",
+    "position" : 137,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405053,
+    "cachedContents" : {
+      "non_null" : "138",
+      "largest" : "100",
+      "null" : "512",
+      "top" : [ {
+        "item" : "88.6",
+        "count" : "4"
+      }, {
+        "item" : "86.3",
+        "count" : "3"
+      }, {
+        "item" : "93",
+        "count" : "2"
+      }, {
+        "item" : "93.2",
+        "count" : "2"
+      }, {
+        "item" : "80.9",
+        "count" : "2"
+      }, {
+        "item" : "78",
+        "count" : "2"
+      }, {
+        "item" : "78.9",
+        "count" : "2"
+      }, {
+        "item" : "94.5",
+        "count" : "2"
+      }, {
+        "item" : "70.1",
+        "count" : "2"
+      }, {
+        "item" : "95",
+        "count" : "2"
+      }, {
+        "item" : "79.5",
+        "count" : "2"
+      }, {
+        "item" : "63.2",
+        "count" : "2"
+      }, {
+        "item" : "69.2",
+        "count" : "2"
+      }, {
+        "item" : "82.5",
+        "count" : "2"
+      }, {
+        "item" : "88.4",
+        "count" : "2"
+      }, {
+        "item" : "96.9",
+        "count" : "2"
+      }, {
+        "item" : "91.9",
+        "count" : "2"
+      }, {
+        "item" : "98.3",
+        "count" : "2"
+      }, {
+        "item" : "76.3",
+        "count" : "2"
+      }, {
+        "item" : "88.7",
+        "count" : "2"
+      } ],
+      "smallest" : "1.3",
+      "count" : "650",
+      "cardinality" : "115"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773776,
+    "name" : "Graduation_5_Year_CPS_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_5_year_cps_pct_1",
+    "position" : 138,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405054,
+    "cachedContents" : {
+      "non_null" : "139",
+      "largest" : "83.8",
+      "null" : "511",
+      "top" : [ {
+        "item" : "83.8",
+        "count" : "139"
+      } ],
+      "smallest" : "83.8",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773777,
+    "name" : "College_Enrollment_School_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_enrollment_school",
+    "position" : 139,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405055,
+    "cachedContents" : {
+      "non_null" : "161",
+      "largest" : "94.6",
+      "null" : "489",
+      "top" : [ {
+        "item" : "58.6",
+        "count" : "3"
+      }, {
+        "item" : "18.2",
+        "count" : "3"
+      }, {
+        "item" : "47.7",
+        "count" : "2"
+      }, {
+        "item" : "51.3",
+        "count" : "2"
+      }, {
+        "item" : "6.3",
+        "count" : "2"
+      }, {
+        "item" : "55.6",
+        "count" : "2"
+      }, {
+        "item" : "69",
+        "count" : "2"
+      }, {
+        "item" : "34.1",
+        "count" : "2"
+      }, {
+        "item" : "49",
+        "count" : "2"
+      }, {
+        "item" : "71.3",
+        "count" : "2"
+      }, {
+        "item" : "53.1",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "72.7",
+        "count" : "2"
+      }, {
+        "item" : "73.5",
+        "count" : "2"
+      }, {
+        "item" : "18.5",
+        "count" : "1"
+      }, {
+        "item" : "19.1",
+        "count" : "1"
+      }, {
+        "item" : "19.6",
+        "count" : "1"
+      }, {
+        "item" : "20",
+        "count" : "1"
+      }, {
+        "item" : "20.4",
+        "count" : "1"
+      }, {
+        "item" : "20.8",
+        "count" : "1"
+      } ],
+      "smallest" : "3.8",
+      "count" : "650",
+      "cardinality" : "145"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773778,
+    "name" : "College_Enrollment_CPS_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_enrollment_cps_pct",
+    "position" : 140,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405056,
+    "cachedContents" : {
+      "non_null" : "163",
+      "largest" : "61.8",
+      "null" : "487",
+      "top" : [ {
+        "item" : "61.8",
+        "count" : "163"
+      } ],
+      "smallest" : "61.8",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773779,
+    "name" : "College_Enrollment_School_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_enrollment_school_1",
+    "position" : 141,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405057,
+    "cachedContents" : {
+      "non_null" : "161",
+      "largest" : "93.2",
+      "null" : "489",
+      "top" : [ {
+        "item" : "58.7",
+        "count" : "3"
+      }, {
+        "item" : "50",
+        "count" : "3"
+      }, {
+        "item" : "45.1",
+        "count" : "2"
+      }, {
+        "item" : "33.3",
+        "count" : "2"
+      }, {
+        "item" : "27.3",
+        "count" : "2"
+      }, {
+        "item" : "66.7",
+        "count" : "2"
+      }, {
+        "item" : "8.7",
+        "count" : "2"
+      }, {
+        "item" : "55.7",
+        "count" : "2"
+      }, {
+        "item" : "55.8",
+        "count" : "2"
+      }, {
+        "item" : "88.3",
+        "count" : "2"
+      }, {
+        "item" : "62.5",
+        "count" : "2"
+      }, {
+        "item" : "75.3",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "81.8",
+        "count" : "2"
+      }, {
+        "item" : "14.1",
+        "count" : "1"
+      }, {
+        "item" : "14.5",
+        "count" : "1"
+      }, {
+        "item" : "14.9",
+        "count" : "1"
+      }, {
+        "item" : "16.3",
+        "count" : "1"
+      }, {
+        "item" : "16.4",
+        "count" : "1"
+      }, {
+        "item" : "16.7",
+        "count" : "1"
+      } ],
+      "smallest" : "3.1",
+      "count" : "650",
+      "cardinality" : "145"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773780,
+    "name" : "College_Enrollment_CPS_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_enrollment_cps_pct_1",
+    "position" : 142,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405058,
+    "cachedContents" : {
+      "non_null" : "163",
+      "largest" : "61.9",
+      "null" : "487",
+      "top" : [ {
+        "item" : "61.9",
+        "count" : "163"
+      } ],
+      "smallest" : "61.9",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773781,
+    "name" : "College_Persistence_School_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_persistence_school",
+    "position" : 143,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405059,
+    "cachedContents" : {
+      "non_null" : "135",
+      "largest" : "95.6",
+      "null" : "515",
+      "top" : [ {
+        "item" : "66.7",
+        "count" : "5"
+      }, {
+        "item" : "50",
+        "count" : "4"
+      }, {
+        "item" : "41.7",
+        "count" : "3"
+      }, {
+        "item" : "73.5",
+        "count" : "3"
+      }, {
+        "item" : "40.9",
+        "count" : "2"
+      }, {
+        "item" : "67.3",
+        "count" : "2"
+      }, {
+        "item" : "27.3",
+        "count" : "2"
+      }, {
+        "item" : "52.2",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "75",
+        "count" : "2"
+      }, {
+        "item" : "53.3",
+        "count" : "2"
+      }, {
+        "item" : "69.2",
+        "count" : "2"
+      }, {
+        "item" : "54.5",
+        "count" : "2"
+      }, {
+        "item" : "55",
+        "count" : "2"
+      }, {
+        "item" : "64.6",
+        "count" : "2"
+      }, {
+        "item" : "64",
+        "count" : "2"
+      }, {
+        "item" : "64.7",
+        "count" : "2"
+      }, {
+        "item" : "60",
+        "count" : "2"
+      }, {
+        "item" : "79.5",
+        "count" : "2"
+      }, {
+        "item" : "47.1",
+        "count" : "1"
+      } ],
+      "smallest" : "13.3",
+      "count" : "650",
+      "cardinality" : "109"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773782,
+    "name" : "College_Persistence_CPS_Pct_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_persistence_cps_pct",
+    "position" : 144,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405060,
+    "cachedContents" : {
+      "non_null" : "135",
+      "largest" : "71.2",
+      "null" : "515",
+      "top" : [ {
+        "item" : "71.2",
+        "count" : "135"
+      } ],
+      "smallest" : "71.2",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773783,
+    "name" : "College_Persistence_School_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_persistence_school_1",
+    "position" : 145,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405061,
+    "cachedContents" : {
+      "non_null" : "141",
+      "largest" : "94.7",
+      "null" : "509",
+      "top" : [ {
+        "item" : "50",
+        "count" : "5"
+      }, {
+        "item" : "36.4",
+        "count" : "3"
+      }, {
+        "item" : "72.1",
+        "count" : "2"
+      }, {
+        "item" : "51.7",
+        "count" : "2"
+      }, {
+        "item" : "72.9",
+        "count" : "2"
+      }, {
+        "item" : "67.9",
+        "count" : "2"
+      }, {
+        "item" : "56.7",
+        "count" : "2"
+      }, {
+        "item" : "68.6",
+        "count" : "2"
+      }, {
+        "item" : "74.8",
+        "count" : "2"
+      }, {
+        "item" : "60",
+        "count" : "2"
+      }, {
+        "item" : "33.3",
+        "count" : "2"
+      }, {
+        "item" : "75.5",
+        "count" : "2"
+      }, {
+        "item" : "76.1",
+        "count" : "2"
+      }, {
+        "item" : "48",
+        "count" : "2"
+      }, {
+        "item" : "91.9",
+        "count" : "2"
+      }, {
+        "item" : "62.9",
+        "count" : "2"
+      }, {
+        "item" : "77.3",
+        "count" : "2"
+      }, {
+        "item" : "43.8",
+        "count" : "2"
+      }, {
+        "item" : "63",
+        "count" : "2"
+      }, {
+        "item" : "71.6",
+        "count" : "2"
+      } ],
+      "smallest" : "6.7",
+      "count" : "650",
+      "cardinality" : "117"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773784,
+    "name" : "College_Persistence_CPS_Pct_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_persistence_cps_pct_1",
+    "position" : 146,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405062,
+    "cachedContents" : {
+      "non_null" : "141",
+      "largest" : "71.7",
+      "null" : "509",
+      "top" : [ {
+        "item" : "71.7",
+        "count" : "141"
+      } ],
+      "smallest" : "71.7",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773785,
+    "name" : "Progress_Toward_Graduation_Year_1",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "progress_toward_graduation",
+    "position" : 147,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405063,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2021",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2021",
+        "count" : "648"
+      } ],
+      "smallest" : "2021",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773786,
+    "name" : "Progress_Toward_Graduation_Year_2",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "progress_toward_graduation_1",
+    "position" : 148,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405064,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2022",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "648"
+      } ],
+      "smallest" : "2022",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773787,
+    "name" : "State_School_Report_Card_URL",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "state_school_report_card",
+    "position" : 149,
+    "renderTypeName" : "url",
+    "tableColumnId" : 148405065,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 580773788,
+    "name" : "Mobility_Rate_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "mobility_rate_pct",
+    "position" : 150,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405066,
+    "cachedContents" : {
+      "non_null" : "595",
+      "largest" : "93.6",
+      "null" : "55",
+      "top" : [ {
+        "item" : "4.4",
+        "count" : "10"
+      }, {
+        "item" : "6.8",
+        "count" : "9"
+      }, {
+        "item" : "5.9",
+        "count" : "8"
+      }, {
+        "item" : "5.4",
+        "count" : "8"
+      }, {
+        "item" : "7.6",
+        "count" : "8"
+      }, {
+        "item" : "6.3",
+        "count" : "8"
+      }, {
+        "item" : "6.9",
+        "count" : "7"
+      }, {
+        "item" : "8.7",
+        "count" : "7"
+      }, {
+        "item" : "9.1",
+        "count" : "7"
+      }, {
+        "item" : "7.2",
+        "count" : "7"
+      }, {
+        "item" : "11.1",
+        "count" : "6"
+      }, {
+        "item" : "7.1",
+        "count" : "6"
+      }, {
+        "item" : "8.9",
+        "count" : "6"
+      }, {
+        "item" : "11.8",
+        "count" : "6"
+      }, {
+        "item" : "8.4",
+        "count" : "6"
+      }, {
+        "item" : "3.9",
+        "count" : "6"
+      }, {
+        "item" : "11.4",
+        "count" : "6"
+      }, {
+        "item" : "7.5",
+        "count" : "5"
+      }, {
+        "item" : "3.8",
+        "count" : "5"
+      }, {
+        "item" : "12.6",
+        "count" : "5"
+      } ],
+      "smallest" : "1",
+      "count" : "650",
+      "cardinality" : "251"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773789,
+    "name" : "Chronic_Truancy_Pct",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "chronic_truancy_pct",
+    "position" : 151,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405067,
+    "cachedContents" : {
+      "non_null" : "616",
+      "largest" : "98.4",
+      "null" : "34",
+      "top" : [ {
+        "item" : "41.2",
+        "count" : "6"
+      }, {
+        "item" : "54.5",
+        "count" : "5"
+      }, {
+        "item" : "33",
+        "count" : "5"
+      }, {
+        "item" : "29.5",
+        "count" : "5"
+      }, {
+        "item" : "26",
+        "count" : "4"
+      }, {
+        "item" : "36.7",
+        "count" : "4"
+      }, {
+        "item" : "39.9",
+        "count" : "4"
+      }, {
+        "item" : "40.6",
+        "count" : "4"
+      }, {
+        "item" : "31.6",
+        "count" : "4"
+      }, {
+        "item" : "42.8",
+        "count" : "4"
+      }, {
+        "item" : "62.3",
+        "count" : "4"
+      }, {
+        "item" : "37.6",
+        "count" : "3"
+      }, {
+        "item" : "46.6",
+        "count" : "3"
+      }, {
+        "item" : "41.6",
+        "count" : "3"
+      }, {
+        "item" : "32.3",
+        "count" : "3"
+      }, {
+        "item" : "46.2",
+        "count" : "3"
+      }, {
+        "item" : "29.8",
+        "count" : "3"
+      }, {
+        "item" : "31.3",
+        "count" : "3"
+      }, {
+        "item" : "62.6",
+        "count" : "3"
+      }, {
+        "item" : "46.7",
+        "count" : "3"
+      } ],
+      "smallest" : "10.9",
+      "count" : "650",
+      "cardinality" : "417"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773790,
+    "name" : "Empty_Progress_Report_Message",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "empty_progress_report_message",
+    "position" : 152,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405068,
+    "cachedContents" : {
+      "non_null" : "2",
+      "largest" : "This school does not have enough data to display a progress report.",
+      "null" : "648",
+      "top" : [ {
+        "item" : "This school does not have enough data to display a progress report.",
+        "count" : "2"
+      } ],
+      "smallest" : "This school does not have enough data to display a progress report.",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773791,
+    "name" : "School_Survey_Rating_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_survey_rating",
+    "position" : 153,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405069,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773792,
+    "name" : "Supportive_School_Award",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "supportive_school_award",
+    "position" : 154,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405070,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "NOT RATED",
+      "null" : "2",
+      "top" : [ {
+        "item" : "EMERGING",
+        "count" : "240"
+      }, {
+        "item" : "ESTABLISHED",
+        "count" : "223"
+      }, {
+        "item" : "NOT RATED",
+        "count" : "129"
+      }, {
+        "item" : "EXEMPLARY",
+        "count" : "56"
+      } ],
+      "smallest" : "EMERGING",
+      "count" : "650",
+      "cardinality" : "4"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773793,
+    "name" : "Supportive_School_Award_Desc",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "supportive_school_award_desc",
+    "position" : 155,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405071,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "This school has put in place systems and structures to support social and emotional learning (SEL). This may include SEL action plans, ongoing training for teachers and staff, partnerships with community organizations, time for SEL in the master schedule, and/or targeted and intensive SEL services.",
+      "null" : "2",
+      "top" : [ {
+        "item" : "This school has developed an action plan to support social and emotional learning (SEL). Leaders and staff have assessed their school climate, and they are beginning to adopt best practices to support SEL for all students.",
+        "count" : "240"
+      }, {
+        "item" : "This school has put in place systems and structures to support social and emotional learning (SEL). This may include SEL action plans, ongoing training for teachers and staff, partnerships with community organizations, time for SEL in the master schedule, and/or targeted and intensive SEL services.",
+        "count" : "223"
+      }, {
+        "item" : "This school has not submitted an action plan to support school climate and social & emotional learning (SEL).",
+        "count" : "129"
+      }, {
+        "item" : "This school has a strong commitment and robust systems to support social and emotional learning (SEL).  Documents, observations, and interviews with students, parents, and other members of the school community demonstrate that SEL is a core part of students’ experience and the learning environment meets CPS School Climate Standards.",
+        "count" : "56"
+      } ],
+      "smallest" : "This school has a strong commitment and robust systems to support social and emotional learning (SEL).  Documents, observations, and interviews with students, parents, and other members of the school community demonstrate that SEL is a core part of students’ experience and the learning environment meets CPS School Climate Standards.",
+      "count" : "650",
+      "cardinality" : "4"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773794,
+    "name" : "Parent_Survey_Results_Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "parent_survey_results_year",
+    "position" : 156,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405072,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2022",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "648"
+      } ],
+      "smallest" : "2022",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 580773795,
+    "name" : "School_Latitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_latitude",
+    "position" : 157,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405073,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "42.021091",
+      "null" : "0",
+      "top" : [ {
+        "item" : "41.8627144",
+        "count" : "2"
+      }, {
+        "item" : "41.795201",
+        "count" : "2"
+      }, {
+        "item" : "41.906826",
+        "count" : "1"
+      }, {
+        "item" : "41.706603",
+        "count" : "1"
+      }, {
+        "item" : "41.809171",
+        "count" : "1"
+      }, {
+        "item" : "41.899171",
+        "count" : "1"
+      }, {
+        "item" : "41.794043",
+        "count" : "1"
+      }, {
+        "item" : "41.728534",
+        "count" : "1"
+      }, {
+        "item" : "41.956816",
+        "count" : "1"
+      }, {
+        "item" : "41.8743",
+        "count" : "1"
+      }, {
+        "item" : "41.827775",
+        "count" : "1"
+      }, {
+        "item" : "41.841331",
+        "count" : "1"
+      }, {
+        "item" : "41.763896",
+        "count" : "1"
+      }, {
+        "item" : "41.827726",
+        "count" : "1"
+      }, {
+        "item" : "41.940026",
+        "count" : "1"
+      }, {
+        "item" : "41.870939",
+        "count" : "1"
+      }, {
+        "item" : "41.935795",
+        "count" : "1"
+      }, {
+        "item" : "41.914151",
+        "count" : "1"
+      }, {
+        "item" : "41.935785",
+        "count" : "1"
+      }, {
+        "item" : "41.84856",
+        "count" : "1"
+      } ],
+      "smallest" : "41.653663",
+      "count" : "650",
+      "cardinality" : "648"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773796,
+    "name" : "School_Longitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_longitude",
+    "position" : 158,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405074,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "-87.527985",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-87.696006",
+        "count" : "2"
+      }, {
+        "item" : "-87.729955",
+        "count" : "2"
+      }, {
+        "item" : "-87.722386",
+        "count" : "2"
+      }, {
+        "item" : "-87.719541",
+        "count" : "2"
+      }, {
+        "item" : "-87.633632",
+        "count" : "2"
+      }, {
+        "item" : "-87.6601387",
+        "count" : "2"
+      }, {
+        "item" : "-87.711654",
+        "count" : "2"
+      }, {
+        "item" : "-87.671662",
+        "count" : "1"
+      }, {
+        "item" : "-87.731193",
+        "count" : "1"
+      }, {
+        "item" : "-87.627148",
+        "count" : "1"
+      }, {
+        "item" : "-87.705006",
+        "count" : "1"
+      }, {
+        "item" : "-87.641731",
+        "count" : "1"
+      }, {
+        "item" : "-87.65798",
+        "count" : "1"
+      }, {
+        "item" : "-87.726504",
+        "count" : "1"
+      }, {
+        "item" : "-87.702645",
+        "count" : "1"
+      }, {
+        "item" : "-87.637277",
+        "count" : "1"
+      }, {
+        "item" : "-87.7827",
+        "count" : "1"
+      }, {
+        "item" : "-87.692614",
+        "count" : "1"
+      }, {
+        "item" : "-87.667378",
+        "count" : "1"
+      }, {
+        "item" : "-87.649795",
+        "count" : "1"
+      } ],
+      "smallest" : "-87.841041",
+      "count" : "650",
+      "cardinality" : "643"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773797,
+    "name" : "PSAT_Grade_9_Score_School_Avg",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "psat_grade_9_score_school",
+    "position" : 159,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405075,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773798,
+    "name" : "PSAT_Grade_10_Score_School_Avg",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "psat_grade_10_score_school",
+    "position" : 160,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405076,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773799,
+    "name" : "SAT_Grade_11_Score_School_Avg",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "sat_grade_11_score_school",
+    "position" : 161,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405077,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "1366",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "493"
+      }, {
+        "item" : "770",
+        "count" : "4"
+      }, {
+        "item" : "914",
+        "count" : "4"
+      }, {
+        "item" : "778",
+        "count" : "4"
+      }, {
+        "item" : "759",
+        "count" : "3"
+      }, {
+        "item" : "783",
+        "count" : "3"
+      }, {
+        "item" : "804",
+        "count" : "3"
+      }, {
+        "item" : "768",
+        "count" : "3"
+      }, {
+        "item" : "898",
+        "count" : "3"
+      }, {
+        "item" : "868",
+        "count" : "2"
+      }, {
+        "item" : "821",
+        "count" : "2"
+      }, {
+        "item" : "774",
+        "count" : "2"
+      }, {
+        "item" : "848",
+        "count" : "2"
+      }, {
+        "item" : "869",
+        "count" : "2"
+      }, {
+        "item" : "771",
+        "count" : "2"
+      }, {
+        "item" : "845",
+        "count" : "2"
+      }, {
+        "item" : "807",
+        "count" : "2"
+      }, {
+        "item" : "867",
+        "count" : "2"
+      }, {
+        "item" : "813",
+        "count" : "2"
+      }, {
+        "item" : "816",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "115"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773800,
+    "name" : "SAT_Grade_11_Score_CPS_Avg",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "sat_grade_11_score_cps_avg",
+    "position" : 162,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405078,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "939",
+      "null" : "2",
+      "top" : [ {
+        "item" : "939",
+        "count" : "648"
+      } ],
+      "smallest" : "939",
+      "count" : "650",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773801,
+    "name" : "Growth_PSAT_Grade_9_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_psat_grade_9_school",
+    "position" : 163,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405079,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773802,
+    "name" : "Growth_PSAT_Grade_9_School_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_psat_grade_9_school_1",
+    "position" : 164,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405080,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773803,
+    "name" : "Growth_PSAT_Reading_Grade_10_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_psat_reading_grade",
+    "position" : 165,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405081,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773804,
+    "name" : "Growth_PSAT_Reading_Grade_10_School_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_psat_reading_grade_1",
+    "position" : 166,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405082,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773805,
+    "name" : "Growth_SAT_Grade_11_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_sat_grade_11_school",
+    "position" : 167,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405083,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773806,
+    "name" : "Growth_SAT_Grade_11_School_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_sat_grade_11_school_1",
+    "position" : 168,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405084,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773807,
+    "name" : "Attainment_PSAT_Grade_9_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_psat_grade_9_school",
+    "position" : 169,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405085,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "95.8",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "525"
+      }, {
+        "item" : "12.5",
+        "count" : "3"
+      }, {
+        "item" : "11.8",
+        "count" : "2"
+      }, {
+        "item" : "6.8",
+        "count" : "2"
+      }, {
+        "item" : "14.3",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "2"
+      }, {
+        "item" : "30.6",
+        "count" : "1"
+      }, {
+        "item" : "50.9",
+        "count" : "1"
+      }, {
+        "item" : "8.1",
+        "count" : "1"
+      }, {
+        "item" : "25.9",
+        "count" : "1"
+      }, {
+        "item" : "63.4",
+        "count" : "1"
+      }, {
+        "item" : "33.7",
+        "count" : "1"
+      }, {
+        "item" : "6.9",
+        "count" : "1"
+      }, {
+        "item" : "14.5",
+        "count" : "1"
+      }, {
+        "item" : "38.3",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      }, {
+        "item" : "14.2",
+        "count" : "1"
+      }, {
+        "item" : "26",
+        "count" : "1"
+      }, {
+        "item" : "36.5",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "117"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773808,
+    "name" : "Attainment_PSAT_Grade_9_School_Lbl",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_psat_grade_9_school_1",
+    "position" : 170,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405086,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "95.8",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "525"
+      }, {
+        "item" : "12.5",
+        "count" : "3"
+      }, {
+        "item" : "11.8",
+        "count" : "2"
+      }, {
+        "item" : "6.8",
+        "count" : "2"
+      }, {
+        "item" : "14.3",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "2"
+      }, {
+        "item" : "30.6",
+        "count" : "1"
+      }, {
+        "item" : "50.9",
+        "count" : "1"
+      }, {
+        "item" : "8.1",
+        "count" : "1"
+      }, {
+        "item" : "25.9",
+        "count" : "1"
+      }, {
+        "item" : "63.4",
+        "count" : "1"
+      }, {
+        "item" : "33.7",
+        "count" : "1"
+      }, {
+        "item" : "6.9",
+        "count" : "1"
+      }, {
+        "item" : "14.5",
+        "count" : "1"
+      }, {
+        "item" : "38.3",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      }, {
+        "item" : "14.2",
+        "count" : "1"
+      }, {
+        "item" : "26",
+        "count" : "1"
+      }, {
+        "item" : "36.5",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "117"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773809,
+    "name" : "Attainment_PSAT_Grade_10_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_psat_grade_10",
+    "position" : 171,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405087,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "97.8",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "526"
+      }, {
+        "item" : "12.5",
+        "count" : "2"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "21.8",
+        "count" : "2"
+      }, {
+        "item" : "20",
+        "count" : "2"
+      }, {
+        "item" : "4.4",
+        "count" : "2"
+      }, {
+        "item" : "8.6",
+        "count" : "2"
+      }, {
+        "item" : "97.8",
+        "count" : "2"
+      }, {
+        "item" : "26.2",
+        "count" : "2"
+      }, {
+        "item" : "2.9",
+        "count" : "2"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "4",
+        "count" : "2"
+      }, {
+        "item" : "4.8",
+        "count" : "2"
+      }, {
+        "item" : "38.5",
+        "count" : "2"
+      }, {
+        "item" : "30.8",
+        "count" : "2"
+      }, {
+        "item" : "7.3",
+        "count" : "2"
+      }, {
+        "item" : "7.1",
+        "count" : "2"
+      }, {
+        "item" : "21.5",
+        "count" : "2"
+      }, {
+        "item" : "24.3",
+        "count" : "2"
+      }, {
+        "item" : "3.9",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "102"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773810,
+    "name" : "Attainment_PSAT_Grade_10_School_Lbl",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_psat_grade_10_1",
+    "position" : 172,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405088,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "97.8",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "526"
+      }, {
+        "item" : "12.5",
+        "count" : "2"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "21.8",
+        "count" : "2"
+      }, {
+        "item" : "20",
+        "count" : "2"
+      }, {
+        "item" : "4.4",
+        "count" : "2"
+      }, {
+        "item" : "8.6",
+        "count" : "2"
+      }, {
+        "item" : "97.8",
+        "count" : "2"
+      }, {
+        "item" : "26.2",
+        "count" : "2"
+      }, {
+        "item" : "2.9",
+        "count" : "2"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "4",
+        "count" : "2"
+      }, {
+        "item" : "4.8",
+        "count" : "2"
+      }, {
+        "item" : "38.5",
+        "count" : "2"
+      }, {
+        "item" : "30.8",
+        "count" : "2"
+      }, {
+        "item" : "7.3",
+        "count" : "2"
+      }, {
+        "item" : "7.1",
+        "count" : "2"
+      }, {
+        "item" : "21.5",
+        "count" : "2"
+      }, {
+        "item" : "24.3",
+        "count" : "2"
+      }, {
+        "item" : "3.9",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "102"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773811,
+    "name" : "Attainment_SAT_Grade_11_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_sat_grade_11_school",
+    "position" : 173,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405089,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "98.5",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "520"
+      }, {
+        "item" : "16.7",
+        "count" : "4"
+      }, {
+        "item" : "4.3",
+        "count" : "4"
+      }, {
+        "item" : "5.6",
+        "count" : "3"
+      }, {
+        "item" : "1.4",
+        "count" : "3"
+      }, {
+        "item" : "3.2",
+        "count" : "3"
+      }, {
+        "item" : "3.4",
+        "count" : "3"
+      }, {
+        "item" : "13.3",
+        "count" : "2"
+      }, {
+        "item" : "3.6",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "2"
+      }, {
+        "item" : "4.5",
+        "count" : "2"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "10.6",
+        "count" : "2"
+      }, {
+        "item" : "5.2",
+        "count" : "2"
+      }, {
+        "item" : "7.7",
+        "count" : "2"
+      }, {
+        "item" : "6.6",
+        "count" : "2"
+      }, {
+        "item" : "2",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "6.3",
+        "count" : "1"
+      }, {
+        "item" : "6.8",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "104"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773812,
+    "name" : "Attainment_SAT_Grade_11_School_Lbl",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_sat_grade_11_school_1",
+    "position" : 174,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405090,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "98.5",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "520"
+      }, {
+        "item" : "16.7",
+        "count" : "4"
+      }, {
+        "item" : "4.3",
+        "count" : "4"
+      }, {
+        "item" : "5.6",
+        "count" : "3"
+      }, {
+        "item" : "1.4",
+        "count" : "3"
+      }, {
+        "item" : "3.2",
+        "count" : "3"
+      }, {
+        "item" : "3.4",
+        "count" : "3"
+      }, {
+        "item" : "13.3",
+        "count" : "2"
+      }, {
+        "item" : "3.6",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "2"
+      }, {
+        "item" : "4.5",
+        "count" : "2"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "10.6",
+        "count" : "2"
+      }, {
+        "item" : "5.2",
+        "count" : "2"
+      }, {
+        "item" : "7.7",
+        "count" : "2"
+      }, {
+        "item" : "6.6",
+        "count" : "2"
+      }, {
+        "item" : "2",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "6.3",
+        "count" : "1"
+      }, {
+        "item" : "6.8",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "104"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773813,
+    "name" : "Attainment_All_Grades_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_all_grades_school",
+    "position" : 175,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405091,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "96.4",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "503"
+      }, {
+        "item" : "4.5",
+        "count" : "3"
+      }, {
+        "item" : "4.1",
+        "count" : "3"
+      }, {
+        "item" : "5",
+        "count" : "3"
+      }, {
+        "item" : "6.7",
+        "count" : "3"
+      }, {
+        "item" : "6.3",
+        "count" : "3"
+      }, {
+        "item" : "21.5",
+        "count" : "2"
+      }, {
+        "item" : "2.6",
+        "count" : "2"
+      }, {
+        "item" : "1.8",
+        "count" : "2"
+      }, {
+        "item" : "11.6",
+        "count" : "2"
+      }, {
+        "item" : "13.9",
+        "count" : "2"
+      }, {
+        "item" : "13.8",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "5.1",
+        "count" : "2"
+      }, {
+        "item" : "16.7",
+        "count" : "2"
+      }, {
+        "item" : "9",
+        "count" : "2"
+      }, {
+        "item" : "12.8",
+        "count" : "2"
+      }, {
+        "item" : "16.4",
+        "count" : "2"
+      }, {
+        "item" : "21.2",
+        "count" : "2"
+      }, {
+        "item" : "8.7",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "123"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773814,
+    "name" : "Attainment_All_Grades_School_Lbl",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "attainment_all_grades_school_1",
+    "position" : 176,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405092,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "96.4",
+      "null" : "2",
+      "top" : [ {
+        "item" : "0",
+        "count" : "503"
+      }, {
+        "item" : "4.5",
+        "count" : "3"
+      }, {
+        "item" : "4.1",
+        "count" : "3"
+      }, {
+        "item" : "5",
+        "count" : "3"
+      }, {
+        "item" : "6.7",
+        "count" : "3"
+      }, {
+        "item" : "6.3",
+        "count" : "3"
+      }, {
+        "item" : "21.5",
+        "count" : "2"
+      }, {
+        "item" : "2.6",
+        "count" : "2"
+      }, {
+        "item" : "1.8",
+        "count" : "2"
+      }, {
+        "item" : "11.6",
+        "count" : "2"
+      }, {
+        "item" : "13.9",
+        "count" : "2"
+      }, {
+        "item" : "13.8",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "5.1",
+        "count" : "2"
+      }, {
+        "item" : "16.7",
+        "count" : "2"
+      }, {
+        "item" : "9",
+        "count" : "2"
+      }, {
+        "item" : "12.8",
+        "count" : "2"
+      }, {
+        "item" : "16.4",
+        "count" : "2"
+      }, {
+        "item" : "21.2",
+        "count" : "2"
+      }, {
+        "item" : "8.7",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "650",
+      "cardinality" : "123"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773815,
+    "name" : "Growth_PSAT_Math_Grade_10_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_psat_math_grade_10",
+    "position" : 177,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405093,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773816,
+    "name" : "Growth_PSAT_Math_Grade_10_School_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_psat_math_grade_10_1",
+    "position" : 178,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405094,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773817,
+    "name" : "Growth_SAT_Reading_Grade_11_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_sat_reading_grade",
+    "position" : 179,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405095,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773818,
+    "name" : "Growth_SAT_Reading_Grade_11_School_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_sat_reading_grade_1",
+    "position" : 180,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405096,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773819,
+    "name" : "Growth_SAT_Math_Grade_11_School_Pct",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "growth_sat_math_grade_11",
+    "position" : 181,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148405097,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 580773820,
+    "name" : "Growth_SAT_Math_Grade_11_School_Lbl",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "growth_sat_math_grade_11_1",
+    "position" : 182,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148405098,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "650",
+      "count" : "650",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "custom_fields" : {
+      "Metadata" : {
+        "Time Period" : "2022-2023 School Year",
+        "Frequency" : "Data are updated as needed",
+        "Data Owner" : "Chicago Public Schools"
+      }
+    },
+    "rowLabel" : "School",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "vewm-vupz",
+    "displayName" : "Jonathan Levy",
+    "screenName" : "Jonathan Levy",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "vewm-vupz",
+    "displayName" : "Jonathan Levy",
+    "screenName" : "Jonathan Levy",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "cps", "metrics", "schools", "report cards", "2023", "2024", "2022" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

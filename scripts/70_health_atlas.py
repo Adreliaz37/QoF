@@ -233,7 +233,7 @@ keep.sort_values(["domain", "key", "geo", "period"]).to_csv(TAB / "health_atlas_
 PERIODS = {  # key -> (baseline, pre-COVID / alt, latest)
     **{k: ("2012-2016", "2015-2019", "2020-2024") for k in
        ["VRDTHR", "YPLL", "VRHDR", "VRCAR", "VRSTR", "VRDIBR", "VRINR", "VRDOR", "VRHOR", "VRIMR", "VRBWP", "VRPTP", "VRTEENR"]},
-    "CDCOVDR": ("2016-2020", None, "2020-2024"),
+    "CDCOVDR": (None, None, "2020-2024"),
     **{k: ("2014-2016", None, "2023-2024") for k in ["HCSOBP", "HCSDIAP", "HCSHYTP", "HCSFAIR", "HCSPAP", "HCSFVAP", "HCSPCPP", "HCSRCP"]},
     **{k: ("2015-2017", None, "2023-2024") for k in ["HCSSMKP", "HCSNCP", "HCSHCP"]},
     "HCSAPDP": ("2021-2022", None, "2023-2024"), "CHAQUJH": (None, None, "2023-2024"), "CHAWKYM": (None, None, "2023-2024"),
@@ -274,10 +274,41 @@ def sig_label(p, se_available=True):
     return "significant (p<0.05)" if p < 0.05 else "not significant"
 
 
+
+
+# Infant mortality: counts are tiny (Pilsen 4-9 deaths per 5 years), so the normal approximation is
+# replaced by exact tests: conditional binomial test for change over time (deaths split by births)
+# and an exact Poisson test of the Pilsen count against the Chicago rate for the gap.
+def births(geo, per):
+    s = A[(A.geo == geo) & (A.key == "VRBI")]
+    hit = s[s.period == per]
+    if len(hit):
+        return hit.value.iloc[0]
+    a, b = map(int, per.split("-"))
+    return s[s.period.isin([str(y) for y in range(a, b + 1)])].value.sum()
+
+
+for i, r in C[C.key == "VRIMR"].iterrows():
+    d1, d2 = counts_ci("VRIM", "VRBI", 1000, r.geo, r.base_period)[4], counts_ci("VRIM", "VRBI", 1000, r.geo, r.latest_period)[4]
+    b1, b2 = births(r.geo, r.base_period), births(r.geo, r.latest_period)
+    if d1 + d2 > 0:
+        C.loc[i, "change_p"] = stats.binomtest(int(d2), int(d1 + d2), b2 / (b1 + b2)).pvalue
+    if r.geo != CHI:
+        mu = b2 * C.loc[(C.key == "VRIMR") & (C.geo == CHI), "latest_value"].iloc[0] / 1000
+        C.loc[i, "gap_latest_p"] = min(1.0, 2 * min(stats.poisson.cdf(d2, mu), stats.poisson.sf(d2 - 1, mu)))
 C["change_sig"] = C.change_p.map(sig_label)
 C["gap_latest_sig"] = C.gap_latest_p.map(sig_label)
 C.loc[C.geo == CHI, ["gap_vs_chicago_base", "gap_vs_chicago_latest", "gap_base_p", "gap_latest_p", "gap_latest_sig"]] = np.nan
 C.to_csv(TAB / "health_change_baseline_latest.csv", index=False)
+
+# environmental exposures: full annual series and Pilsen-to-Chicago ratio (robust to the
+# methodological breaks in EPA's modeled series, which shift all areas at once)
+ENVK = ["PMC", "DPM", "OOO", "TRF", "TSD", "CHM", "ICR", "UTC", "LDPP", "AST"]
+E = A[A.key.isin(ENVK)].pivot_table(index=["key", "period"], columns="geo", values="value").reset_index()
+E = E[["key", "period"] + [g for g in GEO_ORDER if g in E.columns]]
+E["pilsen_to_chicago_ratio"] = E[CAS[31]] / E[CHI]
+E["peer_rank_pilsen_of_6_high_is_1"] = E[list(CAS.values())].rank(axis=1, ascending=False)[CAS[31]]
+E.to_csv(TAB / "health_environment.csv", index=False)
 
 # --------------------------------------------------------------------------- 3. life expectancy
 le = A[(A.key == "VRLE")].pivot_table(index="period", columns="geo", values="value")
@@ -457,7 +488,7 @@ V = [
 ]
 # plan targets
 r20 = p31["acres_per_1000_Census 2020"] / p31["acres_per_1000_Census 2010"] - 1
-V.append({"indicator": "TARGET: +10% green-space ratio (acres per 1,000)", "plan_value": "+10%", "plan_page": "p.43-44 (Health Strategy 5)",
+V.append({"indicator": "TARGET: +10% green-space ratio (acres per 1,000)", "plan_value": "+10%", "plan_page": "p.48 (Health Action 4.3, Year 5)",
           "recomputed": f"{r20 * 100:+.1f}% (2010->2020 census population, constant CPD acreage); no new CPD parkland in "
                         "the public boundary file since 2016",
           "status": "Not met",
@@ -465,7 +496,7 @@ V.append({"indicator": "TARGET: +10% green-space ratio (acres per 1,000)", "plan
                   "(boundary file last refreshed 2022). Urban tree canopy rose from 5.8% (2017) to 8.4% (2023), but the two "
                   "canopy vintages use different imagery and are not strictly comparable.",
           "primary_source": "CPD park boundaries (ejsh-fztr); Census 2010/2020; Health Atlas UTC (Trees at Work)"})
-V.append({"indicator": "TARGET: +10% insurance enrollment ages 18-64", "plan_value": "+10%", "plan_page": "p.43-44 (Health Strategy 2)",
+V.append({"indicator": "TARGET: +10% insurance enrollment ages 18-64", "plan_value": "+10%", "plan_page": "p.45 (Health Action 2.4, Year 5)",
           "recomputed": "scored in census module (ACS B27001)", "status": "See census module",
           "note": "CDC PLACES modeled uninsured 18-64 fell from %.1f%% (2015) to %.1f%% (2023) - corroborating direction only."
                   % (cval("NHI", CAS[31], "").base_value, cval("NHI", CAS[31], "").latest_value),
@@ -520,7 +551,7 @@ ax.axvspan(2019.5, 2021.5, color=GRID, alpha=0.6, lw=0)
 ax.text(2020.5, 86.2, "COVID-19", ha="center", fontsize=7, color=INK2)
 ax.set_xlim(1988, 2029); ax.set_ylim(69, 87)
 ax.set_ylabel("Years at birth")
-title(ax, "Life expectancy: Pilsen has outlived the city average for two decades",
+title(ax, "Life expectancy: Pilsen has outlived the city average since at least 1990",
       "Life expectancy at birth, 1990-2024. Annual Atlas estimates (2010-24) are published without CIs; CDPH 2010 CI is about ±1.5 years")
 save(fig, "H1_life_expectancy", SRC_ATLAS + " CDPH data portal qjr3-bm53.")
 
@@ -546,7 +577,7 @@ for ax, k in zip(axes.flat, H2K):
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x, _: f"{x:.0f}%"))
     ax.grid(axis="y", visible=False)
     bp, lp = sub.loc[CAS[31], "base_period"], sub.loc[CAS[31], "latest_period"]
-    ax.text(0, -0.17, f"○ {bp}   ● {lp}", transform=ax.transAxes, fontsize=6.5, color=INK2)
+    ax.text(0, -0.17, f"hollow = {bp}, solid = {lp}", transform=ax.transAxes, fontsize=6.5, color=INK2)
 fig.subplots_adjust(hspace=0.55, wspace=0.12, top=0.86)
 fig.suptitle("Healthy Chicago Survey: few Pilsen changes are distinguishable from noise", x=0.01, ha="left",
              fontsize=10, fontweight="semibold", color=INK, y=0.985)
@@ -555,7 +586,7 @@ fig.text(0.01, 0.935, "Adult prevalence, % with 95% CI. Hollow grey = baseline (
 save(fig, "H2_healthy_chicago_survey", SRC_ATLAS + " HCS changed mode in 2020; compare levels with care.")
 
 # ---- H3 mortality and birth outcomes
-fig, axes = plt.subplots(1, 2, figsize=(7, 3.4))
+fig, axes = plt.subplots(1, 2, figsize=(7, 3.4), gridspec_kw={"width_ratios": [1.3, 1]})
 per5 = ["2010-2014", "2011-2015", "2012-2016", "2013-2017", "2014-2018", "2015-2019", "2016-2020",
         "2017-2021", "2018-2022", "2019-2023", "2020-2024"]
 xs = np.arange(len(per5))
@@ -565,7 +596,7 @@ for g in GEO_ORDER:
     pil, chi = "Pilsen" in g, g == CHI
     ax.plot(xs, s.value, color=color_for(g), lw=2 if (pil or chi) else 0.8, alpha=1 if (pil or chi) else 0.45)
     if pil:
-        ax.errorbar(xs, s.value, yerr=1.96 * s.se.astype(float), fmt="none", ecolor=PILSEN, elinewidth=0.7, capsize=1.5)
+        ax.errorbar(xs, s.value, yerr=1.96 * s.se.astype(float), fmt="none", ecolor=PILSEN, elinewidth=0.6, capsize=0, alpha=0.6)
     if pil or chi:
         ax.text(xs[-1] + 0.25, s.value.iloc[-1], LBL[g], color=color_for(g), va="center", fontsize=7.5, fontweight="semibold")
 ax.set_xticks(xs[::2]); ax.set_xticklabels([p.replace("20", "", 1).replace("-20", "–") for p in per5[::2]], fontsize=7)
@@ -574,19 +605,19 @@ ax.set_ylabel("Deaths per 100,000 (age-adjusted)")
 title(ax, "All-cause mortality", "5-year pooled windows; Pilsen with 95% CI")
 ax = axes[1]
 labs = ["2012-2016", "2020-2024"]
-geos = GEO_ORDER
-w = 0.36
-for j, g in enumerate(geos):
+for j, g in enumerate(GEO_ORDER):
     for t, per in enumerate(labs):
         v, se, lo, hi, _ = get("VRBWP", g, per)
+        y = j + (0.18 if t == 0 else -0.18)
         c = color_for(g) if t == 1 else BASE
-        ax.bar(j + (t - 0.5) * w, v, w * 0.92, color=c, alpha=1 if t == 1 else 0.8)
-        ax.plot([j + (t - 0.5) * w] * 2, [lo, hi], color=INK, lw=0.7)
-ax.set_xticks(range(len(geos))); ax.set_xticklabels([LBL[g].replace(" ", "\n") for g in geos], fontsize=6.5)
-ax.set_ylabel("% of live births < 2,500 g")
-ax.grid(axis="x", visible=False)
-title(ax, "Low birthweight", "Grey = 2012-16, colour = 2020-24, 95% CI")
-fig.subplots_adjust(wspace=0.32)
+        ax.plot([lo, hi], [y, y], color=c, lw=0.9)
+        ax.plot(v, y, "o", ms=4.5 if t else 4, color=c, mfc=c if t else "white", mec=c)
+ax.set_yticks(range(len(GEO_ORDER))); ax.set_yticklabels([LBL[g] for g in GEO_ORDER], fontsize=7.5)
+ax.set_ylim(len(GEO_ORDER) - 0.5, -0.6); ax.grid(axis="y", visible=False)
+ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x, _: f"{x:.0f}%"))
+ax.set_xlabel("% of live births < 2,500 g")
+title(ax, "Low birthweight", "Hollow grey = 2012-16, solid = 2020-24, 95% CI")
+fig.subplots_adjust(wspace=0.45)
 save(fig, "H3_mortality_birth_outcomes", SRC_ATLAS + " IDPH death and birth certificate files.")
 
 # ---- H4 environment and green space
@@ -607,7 +638,7 @@ for j, g in enumerate(GEO_ORDER):
     ax.barh(j + 0.2, u.loc[g, "2017"], 0.38, color=BASE)
     ax.barh(j - 0.2, u.loc[g, "2023"], 0.38, color=color_for(g))
 ax.set_yticks(range(len(GEO_ORDER))); ax.set_yticklabels([LBL[g] for g in GEO_ORDER], fontsize=7)
-ax.invert_yaxis(); ax.grid(axis="y", visible=False)
+ax.set_ylim(len(GEO_ORDER) - 0.4, -0.9); ax.grid(axis="y", visible=False)
 ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x, _: f"{x:.0f}%"))
 title(ax, "Tree canopy", "Grey 2017, colour 2023")
 ax = axes[2]
@@ -615,11 +646,12 @@ pk = PARK.set_index("geo").reindex(GEO_ORDER)
 col = "acres_per_1000_Census 2020"
 ax.barh(range(len(GEO_ORDER)), pk[col], color=[color_for(g) for g in GEO_ORDER])
 for j, g in enumerate(GEO_ORDER):
-    ax.text(pk.loc[g, col] + 0.08, j, f"{pk.loc[g, col]:.1f}", va="center", fontsize=7, color=INK2)
-ax.axvline(2, color=INK, lw=0.8, ls="--")
-ax.text(2.06, len(GEO_ORDER) - 0.45, "2-acre\nguideline", fontsize=6.5, color=INK, va="top")
+    ax.text(pk.loc[g, col] + 0.08, j, f"{pk.loc[g, col]:.1f}", va="center", fontsize=7, color=INK2,
+            bbox=dict(fc="white", ec="none", pad=0.6))
+ax.axvline(2, color=INK, lw=0.8, ls="--", zorder=0)
+ax.text(2.06, -0.5, "2-acre guideline", fontsize=6.5, color=INK, va="bottom")
 ax.set_yticks(range(len(GEO_ORDER))); ax.set_yticklabels([])
-ax.invert_yaxis(); ax.grid(axis="y", visible=False)
+ax.set_ylim(len(GEO_ORDER) - 0.4, -0.9); ax.grid(axis="y", visible=False)
 ax.set_xlim(0, max(pk[col].max(), 2) * 1.25)
 title(ax, "Park acres per 1,000", "CPD parks, 2020 population")
 fig.subplots_adjust(wspace=0.38)

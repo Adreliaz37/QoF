@@ -1,0 +1,5572 @@
+{
+  "id" : "3dhs-m3w4",
+  "name" : "Chicago Public Schools - School Profile Information SY2425",
+  "assetType" : "dataset",
+  "attribution" : "Chicago Public Schools",
+  "attributionLink" : "https://www.cps.edu/",
+  "averageRating" : 0,
+  "category" : "Education",
+  "createdAt" : 1729618048,
+  "description" : "School profile information for all schools in the Chicago Public School district for the school year 2024-2025.\n\n* Data set is no longer being updated when data set for next year is created",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 40567,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40934882,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1730483791,
+  "publicationGroup" : 19671665,
+  "publicationStage" : "published",
+  "rowIdentifierColumnId" : 601167739,
+  "rowsUpdatedAt" : 1731281417,
+  "tableId" : 19679323,
+  "totalTimesRated" : 0,
+  "viewCount" : 3222,
+  "viewLastModified" : 1730483791,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1730485007,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6600271,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1730484958,
+    "targetAudience" : "public",
+    "workflowId" : 2226,
+    "reviewer" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1730485007,
+      "failureCount" : 0,
+      "startedAt" : 1730485007,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 601167739,
+    "name" : "School_ID",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258154,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "610601",
+      "null" : "0",
+      "top" : [ {
+        "item" : "609805",
+        "count" : "1"
+      }, {
+        "item" : "610570",
+        "count" : "1"
+      }, {
+        "item" : "610174",
+        "count" : "1"
+      }, {
+        "item" : "609921",
+        "count" : "1"
+      }, {
+        "item" : "610131",
+        "count" : "1"
+      }, {
+        "item" : "610010",
+        "count" : "1"
+      }, {
+        "item" : "609952",
+        "count" : "1"
+      }, {
+        "item" : "609963",
+        "count" : "1"
+      }, {
+        "item" : "610000",
+        "count" : "1"
+      }, {
+        "item" : "609715",
+        "count" : "1"
+      }, {
+        "item" : "400139",
+        "count" : "1"
+      }, {
+        "item" : "610199",
+        "count" : "1"
+      }, {
+        "item" : "610529",
+        "count" : "1"
+      }, {
+        "item" : "609830",
+        "count" : "1"
+      }, {
+        "item" : "609875",
+        "count" : "1"
+      }, {
+        "item" : "609799",
+        "count" : "1"
+      }, {
+        "item" : "610357",
+        "count" : "1"
+      }, {
+        "item" : "610369",
+        "count" : "1"
+      }, {
+        "item" : "610145",
+        "count" : "1"
+      }, {
+        "item" : "609753",
+        "count" : "1"
+      } ],
+      "smallest" : "400009",
+      "count" : "652",
+      "cardinality" : "652"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 601167740,
+    "name" : "Legacy_Unit_ID",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "legacy_unit_id",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258160,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "9983",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2950",
+        "count" : "1"
+      }, {
+        "item" : "1820",
+        "count" : "1"
+      }, {
+        "item" : "4950",
+        "count" : "1"
+      }, {
+        "item" : "2940",
+        "count" : "1"
+      }, {
+        "item" : "9627",
+        "count" : "1"
+      }, {
+        "item" : "4371",
+        "count" : "1"
+      }, {
+        "item" : "6910",
+        "count" : "1"
+      }, {
+        "item" : "2450",
+        "count" : "1"
+      }, {
+        "item" : "1330",
+        "count" : "1"
+      }, {
+        "item" : "1070",
+        "count" : "1"
+      }, {
+        "item" : "5030",
+        "count" : "1"
+      }, {
+        "item" : "6050",
+        "count" : "1"
+      }, {
+        "item" : "7490",
+        "count" : "1"
+      }, {
+        "item" : "6775",
+        "count" : "1"
+      }, {
+        "item" : "3480",
+        "count" : "1"
+      }, {
+        "item" : "1150",
+        "count" : "1"
+      }, {
+        "item" : "5150",
+        "count" : "1"
+      }, {
+        "item" : "1460",
+        "count" : "1"
+      }, {
+        "item" : "1961",
+        "count" : "1"
+      }, {
+        "item" : "6310",
+        "count" : "1"
+      } ],
+      "smallest" : "1010",
+      "count" : "652",
+      "cardinality" : "652"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 601167741,
+    "name" : "Finance_ID",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "finance_id",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258229,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "70241",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "8"
+      }, {
+        "item" : "24731",
+        "count" : "2"
+      }, {
+        "item" : "26931",
+        "count" : "2"
+      }, {
+        "item" : "26921",
+        "count" : "2"
+      }, {
+        "item" : "22481",
+        "count" : "1"
+      }, {
+        "item" : "23131",
+        "count" : "1"
+      }, {
+        "item" : "24221",
+        "count" : "1"
+      }, {
+        "item" : "22601",
+        "count" : "1"
+      }, {
+        "item" : "26861",
+        "count" : "1"
+      }, {
+        "item" : "26201",
+        "count" : "1"
+      }, {
+        "item" : "66142",
+        "count" : "1"
+      }, {
+        "item" : "26601",
+        "count" : "1"
+      }, {
+        "item" : "24881",
+        "count" : "1"
+      }, {
+        "item" : "25991",
+        "count" : "1"
+      }, {
+        "item" : "66255",
+        "count" : "1"
+      }, {
+        "item" : "25101",
+        "count" : "1"
+      }, {
+        "item" : "23301",
+        "count" : "1"
+      }, {
+        "item" : "46171",
+        "count" : "1"
+      }, {
+        "item" : "24131",
+        "count" : "1"
+      }, {
+        "item" : "41061",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "642"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 601167742,
+    "name" : "Short_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "short_name",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258163,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "ZAPATA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "YCCS - SULLIVAN",
+        "count" : "1"
+      }, {
+        "item" : "MASON",
+        "count" : "1"
+      }, {
+        "item" : "DIRKSEN",
+        "count" : "1"
+      }, {
+        "item" : "LEE",
+        "count" : "1"
+      }, {
+        "item" : "JULIAN HS",
+        "count" : "1"
+      }, {
+        "item" : "HAINES",
+        "count" : "1"
+      }, {
+        "item" : "ACERO - FUENTES",
+        "count" : "1"
+      }, {
+        "item" : "PILSEN",
+        "count" : "1"
+      }, {
+        "item" : "MATHER HS",
+        "count" : "1"
+      }, {
+        "item" : "PALMER",
+        "count" : "1"
+      }, {
+        "item" : "FISHER",
+        "count" : "1"
+      }, {
+        "item" : "GRISSOM",
+        "count" : "1"
+      }, {
+        "item" : "EDISON",
+        "count" : "1"
+      }, {
+        "item" : "PATHWAYS - AVONDALE HS",
+        "count" : "1"
+      }, {
+        "item" : "SADLOWSKI",
+        "count" : "1"
+      }, {
+        "item" : "NATIONAL TEACHERS",
+        "count" : "1"
+      }, {
+        "item" : "DAISY BATES",
+        "count" : "1"
+      }, {
+        "item" : "PERSPECTIVES - TECH HS",
+        "count" : "1"
+      }, {
+        "item" : "ACERO - TORRES",
+        "count" : "1"
+      }, {
+        "item" : "GRIMES",
+        "count" : "1"
+      } ],
+      "smallest" : "ACERO - BRIGHTON PARK",
+      "count" : "652",
+      "cardinality" : "652"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167743,
+    "name" : "Long_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "long_name",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258218,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "YCCS-Youth Connection Leadership Acad HS",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Carrie Jacobs Bond Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Ogden International High School",
+        "count" : "1"
+      }, {
+        "item" : "Parkside Elementary Community Academy",
+        "count" : "1"
+      }, {
+        "item" : "Noble - UIC College Prep",
+        "count" : "1"
+      }, {
+        "item" : "Franz Peter Schubert Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "YCCS-Community Youth Development Institute HS",
+        "count" : "1"
+      }, {
+        "item" : "Norwood Park Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Everett McKinley Dirksen Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Edward White Elementary Career Academy",
+        "count" : "1"
+      }, {
+        "item" : "ASPIRA Charter School - Early College High School",
+        "count" : "1"
+      }, {
+        "item" : "Mount Vernon Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "George H Corliss High School",
+        "count" : "1"
+      }, {
+        "item" : "John F Kennedy High School",
+        "count" : "1"
+      }, {
+        "item" : "Stephen Decatur Classical Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Oliver Wendell Holmes Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Consuella B York Alternative High School",
+        "count" : "1"
+      }, {
+        "item" : "Ambrose Plamondon Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Alessandro Volta Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "Thomas A Hendricks Elementary Community Academy",
+        "count" : "1"
+      }, {
+        "item" : "Rachel Carson Elementary School",
+        "count" : "1"
+      } ],
+      "smallest" : "Abraham Lincoln Elementary School",
+      "count" : "652",
+      "cardinality" : "652"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167744,
+    "name" : "Primary_Category",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "primary_category",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258224,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "MS",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ES",
+        "count" : "471"
+      }, {
+        "item" : "HS",
+        "count" : "173"
+      }, {
+        "item" : "MS",
+        "count" : "8"
+      } ],
+      "smallest" : "ES",
+      "count" : "652",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167745,
+    "name" : "Is_High_School",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "is_high_school",
+    "position" : 7,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258199,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "476"
+      }, {
+        "item" : true,
+        "count" : "176"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167746,
+    "name" : "Is_Middle_School",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "is_middle_school",
+    "position" : 8,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258142,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : true,
+        "count" : "466"
+      }, {
+        "item" : false,
+        "count" : "186"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167747,
+    "name" : "Is_Elementary_School",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "is_elementary_school",
+    "position" : 9,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258211,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : true,
+        "count" : "482"
+      }, {
+        "item" : false,
+        "count" : "170"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167748,
+    "name" : "Is_Pre_School",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "is_pre_school",
+    "position" : 10,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258230,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : true,
+        "count" : "373"
+      }, {
+        "item" : false,
+        "count" : "279"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167749,
+    "name" : "Summary",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "summary",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258212,
+    "cachedContents" : {
+      "non_null" : "647",
+      "largest" : "Zizumbo is a charter school that is proud that parents make a thoughtful choice to have their child attend our school. Choice holds us accountable to families that entrust their children to the school.   Zizumbo, our school’s core values are threefold:  Community–we pursue diversity and unity across the student body, faculty, neighborhood partners, and families.  Growth–academic and social growth that is measurable and with measurable data goals.  Joy–-we aim to provide experiences for both students and teachers to experience joy every day at school and work.   \n Zizumbo, which opened in 2008, serves more than 570 students from kindergarten to eighth grade. The principal and assistant principal have led the school since its inception. The school is ranked as the #2 Elementary Charter School in Illinois for 2021 by U.S. News and World Report.  The school has earned a Level 1/1+ SQRP since the rating system began.  More than 50% of the faculty has a Master’s Degree or an English Learner/Bilingual endorsement.  Zizumbo features a robust after school program, including the school’s partnership with the Boys and Girls Club of Illinois.\n Zizumbo is part of the Acero Schools network. At Acero Schools, our mission is transforming minds through academic empowerment and success. We provide a strong academic foundation for students at the elementary level to help them master the fundamental skills necessary for success in high school and beyond.",
+      "null" : "5",
+      "top" : [ {
+        "item" : "LEARN creates an intimate, resource-rich environment where students receive a high level of attention and support to meet individual academic needs. Both the overall size of the schools and the individual classrooms are kept small to maintain the intimate feel critical to creating a family environment.",
+        "count" : "4"
+      }, {
+        "item" : "Pathways In Education IL is a non-profit public school that offers an alternative approach to traditional teaching methods.  Our staff values and is responsive to students' individual needs by providing individualized attention, support and guidance to meet their goals.  Program features include credit recovery, flexible schedules, individualized and small group learning, experiential learning, customized learning and personal re-engagement.",
+        "count" : "4"
+      }, {
+        "item" : "Ombudsman Educational Services provides alternative education programs for high school students who have dropped out or who are at risk of dropping out of school.  A flexible schedule with morning, afternoon, and full time sessions means students don’t have to choose between life and school. Ombudsman offers academic, social and behavioral support so that students earn their high school diplomas and are prepared to make positive choices about the future.  Ombudsman utilizes a number of research-based curriculum resources to deliver its instructional model. Initial and ongoing teacher-led instruction is tailored to ensure each student earns the necessary credits to arrive at graduation in accordance with his or her success plan. Ombudsman’s rigorous and relevant academic programs are accredited by AdvancED and aligned to Common Core and state-specific standards.",
+        "count" : "2"
+      }, {
+        "item" : "N/A",
+        "count" : "2"
+      }, {
+        "item" : "We partner with families and community stakeholders to cultivate a web of support for students that clears a path to and through college. The mission of North Lawndale College Preparatory Charter High School is to prepare young people from under-resourced communities for graduation from high school with the academic skills and personal resilience necessary for successful completion of college. \nStudents enrolled in North Lawndale College Prep have an opportunity to be a part of the Phoenix Pact. The Phoenix Pact is a program that makes it possible for graduates of NLCP to go to college where they are most likely to succeed, rather than having to settle for colleges they can afford. The Phoenix Pact awards scholarships so students can go to college with no out-of-pocket cost, it secures grants to limit loan debt and provides counselor support while in college.",
+        "count" : "2"
+      }, {
+        "item" : "Ombudsman Educational Services provides alternative education programs for high school students who have dropped out or who are at risk of dropping out of school.  A flexible schedule with morning, afternoon, and full day sessions means students don’t have to choose between life and school. Ombudsman offers academic, social and behavioral support so that students earn their high school diplomas and are prepared to make positive choices about the future.  Ombudsman utilizes a number of research-based curriculum resources to deliver its instructional model. Initial and ongoing teacher-led instruction is tailored to ensure each student earns the necessary credits to arrive at graduation in accordance with his or her success plan. Ombudsman’s rigorous and relevant academic programs are accredited by AdvancED and aligned to Common Core and state-specific standards.",
+        "count" : "2"
+      }, {
+        "item" : "MISSION:\nThe Virtual Academy provides students individualized attention in a safe, supportive, and cooperative learning environment that celebrates each student's diversity and unique educational needs. Our dedicated staff partners with parents and families to ensure that all students reach their full and unique potential.  Founded in response to the COVID-19 pandemic, the Virtual Academy is a fully remote learning option for grades K - 12 that serves students who qualify as medically fragile with documented medical conditions both physical and mental health. Students will be able to transition back into in-person learning when they are ready.",
+        "count" : "2"
+      }, {
+        "item" : "School Summary coming soon.",
+        "count" : "2"
+      }, {
+        "item" : "Beidler offers an academic and innovative program for regular students and students with special needs. Beidler has been awarded the VH-1 Piano Lab programs. Beidler offers students additional opportunities through after-school tutoring, music, art, and P. E. programs. Beidler has two computer labs, many laptop carts, and features Internet-connected classrooms.  Beidler seeks to educate the entire child; Academically, Socially, and Emotionally in a safe and secure environment utilizing programs and partnerships.",
+        "count" : "1"
+      }, {
+        "item" : "Zapata Academy provides two computer labs and several mobile labs that make it almost one-to-one. Students and teachers at Zapata work very hard to excel, with students earning perfect attendance and honor roll awards. Students excel at Writing as determined by the state-mandated IAR assessment. All teachers are trained with the Workshop Model for Reading and Writing using the Lucy Calkins Units of Study. Algebra is taught daily in 8th grade to provide students with HS credit for the course.\nAfter School programs are structured to meet the academic needs of students in Reading, Math, and Writing, inclusive of DLs and bilingual students. Activities also include Computer Coding, Choir, Reader's Theater, sewing, crochet, dance, technology and sports.",
+        "count" : "1"
+      }, {
+        "item" : "YCCS-Academy of Scholastic Achievement",
+        "count" : "1"
+      }, {
+        "item" : "Drummond is a Montessori Magnet School. All Pre-K through 6th-grade classrooms  include a full-time Montessori trained teacher and (pre-K-3rd grade) a teacher’s assistant.  The program goes until 8th grade, with a unique model for our Middle School that prepares students for their transition to high school.  Drummond prides itself on offering an inclusive and safe environment focused on a progressive curriculum.",
+        "count" : "1"
+      }, {
+        "item" : "To be a world-class Children's Engineering School where every student is at proficiency and exhibits strong habits of mind, leading their community to prosper.",
+        "count" : "1"
+      }, {
+        "item" : "Rudy Lozano is a local hero who represents unity and equity for all people. Instituto Justice and Leadership Academy (IJLA) is committed to keeping his legacy alive by carrying on the struggle for equality and justice in our community and beyond.\nIJLA is a restorative learning community that engages students, through praxis, to strive for self-actualization.  With our innovative approach, we prepare ALL students for college and career success, empowering the next generation of revolutionary scholars.  We invigorate hope and restore students’ hearts and minds to reclaim their education, graduate, and transform into agents of change.",
+        "count" : "1"
+      }, {
+        "item" : "Clay offers students, in addition to academic curriculum, an advanced literature and writing program. Students’ skills in reading, writing, listening, and speaking are strengthened by the intensive focus. Clay has partnerships with the, Hegewisch Community Center, and the Ford Motor Company. Clay’s chess team has won awards and recognition in statewide competitions.",
+        "count" : "1"
+      }, {
+        "item" : "Colemon Academy strives to develop students in alignment with core values: self-respect, self-reliance, and empathy for others.",
+        "count" : "1"
+      }, {
+        "item" : "YCCS - McKinley Lakeside Leadership Academy",
+        "count" : "1"
+      }, {
+        "item" : "With strong resilience and unwavering discipline, the students at Mansueto High School will proudly graduate from our nation's highest performing universities and use the skills gained to enact positive change across the globe. Mansueto High School offers extremely rigorous, college preparatory courses to all students.    Mansueto High School is currently an International Baccalaureate candidate school. Students are eligible to take AP courses starting in the 9th grade. At Mansueto High School, students are taught the importance of leading a healthy lifestyle. Each year, students must pass a rigorous physical education exam in order to be promoted.  Each student has an individual plan focused on growth.",
+        "count" : "1"
+      }, {
+        "item" : "NKO believes High Expectation+High Supports=High Performance. Full-day Pre-K instituting rigorous early learning. NKO's academic excellence exceeded NWEA standards at every grade level in 2013-14, consistently outperforms CPS. NKO has a culture of \"S.T.I.C.K\" values Self-Control, Teamwork,Integrity,Commitment, and Kindness. Balanced literacy,with the expert use of proven STEP system. Tutoring with University of Chicago partner programs. NKO featured in Harvard economist's book as one of three model programs to replicate nationwide. NKO is part of a network that offers a high quality middle school option in network. Pre-K to 12 Superhighway UChicago Charter School",
+        "count" : "1"
+      }, {
+        "item" : "YCCS-West Town Academy",
+        "count" : "1"
+      } ],
+      "smallest" : "``",
+      "count" : "652",
+      "cardinality" : "635"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167750,
+    "name" : "Administrator_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "administrator_title",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258167,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "Principal",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Principal",
+        "count" : "538"
+      }, {
+        "item" : "Director",
+        "count" : "114"
+      } ],
+      "smallest" : "Director",
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167751,
+    "name" : "Administrator",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "administrator",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258228,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Zully Jimenez",
+      "null" : "4",
+      "top" : [ {
+        "item" : "Matthew Wienclawski",
+        "count" : "4"
+      }, {
+        "item" : "Joseph Haley",
+        "count" : "3"
+      }, {
+        "item" : "Eron Powell",
+        "count" : "2"
+      }, {
+        "item" : "Iliana Haydee Rzodkiewicz",
+        "count" : "2"
+      }, {
+        "item" : "Devon Herrick",
+        "count" : "2"
+      }, {
+        "item" : "Claudia L Peralta",
+        "count" : "2"
+      }, {
+        "item" : "Wayne Joseph Bevis",
+        "count" : "2"
+      }, {
+        "item" : "Kathryn E Nestler",
+        "count" : "1"
+      }, {
+        "item" : "David Pieper",
+        "count" : "1"
+      }, {
+        "item" : "Dawn Elizabeth Iles-Gomez",
+        "count" : "1"
+      }, {
+        "item" : "Heather B Pusatcioglu",
+        "count" : "1"
+      }, {
+        "item" : "Melissa Sweazy",
+        "count" : "1"
+      }, {
+        "item" : "LeKenya Sanders-Sharpe",
+        "count" : "1"
+      }, {
+        "item" : "Stephen Alan Parker",
+        "count" : "1"
+      }, {
+        "item" : "Angelica Altamirano",
+        "count" : "1"
+      }, {
+        "item" : "Hiliana Araceli Leon",
+        "count" : "1"
+      }, {
+        "item" : "Samuel J Davis",
+        "count" : "1"
+      }, {
+        "item" : "Brenda J DeMar-Williams",
+        "count" : "1"
+      }, {
+        "item" : "Latrese Tonya Mathis",
+        "count" : "1"
+      }, {
+        "item" : "Nancy Quintana",
+        "count" : "1"
+      } ],
+      "smallest" : "Aaron D Brown",
+      "count" : "652",
+      "cardinality" : "638"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167752,
+    "name" : "Secondary_Contact_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "secondary_contact_title",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258201,
+    "cachedContents" : {
+      "non_null" : "590",
+      "largest" : "wrodriguez10@cps.edu",
+      "null" : "62",
+      "top" : [ {
+        "item" : "Assistant Principal",
+        "count" : "427"
+      }, {
+        "item" : "Principal",
+        "count" : "34"
+      }, {
+        "item" : "Other",
+        "count" : "21"
+      }, {
+        "item" : "School Clerk",
+        "count" : "6"
+      }, {
+        "item" : "Dean of Students",
+        "count" : "6"
+      }, {
+        "item" : "Clerk",
+        "count" : "4"
+      }, {
+        "item" : "Counselor",
+        "count" : "4"
+      }, {
+        "item" : "Executive Director",
+        "count" : "4"
+      }, {
+        "item" : "Primary School Principal",
+        "count" : "3"
+      }, {
+        "item" : "Director",
+        "count" : "3"
+      }, {
+        "item" : "School Principal",
+        "count" : "2"
+      }, {
+        "item" : "Admissions",
+        "count" : "2"
+      }, {
+        "item" : "School Counselor",
+        "count" : "2"
+      }, {
+        "item" : "Director of Operations",
+        "count" : "2"
+      }, {
+        "item" : "High School Principal",
+        "count" : "2"
+      }, {
+        "item" : "Dean of Operations",
+        "count" : "2"
+      }, {
+        "item" : "Asst. Principal",
+        "count" : "2"
+      }, {
+        "item" : "ES Principal",
+        "count" : "1"
+      }, {
+        "item" : "Assistant HS Principal",
+        "count" : "1"
+      }, {
+        "item" : "v",
+        "count" : "1"
+      } ],
+      "smallest" : "6-8th Grade Principal",
+      "count" : "652",
+      "cardinality" : "81"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167753,
+    "name" : "Secondary_Contact",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "secondary_contact",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258155,
+    "cachedContents" : {
+      "non_null" : "580",
+      "largest" : "Yvette Torres",
+      "null" : "72",
+      "top" : [ {
+        "item" : "Linda Montes",
+        "count" : "2"
+      }, {
+        "item" : "Tyson Daniel",
+        "count" : "2"
+      }, {
+        "item" : "Rachael Carnacchio",
+        "count" : "2"
+      }, {
+        "item" : "Anita Unzueta",
+        "count" : "2"
+      }, {
+        "item" : "Terri Kelly",
+        "count" : "2"
+      }, {
+        "item" : "Lucy Amaro",
+        "count" : "2"
+      }, {
+        "item" : "Assistant Principal",
+        "count" : "2"
+      }, {
+        "item" : "Mr. Addison Spear",
+        "count" : "1"
+      }, {
+        "item" : "Erin Walker",
+        "count" : "1"
+      }, {
+        "item" : "Michele L. Sellers",
+        "count" : "1"
+      }, {
+        "item" : "Frank DeCarlo",
+        "count" : "1"
+      }, {
+        "item" : "Alexis Gonzales",
+        "count" : "1"
+      }, {
+        "item" : "Michelle Soto",
+        "count" : "1"
+      }, {
+        "item" : "Robin Martin",
+        "count" : "1"
+      }, {
+        "item" : "Alicia Arnold",
+        "count" : "1"
+      }, {
+        "item" : "Christina Gonzalez",
+        "count" : "1"
+      }, {
+        "item" : "Chor L. Ng",
+        "count" : "1"
+      }, {
+        "item" : "Nicole Mulcrone",
+        "count" : "1"
+      }, {
+        "item" : "Thanh Nguyen",
+        "count" : "1"
+      }, {
+        "item" : "Mrs. Jennifer Sanks",
+        "count" : "1"
+      } ],
+      "smallest" : "Aaron D. Brown",
+      "count" : "652",
+      "cardinality" : "573"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167754,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "address",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258159,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "9928 S CRANDON AVE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3120 S KOSTNER AVE",
+        "count" : "4"
+      }, {
+        "item" : "3021 W CARROLL AVE",
+        "count" : "3"
+      }, {
+        "item" : "4248 W 47TH ST",
+        "count" : "3"
+      }, {
+        "item" : "3400 N AUSTIN AVE",
+        "count" : "2"
+      }, {
+        "item" : "7877 S COLES AVE",
+        "count" : "2"
+      }, {
+        "item" : "1616 S AVERS AVE",
+        "count" : "2"
+      }, {
+        "item" : "821 E 103RD ST",
+        "count" : "2"
+      }, {
+        "item" : "2400 S MARSHALL BLVD",
+        "count" : "2"
+      }, {
+        "item" : "8914 S BUFFALO AVE",
+        "count" : "2"
+      }, {
+        "item" : "4929 N SAWYER AVE",
+        "count" : "2"
+      }, {
+        "item" : "4934 S WABASH AVE",
+        "count" : "2"
+      }, {
+        "item" : "3729 W LELAND AVE",
+        "count" : "2"
+      }, {
+        "item" : "1313 S SACRAMENTO DR",
+        "count" : "2"
+      }, {
+        "item" : "2710 E 89TH ST",
+        "count" : "2"
+      }, {
+        "item" : "1119 E 46TH ST",
+        "count" : "2"
+      }, {
+        "item" : "1326 W 14TH",
+        "count" : "2"
+      }, {
+        "item" : "8522 S LAFAYETTE AVE",
+        "count" : "2"
+      }, {
+        "item" : "3419 S BELL AVE",
+        "count" : "1"
+      }, {
+        "item" : "5400 S ST LOUIS AVE",
+        "count" : "1"
+      }, {
+        "item" : "8130 S CALIFORNIA AVE",
+        "count" : "1"
+      } ],
+      "smallest" : "10001 S WOODLAWN AVE",
+      "count" : "652",
+      "cardinality" : "631"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167755,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "city",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258187,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "Chicago",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Chicago",
+        "count" : "650"
+      } ],
+      "smallest" : "Chicago",
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167756,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "state",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258151,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "Illinois",
+      "null" : "2",
+      "top" : [ {
+        "item" : "Illinois",
+        "count" : "647"
+      }, {
+        "item" : "IL",
+        "count" : "3"
+      } ],
+      "smallest" : "IL",
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167757,
+    "name" : "Zip",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "zip",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258191,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "60827",
+      "null" : "0",
+      "top" : [ {
+        "item" : "60623",
+        "count" : "34"
+      }, {
+        "item" : "60632",
+        "count" : "29"
+      }, {
+        "item" : "60608",
+        "count" : "28"
+      }, {
+        "item" : "60609",
+        "count" : "27"
+      }, {
+        "item" : "60617",
+        "count" : "27"
+      }, {
+        "item" : "60628",
+        "count" : "25"
+      }, {
+        "item" : "60612",
+        "count" : "23"
+      }, {
+        "item" : "60620",
+        "count" : "22"
+      }, {
+        "item" : "60624",
+        "count" : "20"
+      }, {
+        "item" : "60643",
+        "count" : "20"
+      }, {
+        "item" : "60629",
+        "count" : "20"
+      }, {
+        "item" : "60619",
+        "count" : "19"
+      }, {
+        "item" : "60618",
+        "count" : "19"
+      }, {
+        "item" : "60622",
+        "count" : "16"
+      }, {
+        "item" : "60639",
+        "count" : "16"
+      }, {
+        "item" : "60637",
+        "count" : "16"
+      }, {
+        "item" : "60621",
+        "count" : "16"
+      }, {
+        "item" : "60644",
+        "count" : "15"
+      }, {
+        "item" : "60651",
+        "count" : "15"
+      }, {
+        "item" : "60616",
+        "count" : "15"
+      } ],
+      "smallest" : "60602",
+      "count" : "652",
+      "cardinality" : "51"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 601167758,
+    "name" : "Phone",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "phone",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155361000,
+    "cachedContents" : {
+      "non_null" : "651",
+      "largest" : "7739931770",
+      "null" : "1",
+      "top" : [ {
+        "item" : "7735532020",
+        "count" : "2"
+      }, {
+        "item" : "7735844300",
+        "count" : "2"
+      }, {
+        "item" : "7739022487",
+        "count" : "2"
+      }, {
+        "item" : "7735348310",
+        "count" : "1"
+      }, {
+        "item" : "3126808309",
+        "count" : "1"
+      }, {
+        "item" : "7735346900",
+        "count" : "1"
+      }, {
+        "item" : "7739388578",
+        "count" : "1"
+      }, {
+        "item" : "7735344365",
+        "count" : "1"
+      }, {
+        "item" : "7735353550",
+        "count" : "1"
+      }, {
+        "item" : "7735342390",
+        "count" : "1"
+      }, {
+        "item" : "7735359190",
+        "count" : "1"
+      }, {
+        "item" : "7735793475",
+        "count" : "1"
+      }, {
+        "item" : "7735350551",
+        "count" : "1"
+      }, {
+        "item" : "7739788680",
+        "count" : "1"
+      }, {
+        "item" : "7735343704",
+        "count" : "1"
+      }, {
+        "item" : "7735353070",
+        "count" : "1"
+      }, {
+        "item" : "7735341720",
+        "count" : "1"
+      }, {
+        "item" : "7732422212",
+        "count" : "1"
+      }, {
+        "item" : "7735345766",
+        "count" : "1"
+      }, {
+        "item" : "7735348456",
+        "count" : "1"
+      } ],
+      "smallest" : "3122254668",
+      "count" : "652",
+      "cardinality" : "648"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167759,
+    "name" : "Fax",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fax",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155361001,
+    "cachedContents" : {
+      "non_null" : "644",
+      "largest" : "7739931771",
+      "null" : "8",
+      "top" : [ {
+        "item" : "7739027961",
+        "count" : "2"
+      }, {
+        "item" : "7732673568",
+        "count" : "2"
+      }, {
+        "item" : "7735352049",
+        "count" : "1"
+      }, {
+        "item" : "7735355587",
+        "count" : "1"
+      }, {
+        "item" : "7735352248",
+        "count" : "1"
+      }, {
+        "item" : "7735356277",
+        "count" : "1"
+      }, {
+        "item" : "7735345799",
+        "count" : "1"
+      }, {
+        "item" : "7735355351",
+        "count" : "1"
+      }, {
+        "item" : "7735348689",
+        "count" : "1"
+      }, {
+        "item" : "7735346645",
+        "count" : "1"
+      }, {
+        "item" : "7735345199",
+        "count" : "1"
+      }, {
+        "item" : "7735421699",
+        "count" : "1"
+      }, {
+        "item" : "7735358851",
+        "count" : "1"
+      }, {
+        "item" : "7735359464",
+        "count" : "1"
+      }, {
+        "item" : "7735352570",
+        "count" : "1"
+      }, {
+        "item" : "7735350445",
+        "count" : "1"
+      }, {
+        "item" : "7735347466",
+        "count" : "1"
+      }, {
+        "item" : "7735341066",
+        "count" : "1"
+      }, {
+        "item" : "7735352677",
+        "count" : "1"
+      }, {
+        "item" : "7735354469",
+        "count" : "1"
+      } ],
+      "smallest" : "2243042218",
+      "count" : "652",
+      "cardinality" : "642"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167760,
+    "name" : "CPS_School_Profile",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "cps_school_profile",
+    "position" : 22,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155258174,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 601167761,
+    "name" : "Website",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "website",
+    "position" : 23,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155258215,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 601167762,
+    "name" : "Facebook",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "facebook",
+    "position" : 24,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155258213,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 601167763,
+    "name" : "Twitter",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "twitter",
+    "position" : 25,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155258197,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 601167764,
+    "name" : "Youtube",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "youtube",
+    "position" : 26,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155258209,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 601167765,
+    "name" : "Pinterest",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "pinterest",
+    "position" : 27,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155258149,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 601167766,
+    "name" : "Attendance_Boundaries",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "attendance_boundaries",
+    "position" : 28,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258139,
+    "cachedContents" : {
+      "non_null" : "650",
+      "null" : "2",
+      "top" : [ {
+        "item" : true,
+        "count" : "369"
+      }, {
+        "item" : false,
+        "count" : "281"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167767,
+    "name" : "Grades_Offered_All",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "grades_offered_all",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258231,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "PK,K,1,2,3,4,5,6,7,8",
+      "null" : "0",
+      "top" : [ {
+        "item" : "PK,K,1,2,3,4,5,6,7,8",
+        "count" : "343"
+      }, {
+        "item" : "9,10,11,12",
+        "count" : "145"
+      }, {
+        "item" : "K,1,2,3,4,5,6,7,8",
+        "count" : "83"
+      }, {
+        "item" : "7,8,9,10,11,12",
+        "count" : "12"
+      }, {
+        "item" : "6,7,8,9,10,11,12",
+        "count" : "8"
+      }, {
+        "item" : "PK,K,1,2,3,4,5,6",
+        "count" : "8"
+      }, {
+        "item" : "PK,K,1,2,3,4,5",
+        "count" : "8"
+      }, {
+        "item" : "6,7,8",
+        "count" : "6"
+      }, {
+        "item" : "PK",
+        "count" : "5"
+      }, {
+        "item" : "PK,K,1,2,3,4",
+        "count" : "4"
+      }, {
+        "item" : "K,1,2,3,4,5,6",
+        "count" : "4"
+      }, {
+        "item" : "K,1,2,3,4,5,6,7,8,9,10,11,12",
+        "count" : "3"
+      }, {
+        "item" : "5,6,7,8",
+        "count" : "3"
+      }, {
+        "item" : "K,1,2,3,4,5",
+        "count" : "3"
+      }, {
+        "item" : "12",
+        "count" : "2"
+      }, {
+        "item" : "8,9,10,11,12",
+        "count" : "2"
+      }, {
+        "item" : "PK,K,1,2,3",
+        "count" : "2"
+      }, {
+        "item" : "1,2,3,4,5,6,7,8",
+        "count" : "1"
+      }, {
+        "item" : "PK,K,1,2",
+        "count" : "1"
+      }, {
+        "item" : "11,12",
+        "count" : "1"
+      } ],
+      "smallest" : "10,11,12",
+      "count" : "652",
+      "cardinality" : "28"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167768,
+    "name" : "Grades_Offered",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "grades_offered",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258190,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "PK,K-8",
+      "null" : "0",
+      "top" : [ {
+        "item" : "PK,K-8",
+        "count" : "343"
+      }, {
+        "item" : "9-12",
+        "count" : "145"
+      }, {
+        "item" : "K-8",
+        "count" : "83"
+      }, {
+        "item" : "7-12",
+        "count" : "12"
+      }, {
+        "item" : "PK,K-6",
+        "count" : "8"
+      }, {
+        "item" : "PK,K-5",
+        "count" : "8"
+      }, {
+        "item" : "6-12",
+        "count" : "8"
+      }, {
+        "item" : "6-8",
+        "count" : "6"
+      }, {
+        "item" : "PK",
+        "count" : "5"
+      }, {
+        "item" : "PK,K-4",
+        "count" : "4"
+      }, {
+        "item" : "K-6",
+        "count" : "4"
+      }, {
+        "item" : "K-12",
+        "count" : "3"
+      }, {
+        "item" : "5-8",
+        "count" : "3"
+      }, {
+        "item" : "K-5",
+        "count" : "3"
+      }, {
+        "item" : "PK,K-3",
+        "count" : "2"
+      }, {
+        "item" : "8-12",
+        "count" : "2"
+      }, {
+        "item" : "12",
+        "count" : "2"
+      }, {
+        "item" : "11-12",
+        "count" : "1"
+      }, {
+        "item" : "K-2",
+        "count" : "1"
+      }, {
+        "item" : "5-12",
+        "count" : "1"
+      } ],
+      "smallest" : "10-12",
+      "count" : "652",
+      "cardinality" : "28"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167769,
+    "name" : "Student_Count_Total",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_total",
+    "position" : 31,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258170,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "4590",
+      "null" : "0",
+      "top" : [ {
+        "item" : "315",
+        "count" : "6"
+      }, {
+        "item" : "309",
+        "count" : "6"
+      }, {
+        "item" : "311",
+        "count" : "5"
+      }, {
+        "item" : "288",
+        "count" : "5"
+      }, {
+        "item" : "341",
+        "count" : "5"
+      }, {
+        "item" : "265",
+        "count" : "4"
+      }, {
+        "item" : "299",
+        "count" : "4"
+      }, {
+        "item" : "279",
+        "count" : "4"
+      }, {
+        "item" : "302",
+        "count" : "3"
+      }, {
+        "item" : "793",
+        "count" : "3"
+      }, {
+        "item" : "223",
+        "count" : "3"
+      }, {
+        "item" : "455",
+        "count" : "3"
+      }, {
+        "item" : "517",
+        "count" : "3"
+      }, {
+        "item" : "405",
+        "count" : "3"
+      }, {
+        "item" : "340",
+        "count" : "3"
+      }, {
+        "item" : "94",
+        "count" : "3"
+      }, {
+        "item" : "319",
+        "count" : "3"
+      }, {
+        "item" : "222",
+        "count" : "3"
+      }, {
+        "item" : "259",
+        "count" : "3"
+      }, {
+        "item" : "497",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "468"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167770,
+    "name" : "Student_Count_Low_Income",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_low_income",
+    "position" : 32,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258207,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "2443",
+      "null" : "0",
+      "top" : [ {
+        "item" : "202",
+        "count" : "8"
+      }, {
+        "item" : "173",
+        "count" : "6"
+      }, {
+        "item" : "131",
+        "count" : "5"
+      }, {
+        "item" : "249",
+        "count" : "5"
+      }, {
+        "item" : "97",
+        "count" : "5"
+      }, {
+        "item" : "262",
+        "count" : "4"
+      }, {
+        "item" : "215",
+        "count" : "4"
+      }, {
+        "item" : "241",
+        "count" : "4"
+      }, {
+        "item" : "209",
+        "count" : "4"
+      }, {
+        "item" : "516",
+        "count" : "4"
+      }, {
+        "item" : "250",
+        "count" : "4"
+      }, {
+        "item" : "308",
+        "count" : "4"
+      }, {
+        "item" : "0",
+        "count" : "4"
+      }, {
+        "item" : "183",
+        "count" : "4"
+      }, {
+        "item" : "163",
+        "count" : "4"
+      }, {
+        "item" : "337",
+        "count" : "4"
+      }, {
+        "item" : "277",
+        "count" : "4"
+      }, {
+        "item" : "70",
+        "count" : "4"
+      }, {
+        "item" : "257",
+        "count" : "4"
+      }, {
+        "item" : "196",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "414"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167771,
+    "name" : "Student_Count_Special_Ed",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_special_ed",
+    "position" : 33,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258158,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "490",
+      "null" : "0",
+      "top" : [ {
+        "item" : "61",
+        "count" : "12"
+      }, {
+        "item" : "44",
+        "count" : "11"
+      }, {
+        "item" : "66",
+        "count" : "10"
+      }, {
+        "item" : "55",
+        "count" : "10"
+      }, {
+        "item" : "65",
+        "count" : "10"
+      }, {
+        "item" : "64",
+        "count" : "9"
+      }, {
+        "item" : "52",
+        "count" : "8"
+      }, {
+        "item" : "38",
+        "count" : "8"
+      }, {
+        "item" : "95",
+        "count" : "8"
+      }, {
+        "item" : "40",
+        "count" : "8"
+      }, {
+        "item" : "73",
+        "count" : "8"
+      }, {
+        "item" : "88",
+        "count" : "8"
+      }, {
+        "item" : "82",
+        "count" : "8"
+      }, {
+        "item" : "54",
+        "count" : "7"
+      }, {
+        "item" : "77",
+        "count" : "7"
+      }, {
+        "item" : "109",
+        "count" : "7"
+      }, {
+        "item" : "60",
+        "count" : "7"
+      }, {
+        "item" : "49",
+        "count" : "7"
+      }, {
+        "item" : "57",
+        "count" : "7"
+      }, {
+        "item" : "47",
+        "count" : "7"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "192"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167772,
+    "name" : "Student_Count_English_Learners",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_english_learners",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258184,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "941",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "20"
+      }, {
+        "item" : "3",
+        "count" : "20"
+      }, {
+        "item" : "0",
+        "count" : "18"
+      }, {
+        "item" : "4",
+        "count" : "15"
+      }, {
+        "item" : "2",
+        "count" : "14"
+      }, {
+        "item" : "13",
+        "count" : "12"
+      }, {
+        "item" : "11",
+        "count" : "12"
+      }, {
+        "item" : "6",
+        "count" : "9"
+      }, {
+        "item" : "10",
+        "count" : "9"
+      }, {
+        "item" : "9",
+        "count" : "9"
+      }, {
+        "item" : "5",
+        "count" : "9"
+      }, {
+        "item" : "7",
+        "count" : "9"
+      }, {
+        "item" : "12",
+        "count" : "8"
+      }, {
+        "item" : "8",
+        "count" : "7"
+      }, {
+        "item" : "14",
+        "count" : "7"
+      }, {
+        "item" : "34",
+        "count" : "7"
+      }, {
+        "item" : "15",
+        "count" : "6"
+      }, {
+        "item" : "26",
+        "count" : "6"
+      }, {
+        "item" : "41",
+        "count" : "6"
+      }, {
+        "item" : "46",
+        "count" : "6"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "295"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167773,
+    "name" : "Student_Count_Black",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_black",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258186,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "1827",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4",
+        "count" : "11"
+      }, {
+        "item" : "21",
+        "count" : "10"
+      }, {
+        "item" : "15",
+        "count" : "10"
+      }, {
+        "item" : "28",
+        "count" : "9"
+      }, {
+        "item" : "10",
+        "count" : "9"
+      }, {
+        "item" : "2",
+        "count" : "8"
+      }, {
+        "item" : "5",
+        "count" : "8"
+      }, {
+        "item" : "14",
+        "count" : "7"
+      }, {
+        "item" : "7",
+        "count" : "7"
+      }, {
+        "item" : "6",
+        "count" : "7"
+      }, {
+        "item" : "17",
+        "count" : "7"
+      }, {
+        "item" : "12",
+        "count" : "6"
+      }, {
+        "item" : "11",
+        "count" : "6"
+      }, {
+        "item" : "0",
+        "count" : "6"
+      }, {
+        "item" : "23",
+        "count" : "6"
+      }, {
+        "item" : "9",
+        "count" : "6"
+      }, {
+        "item" : "13",
+        "count" : "5"
+      }, {
+        "item" : "19",
+        "count" : "5"
+      }, {
+        "item" : "20",
+        "count" : "5"
+      }, {
+        "item" : "34",
+        "count" : "5"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "329"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167774,
+    "name" : "Student_Count_Hispanic",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_hispanic",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258138,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "2522",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8",
+        "count" : "14"
+      }, {
+        "item" : "5",
+        "count" : "10"
+      }, {
+        "item" : "12",
+        "count" : "9"
+      }, {
+        "item" : "13",
+        "count" : "9"
+      }, {
+        "item" : "9",
+        "count" : "8"
+      }, {
+        "item" : "7",
+        "count" : "8"
+      }, {
+        "item" : "3",
+        "count" : "8"
+      }, {
+        "item" : "18",
+        "count" : "8"
+      }, {
+        "item" : "14",
+        "count" : "8"
+      }, {
+        "item" : "4",
+        "count" : "7"
+      }, {
+        "item" : "11",
+        "count" : "7"
+      }, {
+        "item" : "15",
+        "count" : "7"
+      }, {
+        "item" : "10",
+        "count" : "7"
+      }, {
+        "item" : "22",
+        "count" : "6"
+      }, {
+        "item" : "28",
+        "count" : "6"
+      }, {
+        "item" : "0",
+        "count" : "6"
+      }, {
+        "item" : "17",
+        "count" : "6"
+      }, {
+        "item" : "20",
+        "count" : "6"
+      }, {
+        "item" : "93",
+        "count" : "6"
+      }, {
+        "item" : "24",
+        "count" : "5"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "357"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167775,
+    "name" : "Student_Count_White",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_white",
+    "position" : 37,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258164,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "1880",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "122"
+      }, {
+        "item" : "1",
+        "count" : "62"
+      }, {
+        "item" : "2",
+        "count" : "50"
+      }, {
+        "item" : "3",
+        "count" : "35"
+      }, {
+        "item" : "5",
+        "count" : "24"
+      }, {
+        "item" : "4",
+        "count" : "20"
+      }, {
+        "item" : "10",
+        "count" : "17"
+      }, {
+        "item" : "6",
+        "count" : "16"
+      }, {
+        "item" : "8",
+        "count" : "13"
+      }, {
+        "item" : "7",
+        "count" : "12"
+      }, {
+        "item" : "12",
+        "count" : "11"
+      }, {
+        "item" : "9",
+        "count" : "11"
+      }, {
+        "item" : "11",
+        "count" : "11"
+      }, {
+        "item" : "13",
+        "count" : "8"
+      }, {
+        "item" : "14",
+        "count" : "8"
+      }, {
+        "item" : "15",
+        "count" : "8"
+      }, {
+        "item" : "20",
+        "count" : "7"
+      }, {
+        "item" : "16",
+        "count" : "7"
+      }, {
+        "item" : "24",
+        "count" : "6"
+      }, {
+        "item" : "22",
+        "count" : "6"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "159"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167776,
+    "name" : "Student_Count_Asian",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_asian",
+    "position" : 38,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258171,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "891",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "332"
+      }, {
+        "item" : "1",
+        "count" : "64"
+      }, {
+        "item" : "2",
+        "count" : "32"
+      }, {
+        "item" : "5",
+        "count" : "13"
+      }, {
+        "item" : "3",
+        "count" : "12"
+      }, {
+        "item" : "4",
+        "count" : "12"
+      }, {
+        "item" : "7",
+        "count" : "11"
+      }, {
+        "item" : "6",
+        "count" : "9"
+      }, {
+        "item" : "8",
+        "count" : "9"
+      }, {
+        "item" : "10",
+        "count" : "7"
+      }, {
+        "item" : "18",
+        "count" : "6"
+      }, {
+        "item" : "11",
+        "count" : "5"
+      }, {
+        "item" : "26",
+        "count" : "5"
+      }, {
+        "item" : "36",
+        "count" : "4"
+      }, {
+        "item" : "9",
+        "count" : "4"
+      }, {
+        "item" : "12",
+        "count" : "4"
+      }, {
+        "item" : "17",
+        "count" : "4"
+      }, {
+        "item" : "14",
+        "count" : "4"
+      }, {
+        "item" : "25",
+        "count" : "3"
+      }, {
+        "item" : "21",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "100"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167777,
+    "name" : "Student_Count_Native_American",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_native_american",
+    "position" : 39,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258205,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "18",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "291"
+      }, {
+        "item" : "1",
+        "count" : "155"
+      }, {
+        "item" : "2",
+        "count" : "80"
+      }, {
+        "item" : "3",
+        "count" : "36"
+      }, {
+        "item" : "4",
+        "count" : "32"
+      }, {
+        "item" : "8",
+        "count" : "13"
+      }, {
+        "item" : "5",
+        "count" : "11"
+      }, {
+        "item" : "6",
+        "count" : "8"
+      }, {
+        "item" : "7",
+        "count" : "6"
+      }, {
+        "item" : "9",
+        "count" : "6"
+      }, {
+        "item" : "12",
+        "count" : "3"
+      }, {
+        "item" : "10",
+        "count" : "3"
+      }, {
+        "item" : "14",
+        "count" : "3"
+      }, {
+        "item" : "11",
+        "count" : "2"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "15",
+        "count" : "1"
+      }, {
+        "item" : "16",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "17"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167778,
+    "name" : "Student_Count_Other_Ethnicity",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_other_ethnicity",
+    "position" : 40,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258206,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "18",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "623"
+      }, {
+        "item" : "1",
+        "count" : "18"
+      }, {
+        "item" : "2",
+        "count" : "7"
+      }, {
+        "item" : "5",
+        "count" : "2"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "4",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "6"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167779,
+    "name" : "Student_Count_Asian_Pacific_Islander",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_asian_pacific",
+    "position" : 41,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258147,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "651"
+      }, {
+        "item" : "1",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167780,
+    "name" : "Student_Count_Multi",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_multi",
+    "position" : 42,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258141,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "207",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "150"
+      }, {
+        "item" : "1",
+        "count" : "116"
+      }, {
+        "item" : "2",
+        "count" : "71"
+      }, {
+        "item" : "3",
+        "count" : "65"
+      }, {
+        "item" : "4",
+        "count" : "40"
+      }, {
+        "item" : "5",
+        "count" : "22"
+      }, {
+        "item" : "6",
+        "count" : "20"
+      }, {
+        "item" : "9",
+        "count" : "15"
+      }, {
+        "item" : "10",
+        "count" : "10"
+      }, {
+        "item" : "11",
+        "count" : "10"
+      }, {
+        "item" : "13",
+        "count" : "8"
+      }, {
+        "item" : "7",
+        "count" : "8"
+      }, {
+        "item" : "14",
+        "count" : "7"
+      }, {
+        "item" : "27",
+        "count" : "6"
+      }, {
+        "item" : "16",
+        "count" : "6"
+      }, {
+        "item" : "8",
+        "count" : "6"
+      }, {
+        "item" : "12",
+        "count" : "5"
+      }, {
+        "item" : "43",
+        "count" : "5"
+      }, {
+        "item" : "24",
+        "count" : "4"
+      }, {
+        "item" : "31",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "66"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167781,
+    "name" : "Student_Count_Hawaiian_Pacific_Islander",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_hawaiian_pacific",
+    "position" : 43,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258150,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "26",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "476"
+      }, {
+        "item" : "1",
+        "count" : "119"
+      }, {
+        "item" : "2",
+        "count" : "24"
+      }, {
+        "item" : "3",
+        "count" : "16"
+      }, {
+        "item" : "4",
+        "count" : "6"
+      }, {
+        "item" : "7",
+        "count" : "2"
+      }, {
+        "item" : "5",
+        "count" : "2"
+      }, {
+        "item" : "6",
+        "count" : "2"
+      }, {
+        "item" : "24",
+        "count" : "1"
+      }, {
+        "item" : "13",
+        "count" : "1"
+      }, {
+        "item" : "16",
+        "count" : "1"
+      }, {
+        "item" : "26",
+        "count" : "1"
+      }, {
+        "item" : "8",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "13"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167782,
+    "name" : "Student_Count_Ethnicity_Not_Available",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "student_count_ethnicity_not",
+    "position" : 44,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258188,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "85",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "532"
+      }, {
+        "item" : "1",
+        "count" : "40"
+      }, {
+        "item" : "2",
+        "count" : "19"
+      }, {
+        "item" : "4",
+        "count" : "11"
+      }, {
+        "item" : "3",
+        "count" : "11"
+      }, {
+        "item" : "5",
+        "count" : "7"
+      }, {
+        "item" : "7",
+        "count" : "5"
+      }, {
+        "item" : "10",
+        "count" : "3"
+      }, {
+        "item" : "9",
+        "count" : "3"
+      }, {
+        "item" : "11",
+        "count" : "3"
+      }, {
+        "item" : "6",
+        "count" : "2"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "15",
+        "count" : "2"
+      }, {
+        "item" : "13",
+        "count" : "2"
+      }, {
+        "item" : "41",
+        "count" : "1"
+      }, {
+        "item" : "31",
+        "count" : "1"
+      }, {
+        "item" : "25",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "85",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "652",
+      "cardinality" : "24"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167783,
+    "name" : "Statistics_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "statistics_description",
+    "position" : 45,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258217,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "There are 996 students enrolled at KIPP - ONE.  83.9% are Low Income Students.  10.7% are Diverse Learners.  31% are Limited English Learners.",
+      "null" : "3",
+      "top" : [ {
+        "item" : "There are 175 students enrolled at WOODLAWN.  74.9% are Low Income Students.  10.3% are Diverse Learners.  5.7% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 1125 students enrolled at CICS - LONGWOOD.  78.1% are Low Income Students.  17.9% are Diverse Learners.  1.2% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 218 students enrolled at WHITTIER.  74.8% are Low Income Students.  12.8% are Diverse Learners.  81.2% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 191 students enrolled at PEACE AND EDUCATION HS.  68.6% are Low Income Students.  12.6% are Diverse Learners.  59.7% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 823 students enrolled at OGDEN ES.  44.1% are Low Income Students.  11.9% are Diverse Learners.  23.1% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 260 students enrolled at JENSEN.  83.5% are Low Income Students.  15.8% are Diverse Learners.  3.1% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 661 students enrolled at GUNSAULUS.  80.3% are Low Income Students.  10.7% are Diverse Learners.  47.5% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 35 students enrolled at SIMPSON HS.  85.7% are Low Income Students.  20% are Diverse Learners.  37.1% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 436 students enrolled at SPENCER.  75.9% are Low Income Students.  12.2% are Diverse Learners.  13.3% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 288 students enrolled at CARTER.  71.5% are Low Income Students.  15.3% are Diverse Learners.  3.1% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 1043 students enrolled at HANCOCK HS.  64.4% are Low Income Students.  5.8% are Diverse Learners.  3.9% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 217 students enrolled at WACKER.  73.3% are Low Income Students.  18% are Diverse Learners.  1.4% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 232 students enrolled at KIPLING.  75.9% are Low Income Students.  13.8% are Diverse Learners.  1.7% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 343 students enrolled at DRUMMOND.  13.7% are Low Income Students.  14.9% are Diverse Learners.  5.2% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 358 students enrolled at ALCOTT HS.  71.2% are Low Income Students.  36.6% are Diverse Learners.  32.1% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 311 students enrolled at ORR HS.  69.1% are Low Income Students.  17.7% are Diverse Learners.  41.2% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 345 students enrolled at LOVETT.  68.1% are Low Income Students.  17.1% are Diverse Learners.  20% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 679 students enrolled at PRITZKER.  22.4% are Low Income Students.  10.9% are Diverse Learners.  4.7% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 726 students enrolled at CARSON.  82.1% are Low Income Students.  7.6% are Diverse Learners.  72.9% are Limited English Learners.",
+        "count" : "1"
+      }, {
+        "item" : "There are 489 students enrolled at WADSWORTH.  73.6% are Low Income Students.  12.9% are Diverse Learners.  6.1% are Limited English Learners.",
+        "count" : "1"
+      } ],
+      "smallest" : "There are 1001 students enrolled at BEAUBIEN.  35.8% are Low Income Students.  15.5% are Diverse Learners.  19.6% are Limited English Learners.",
+      "count" : "652",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167784,
+    "name" : "Demographic_Description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "demographic_description",
+    "position" : 46,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258223,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "There is not any Demographic information for this school at this time",
+      "null" : "0",
+      "top" : [ {
+        "item" : "There is not any Demographic information for this school at this time",
+        "count" : "2"
+      }, {
+        "item" : "The largest demographic at NLCP - COLLINS HS is Black.  This demographic makes up 96.2% of the student population.  The second greatest demographic is Hispanic at 2.7%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at SAFE ACHIEVE ES is Black.  This demographic makes up 80% of the student population.  The second greatest demographic is Other at 20%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at THORP J is Black.  This demographic makes up 78.7% of the student population.  The second greatest demographic is Hispanic at 19.3%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at SUDER is Black.  This demographic makes up 49.3% of the student population.  The second greatest demographic is White at 20.2%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at BURNSIDE is Black.  This demographic makes up 96.6% of the student population.  The second greatest demographic is Hispanic at 3%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at DULLES is Black.  This demographic makes up 94.2% of the student population.  The second greatest demographic is Hispanic at 5.6%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at BOGAN HS is Black.  This demographic makes up 49.9% of the student population.  The second greatest demographic is Hispanic at 47%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at DAVIS N is Hispanic.  This demographic makes up 92.9% of the student population.  The second greatest demographic is White at 3.5%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at MARSH is Hispanic.  This demographic makes up 83% of the student population.  The second greatest demographic is Black at 12.8%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at CHASE is Hispanic.  This demographic makes up 63.6% of the student population.  The second greatest demographic is White at 21.5%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at NEW FIELD is Hispanic.  This demographic makes up 41.3% of the student population.  The second greatest demographic is Black at 29.5%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at WHITTIER is Hispanic.  This demographic makes up 93.1% of the student population.  The second greatest demographic is White at 3.7%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at LEGACY is Black.  This demographic makes up 91.2% of the student population.  The second greatest demographic is Hispanic at 6.9%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at INFINITY HS is Hispanic.  This demographic makes up 94.9% of the student population.  The second greatest demographic is Black at 3.7%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at MCCORMICK is Hispanic.  This demographic makes up 97.6% of the student population.  The second greatest demographic is White at 1.4%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at WILLIAMS HS is Black.  This demographic makes up 95.7% of the student population.  The second greatest demographic is Other at 2.9%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at DURKIN PARK is Hispanic.  This demographic makes up 82.1% of the student population.  The second greatest demographic is Black at 10.3%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at PORTAGE PARK is Hispanic.  This demographic makes up 60.2% of the student population.  The second greatest demographic is White at 28.9%.",
+        "count" : "1"
+      }, {
+        "item" : "The largest demographic at AMUNDSEN HS is White.  This demographic makes up 45.3% of the student population.  The second greatest demographic is Hispanic at 37.4%.",
+        "count" : "1"
+      } ],
+      "smallest" : "The largest demographic at ACERO - BRIGHTON PARK is Hispanic.  This demographic makes up 98.3% of the student population.  The second greatest demographic is White at 0.9%.",
+      "count" : "652",
+      "cardinality" : "651"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167785,
+    "name" : "Dress_Code",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "dress_code",
+    "position" : 47,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258143,
+    "cachedContents" : {
+      "non_null" : "650",
+      "null" : "2",
+      "top" : [ {
+        "item" : true,
+        "count" : "444"
+      }, {
+        "item" : false,
+        "count" : "206"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167786,
+    "name" : "PreK_School_Day",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "prek_school_day",
+    "position" : 48,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258193,
+    "cachedContents" : {
+      "non_null" : "388",
+      "largest" : "Programs Special Education",
+      "null" : "264",
+      "top" : [ {
+        "item" : "Full Day",
+        "count" : "260"
+      }, {
+        "item" : "Half Day",
+        "count" : "126"
+      }, {
+        "item" : "Full and Half Day",
+        "count" : "1"
+      }, {
+        "item" : "Programs Special Education",
+        "count" : "1"
+      } ],
+      "smallest" : "Full and Half Day",
+      "count" : "652",
+      "cardinality" : "4"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167787,
+    "name" : "Kindergarten_School_Day",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "kindergarten_school_day",
+    "position" : 49,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258227,
+    "cachedContents" : {
+      "non_null" : "463",
+      "largest" : "Full Day",
+      "null" : "189",
+      "top" : [ {
+        "item" : "Full Day",
+        "count" : "463"
+      } ],
+      "smallest" : "Full Day",
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167788,
+    "name" : "School_Hours",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_hours",
+    "position" : 50,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258216,
+    "cachedContents" : {
+      "non_null" : "646",
+      "largest" : "M, T, W, Th: 7:45 AM-3:05 PM F:  7:45 AM-2:07 PM",
+      "null" : "6",
+      "top" : [ {
+        "item" : "07:45 AM-02:45 PM",
+        "count" : "61"
+      }, {
+        "item" : "08:00 AM-03:00 PM",
+        "count" : "60"
+      }, {
+        "item" : "08:45 AM-03:45 PM",
+        "count" : "59"
+      }, {
+        "item" : "08:30 AM-03:30 PM",
+        "count" : "33"
+      }, {
+        "item" : "08:15 AM-03:15 PM",
+        "count" : "28"
+      }, {
+        "item" : "8:00 AM-3:00 PM",
+        "count" : "14"
+      }, {
+        "item" : "09:00 AM-04:00 PM",
+        "count" : "12"
+      }, {
+        "item" : "8:00 am-3:30 pm",
+        "count" : "11"
+      }, {
+        "item" : "07:30 AM-02:30 PM",
+        "count" : "11"
+      }, {
+        "item" : "7:30 AM-2:30 PM",
+        "count" : "10"
+      }, {
+        "item" : "7:45  AM - 2:45  PM",
+        "count" : "10"
+      }, {
+        "item" : "7:45 AM-2:45 PM",
+        "count" : "9"
+      }, {
+        "item" : "8:45 AM-3:45 PM",
+        "count" : "8"
+      }, {
+        "item" : "8:00 AM - 3:00 PM",
+        "count" : "6"
+      }, {
+        "item" : "9:00 AM-4:00 PM",
+        "count" : "6"
+      }, {
+        "item" : "8:00 AM-3:30 PM",
+        "count" : "6"
+      }, {
+        "item" : "7:45 am-2:45 pm",
+        "count" : "6"
+      }, {
+        "item" : "8:00  AM - 3:15  PM",
+        "count" : "6"
+      }, {
+        "item" : "8:00 AM - 4:00 PM",
+        "count" : "5"
+      }, {
+        "item" : "08:05 AM-03:05 PM",
+        "count" : "5"
+      } ],
+      "smallest" : "07:30 AM - 02:30 PM",
+      "count" : "652",
+      "cardinality" : "244"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167789,
+    "name" : "Freshman_Start_End_Time",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "freshman_start_end_time",
+    "position" : 51,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258166,
+    "cachedContents" : {
+      "non_null" : "99",
+      "largest" : "N/A",
+      "null" : "553",
+      "top" : [ {
+        "item" : "8:00 a.m. - 3:15 p.m.",
+        "count" : "7"
+      }, {
+        "item" : "8:00 AM - 3:15 PM",
+        "count" : "6"
+      }, {
+        "item" : "8:00 a.m. - 3:30 p.m.",
+        "count" : "4"
+      }, {
+        "item" : "7:45 a.m. - 3:00 p.m.",
+        "count" : "3"
+      }, {
+        "item" : "8:00 a.m. - 3:16 p.m.",
+        "count" : "2"
+      }, {
+        "item" : ".",
+        "count" : "2"
+      }, {
+        "item" : "7:30 a.m. - 3:00 p.m.",
+        "count" : "2"
+      }, {
+        "item" : "8:00 AM - 3:23 PM",
+        "count" : "2"
+      }, {
+        "item" : "8:00 AM - 3:20 PM",
+        "count" : "2"
+      }, {
+        "item" : "7:45 am - 2:56 pm",
+        "count" : "1"
+      }, {
+        "item" : "7:45 AM - 3:00 PM",
+        "count" : "1"
+      }, {
+        "item" : "7:45 AM-3:00 PM",
+        "count" : "1"
+      }, {
+        "item" : "7:45AM-3:00PM",
+        "count" : "1"
+      }, {
+        "item" : "7:45 AM - 3:01 PM",
+        "count" : "1"
+      }, {
+        "item" : "7:45 a.m. - 3:05 p.m.",
+        "count" : "1"
+      }, {
+        "item" : "7:45 AM-3:45 PM",
+        "count" : "1"
+      }, {
+        "item" : "8:00-3:18",
+        "count" : "1"
+      }, {
+        "item" : "8:00 AM - 2:30pm PM",
+        "count" : "1"
+      }, {
+        "item" : "8:00 AM - 2:50 PM",
+        "count" : "1"
+      }, {
+        "item" : "8:00 a.m. - 3:00 p.m.",
+        "count" : "1"
+      } ],
+      "smallest" : ".",
+      "count" : "652",
+      "cardinality" : "78"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167790,
+    "name" : "After_School_Hours",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "after_school_hours",
+    "position" : 52,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258222,
+    "cachedContents" : {
+      "non_null" : "372",
+      "largest" : "until 6:00 PM",
+      "null" : "280",
+      "top" : [ {
+        "item" : "4:00 PM - 6:00 PM",
+        "count" : "7"
+      }, {
+        "item" : "3:00 PM - 6:00 PM",
+        "count" : "6"
+      }, {
+        "item" : "3:30 PM - 6:00 PM",
+        "count" : "6"
+      }, {
+        "item" : "3:30 PM - 5:00 PM",
+        "count" : "5"
+      }, {
+        "item" : "3:30 PM - 4:30 PM",
+        "count" : "4"
+      }, {
+        "item" : "3:15 PM - 5:00 PM",
+        "count" : "4"
+      }, {
+        "item" : "3:15 PM - 6:00 PM",
+        "count" : "3"
+      }, {
+        "item" : "4:00 PM - 5:00 PM",
+        "count" : "3"
+      }, {
+        "item" : "3:00PM-6:00PM",
+        "count" : "3"
+      }, {
+        "item" : "3:00-6:00 PM",
+        "count" : "3"
+      }, {
+        "item" : "3:00PM - 6:00PM",
+        "count" : "3"
+      }, {
+        "item" : "3:30 pm-5:30 pm",
+        "count" : "3"
+      }, {
+        "item" : "3:00 PM-6:00 PM",
+        "count" : "3"
+      }, {
+        "item" : "2:45 PM - 6:00 PM",
+        "count" : "3"
+      }, {
+        "item" : "3:30PM-5:30PM",
+        "count" : "3"
+      }, {
+        "item" : "3:45 PM - 6:00 PM",
+        "count" : "2"
+      }, {
+        "item" : "3:00PM-5:00PM",
+        "count" : "2"
+      }, {
+        "item" : "3:00 PM - 5:30 PM",
+        "count" : "2"
+      }, {
+        "item" : "3:00 PM - 4:00 PM",
+        "count" : "2"
+      }, {
+        "item" : "3:45 PM -5:30 PM",
+        "count" : "2"
+      } ],
+      "smallest" : "02:45 PM - 05:45 PM",
+      "count" : "652",
+      "cardinality" : "309"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167791,
+    "name" : "Earliest_Drop_Off_Time",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "earliest_drop_off_time",
+    "position" : 53,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258152,
+    "cachedContents" : {
+      "non_null" : "475",
+      "largest" : "Right at School as early as 7am",
+      "null" : "177",
+      "top" : [ {
+        "item" : "7:30 AM",
+        "count" : "60"
+      }, {
+        "item" : "7:45 AM",
+        "count" : "30"
+      }, {
+        "item" : "8:00 AM",
+        "count" : "24"
+      }, {
+        "item" : "7:00 AM",
+        "count" : "21"
+      }, {
+        "item" : "8:15 AM",
+        "count" : "18"
+      }, {
+        "item" : "07:45 AM",
+        "count" : "15"
+      }, {
+        "item" : "8:30 AM",
+        "count" : "14"
+      }, {
+        "item" : "7:15 AM",
+        "count" : "13"
+      }, {
+        "item" : "7:30am",
+        "count" : "10"
+      }, {
+        "item" : "7:30",
+        "count" : "10"
+      }, {
+        "item" : "7:30AM",
+        "count" : "9"
+      }, {
+        "item" : "7:20 AM",
+        "count" : "8"
+      }, {
+        "item" : "7:45",
+        "count" : "8"
+      }, {
+        "item" : "7:30 am",
+        "count" : "8"
+      }, {
+        "item" : "07:30 AM",
+        "count" : "7"
+      }, {
+        "item" : "7:50 AM",
+        "count" : "7"
+      }, {
+        "item" : "07:15 AM",
+        "count" : "6"
+      }, {
+        "item" : "7:45AM",
+        "count" : "6"
+      }, {
+        "item" : "7:30 a.m.",
+        "count" : "6"
+      }, {
+        "item" : "7:15am",
+        "count" : "6"
+      } ],
+      "smallest" : "06:00 am",
+      "count" : "652",
+      "cardinality" : "125"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167792,
+    "name" : "Classroom_Languages",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "classroom_languages",
+    "position" : 54,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258189,
+    "cachedContents" : {
+      "non_null" : "316",
+      "largest" : "Spanish, Spanish for Heritage Speakers, Turkish",
+      "null" : "336",
+      "top" : [ {
+        "item" : "Spanish",
+        "count" : "195"
+      }, {
+        "item" : "Spanish, Spanish for Heritage Speakers",
+        "count" : "18"
+      }, {
+        "item" : "Spanish,French",
+        "count" : "16"
+      }, {
+        "item" : "French, Spanish",
+        "count" : "6"
+      }, {
+        "item" : "Chinese",
+        "count" : "4"
+      }, {
+        "item" : "Mandarin",
+        "count" : "3"
+      }, {
+        "item" : "French, Spanish, Spanish for Heritage Speakers",
+        "count" : "3"
+      }, {
+        "item" : "Arabic,Spanish",
+        "count" : "3"
+      }, {
+        "item" : "Polish, Spanish",
+        "count" : "3"
+      }, {
+        "item" : "French",
+        "count" : "3"
+      }, {
+        "item" : "Mandarin,Spanish",
+        "count" : "3"
+      }, {
+        "item" : "Spanish,Polish",
+        "count" : "3"
+      }, {
+        "item" : "Spanish for Heritage Speakers",
+        "count" : "2"
+      }, {
+        "item" : "Arabic, French, Spanish, Spanish for Heritage Speakers",
+        "count" : "2"
+      }, {
+        "item" : "Chinese, French, Latin, Spanish",
+        "count" : "2"
+      }, {
+        "item" : "American Sign Language",
+        "count" : "2"
+      }, {
+        "item" : "Mandarin, Spanish",
+        "count" : "2"
+      }, {
+        "item" : "American Sign Language,Spanish",
+        "count" : "2"
+      }, {
+        "item" : "Spanish,Chinese",
+        "count" : "2"
+      }, {
+        "item" : "Chinese, Spanish",
+        "count" : "2"
+      } ],
+      "smallest" : "American Sign Language",
+      "count" : "652",
+      "cardinality" : "59"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167793,
+    "name" : "Bilingual_Services",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "bilingual_services",
+    "position" : 55,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258137,
+    "cachedContents" : {
+      "non_null" : "412",
+      "null" : "240",
+      "top" : [ {
+        "item" : true,
+        "count" : "341"
+      }, {
+        "item" : false,
+        "count" : "71"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167794,
+    "name" : "Refugee_Services",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "refugee_services",
+    "position" : 56,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258177,
+    "cachedContents" : {
+      "non_null" : "164",
+      "null" : "488",
+      "top" : [ {
+        "item" : false,
+        "count" : "120"
+      }, {
+        "item" : true,
+        "count" : "44"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167795,
+    "name" : "Title_1_Eligible",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "title_1_eligible",
+    "position" : 57,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258203,
+    "cachedContents" : {
+      "non_null" : "635",
+      "null" : "17",
+      "top" : [ {
+        "item" : true,
+        "count" : "560"
+      }, {
+        "item" : false,
+        "count" : "75"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167796,
+    "name" : "PreSchool_Inclusive",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "preschool_inclusive",
+    "position" : 58,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258153,
+    "cachedContents" : {
+      "non_null" : "133",
+      "null" : "519",
+      "top" : [ {
+        "item" : true,
+        "count" : "131"
+      }, {
+        "item" : false,
+        "count" : "2"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167797,
+    "name" : "Preschool_Instructional",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "preschool_instructional",
+    "position" : 59,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258178,
+    "cachedContents" : {
+      "non_null" : "50",
+      "null" : "602",
+      "top" : [ {
+        "item" : true,
+        "count" : "50"
+      } ],
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167798,
+    "name" : "Significantly_Modified",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "significantly_modified",
+    "position" : 60,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258194,
+    "cachedContents" : {
+      "non_null" : "32",
+      "null" : "620",
+      "top" : [ {
+        "item" : true,
+        "count" : "32"
+      } ],
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167799,
+    "name" : "Hard_Of_Hearing",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "hard_of_hearing",
+    "position" : 61,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258157,
+    "cachedContents" : {
+      "non_null" : "11",
+      "null" : "641",
+      "top" : [ {
+        "item" : true,
+        "count" : "11"
+      } ],
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167800,
+    "name" : "Visual_Impairments",
+    "dataTypeName" : "checkbox",
+    "description" : "Services offered",
+    "fieldName" : "visual_impairments",
+    "position" : 62,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258168,
+    "cachedContents" : {
+      "non_null" : "6",
+      "null" : "646",
+      "top" : [ {
+        "item" : true,
+        "count" : "6"
+      } ],
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167801,
+    "name" : "Transportation_Bus",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "transportation_bus",
+    "position" : 63,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258204,
+    "cachedContents" : {
+      "non_null" : "561",
+      "largest" : "J14, 15, 75",
+      "null" : "91",
+      "top" : [ {
+        "item" : "8A, 108",
+        "count" : "7"
+      }, {
+        "item" : "34",
+        "count" : "6"
+      }, {
+        "item" : "47",
+        "count" : "5"
+      }, {
+        "item" : "9",
+        "count" : "4"
+      }, {
+        "item" : "47, 53A",
+        "count" : "4"
+      }, {
+        "item" : "52A",
+        "count" : "4"
+      }, {
+        "item" : "9, 65, 66",
+        "count" : "3"
+      }, {
+        "item" : "49, 70",
+        "count" : "3"
+      }, {
+        "item" : "52",
+        "count" : "3"
+      }, {
+        "item" : "12, 18, 52",
+        "count" : "3"
+      }, {
+        "item" : "5, 26, 71",
+        "count" : "3"
+      }, {
+        "item" : "66, 85",
+        "count" : "3"
+      }, {
+        "item" : "78",
+        "count" : "3"
+      }, {
+        "item" : "82",
+        "count" : "3"
+      }, {
+        "item" : "8, 67",
+        "count" : "3"
+      }, {
+        "item" : "34, 111, 119",
+        "count" : "3"
+      }, {
+        "item" : "7, 52",
+        "count" : "2"
+      }, {
+        "item" : "55, 172",
+        "count" : "2"
+      }, {
+        "item" : "53, 54A, 80",
+        "count" : "2"
+      }, {
+        "item" : "49, 55, 94",
+        "count" : "2"
+      } ],
+      "smallest" : "103",
+      "count" : "652",
+      "cardinality" : "467"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167802,
+    "name" : "Transportation_El",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "transportation_el",
+    "position" : 64,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258225,
+    "cachedContents" : {
+      "non_null" : "418",
+      "largest" : "Yellow,Purple,Red",
+      "null" : "234",
+      "top" : [ {
+        "item" : "Red",
+        "count" : "101"
+      }, {
+        "item" : "Blue",
+        "count" : "89"
+      }, {
+        "item" : "Orange",
+        "count" : "51"
+      }, {
+        "item" : "Green",
+        "count" : "39"
+      }, {
+        "item" : "Brown",
+        "count" : "19"
+      }, {
+        "item" : "Pink",
+        "count" : "19"
+      }, {
+        "item" : "Green, Red",
+        "count" : "12"
+      }, {
+        "item" : "Green,Red",
+        "count" : "11"
+      }, {
+        "item" : "Blue,Green",
+        "count" : "9"
+      }, {
+        "item" : "Blue, Green",
+        "count" : "6"
+      }, {
+        "item" : "Orange,Red",
+        "count" : "4"
+      }, {
+        "item" : "Purple,Brown,Red",
+        "count" : "4"
+      }, {
+        "item" : "Green,Orange",
+        "count" : "3"
+      }, {
+        "item" : "Blue,Pink",
+        "count" : "3"
+      }, {
+        "item" : "Blue, Brown",
+        "count" : "3"
+      }, {
+        "item" : "Brown, Red",
+        "count" : "3"
+      }, {
+        "item" : "Green,Orange,Red",
+        "count" : "3"
+      }, {
+        "item" : "Brown, Purple",
+        "count" : "3"
+      }, {
+        "item" : "Blue,Red",
+        "count" : "3"
+      }, {
+        "item" : "Pink,Orange",
+        "count" : "2"
+      } ],
+      "smallest" : "Blue",
+      "count" : "652",
+      "cardinality" : "45"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167803,
+    "name" : "Transportation_Metra",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "transportation_metra",
+    "position" : 65,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258185,
+    "cachedContents" : {
+      "non_null" : "112",
+      "largest" : "Union Pacific West (UP-W)",
+      "null" : "540",
+      "top" : [ {
+        "item" : "Metra Electric District (ME)",
+        "count" : "49"
+      }, {
+        "item" : "Rock Island District (RI)",
+        "count" : "21"
+      }, {
+        "item" : "Milwaukee District North (MD-N)",
+        "count" : "8"
+      }, {
+        "item" : "Union Pacific Northwest (UP-NW)",
+        "count" : "8"
+      }, {
+        "item" : "SouthWest Service (SWS)",
+        "count" : "5"
+      }, {
+        "item" : "Milwaukee District West (MD-W)",
+        "count" : "5"
+      }, {
+        "item" : "Union Pacific West (UP-W)",
+        "count" : "4"
+      }, {
+        "item" : "BNSF Railway (BNSF)",
+        "count" : "4"
+      }, {
+        "item" : "Union Pacific North (UP-N)",
+        "count" : "3"
+      }, {
+        "item" : "Milwaukee District North (MD-N), Union Pacific Northwest (UP-NW)",
+        "count" : "1"
+      }, {
+        "item" : "Union Pacific North (UP-N), Union Pacific Northwest (UP-NW)",
+        "count" : "1"
+      }, {
+        "item" : "Milwaukee District North (MD-N), Milwaukee District West (MD-W), North Central Service (NCS)",
+        "count" : "1"
+      }, {
+        "item" : "Union Pacific Northwest (UP-NW),Milwaukee District North (MD-N)",
+        "count" : "1"
+      }, {
+        "item" : "North Central Service (NCS),Metra Electric District (ME),Union Pacific West (UP-W),SouthWest Service (SWS),Milwaukee District West (MD-W),Heritage Corridor (HC),Union Pacific Northwest (UP-NW),Rock Island District (RI),Milwaukee District North (MD-N),BNSF Railway (BNSF)",
+        "count" : "1"
+      } ],
+      "smallest" : "BNSF Railway (BNSF)",
+      "count" : "652",
+      "cardinality" : "14"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167804,
+    "name" : "Average_ACT_School",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "average_act_school",
+    "position" : 66,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155361002,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "652",
+      "count" : "652",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167805,
+    "name" : "Mean_ACT",
+    "dataTypeName" : "number",
+    "description" : "District Average",
+    "fieldName" : "mean_act",
+    "position" : 67,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155360998,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "652",
+      "count" : "652",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167806,
+    "name" : "College_Enrollment_Rate_School",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_enrollment_rate_school",
+    "position" : 68,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258195,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "95.1",
+      "null" : "488",
+      "top" : [ {
+        "item" : "50",
+        "count" : "3"
+      }, {
+        "item" : "70.8",
+        "count" : "3"
+      }, {
+        "item" : "20",
+        "count" : "2"
+      }, {
+        "item" : "55.6",
+        "count" : "2"
+      }, {
+        "item" : "65.5",
+        "count" : "2"
+      }, {
+        "item" : "11.1",
+        "count" : "2"
+      }, {
+        "item" : "57.1",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "2"
+      }, {
+        "item" : "41.7",
+        "count" : "2"
+      }, {
+        "item" : "44.4",
+        "count" : "2"
+      }, {
+        "item" : "62.5",
+        "count" : "2"
+      }, {
+        "item" : "47.6",
+        "count" : "2"
+      }, {
+        "item" : "63",
+        "count" : "2"
+      }, {
+        "item" : "88.5",
+        "count" : "2"
+      }, {
+        "item" : "63.2",
+        "count" : "2"
+      }, {
+        "item" : "77.7",
+        "count" : "2"
+      }, {
+        "item" : "33.3",
+        "count" : "2"
+      }, {
+        "item" : "44.1",
+        "count" : "2"
+      }, {
+        "item" : "71.9",
+        "count" : "2"
+      }, {
+        "item" : "22.6",
+        "count" : "1"
+      } ],
+      "smallest" : "2.9",
+      "count" : "652",
+      "cardinality" : "143"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167807,
+    "name" : "College_Enrollment_Rate_Mean",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "college_enrollment_rate_mean",
+    "position" : 69,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258173,
+    "cachedContents" : {
+      "non_null" : "165",
+      "largest" : "65.2",
+      "null" : "487",
+      "top" : [ {
+        "item" : "65.2",
+        "count" : "163"
+      }, {
+        "item" : "61.9",
+        "count" : "2"
+      } ],
+      "smallest" : "61.9",
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167808,
+    "name" : "Graduation_Rate_School",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_rate_school",
+    "position" : 70,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258145,
+    "cachedContents" : {
+      "non_null" : "137",
+      "largest" : "98.8",
+      "null" : "515",
+      "top" : [ {
+        "item" : "81.8",
+        "count" : "3"
+      }, {
+        "item" : "82.4",
+        "count" : "3"
+      }, {
+        "item" : "91",
+        "count" : "3"
+      }, {
+        "item" : "92.1",
+        "count" : "3"
+      }, {
+        "item" : "66.7",
+        "count" : "3"
+      }, {
+        "item" : "83",
+        "count" : "2"
+      }, {
+        "item" : "92.9",
+        "count" : "2"
+      }, {
+        "item" : "91.4",
+        "count" : "2"
+      }, {
+        "item" : "85.2",
+        "count" : "2"
+      }, {
+        "item" : "79.7",
+        "count" : "2"
+      }, {
+        "item" : "81",
+        "count" : "2"
+      }, {
+        "item" : "92.3",
+        "count" : "2"
+      }, {
+        "item" : "85.6",
+        "count" : "2"
+      }, {
+        "item" : "92.7",
+        "count" : "2"
+      }, {
+        "item" : "90",
+        "count" : "2"
+      }, {
+        "item" : "58.1",
+        "count" : "2"
+      }, {
+        "item" : "82.7",
+        "count" : "2"
+      }, {
+        "item" : "75",
+        "count" : "2"
+      }, {
+        "item" : "72.3",
+        "count" : "1"
+      }, {
+        "item" : "72.9",
+        "count" : "1"
+      } ],
+      "smallest" : "3.4",
+      "count" : "652",
+      "cardinality" : "114"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167809,
+    "name" : "Graduation_Rate_Mean",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "graduation_rate_mean",
+    "position" : 71,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258175,
+    "cachedContents" : {
+      "non_null" : "139",
+      "largest" : "85.6",
+      "null" : "513",
+      "top" : [ {
+        "item" : "85.6",
+        "count" : "139"
+      } ],
+      "smallest" : "85.6",
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167810,
+    "name" : "Overall_Rating",
+    "dataTypeName" : "text",
+    "description" : "SQRP Rating",
+    "fieldName" : "overall_rating",
+    "position" : 72,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258200,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Inability to Rate",
+      "null" : "4",
+      "top" : [ {
+        "item" : "Inability to Rate",
+        "count" : "648"
+      } ],
+      "smallest" : "Inability to Rate",
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167811,
+    "name" : "Rating_Status",
+    "dataTypeName" : "text",
+    "description" : "SQRP Rating",
+    "fieldName" : "rating_status",
+    "position" : 73,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258169,
+    "cachedContents" : {
+      "non_null" : "617",
+      "largest" : "Provisional Support",
+      "null" : "35",
+      "top" : [ {
+        "item" : "Good Standing",
+        "count" : "361"
+      }, {
+        "item" : "Not Applicable",
+        "count" : "101"
+      }, {
+        "item" : "Provisional Support",
+        "count" : "91"
+      }, {
+        "item" : "Intensive Support",
+        "count" : "62"
+      }, {
+        "item" : "NOT APPLICABLE",
+        "count" : "2"
+      } ],
+      "smallest" : "Good Standing",
+      "count" : "652",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167812,
+    "name" : "Rating_Statement",
+    "dataTypeName" : "text",
+    "description" : "Description of SQRP rating",
+    "fieldName" : "rating_statement",
+    "position" : 74,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258202,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "Per Chicago Board of Education policy, district-managed schools are assigned an annual school accountability status in order to identify schools on remediation or probation.",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Per Chicago Board of Education policy, district-managed schools are assigned an annual school accountability status in order to identify schools on remediation or probation.",
+        "count" : "652"
+      } ],
+      "smallest" : "Per Chicago Board of Education policy, district-managed schools are assigned an annual school accountability status in order to identify schools on remediation or probation.",
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167813,
+    "name" : "Classification_Description",
+    "dataTypeName" : "text",
+    "description" : "Description of the School's Type",
+    "fieldName" : "classification_description",
+    "position" : 75,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258196,
+    "cachedContents" : {
+      "non_null" : "647",
+      "largest" : "These schools limit their student populations to 600. This provides a more intimate and personalized learning experience.",
+      "null" : "5",
+      "top" : [ {
+        "item" : "Schools that have an attendance boundary. Generally, all students who live within this area may attend the school. Acceptance based on student living in boundary area or application if out of boundary area.",
+        "count" : "397"
+      }, {
+        "item" : "Schools that are open to all Chicago children, but operate independently from the Board and each other. Acceptance based on application and random lottery, if applicable.",
+        "count" : "114"
+      }, {
+        "item" : "Schools that specialize in a specific subject area. Acceptance based on application and random lottery.",
+        "count" : "43"
+      }, {
+        "item" : "These schools limit their student populations to 600. This provides a more intimate and personalized learning experience.",
+        "count" : "25"
+      }, {
+        "item" : "Schools that have their own processes for enrollment.",
+        "count" : "20"
+      }, {
+        "item" : "Schools that offer a rigorous curriculum with mainly honors and Advanced Placement (AP) courses. Acceptance based on application and entrance exam.",
+        "count" : "11"
+      }, {
+        "item" : "Schools that provide an accelerated instructional program that place an emphasis on thinking, reasoning, problem solving and creativity. Acceptance based on application and entrance exam.",
+        "count" : "10"
+      }, {
+        "item" : "Schools for students with disabilities who reside in specified geographic locations. Acceptance based on students’ Individualized Education Program.",
+        "count" : "8"
+      }, {
+        "item" : "For students who wish to develop leadership and team-building skills as well as receive military training.",
+        "count" : "6"
+      }, {
+        "item" : "Provides a challenging liberal arts curriculum for students with high academic potential.",
+        "count" : "6"
+      }, {
+        "item" : "Students receive a college-preparatory curriculum and a career-focused education in different fields.",
+        "count" : "4"
+      }, {
+        "item" : "Schools that are operated by private entities under contract with the Chicago Public Schools. Acceptance based on application or random lottery if applicable.",
+        "count" : "3"
+      } ],
+      "smallest" : "For students who wish to develop leadership and team-building skills as well as receive military training.",
+      "count" : "652",
+      "cardinality" : "12"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167814,
+    "name" : "School_Year",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "school_year",
+    "position" : 76,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258226,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "School Year 2024-2025",
+      "null" : "0",
+      "top" : [ {
+        "item" : "School Year 2024-2025",
+        "count" : "652"
+      } ],
+      "smallest" : "School Year 2024-2025",
+      "count" : "652",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167815,
+    "name" : "Third_Contact_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "third_contact_title",
+    "position" : 77,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258165,
+    "cachedContents" : {
+      "non_null" : "362",
+      "largest" : "Student Affairs",
+      "null" : "290",
+      "top" : [ {
+        "item" : "Assistant Principal",
+        "count" : "102"
+      }, {
+        "item" : "Counselor",
+        "count" : "34"
+      }, {
+        "item" : "School Clerk",
+        "count" : "19"
+      }, {
+        "item" : "Clerk",
+        "count" : "18"
+      }, {
+        "item" : "Case Manager",
+        "count" : "18"
+      }, {
+        "item" : "School Counselor",
+        "count" : "14"
+      }, {
+        "item" : "Registrar",
+        "count" : "12"
+      }, {
+        "item" : "Dean of Students",
+        "count" : "7"
+      }, {
+        "item" : "Office Manager",
+        "count" : "6"
+      }, {
+        "item" : "IB Coordinator",
+        "count" : "4"
+      }, {
+        "item" : "Dean of Culture",
+        "count" : "3"
+      }, {
+        "item" : "Director of Operations",
+        "count" : "3"
+      }, {
+        "item" : "Dean of Operations",
+        "count" : "3"
+      }, {
+        "item" : "Counselor/Case Manager",
+        "count" : "3"
+      }, {
+        "item" : "Instructional Coach",
+        "count" : "3"
+      }, {
+        "item" : "Resident Principal",
+        "count" : "3"
+      }, {
+        "item" : "School Culture Coordinator",
+        "count" : "3"
+      }, {
+        "item" : "Business Manager",
+        "count" : "3"
+      }, {
+        "item" : "Office Clerk",
+        "count" : "2"
+      }, {
+        "item" : "Elementary School Principal",
+        "count" : "2"
+      } ],
+      "smallest" : "773-535-1450",
+      "count" : "652",
+      "cardinality" : "114"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167816,
+    "name" : "Third_Contact_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "third_contact_name",
+    "position" : 78,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258182,
+    "cachedContents" : {
+      "non_null" : "360",
+      "largest" : "Zakiya P. Williams",
+      "null" : "292",
+      "top" : [ {
+        "item" : "Francisco Torres",
+        "count" : "2"
+      }, {
+        "item" : "Angela Newton",
+        "count" : "1"
+      }, {
+        "item" : "Nivista Keyes",
+        "count" : "1"
+      }, {
+        "item" : "Venisa Beasley-Green",
+        "count" : "1"
+      }, {
+        "item" : "Liddell-Jegen McGuire",
+        "count" : "1"
+      }, {
+        "item" : "Arlene Lewis",
+        "count" : "1"
+      }, {
+        "item" : "Jessy Krawczyk",
+        "count" : "1"
+      }, {
+        "item" : "Ashten Cales",
+        "count" : "1"
+      }, {
+        "item" : "Camika Harding",
+        "count" : "1"
+      }, {
+        "item" : "J. Rodriguez",
+        "count" : "1"
+      }, {
+        "item" : "Mr. Joshua Micley",
+        "count" : "1"
+      }, {
+        "item" : "Ms. Violeta Cerna-Prado",
+        "count" : "1"
+      }, {
+        "item" : "James Johnstone",
+        "count" : "1"
+      }, {
+        "item" : "Jazleen Rosado",
+        "count" : "1"
+      }, {
+        "item" : "Joyce Wraggs",
+        "count" : "1"
+      }, {
+        "item" : "Kris Limanni",
+        "count" : "1"
+      }, {
+        "item" : "Elisabethe Ocon",
+        "count" : "1"
+      }, {
+        "item" : "Gabriela Arriaga",
+        "count" : "1"
+      }, {
+        "item" : "Bradley Johnson",
+        "count" : "1"
+      }, {
+        "item" : "Marilyn Burgos",
+        "count" : "1"
+      } ],
+      "smallest" : "Aaryn Finklea",
+      "count" : "652",
+      "cardinality" : "359"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167817,
+    "name" : "Fourth_Contact_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fourth_contact_title",
+    "position" : 79,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258146,
+    "cachedContents" : {
+      "non_null" : "236",
+      "largest" : "Youth Interventionist",
+      "null" : "416",
+      "top" : [ {
+        "item" : "Counselor",
+        "count" : "32"
+      }, {
+        "item" : "Assistant Principal",
+        "count" : "28"
+      }, {
+        "item" : "Case Manager",
+        "count" : "15"
+      }, {
+        "item" : "Clerk",
+        "count" : "14"
+      }, {
+        "item" : "School Clerk",
+        "count" : "14"
+      }, {
+        "item" : "Dean of Students",
+        "count" : "9"
+      }, {
+        "item" : "School Counselor",
+        "count" : "9"
+      }, {
+        "item" : "Operations Manager",
+        "count" : "4"
+      }, {
+        "item" : "Dean of Operations",
+        "count" : "4"
+      }, {
+        "item" : "Engineer",
+        "count" : "2"
+      }, {
+        "item" : "Dean of Culture",
+        "count" : "2"
+      }, {
+        "item" : "Instructional Coach",
+        "count" : "2"
+      }, {
+        "item" : "IB Coordinator",
+        "count" : "2"
+      }, {
+        "item" : "Executive Director",
+        "count" : "2"
+      }, {
+        "item" : "Facilities Manager",
+        "count" : "2"
+      }, {
+        "item" : "Registrar",
+        "count" : "2"
+      }, {
+        "item" : "Middle School Principal",
+        "count" : "2"
+      }, {
+        "item" : "PYP IB Coordinator",
+        "count" : "2"
+      }, {
+        "item" : "Office Manager",
+        "count" : "2"
+      }, {
+        "item" : "Dean",
+        "count" : "2"
+      } ],
+      "smallest" : "773-535-9212, Option 0",
+      "count" : "652",
+      "cardinality" : "102"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167818,
+    "name" : "Fourth_Contact_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fourth_contact_name",
+    "position" : 80,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258183,
+    "cachedContents" : {
+      "non_null" : "233",
+      "largest" : "Yesenia Santoyo",
+      "null" : "419",
+      "top" : [ {
+        "item" : "Israel Urbina",
+        "count" : "2"
+      }, {
+        "item" : "Adrian Alvarado",
+        "count" : "1"
+      }, {
+        "item" : "Adrian Truman",
+        "count" : "1"
+      }, {
+        "item" : "Alexandra Werd",
+        "count" : "1"
+      }, {
+        "item" : "Alfonso Perez",
+        "count" : "1"
+      }, {
+        "item" : "Alice Barnett",
+        "count" : "1"
+      }, {
+        "item" : "Alisha Johnson (ADAllison@cps.edu)",
+        "count" : "1"
+      }, {
+        "item" : "Alison Thomas",
+        "count" : "1"
+      }, {
+        "item" : "Allison Muskat",
+        "count" : "1"
+      }, {
+        "item" : "Allison Mutlu",
+        "count" : "1"
+      }, {
+        "item" : "Amber Montgomery",
+        "count" : "1"
+      }, {
+        "item" : "Ana Huratado",
+        "count" : "1"
+      }, {
+        "item" : "Andrea Patrinos - adpatrinos@cps.edu",
+        "count" : "1"
+      }, {
+        "item" : "Anna Pipilas-Milovanovic",
+        "count" : "1"
+      }, {
+        "item" : "Ann Reidy",
+        "count" : "1"
+      }, {
+        "item" : "Arielle Nelson",
+        "count" : "1"
+      }, {
+        "item" : "Artrice Kelly",
+        "count" : "1"
+      }, {
+        "item" : "Ashley Leverentz",
+        "count" : "1"
+      }, {
+        "item" : "Ashley Redding",
+        "count" : "1"
+      }, {
+        "item" : "Ashley Terrell",
+        "count" : "1"
+      } ],
+      "smallest" : "Adriana Jaurigue",
+      "count" : "652",
+      "cardinality" : "232"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167819,
+    "name" : "Fifth_Contact_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fifth_contact_title",
+    "position" : 81,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258162,
+    "cachedContents" : {
+      "non_null" : "146",
+      "largest" : "Youth Intervention Specialist",
+      "null" : "506",
+      "top" : [ {
+        "item" : "Case Manager",
+        "count" : "15"
+      }, {
+        "item" : "Counselor",
+        "count" : "14"
+      }, {
+        "item" : "Dean of Students",
+        "count" : "9"
+      }, {
+        "item" : "Assistant Principal",
+        "count" : "8"
+      }, {
+        "item" : "School Clerk",
+        "count" : "6"
+      }, {
+        "item" : "Clerk",
+        "count" : "5"
+      }, {
+        "item" : "Bilingual Coordinator",
+        "count" : "5"
+      }, {
+        "item" : "Restorative Justice Coordinator",
+        "count" : "3"
+      }, {
+        "item" : "Chief of Staff",
+        "count" : "3"
+      }, {
+        "item" : "Technology Coordinator",
+        "count" : "3"
+      }, {
+        "item" : "Instructional Coach",
+        "count" : "2"
+      }, {
+        "item" : "MTSS Interventionist",
+        "count" : "2"
+      }, {
+        "item" : "Social Worker",
+        "count" : "2"
+      }, {
+        "item" : "IB Coordinator",
+        "count" : "2"
+      }, {
+        "item" : "Interventionist",
+        "count" : "2"
+      }, {
+        "item" : "Dean of Specialized Services",
+        "count" : "2"
+      }, {
+        "item" : "Dean of College Counseling",
+        "count" : "2"
+      }, {
+        "item" : "Director of Operations",
+        "count" : "2"
+      }, {
+        "item" : "School Counselor",
+        "count" : "2"
+      }, {
+        "item" : "School Operations Manager",
+        "count" : "2"
+      } ],
+      "smallest" : "Academic Advisor",
+      "count" : "652",
+      "cardinality" : "75"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167820,
+    "name" : "Fifth_Contact_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "fifth_contact_name",
+    "position" : 82,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258220,
+    "cachedContents" : {
+      "non_null" : "146",
+      "largest" : "Zoey Meyer-Jens",
+      "null" : "506",
+      "top" : [ {
+        "item" : "Marie Miles",
+        "count" : "2"
+      }, {
+        "item" : "Ahmad Shareef",
+        "count" : "1"
+      }, {
+        "item" : "Aide Rios",
+        "count" : "1"
+      }, {
+        "item" : "Alexis Covarrubias",
+        "count" : "1"
+      }, {
+        "item" : "Alex Ortega",
+        "count" : "1"
+      }, {
+        "item" : "Allison Clements",
+        "count" : "1"
+      }, {
+        "item" : "Ana Barrera",
+        "count" : "1"
+      }, {
+        "item" : "Andres Avila",
+        "count" : "1"
+      }, {
+        "item" : "Andrew Chipman",
+        "count" : "1"
+      }, {
+        "item" : "Andrew Puchalski",
+        "count" : "1"
+      }, {
+        "item" : "Angela Frazier",
+        "count" : "1"
+      }, {
+        "item" : "Angela Guerrero",
+        "count" : "1"
+      }, {
+        "item" : "Angela Harston",
+        "count" : "1"
+      }, {
+        "item" : "Anthony Britton",
+        "count" : "1"
+      }, {
+        "item" : "Antjuan Mitchell",
+        "count" : "1"
+      }, {
+        "item" : "Audrey Boyd",
+        "count" : "1"
+      }, {
+        "item" : "August Davenport",
+        "count" : "1"
+      }, {
+        "item" : "Benton Fletcher",
+        "count" : "1"
+      }, {
+        "item" : "B. Lanners",
+        "count" : "1"
+      }, {
+        "item" : "Brandon Wilson",
+        "count" : "1"
+      } ],
+      "smallest" : "Abbie Ermis - atermis@cps.edu",
+      "count" : "652",
+      "cardinality" : "145"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167821,
+    "name" : "Sixth_Contact_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "sixth_contact_title",
+    "position" : 83,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258210,
+    "cachedContents" : {
+      "non_null" : "85",
+      "largest" : "Zakeya Cartman",
+      "null" : "567",
+      "top" : [ {
+        "item" : "Dean of Students",
+        "count" : "12"
+      }, {
+        "item" : "Case Manager",
+        "count" : "7"
+      }, {
+        "item" : "Clerk",
+        "count" : "6"
+      }, {
+        "item" : "Counselor",
+        "count" : "6"
+      }, {
+        "item" : "School Clerk",
+        "count" : "4"
+      }, {
+        "item" : "Technology Coordinator",
+        "count" : "3"
+      }, {
+        "item" : "Case Manger",
+        "count" : "2"
+      }, {
+        "item" : "Dual Language Coordinator",
+        "count" : "2"
+      }, {
+        "item" : "CEO",
+        "count" : "2"
+      }, {
+        "item" : "Assistant Principal",
+        "count" : "2"
+      }, {
+        "item" : "Building Engineer",
+        "count" : "2"
+      }, {
+        "item" : "Social Worker",
+        "count" : "2"
+      }, {
+        "item" : "Lead Coach",
+        "count" : "2"
+      }, {
+        "item" : "Director of Post-Secondary Success",
+        "count" : "1"
+      }, {
+        "item" : "Elzbieta Chojnowska",
+        "count" : "1"
+      }, {
+        "item" : "Enrollment Manager",
+        "count" : "1"
+      }, {
+        "item" : "IB Coordinator",
+        "count" : "1"
+      }, {
+        "item" : "IB-DP Coordinator",
+        "count" : "1"
+      }, {
+        "item" : "Instructional Coach",
+        "count" : "1"
+      }, {
+        "item" : "Instructional Coach/Case Manager",
+        "count" : "1"
+      } ],
+      "smallest" : "Admissions Director",
+      "count" : "652",
+      "cardinality" : "46"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167822,
+    "name" : "Sixth_Contact_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "sixth_contact_name",
+    "position" : 84,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258161,
+    "cachedContents" : {
+      "non_null" : "85",
+      "largest" : "Winnie Mulder",
+      "null" : "567",
+      "top" : [ {
+        "item" : "Jemia Cunningham-Elder",
+        "count" : "2"
+      }, {
+        "item" : "Amanda Jonikaitis",
+        "count" : "1"
+      }, {
+        "item" : "Andrea Gomez",
+        "count" : "1"
+      }, {
+        "item" : "Anna Huynh",
+        "count" : "1"
+      }, {
+        "item" : "Anna Nikolopoulos",
+        "count" : "1"
+      }, {
+        "item" : "Anthony Casa",
+        "count" : "1"
+      }, {
+        "item" : "Arnella Ousley",
+        "count" : "1"
+      }, {
+        "item" : "Ashley Moore",
+        "count" : "1"
+      }, {
+        "item" : "Attendance Coordinator",
+        "count" : "1"
+      }, {
+        "item" : "Carla Escobar",
+        "count" : "1"
+      }, {
+        "item" : "Carmen Pacheco - cpacheco17@cps.edu",
+        "count" : "1"
+      }, {
+        "item" : "Case Manager",
+        "count" : "1"
+      }, {
+        "item" : "Christopher Peterson",
+        "count" : "1"
+      }, {
+        "item" : "Ciara McDonnell",
+        "count" : "1"
+      }, {
+        "item" : "Cicele Bennett",
+        "count" : "1"
+      }, {
+        "item" : "Claire Saura",
+        "count" : "1"
+      }, {
+        "item" : "Claudia Ortiz",
+        "count" : "1"
+      }, {
+        "item" : "Dawn Williams",
+        "count" : "1"
+      }, {
+        "item" : "DerryBaggett",
+        "count" : "1"
+      }, {
+        "item" : "Dessiree Malone",
+        "count" : "1"
+      } ],
+      "smallest" : "Alissa Barks",
+      "count" : "652",
+      "cardinality" : "84"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167823,
+    "name" : "Seventh_Contact_Title",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "seventh_contact_title",
+    "position" : 85,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258208,
+    "cachedContents" : {
+      "non_null" : "47",
+      "largest" : "Upper School Principal",
+      "null" : "605",
+      "top" : [ {
+        "item" : "Technology Coordinator",
+        "count" : "4"
+      }, {
+        "item" : "Case Manager",
+        "count" : "3"
+      }, {
+        "item" : "Clerk",
+        "count" : "2"
+      }, {
+        "item" : "Counselor",
+        "count" : "2"
+      }, {
+        "item" : "Athletic Director",
+        "count" : "2"
+      }, {
+        "item" : "Counselors",
+        "count" : "1"
+      }, {
+        "item" : "Culture and Climate Coordinator",
+        "count" : "1"
+      }, {
+        "item" : "Dean",
+        "count" : "1"
+      }, {
+        "item" : "Dean of College Counseling",
+        "count" : "1"
+      }, {
+        "item" : "Dean of Operations",
+        "count" : "1"
+      }, {
+        "item" : "Dean of Specialized Service",
+        "count" : "1"
+      }, {
+        "item" : "Dean of Specialized Services | Diverse Learners & ILT",
+        "count" : "1"
+      }, {
+        "item" : "Dean of Students",
+        "count" : "1"
+      }, {
+        "item" : "Director of College Counseling",
+        "count" : "1"
+      }, {
+        "item" : "Director of Culture K-12",
+        "count" : "1"
+      }, {
+        "item" : "EL Program Teacher",
+        "count" : "1"
+      }, {
+        "item" : "Engineer",
+        "count" : "1"
+      }, {
+        "item" : "IB Coordinator",
+        "count" : "1"
+      }, {
+        "item" : "International Baccalaureate MYP Coordinator",
+        "count" : "1"
+      }, {
+        "item" : "Karen Correa",
+        "count" : "1"
+      } ],
+      "smallest" : "AP of Academics 6-8",
+      "count" : "652",
+      "cardinality" : "39"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167824,
+    "name" : "Seventh_Contact_Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "seventh_contact_name",
+    "position" : 86,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258179,
+    "cachedContents" : {
+      "non_null" : "46",
+      "largest" : "Yolanda Hammond",
+      "null" : "606",
+      "top" : [ {
+        "item" : "Adrian Gonzalez",
+        "count" : "1"
+      }, {
+        "item" : "Andrew Brasher",
+        "count" : "1"
+      }, {
+        "item" : "Ashley Robinson",
+        "count" : "1"
+      }, {
+        "item" : "Berenice Salas",
+        "count" : "1"
+      }, {
+        "item" : "Brittany Avery-Jones",
+        "count" : "1"
+      }, {
+        "item" : "Cristina Maldonado",
+        "count" : "1"
+      }, {
+        "item" : "Dr. Laura Bloker",
+        "count" : "1"
+      }, {
+        "item" : "Edward Owusu",
+        "count" : "1"
+      }, {
+        "item" : "Emily Schmidt",
+        "count" : "1"
+      }, {
+        "item" : "Erin Romo",
+        "count" : "1"
+      }, {
+        "item" : "Esperanza Bernabe",
+        "count" : "1"
+      }, {
+        "item" : "Finance Director",
+        "count" : "1"
+      }, {
+        "item" : "Gabriel Fuentes",
+        "count" : "1"
+      }, {
+        "item" : "Jack Pruitt",
+        "count" : "1"
+      }, {
+        "item" : "Jenifer Knox - jknox10@cps.edu",
+        "count" : "1"
+      }, {
+        "item" : "Joaquin Martinez (JFMartinez1@cps.edu)",
+        "count" : "1"
+      }, {
+        "item" : "John Mrugula",
+        "count" : "1"
+      }, {
+        "item" : "Justin Corbett",
+        "count" : "1"
+      }, {
+        "item" : "Krista Wortendyke",
+        "count" : "1"
+      }, {
+        "item" : "Ladarius Martin",
+        "count" : "1"
+      } ],
+      "smallest" : "Adrian Gonzalez",
+      "count" : "652",
+      "cardinality" : "46"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167825,
+    "name" : "Network",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "network",
+    "position" : 87,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155258144,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "Options",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Charter",
+        "count" : "93"
+      }, {
+        "item" : "ISP",
+        "count" : "51"
+      }, {
+        "item" : "Options",
+        "count" : "40"
+      }, {
+        "item" : "Network 1",
+        "count" : "38"
+      }, {
+        "item" : "Network 4",
+        "count" : "35"
+      }, {
+        "item" : "Network 13",
+        "count" : "34"
+      }, {
+        "item" : "Network 12",
+        "count" : "33"
+      }, {
+        "item" : "Network 10",
+        "count" : "32"
+      }, {
+        "item" : "Network 11",
+        "count" : "29"
+      }, {
+        "item" : "Network 5",
+        "count" : "28"
+      }, {
+        "item" : "Network 15",
+        "count" : "27"
+      }, {
+        "item" : "Network 9",
+        "count" : "27"
+      }, {
+        "item" : "Network 8",
+        "count" : "27"
+      }, {
+        "item" : "Network 7",
+        "count" : "25"
+      }, {
+        "item" : "Network 6",
+        "count" : "24"
+      }, {
+        "item" : "Network 14",
+        "count" : "24"
+      }, {
+        "item" : "Network 3",
+        "count" : "23"
+      }, {
+        "item" : "Network 2",
+        "count" : "22"
+      }, {
+        "item" : "Network 17",
+        "count" : "19"
+      }, {
+        "item" : "Network 16",
+        "count" : "18"
+      } ],
+      "smallest" : "Charter",
+      "count" : "652",
+      "cardinality" : "21"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167826,
+    "name" : "Is_GoCPS_Participant",
+    "dataTypeName" : "checkbox",
+    "description" : "Is a participant in GoCPS",
+    "fieldName" : "is_gocps_participant",
+    "position" : 88,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258172,
+    "cachedContents" : {
+      "non_null" : "650",
+      "null" : "2",
+      "top" : [ {
+        "item" : true,
+        "count" : "544"
+      }, {
+        "item" : false,
+        "count" : "106"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167827,
+    "name" : "Is_GoCPS_PreK",
+    "dataTypeName" : "checkbox",
+    "description" : "Is a participant in GoCPS for PreKinder applicants",
+    "fieldName" : "is_gocps_prek",
+    "position" : 89,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258140,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "647"
+      }, {
+        "item" : true,
+        "count" : "5"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167828,
+    "name" : "Is_GoCPS_Elementary",
+    "dataTypeName" : "checkbox",
+    "description" : "Is a participant in GoCPS for Elementary applicants",
+    "fieldName" : "is_gocps_elementary",
+    "position" : 90,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258176,
+    "cachedContents" : {
+      "non_null" : "649",
+      "null" : "3",
+      "top" : [ {
+        "item" : true,
+        "count" : "427"
+      }, {
+        "item" : false,
+        "count" : "222"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167829,
+    "name" : "Is_GoCPS_High_School",
+    "dataTypeName" : "checkbox",
+    "description" : "Is a participant in GoCPS for High School applicants",
+    "fieldName" : "is_gocps_high_school",
+    "position" : 91,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155258192,
+    "cachedContents" : {
+      "non_null" : "650",
+      "null" : "2",
+      "top" : [ {
+        "item" : false,
+        "count" : "520"
+      }, {
+        "item" : true,
+        "count" : "130"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167830,
+    "name" : "Open_For_Enrollment_Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date of school opening",
+    "fieldName" : "open_for_enrollment_date",
+    "position" : 92,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 155360997,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "2024-07-01T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2004-09-01T00:00:00.000",
+        "count" : "515"
+      }, {
+        "item" : "2012-07-01T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2013-07-01T00:00:00.000",
+        "count" : "21"
+      }, {
+        "item" : "2009-07-01T00:00:00.000",
+        "count" : "16"
+      }, {
+        "item" : "2008-07-01T00:00:00.000",
+        "count" : "16"
+      }, {
+        "item" : "2010-07-01T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2014-07-01T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2011-07-01T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2007-07-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2005-09-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2016-07-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2022-07-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2019-08-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2015-07-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2019-07-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2021-07-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2018-06-29T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2017-01-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2024-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2006-08-21T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "2004-09-01T00:00:00.000",
+      "count" : "652",
+      "cardinality" : "22"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 601167831,
+    "name" : "Closed_For_Enrollment_Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date of school closing",
+    "fieldName" : "closed_for_enrollment_date",
+    "position" : 93,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 155360996,
+    "cachedContents" : {
+      "non_null" : "4",
+      "largest" : "2024-07-01T00:00:00.000",
+      "null" : "648",
+      "top" : [ {
+        "item" : "2022-07-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2023-07-02T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2024-07-01T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "2022-07-01T00:00:00.000",
+      "count" : "652",
+      "cardinality" : "3"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 601167832,
+    "name" : "School_Latitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_latitude",
+    "position" : 94,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258181,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "42.021091",
+      "null" : "0",
+      "top" : [ {
+        "item" : "41.8627144",
+        "count" : "2"
+      }, {
+        "item" : "41.753115",
+        "count" : "2"
+      }, {
+        "item" : "41.795201",
+        "count" : "2"
+      }, {
+        "item" : "41.706603",
+        "count" : "1"
+      }, {
+        "item" : "41.809171",
+        "count" : "1"
+      }, {
+        "item" : "41.899171",
+        "count" : "1"
+      }, {
+        "item" : "41.728534",
+        "count" : "1"
+      }, {
+        "item" : "41.794043",
+        "count" : "1"
+      }, {
+        "item" : "41.956816",
+        "count" : "1"
+      }, {
+        "item" : "41.827775",
+        "count" : "1"
+      }, {
+        "item" : "41.8743",
+        "count" : "1"
+      }, {
+        "item" : "41.841331",
+        "count" : "1"
+      }, {
+        "item" : "41.763896",
+        "count" : "1"
+      }, {
+        "item" : "41.827726",
+        "count" : "1"
+      }, {
+        "item" : "41.940026",
+        "count" : "1"
+      }, {
+        "item" : "41.870939",
+        "count" : "1"
+      }, {
+        "item" : "41.935795",
+        "count" : "1"
+      }, {
+        "item" : "41.914151",
+        "count" : "1"
+      }, {
+        "item" : "41.935785",
+        "count" : "1"
+      }, {
+        "item" : "41.84856",
+        "count" : "1"
+      } ],
+      "smallest" : "41.653663",
+      "count" : "652",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167833,
+    "name" : "School_Longitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "school_longitude",
+    "position" : 95,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155258219,
+    "cachedContents" : {
+      "non_null" : "652",
+      "largest" : "-87.527985",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-87.711654",
+        "count" : "2"
+      }, {
+        "item" : "-87.696006",
+        "count" : "2"
+      }, {
+        "item" : "-87.722386",
+        "count" : "2"
+      }, {
+        "item" : "-87.719541",
+        "count" : "2"
+      }, {
+        "item" : "-87.6601387",
+        "count" : "2"
+      }, {
+        "item" : "-87.551804",
+        "count" : "2"
+      }, {
+        "item" : "-87.633632",
+        "count" : "2"
+      }, {
+        "item" : "-87.729955",
+        "count" : "2"
+      }, {
+        "item" : "-87.731193",
+        "count" : "1"
+      }, {
+        "item" : "-87.627148",
+        "count" : "1"
+      }, {
+        "item" : "-87.705006",
+        "count" : "1"
+      }, {
+        "item" : "-87.641731",
+        "count" : "1"
+      }, {
+        "item" : "-87.65798",
+        "count" : "1"
+      }, {
+        "item" : "-87.726504",
+        "count" : "1"
+      }, {
+        "item" : "-87.637277",
+        "count" : "1"
+      }, {
+        "item" : "-87.702645",
+        "count" : "1"
+      }, {
+        "item" : "-87.7827",
+        "count" : "1"
+      }, {
+        "item" : "-87.692614",
+        "count" : "1"
+      }, {
+        "item" : "-87.667378",
+        "count" : "1"
+      }, {
+        "item" : "-87.697316",
+        "count" : "1"
+      } ],
+      "smallest" : "-87.841041",
+      "count" : "652",
+      "cardinality" : "644"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 601167834,
+    "name" : "Location",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "location",
+    "position" : 96,
+    "renderTypeName" : "point",
+    "tableColumnId" : 155360999,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -87.551804, 41.753115 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.6601387, 41.8627144 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.666037, 41.807143 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.74881, 41.90224 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.814195, 42.016892 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.626338, 41.88274 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.645025, 41.73892 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.556487, 41.759749 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.668436, 41.79758 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.702635, 41.940009 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.612239, 41.801204 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.620623, 41.718372 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.75455, 41.906826 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.689896, 41.900344 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.668099, 41.738425 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.776749, 41.921687 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.745726, 41.808175 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.758803, 41.775464 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.609979, 41.743669 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.708092, 41.879714 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      } ],
+      "count" : "652",
+      "cardinality" : "650"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167835,
+    "name" : "SignificantlyModifiedMOD",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "significantlymodifiedmod",
+    "position" : 97,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155368966,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "505"
+      }, {
+        "item" : true,
+        "count" : "147"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167836,
+    "name" : "multiSensory",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "multisensory",
+    "position" : 98,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155368967,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "645"
+      }, {
+        "item" : true,
+        "count" : "7"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167837,
+    "name" : "transition",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "transition",
+    "position" : 99,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 155368968,
+    "cachedContents" : {
+      "non_null" : "652",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "650"
+      }, {
+        "item" : true,
+        "count" : "2"
+      } ],
+      "count" : "652",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 601167838,
+    "name" : "Census Tracts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Census Tracts' (bdys-3d7i) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_bdys_3d7i",
+    "position" : 100,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155361006,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_bdys-3d7i",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 601167839,
+    "name" : "Wards 2023-",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Wards 2023-' (8hcu-yrd4) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_8hcu_yrd4",
+    "position" : 101,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155361007,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_8hcu-yrd4",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 601167840,
+    "name" : "Boundaries - ZIP Codes",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Boundaries - ZIP Codes' (rpca-8um6) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_rpca_8um6",
+    "position" : 102,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155361003,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_rpca-8um6",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 601167841,
+    "name" : "Community Areas",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Community Areas' (vrxf-vc4k) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_vrxf_vc4k",
+    "position" : 103,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155361004,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_vrxf-vc4k",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 601167842,
+    "name" : "Zip Codes",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Zip Codes' (6mkv-f3dw) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_6mkv_f3dw",
+    "position" : 104,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155361005,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_6mkv-f3dw",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Metadata" : {
+        "Time Period" : "2024-2025 School Year",
+        "Frequency" : "Data is updated as needed",
+        "Data Owner" : "Chicago Public Schools"
+      }
+    },
+    "rowIdentifier" : 601167739,
+    "rowLabel" : "School",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "juii-ka42",
+    "displayName" : "Ted Canji",
+    "profileImageUrlLarge" : "/api/users/juii-ka42/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/juii-ka42/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/juii-ka42/profile_images/TINY",
+    "screenName" : "Ted Canji",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "juii-ka42",
+    "displayName" : "Ted Canji",
+    "profileImageUrlLarge" : "/api/users/juii-ka42/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/juii-ka42/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/juii-ka42/profile_images/TINY",
+    "screenName" : "Ted Canji",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "report cards", "metrics", "schools", "2024", "2025", "cps" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
