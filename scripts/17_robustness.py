@@ -32,7 +32,7 @@ for pct, stat, edu in itertools.product([0.30, 0.40, 0.50], ["median", "mean", "
     thr = {"median": lambda s: s.median(), "mean": lambda s: s.mean(), "p60": lambda s: s.quantile(.6)}[stat]
     a, b = dba > thr(dba), T.g_rent > thr(T.g_rent)
     typ = np.select([elig & a & b, elig & (a | b), elig, ~elig & a & b],
-                    ["Gentrifying", "Early signs of change", "Low-income, not gentrifying", "Higher-income, intensifying"], "Higher-income, stable")
+                    ["Gentrifying", "Early signs of change", "Low-income, not gentrifying", "Above low-income line, both signals"], "Above low-income line, fewer signals")
     spec = f"inc≤p{int(pct*100)} | signal={stat} | edu={edu}"
     s = pd.Series(typ, index=T.index)
     for ca, g in T.groupby("ca_num"):
@@ -40,10 +40,10 @@ for pct, stat, edu in itertools.product([0.30, 0.40, 0.50], ["median", "mean", "
             vc = s[g.index].value_counts()
             rows.append(dict(spec=spec, ca_num=ca, **vc.to_dict()))
     p = s[T.ca_num == 31]
-    pil.append(dict(spec=spec, **{k: (p == k).sum() for k in ["Gentrifying", "Higher-income, intensifying", "Early signs of change", "Low-income, not gentrifying", "Higher-income, stable"]}))
+    pil.append(dict(spec=spec, **{k: (p == k).sum() for k in ["Gentrifying", "Above low-income line, both signals", "Early signs of change", "Low-income, not gentrifying", "Above low-income line, fewer signals"]}))
 R = pd.DataFrame(rows).fillna(0); R.to_csv(TAB / "robust_typology.csv", index=False)
 P = pd.DataFrame(pil).set_index("spec"); P.to_csv(TAB / "robust_typology_pilsen.csv")
-P["gent_or_intens"] = P["Gentrifying"] + P["Higher-income, intensifying"]
+P["gent_or_intens"] = P["Gentrifying"] + P["Above low-income line, both signals"]
 print(P.to_string()); print("Pilsen tracts gentrifying-or-intensifying across 18 specs: min", P.gent_or_intens.min(), "max", P.gent_or_intens.max(), "median", P.gent_or_intens.median())
 
 # displacement signal sensitivity

@@ -1,4 +1,4 @@
-spec,Gentrifying,"Higher-income, intensifying",Early signs of change,"Low-income, not gentrifying","Higher-income, stable"
+spec,Gentrifying,"Above low-income line, both signals",Early signs of change,"Low-income, not gentrifying","Above low-income line, fewer signals"
 inc≤p30 | signal=median | edu=share_pp,3,5,0,0,3
 inc≤p30 | signal=median | edu=share_ratio,3,5,0,0,3
 inc≤p30 | signal=mean | edu=share_pp,2,5,1,0,3

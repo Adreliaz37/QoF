@@ -10,7 +10,7 @@
 
 ## 1. Key findings
 
-1. **The 2017 plan's commuting numbers are reproduced exactly; its sector chart has the wrong labels.** LODES 8 gives exactly the plan's 2014 inflow/outflow figures: 794 people live and work in Pilsen, 15,710 commute in, and 11,850 commute out. The sector values on p.27 are also correct (3,169 / 2,519 / 2,063 / 1,856 / 1,853), but the labels are attached to the wrong bars. The plan lists the labels in NAICS-code order and the values in descending order. **The correct 2014 ranking is:** Health care & social assistance 3,169; Wholesale trade 2,519; Manufacturing 2,063; Administrative & support 1,856; Educational services 1,853. Manufacturing was third, not first. Together these five sectors held 69.4% of jobs ("nearly 70%" is confirmed).
+1. **The 2017 plan's commuting and sector numbers are reproduced exactly.** LODES 8 gives exactly the plan's 2014 inflow/outflow figures: 794 people live and work in Pilsen, 15,710 commute in, and 11,850 commute out. The p.27 sector chart is also correct: Manufacturing 2,063, Wholesale 2,519, Administration & support 1,856, Educational services 1,853, Health care 3,169. (An earlier draft of this note misread the chart's text extraction and wrongly reported mislabelled bars.)
 
 2. **Pilsen gained jobs much faster than Chicago, mostly after 2021.** Jobs located in Pilsen grew from **16,504 (2014) to 21,611 (2024), +31%**. Chicago grew +11.5% over the same period (1.316 M → 1.467 M). Almost all of Pilsen's gain came between 2021 (16,571) and 2023 (21,552).
 
@@ -52,18 +52,18 @@ Full table: `outputs/tables/lodes_verification_2017.csv`. All figures are JT00 (
 | Live in Pilsen, work outside — all states | 11,850 | p.28 | **11,850** | exact; adds 267 jobs in other states, as OnTheMap does |
 | Total jobs in Pilsen (implied) | 16,504 | p.28 | **16,504** | exact |
 | Employed residents (implied) | 12,644 | p.28 | **12,644** | exact (IL RAC file) |
-| "Manufacturing" | 3,169 | p.27 | 2,063 | 3,169 = Health care & social assistance |
-| "Wholesale trade" | 2,519 | p.27 | **2,519** | exact |
-| "Administration & support, waste" | 2,063 | p.27 | 1,856 | 2,063 = Manufacturing |
-| "Educational services" | 1,856 | p.27 | 1,853 | 1,856 = Admin & support |
-| "Health care & social assistance" | 1,853 | p.27 | 3,169 | 1,853 = Educational services |
+| Manufacturing | 2,063 | p.27 | **2,063** | exact |
+| Wholesale trade | 2,519 | p.27 | **2,519** | exact |
+| Administration & support, waste | 1,856 | p.27 | **1,856** | exact |
+| Educational services | 1,853 | p.27 | **1,853** | exact |
+| Health care & social assistance | 3,169 | p.27 | **3,169** | exact |
 | Top 5 share of jobs | "nearly 70%" | p.27 | **69.4%** | confirmed |
 
 **Why the numbers match despite LODES 7 vs. LODES 8.** The plan used OnTheMap (LODES 7, 2010 blocks). LODES 8 re-tabulates the same job records to 2020 blocks. CA 31 is bounded by major features: the river, the rail lines, Halsted, Cermak and 16th Street. Census blocks follow those features in both vintages, so re-tabulating to 2020 blocks does not move jobs across the CA boundary. The same 2014 records therefore aggregate to identical CA-level totals. Version differences can still show up for areas with irregular edges and at block level.
 
 **Why the out-commuter figure needs the "all states" adjustment.** The Illinois OD *main* file only covers home–work pairs inside Illinois. The Illinois RAC file counts Illinois residents' jobs in every state. RAC total minus in-state OD gives 267 jobs in other states. I confirmed this figure independently from the 50 other states' and DC's OD *aux* files. With it, the result equals the plan's 11,850.
 
-**The sector labels.** The five values match LODES 8 exactly. The labels in the plan run Manufacturing, Wholesale, Admin, Education, Health, which is NAICS code order (31–33, 42, 56, 61, 62), while the values run in descending order. The labels were most likely sorted separately from the values when the chart was built. The plan's text ("top 5 = nearly 70%") is unaffected. Any narrative built on "Manufacturing is Pilsen's #1 sector" should be corrected.
+**The sector chart.** In the plan each value is printed above its own bar; the text extraction lists the values from the tallest bar down, which an earlier draft mistook for a labelling error. The five values equal LODES 8 exactly.
 
 ---
 

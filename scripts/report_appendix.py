@@ -128,7 +128,7 @@ Areal weighting assumes uniform density within tract parts; because Chicago trac
 <h3>Uncertainty of ACS aggregates</h3>
 <p>MOE of a sum: <span class="eq">MOE<sub>c</sub> = √ Σ<sub>t</sub> (w<sub>tc</sub> MOE<sub>t</sub>)²</span>. Proportion <i>p = X/Y</i>:
 <span class="eq">MOE<sub>p</sub> = √(MOE<sub>X</sub>² − p² MOE<sub>Y</sub>²) / Y</span>, using the ratio form (+) when the radicand is negative (U.S. Census Bureau, 2020, ch. 8).
-These approximations ignore covariance between tracts and are conservative for sums of many tracts (Spielman, Folch & Nagle, 2014).</p>
+These approximations ignore covariance between estimates and can over- or under-state the true margin of error (U.S. Census Bureau, 2020, ch. 8); tract-level ACS estimates carry large uncertainty (Spielman, Folch & Nagle, 2014).</p>
 <h3>Medians</h3>
 <p>Community-area medians are computed from aggregated frequency distributions by linear interpolation in the median bracket:
 <span class="eq">m = L + (N/2 − F) / f × h</span>, with lower bound <i>L</i>, cumulative count below the bracket <i>F</i>, bracket count <i>f</i> and width <i>h</i>.
@@ -145,7 +145,7 @@ Decennial counts are treated as fixed, although 2020 counts include disclosure-a
 <h3>Typology</h3>
 <p>Adapted from Freeman (2005), Ding, Hwang & Divringi (2016) and the Urban Displacement Project. A tract is <i>eligible</i> if its 2011–15 median
 household income is ≤ the 40th percentile of Chicago tracts. Signals: Δ BA+ share and real growth of median gross rent above the citywide
-tract median. Latino displacement signal: Latino count −10% or more and share −5 points or more. 2011–15 counts are areal-weighted onto 2020 tracts.</p>
+tract median. Latino population-loss signal: Latino count −10% or more and share −5 points or more. 2011–15 counts are areal-weighted onto 2020 tracts.</p>
 <h3>Segmentation</h3>
 <p>k-means (MacQueen, 1967) on nine z-standardized 2020–24 indicators for the 74 study-area tracts; 50 random starts. Model selection
 uses the silhouette coefficient (Rousseeuw, 1987) and bootstrap stability measured by the adjusted Rand index (Hubert & Arabie, 1985; Hennig, 2007).</p>
@@ -157,7 +157,7 @@ jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al
 </div></div>"""))
     # A4 robustness
     P = pd.read_csv(TAB / "robust_typology_pilsen.csv")
-    P["Gent. + intensifying"] = P["Gentrifying"] + P["Higher-income, intensifying"]
+    P["Gent. + intensifying"] = P["Gentrifying"] + P["Above low-income line, both signals"]
     _gi = P["Gent. + intensifying"]
     _low = int((P.get("Low-income, not gentrifying", pd.Series([0] * len(P))) > 0).sum())
     _ds = pd.read_csv(TAB / "robust_displacement.csv").pilsen_tracts
@@ -167,8 +167,8 @@ jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al
            "%%VAL_RENT%%": f"{_val['B25064']:g}", "%%VAL_INC%%": f"{_val['B19013']:g}"}
     P["spec"] = (P.spec.str.replace("inc≤", "", regex=False).str.replace(" | signal=", " · ", regex=False)
                  .str.replace(" | edu=share_pp", " · Δpp", regex=False).str.replace(" | edu=share_ratio", " · ratio", regex=False))
-    P = P[["spec", "Gentrifying", "Higher-income, intensifying", "Early signs of change", "Higher-income, stable", "Gent. + intensifying"]]
-    P.columns = ["Specification", "Gentrifying", "Higher-inc. intensifying", "Early signs", "Higher-inc. stable", "Gent. + intens."]
+    P = P[["spec", "Gentrifying", "Above low-income line, both signals", "Early signs of change", "Above low-income line, fewer signals", "Gent. + intensifying"]]
+    P.columns = ["Specification", "Gentrifying", "Above line, both signals", "Early signs", "Above line, fewer signals", "Gent. + intens."]
     K = pd.read_csv(TAB / "robust_kmeans.csv")
     K.columns = ["k", "Silhouette", "Bootstrap ARI (mean)", "ARI 5th pct.", "Inertia"]
     Dd = pd.read_csv(TAB / "robust_displacement.csv")
@@ -181,7 +181,7 @@ jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al
 <div><h3>Typology sensitivity — Pilsen's 11 tracts under 18 specifications</h3>
 {table(P, "data-table compact tiny")}
 <p class="small">Across the 18 specifications, %%RB_MIN%% to %%RB_MAX%% of Pilsen's 11 tracts (median %%RB_MED%%) are classified as gentrifying or higher-income
-intensifying; a tract is classified as low-income and not gentrifying in %%RB_LOW%% of the 18. The qualitative conclusion is robust; the split between
+intensifying; a tract is classified as low-income and not gentrifying in %%RB_LOW%% of the 18. The qualitative conclusion (no Pilsen tract is low-income and unchanged) holds across specifications, but individual tract classes are also sensitive to ACS sampling error, which these specifications do not capture; the split between
 "gentrifying" and "intensifying" depends on the income threshold, and stricter change thresholds move tracts to "early signs" or "stable".</p></div>
 <div><h3>Displacement-signal thresholds</h3>
 {table(Dd, "data-table compact tiny")}
@@ -190,7 +190,7 @@ intensifying; a tract is classified as low-income and not gentrifying in %%RB_LO
 {table(K, "data-table compact tiny")}
 <p class="small"><b>Interpretation.</b> Cluster structure is weak to moderate (silhouette ≈ 0.2–0.27) and the k = 4 solution is moderately stable
 (mean ARI 0.59). Segments are therefore reported as an <i>exploratory, descriptive</i> device for service planning, not as natural types.
-k = 4 was retained for interpretability; k = 2 separates the immigrant-Latino core from the rest with higher stability.</p></div>
+k = 4 was retained for interpretability. Results depend on k: with k = 2 or 3, 7 of Pilsen&#8217;s 11 tracts group with Little Village&#8217;s core, whereas with k = 4 only one does.</p></div>
 </div>"""))
     # A5 validity
     out.append(page("""
@@ -203,7 +203,7 @@ non-renewal for closure; LODES jobs for employment (excludes self-employment and
 <p><b>Internal validity.</b> Compositional change (in- and out-migration) and change among stable residents cannot be separated with
 cross-sectional data. Rising median incomes therefore describe the neighborhood, not the trajectory of long-time households.
 Policy shocks common to all areas (ACA coverage expansion, the COVID-19 pandemic, remote work) are visible in comparators.</p>
-<p><b>Statistical conclusion validity.</b> ACS sampling error is propagated and tested with FDR control; administrative counts are
+<p><b>Statistical conclusion validity.</b> ACS sampling error is propagated and tested with FDR control for community-area indicators; tract-level classes (typology, segments) are reported on point estimates and are sensitive to sampling error; administrative counts are
 treated as complete enumerations, but are subject to reporting and classification changes (e.g., CPD categories, license types).
 Small counts (e.g., 165 information jobs) are volatile.</p>
 <p><b>Measurement and geography.</b> Areal-weighting and the modifiable areal unit problem (Openshaw, 1984) affect tract harmonization; the 2020

@@ -12,6 +12,8 @@ Bridgeport,"Computer, engineering & science occupations (employed residents)",%,
 Bridgeport,Employment-to-population ratio (16+),%,2011–15,2020–24,60.4,64.4,4.000000000000007,2.24,True
 Bridgeport,Family households,%,2006–10,2020–24,62.04,56.29,-5.75,-2.44,True
 Bridgeport,Family households,%,2011–15,2020–24,62.22,56.29,-5.93,-2.71,True
+Bridgeport,Family poverty rate,%,2006–10,2020–24,15.76,13.22,-2.539999999999999,-0.93,False
+Bridgeport,Family poverty rate,%,2011–15,2020–24,16.15,13.22,-2.929999999999998,-1.12,False
 Bridgeport,Foreign-born,%,2006–10,2020–24,36.85,32.57,-4.280000000000001,-1.91,True
 Bridgeport,Foreign-born,%,2011–15,2020–24,34.97,32.57,-2.3999999999999986,-1.15,False
 Bridgeport,Hispanic or Latino,%,2006–10,2020–24,26.33,24.23,-2.099999999999998,-0.7,False
@@ -112,6 +114,8 @@ Brighton Park,"Computer, engineering & science occupations (employed residents)"
 Brighton Park,Employment-to-population ratio (16+),%,2011–15,2020–24,55.51,59.61,4.100000000000001,2.45,True
 Brighton Park,Family households,%,2006–10,2020–24,79.69,77.17,-2.519999999999996,-0.88,False
 Brighton Park,Family households,%,2011–15,2020–24,80.19,77.17,-3.019999999999996,-1.15,False
+Brighton Park,Family poverty rate,%,2006–10,2020–24,22.62,15.08,-7.540000000000001,-2.52,True
+Brighton Park,Family poverty rate,%,2011–15,2020–24,24.73,15.08,-9.65,-3.34,True
 Brighton Park,Foreign-born,%,2006–10,2020–24,45.12,43.49,-1.6299999999999955,-0.85,False
 Brighton Park,Foreign-born,%,2011–15,2020–24,46.69,43.49,-3.1999999999999957,-1.85,True
 Brighton Park,Hispanic or Latino,%,2006–10,2020–24,83.23,78.78,-4.450000000000003,-1.59,False
@@ -212,6 +216,8 @@ City of Chicago,"Computer, engineering & science occupations (employed residents
 City of Chicago,Employment-to-population ratio (16+),%,2011–15,2020–24,58.34,62.13,3.789999999999999,17.41,True
 City of Chicago,Family households,%,2006–10,2020–24,56.29,49.97,-6.32,-21.47,True
 City of Chicago,Family households,%,2011–15,2020–24,54.54,49.97,-4.57,-15.93,True
+City of Chicago,Family poverty rate,%,2006–10,2020–24,17.2,12.88,-4.3199999999999985,-12.4,True
+City of Chicago,Family poverty rate,%,2011–15,2020–24,18.36,12.88,-5.479999999999999,-16.88,True
 City of Chicago,Foreign-born,%,2006–10,2020–24,21.09,20.91,-0.17999999999999972,-0.73,False
 City of Chicago,Foreign-born,%,2011–15,2020–24,21.04,20.91,-0.129999999999999,-0.54,False
 City of Chicago,Hispanic or Latino,%,2006–10,2020–24,27.88,29.71,1.8300000000000018,5.47,True
@@ -312,6 +318,8 @@ Lower West Side (Pilsen),"Computer, engineering & science occupations (employed 
 Lower West Side (Pilsen),Employment-to-population ratio (16+),%,2011–15,2020–24,61.33,66.52,5.189999999999998,3.62,True
 Lower West Side (Pilsen),Family households,%,2006–10,2020–24,61.05,48.26,-12.79,-4.54,True
 Lower West Side (Pilsen),Family households,%,2011–15,2020–24,56.8,48.26,-8.54,-3.07,True
+Lower West Side (Pilsen),Family poverty rate,%,2006–10,2020–24,27.22,14.75,-12.469999999999999,-3.76,True
+Lower West Side (Pilsen),Family poverty rate,%,2011–15,2020–24,24.88,14.75,-10.129999999999999,-3.03,True
 Lower West Side (Pilsen),Foreign-born,%,2006–10,2020–24,41.91,35.42,-6.489999999999995,-3.07,True
 Lower West Side (Pilsen),Foreign-born,%,2011–15,2020–24,37.98,35.42,-2.559999999999995,-1.19,False
 Lower West Side (Pilsen),Hispanic or Latino,%,2006–10,2020–24,82.2,68.23,-13.969999999999999,-4.99,True
@@ -412,6 +420,8 @@ McKinley Park,"Computer, engineering & science occupations (employed residents)"
 McKinley Park,Employment-to-population ratio (16+),%,2011–15,2020–24,57.67,60.01,2.3399999999999963,0.77,False
 McKinley Park,Family households,%,2006–10,2020–24,73.87,64.49,-9.38000000000001,-2.6,True
 McKinley Park,Family households,%,2011–15,2020–24,71.51,64.49,-7.02000000000001,-2.14,True
+McKinley Park,Family poverty rate,%,2006–10,2020–24,14.24,11.75,-2.49,-0.7,False
+McKinley Park,Family poverty rate,%,2011–15,2020–24,23.88,11.75,-12.129999999999999,-3.29,True
 McKinley Park,Foreign-born,%,2006–10,2020–24,35.43,38.05,2.6199999999999974,0.82,False
 McKinley Park,Foreign-born,%,2011–15,2020–24,35.5,38.05,2.549999999999997,0.88,False
 McKinley Park,Hispanic or Latino,%,2006–10,2020–24,60.69,56.96,-3.729999999999997,-0.76,False
@@ -512,6 +522,8 @@ Near West Side,"Computer, engineering & science occupations (employed residents)
 Near West Side,Employment-to-population ratio (16+),%,2011–15,2020–24,64.51,71.74,7.22999999999999,6.19,True
 Near West Side,Family households,%,2006–10,2020–24,37.56,32.61,-4.950000000000003,-2.85,True
 Near West Side,Family households,%,2011–15,2020–24,37.64,32.61,-5.030000000000001,-2.93,True
+Near West Side,Family poverty rate,%,2006–10,2020–24,15.69,9.49,-6.199999999999999,-2.54,True
+Near West Side,Family poverty rate,%,2011–15,2020–24,14.06,9.49,-4.57,-2.49,True
 Near West Side,Foreign-born,%,2006–10,2020–24,15.71,18.06,2.349999999999998,1.89,True
 Near West Side,Foreign-born,%,2011–15,2020–24,16.28,18.06,1.7799999999999976,1.41,False
 Near West Side,Hispanic or Latino,%,2006–10,2020–24,8.01,11.57,3.5600000000000005,2.86,True
@@ -612,6 +624,8 @@ South Lawndale (Little Village),"Computer, engineering & science occupations (em
 South Lawndale (Little Village),Employment-to-population ratio (16+),%,2011–15,2020–24,46.18,48.45,2.270000000000003,1.53,False
 South Lawndale (Little Village),Family households,%,2006–10,2020–24,82.24,68.77,-13.469999999999999,-5.78,True
 South Lawndale (Little Village),Family households,%,2011–15,2020–24,78.23,68.77,-9.460000000000008,-4.28,True
+South Lawndale (Little Village),Family poverty rate,%,2006–10,2020–24,28.55,16.77,-11.780000000000001,-4.41,True
+South Lawndale (Little Village),Family poverty rate,%,2011–15,2020–24,34.29,16.77,-17.52,-7.04,True
 South Lawndale (Little Village),Foreign-born,%,2006–10,2020–24,42.85,35.04,-7.810000000000002,-4.74,True
 South Lawndale (Little Village),Foreign-born,%,2011–15,2020–24,40.78,35.04,-5.740000000000002,-3.77,True
 South Lawndale (Little Village),Hispanic or Latino,%,2006–10,2020–24,80.93,80.73,-0.20000000000000284,-0.09,False

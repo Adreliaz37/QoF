@@ -186,14 +186,14 @@ def basemap(ax):
     ax.set_aspect(1 / np.cos(np.radians(41.85))); ax.axis("off"); ax.autoscale_view()
 
 
-TYC = {"Gentrifying": CHICAGO, "Higher-income, intensifying": RED, "Early signs of change": YELLOW,
-       "Low-income, not gentrifying": PEER, "Higher-income, stable": "#d9d9d9"}
+TYC = {"Gentrifying": CHICAGO, "Above low-income line, both signals": RED, "Early signs of change": YELLOW,
+       "Low-income, not gentrifying": PEER, "Above low-income line, fewer signals": "#d9d9d9"}
 fig, ax = plt.subplots(figsize=(7, 5.2))
 for gid, r in T[T.ca_num.isin(STUDY)].iterrows():
     if gid in geom:
         draw(ax, geom[gid], fc=TYC[r.typology], ec="white", lw=0.6, hatch="xxxx" if r.latino_displacement_signal else None)
 basemap(ax)
-h = [Patch(fc=c, ec="white", label=k) for k, c in TYC.items()] + [Patch(fc="white", ec=INK2, hatch="xxxx", label="Latino displacement signal")]
+h = [Patch(fc=c, ec="white", label=k) for k, c in TYC.items()] + [Patch(fc="white", ec=INK2, hatch="xxxx", label="Latino population-loss signal")]
 ax.legend(handles=h, loc="lower left", fontsize=7, ncol=2, bbox_to_anchor=(0, -0.13))
 title(ax, "Neighborhood change typology, 2011–15 → 2020–24", "Census tracts (2020 geography); method adapted from Freeman (2005) and the Urban Displacement Project")
 save(fig, "P10_map_typology", SRC_ACS + " Tracts with <500 residents omitted.")

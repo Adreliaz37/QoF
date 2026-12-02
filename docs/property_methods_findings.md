@@ -103,8 +103,8 @@ All data were accessed on **2026-12-01** from the Cook County Open Data portal (
 ## 6. Results
 
 **F1 – Prices: Pilsen's values rose much faster than Chicago's after 2016.**
-- The median arm's-length sale (single-family, 2–6 flat and condo combined) rose from **$337,900 in 2016 (95% CI 297,000–367,300; n = 184)** to **$495,000 in 2025 (440,000–520,000; n = 155)** in 2024 $. That is **+46% in real terms**; in nominal terms it went from $258,500 to $495,000 (+91%).
-- Chicago over the same period: $300,600 (298,000–304,500) → $340,000 (339,000–345,000), **+13% real**.
+- The median arm's-length sale (single-family, 2–6 flat and condo combined) rose from **$337,900 in 2016 (95% CI 297,000–367,300; n = 184)** to **$471,000 in 2024** (2024 dollars), +39%; Chicago rose 8% ($300,600 → $325,000). The 2025 median ($495,000) is nominal: no full-year 2025 CPI average was available.
+- Chicago over the same period: see above (2025 values are nominal and not comparable with the deflated 2016 value).
 - **2–6 flats:** Pilsen $392,100 (335,900–424,800) → $512,500 (460,000–640,000). Chicago $304,500 → $450,000.
 - **Single-family:** Pilsen $222,200 (202,600–325,400; n = 27) → $500,000 (300,000–550,000; n = 29). The CI is wide.
 - **Condos:** Pilsen $308,800 (283,300–339,800) → $400,000 (360,000–495,000). Chicago condos were flat in real terms ($339,800 → $338,000).

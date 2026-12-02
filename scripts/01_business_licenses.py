@@ -46,7 +46,7 @@ NON_FIXED = re.compile(
     r"CHARITABLE|TOWING|PUBLIC CHAUFFEUR|EXPEDITOR|SECURITY GUARD|AIRPORT"
 )
 d["fixed"] = ~d.license_description.str.contains(NON_FIXED) & ~d.business_activity.str.contains(
-    r"MOBILE FOOD|PEDDLER|SPECIAL EVENT|HOME BASED|MOVING ALONG THE PUBLIC WAY|TRADE SHOW|1-5 DAY SHOW"
+    r"MOBILE FOOD|PEDDLER|SPECIAL EVENT|HOME BASED|MOVING ALONG THE PUBLIC WAY|TRADE SHOW|1-5 DAY SHOW|SCAVENGER"
 )
 lic = d[d.fixed & d.license_start_date.notna() & d.expiration_date.notna()].copy()
 lic["end"] = lic.expiration_date + GRACE
@@ -65,7 +65,7 @@ def sector(txt_lic, txt_act, txt_name):
     if re.search(r"DINING|SEATING|PREPARED ONSITE|PREPARATION OF FOOD", A) or (
         "RETAIL FOOD" in L and re.search(RESTO, N)):
         return "Restaurantes y cafés"
-    if re.search(r"PERISHABLE|PACKAGED LIQUOR|PACKAGE GOODS|NON-PERISHABLE", A + L) or (
+    if re.search(r"(?<!NON-)PERISHABLE|PACKAGED LIQUOR|PACKAGE GOODS", A + L) or (
         "RETAIL FOOD" in L and re.search(GROC, N)):
         return "Tiendas de alimentos y licorerías"
     if "RETAIL FOOD" in L:
@@ -103,8 +103,8 @@ loc["sector"] = [sector(a, b, c + " " + e) for a, b, c, e in zip(loc.lic_txt, lo
 
 # Spanish-language business name (proxy for Latino/Mexican-identified commerce)
 SPAN = re.compile(
-    r"[ÁÉÍÓÚÑ]|\b(LA|EL|LOS|LAS|DEL|DE|MI|MIS|SU|TU|Y|DON|DOÑA|CASA|TAQUERIA|PANADERIA|CARNICERIA|"
-    r"TIENDA|MERCADO|RESTAURANTE|SALON|BELLEZA|PELUQUERIA|TORTILLERIA|PALETERIA|DULCERIA|MARISCOS|"
+    r"[ÁÉÍÓÚÑ]|\b(LA|EL|LOS|LAS|DEL|DON|DOÑA|CASA|TAQUERIA|PANADERIA|CARNICERIA|"
+    r"TIENDA|MERCADO|RESTAURANTE|BELLEZA|PELUQUERIA|TORTILLERIA|PALETERIA|DULCERIA|MARISCOS|"
     r"BIRRIERIA|CARNITAS|NUEVO|NUEVA|MEXICO|MEXICANA|MEXICANO|JALISCO|MICHOACAN|GUERRERO|PUEBLA|"
     r"OAXACA|GUADALUPE|SANTA|SAN|LUPITA|LUPITAS|AZTECA|TAPATIO|RANCHO|RANCHITO|CHAVEZ|GARCIA|"
     r"HERNANDEZ|LOPEZ|MARTINEZ|RODRIGUEZ|GONZALEZ|PEREZ|SANCHEZ|RAMIREZ|FLORES|TORRES|LAVANDERIA|"

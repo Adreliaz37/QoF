@@ -1,4 +1,4 @@
-spec,ca_num,"Higher-income, stable","Higher-income, intensifying","Low-income, not gentrifying",Early signs of change,Gentrifying
+spec,ca_num,"Above low-income line, fewer signals","Above low-income line, both signals","Low-income, not gentrifying",Early signs of change,Gentrifying
 inc≤p30 | signal=median | edu=share_pp,28,10.0,4.0,2.0,2.0,2.0
 inc≤p30 | signal=median | edu=share_pp,30,3.0,1.0,2.0,5.0,7.0
 inc≤p30 | signal=median | edu=share_pp,31,3.0,5.0,0.0,0.0,3.0

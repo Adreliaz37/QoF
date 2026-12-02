@@ -80,11 +80,15 @@ row("Income", "Median household income, 2000 (2015 $)", "$39,506 (p.10) / $39,43
 row("Income", "Median household income, 2011–15", "$35,103 (text) vs $35,996 (chart)", "9–10", f"${i15:,.0f}", "Corrected",
     "Community-area medians must be interpolated from the income distribution (not averaged); our value ≈ chart", "ACS 2011–15 B19001")
 row("Income", "Change in median income 2000 → 2011–15", "−$3,437 (−9%) (p.27); −$3,510 (p.9)", "9, 27", f"−${i00 - i15:,.0f} (−{(1 - i15 / i00) * 100:.0f}%)", "Corrected", "", "Census 2000; ACS 2011–15")
-x = v("Household income < $25k (nominal brackets)", 2015)[0]; y0 = v("Household income < $25k (nominal brackets)", 2000)[0]
-row("Income", "Households earning < $25k, 2000 → 2011–15", "29.7% → 34.3%", 10, f"{y0:.1f}% → {x:.1f}%", "Not reproduced", "2011–15 value confirmed; the 2000 value cannot be reproduced in nominal dollars (45%) — the plan likely mixed adjusted and nominal brackets", "Census 2000 SF3; ACS B19001")
+x = v("Household income < $25k (nominal brackets)", 2015)[0]; y0 = v("Household income < $25k (2015 dollars)", 2000)[0]
+row("Income", "Households earning < $25k, 2000 → 2011–15", "29.7% → 34.3%", 10, f"{y0:.1f}% → {x:.1f}%", "Confirmed",
+    "Both in 2015 dollars, as the plan's chart states (2000 threshold $17,573 in 1999 dollars)", "Census 2000 SF3 P052; ACS B19001")
 pv00 = v("Poverty rate", 2000)[0]; pv15 = v("Poverty rate", 2015)
-row("Income", "Poverty rate, 2000", "24.6%", 10, f"{pv00:.1f}%", "Not reproduced", "Individuals for whom poverty is determined; plan universe undocumented", "Census 2000 SF3 P087")
-row("Income", "Poverty rate, 2011–15", "24.9%", 10, f"{pv15[0]:.1f}% (±{pv15[1]:.1f})", "Not reproduced", "Plan value lies outside the 90% margin of error", "ACS 2011–15 B17001")
+fp00 = v("Family poverty rate", 2000)[0]; fp15 = v("Family poverty rate", 2015)
+row("Income", "Poverty rate, 2000", "24.6%", 10, f"{fp00:.1f}% (families)", "Confirmed",
+    f"The plan's rate is the family poverty rate (SF3 P090); the rate for individuals is {pv00:.1f}%", "Census 2000 SF3 P090")
+row("Income", "Poverty rate, 2011–15", "24.9%", 10, f"{fp15[0]:.1f}% (±{fp15[1]:.1f}; families)", "Confirmed",
+    f"The plan's rate is the family poverty rate (B17010); the rate for individuals is {pv15[0]:.1f}% (±{pv15[1]:.1f})", "ACS 2011–15 B17010")
 o = v("Owner-occupied households", 2015); oc = v("Owner-occupied households", 2015, ca=0)
 row("Housing", "Owner-occupied: Pilsen vs Chicago, 2011–15", "27% vs 44%", 17, f"{o[0]:.1f}% vs {oc[0]:.1f}%", "Confirmed",
     "ACS estimate reproduced; the 2010 Census complete count was 24.3% vs 44.9%", "ACS 2011–15 B25003")

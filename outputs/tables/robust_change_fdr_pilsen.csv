@@ -4,41 +4,42 @@ Lower West Side (Pilsen),"Management, business, science & arts occupations",%,20
 Lower West Side (Pilsen),"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,40.94,15.6,-25.34,-12.72,True,0.0,0.0,True
 Lower West Side (Pilsen),Uninsured (all ages),%,2011–15,2020–24,28.54,11.97,-16.57,-11.58,True,0.0,0.0,True
 Lower West Side (Pilsen),Works from home (workers 16+),%,2011–15,2020–24,2.19,18.68,16.49,10.9,True,0.0,0.0,True
-Lower West Side (Pilsen),Households,count,2011–15,2020–24,11958.0,14718.0,2760.0,6.81,True,9.759748564874826e-12,6.994486471493626e-11,True
-Lower West Side (Pilsen),Less than high school (25+),%,2011–15,2020–24,35.1,21.56,-13.540000000000004,-6.61,True,3.843192430963427e-11,2.3608182075918194e-10,True
-Lower West Side (Pilsen),Housing units,count,2011–15,2020–24,13829.0,16193.0,2364.0,6.34,True,2.2976509583827465e-10,1.2349873901307262e-09,True
-Lower West Side (Pilsen),Under 18,%,2011–15,2020–24,24.66,16.73,-7.93,-5.28,True,1.291838864769801e-07,5.554907118510144e-07,True
-Lower West Side (Pilsen),Non-Hispanic White,%,2011–15,2020–24,13.42,21.6,8.180000000000001,5.28,True,1.291838864769801e-07,5.554907118510144e-07,True
-Lower West Side (Pilsen),Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,71.33,58.49,-12.839999999999996,-5.12,True,3.0553565655289106e-07,1.1943666574340286e-06,True
-Lower West Side (Pilsen),"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,10.49,18.52,8.03,4.97,True,6.695290166724988e-07,2.3991456430764537e-06,True
-Lower West Side (Pilsen),"Production, transportation & material moving occupations",%,2011–15,2020–24,19.11,10.2,-8.91,-4.87,True,1.1159824864215295e-06,3.6913266858558284e-06,True
-Lower West Side (Pilsen),Renters cost-burdened (30%+ of income),%,2011–15,2020–24,50.87,35.75,-15.119999999999996,-4.85,True,1.2346147439945554e-06,3.7920309994118488e-06,True
-Lower West Side (Pilsen),"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,4.44,9.83,5.39,4.65,True,3.319350288855105e-06,9.515470828051302e-06,True
-Lower West Side (Pilsen),Commutes by public transit,%,2011–15,2020–24,31.9,21.43,-10.47,-4.52,True,6.183963138006732e-06,1.661940093339309e-05,True
-Lower West Side (Pilsen),Non-Hispanic White population,count,2011–15,2020–24,4617.0,7225.0,2608.0,4.45,True,8.587028939910368e-06,2.1720132024479167e-05,True
-Lower West Side (Pilsen),Poverty rate,%,2011–15,2020–24,28.62,16.99,-11.630000000000004,-4.25,True,2.1377051549809067e-05,5.106740092454388e-05,True
-Lower West Side (Pilsen),Hispanic or Latino,%,2011–15,2020–24,80.48,68.23,-12.25,-4.05,True,5.121763294813064e-05,0.00011591359035629567,True
-Lower West Side (Pilsen),Employment-to-population ratio (16+),%,2011–15,2020–24,61.33,66.52,5.189999999999998,3.62,True,0.0002946030158148538,0.0006333964840019357,True
-Lower West Side (Pilsen),Limited-English-speaking households,%,2011–15,2020–24,22.08,14.08,-7.999999999999998,-3.6,True,0.0003182171803151057,0.0006515875596928355,True
-Lower West Side (Pilsen),Non-Hispanic Asian,%,2011–15,2020–24,1.74,4.5,2.76,3.36,True,0.000779424725164013,0.0015234210537296616,True
-Lower West Side (Pilsen),Hispanic or Latino population,count,2011–15,2020–24,27693.0,22821.0,-4872.0,-3.34,True,0.000837783898900657,0.0015662916370751414,True
-Lower West Side (Pilsen),Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,47.14,39.69,-7.450000000000003,-3.26,True,0.0011141221380492894,0.0019849661458242363,True
-Lower West Side (Pilsen),Service occupations,%,2011–15,2020–24,26.7,19.4,-7.300000000000001,-3.25,True,0.0011540500847815327,0.0019849661458242363,True
-Lower West Side (Pilsen),Age 65+,%,2011–15,2020–24,8.39,12.11,3.719999999999999,3.09,True,0.0020015649532281188,0.003310280499569581,True
-Lower West Side (Pilsen),Family households,%,2011–15,2020–24,56.8,48.26,-8.54,-3.07,True,0.0021405877093578773,0.003409084129718101,True
-Lower West Side (Pilsen),Unemployment rate (civilian labor force),%,2011–15,2020–24,11.35,6.95,-4.4,-3.0,True,0.002699796063260207,0.0041365621466323485,True
-Lower West Side (Pilsen),Vacant housing units,%,2011–15,2020–24,13.53,9.11,-4.42,-2.99,True,0.0027897744709846073,0.0041365621466323485,True
-Lower West Side (Pilsen),Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,49.46,32.79,-16.67,-2.46,True,0.013893701577248674,0.019914305594056433,True
-Lower West Side (Pilsen),Owner-occupied households,%,2011–15,2020–24,26.57,32.02,5.450000000000003,2.33,True,0.019806151118328508,0.027473048325423414,True
-Lower West Side (Pilsen),Renters severely cost-burdened (50%+),%,2011–15,2020–24,25.11,19.77,-5.34,-2.12,True,0.03400604529526552,0.04569562336551304,True
-Lower West Side (Pilsen),Age 20–34,%,2011–15,2020–24,30.76,33.14,2.379999999999999,1.57,False,0.11641511127710613,0.15169241772471403,False
-Lower West Side (Pilsen),Non-Hispanic Black population,count,2011–15,2020–24,1117.0,791.0,-326.0,-1.38,False,0.1675866448300285,0.21194781552033015,False
-Lower West Side (Pilsen),Non-Hispanic Black,%,2011–15,2020–24,3.25,2.37,-0.8799999999999999,-1.29,False,0.19705065809949573,0.2420908085222376,False
-Lower West Side (Pilsen),Foreign-born,%,2011–15,2020–24,37.98,35.42,-2.559999999999995,-1.19,False,0.23404639204621747,0.27659484435533144,False
-Lower West Side (Pilsen),Householders who moved in 15+ years ago,%,2011–15,2020–24,25.8,28.93,3.129999999999999,1.18,False,0.23800021491040146,0.27659484435533144,False
-Lower West Side (Pilsen),Mexican origin (share of Latino pop.),%,2011–15,2020–24,91.87,89.91,-1.960000000000008,-0.96,False,0.33705521493367563,0.3814045853196856,False
-Lower West Side (Pilsen),"Uninsured, age 65+",%,2011–15,2020–24,4.19,2.05,-2.140000000000001,-0.73,False,0.46539018460179493,0.5002944484469295,False
-Lower West Side (Pilsen),Residents employed in Information industry,%,2011–15,2020–24,1.9,2.37,0.4700000000000002,0.73,False,0.46539018460179493,0.5002944484469295,False
-Lower West Side (Pilsen),Total population,count,2011–15,2020–24,34410.0,33446.0,-964.0,-0.68,False,0.4965044609071412,0.5207241907074895,False
-Lower West Side (Pilsen),"Uninsured, age children (under 18/19)",%,2011–15,2020–24,3.12,4.3,1.1799999999999995,0.58,False,0.5619146177971288,0.575293537268489,False
+Lower West Side (Pilsen),Households,count,2011–15,2020–24,11958.0,14718.0,2760.0,6.81,True,9.759748564874826e-12,7.157148947574872e-11,True
+Lower West Side (Pilsen),Less than high school (25+),%,2011–15,2020–24,35.1,21.56,-13.540000000000004,-6.61,True,3.843192430963427e-11,2.4157209566055826e-10,True
+Lower West Side (Pilsen),Housing units,count,2011–15,2020–24,13829.0,16193.0,2364.0,6.34,True,2.2976509583827465e-10,1.2637080271105106e-09,True
+Lower West Side (Pilsen),Under 18,%,2011–15,2020–24,24.66,16.73,-7.93,-5.28,True,1.291838864769801e-07,5.684091004987124e-07,True
+Lower West Side (Pilsen),Non-Hispanic White,%,2011–15,2020–24,13.42,21.6,8.180000000000001,5.28,True,1.291838864769801e-07,5.684091004987124e-07,True
+Lower West Side (Pilsen),Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,71.33,58.49,-12.839999999999996,-5.12,True,3.0553565655289106e-07,1.2221426262115642e-06,True
+Lower West Side (Pilsen),"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,10.49,18.52,8.03,4.97,True,6.695290166724988e-07,2.4549397277991622e-06,True
+Lower West Side (Pilsen),"Production, transportation & material moving occupations",%,2011–15,2020–24,19.11,10.2,-8.91,-4.87,True,1.1159824864215295e-06,3.7771714925036385e-06,True
+Lower West Side (Pilsen),Renters cost-burdened (30%+ of income),%,2011–15,2020–24,50.87,35.75,-15.119999999999996,-4.85,True,1.2346147439945554e-06,3.880217766840031e-06,True
+Lower West Side (Pilsen),"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,4.44,9.83,5.39,4.65,True,3.319350288855105e-06,9.736760847308308e-06,True
+Lower West Side (Pilsen),Commutes by public transit,%,2011–15,2020–24,31.9,21.43,-10.47,-4.52,True,6.183963138006732e-06,1.7005898629518512e-05,True
+Lower West Side (Pilsen),Non-Hispanic White population,count,2011–15,2020–24,4617.0,7225.0,2608.0,4.45,True,8.587028939910368e-06,2.222525137388566e-05,True
+Lower West Side (Pilsen),Poverty rate,%,2011–15,2020–24,28.62,16.99,-11.630000000000004,-4.25,True,2.1377051549809067e-05,5.2255014899533274e-05,True
+Lower West Side (Pilsen),Hispanic or Latino,%,2011–15,2020–24,80.48,68.23,-12.25,-4.05,True,5.121763294813064e-05,0.00011860925524830254,True
+Lower West Side (Pilsen),Employment-to-population ratio (16+),%,2011–15,2020–24,61.33,66.52,5.189999999999998,3.62,True,0.0002946030158148538,0.0006481266347926784,True
+Lower West Side (Pilsen),Limited-English-speaking households,%,2011–15,2020–24,22.08,14.08,-7.999999999999998,-3.6,True,0.0003182171803151057,0.0006667407587554596,True
+Lower West Side (Pilsen),Non-Hispanic Asian,%,2011–15,2020–24,1.74,4.5,2.76,3.36,True,0.000779424725164013,0.001558849450328026,True
+Lower West Side (Pilsen),Hispanic or Latino population,count,2011–15,2020–24,27693.0,22821.0,-4872.0,-3.34,True,0.000837783898900657,0.0016027170239838655,True
+Lower West Side (Pilsen),Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,47.14,39.69,-7.450000000000003,-3.26,True,0.0011141221380492894,0.0020311281492154977,True
+Lower West Side (Pilsen),Service occupations,%,2011–15,2020–24,26.7,19.4,-7.300000000000001,-3.25,True,0.0011540500847815327,0.0020311281492154977,True
+Lower West Side (Pilsen),Age 65+,%,2011–15,2020–24,8.39,12.11,3.719999999999999,3.09,True,0.0020015649532281188,0.0033872637670014317,True
+Lower West Side (Pilsen),Family households,%,2011–15,2020–24,56.8,48.26,-8.54,-3.07,True,0.0021405877093578773,0.0034883651559906147,True
+Lower West Side (Pilsen),Family poverty rate,%,2011–15,2020–24,24.88,14.75,-10.13,-3.03,True,0.00244553738718456,0.003842987322718594,True
+Lower West Side (Pilsen),Unemployment rate (civilian labor force),%,2011–15,2020–24,11.35,6.95,-4.4,-3.0,True,0.002699796063260207,0.004091669224110758,True
+Lower West Side (Pilsen),Vacant housing units,%,2011–15,2020–24,13.53,9.11,-4.42,-2.99,True,0.0027897744709846073,0.004091669224110758,True
+Lower West Side (Pilsen),Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,49.46,32.79,-16.67,-2.46,True,0.013893701577248674,0.019720092561256182,True
+Lower West Side (Pilsen),Owner-occupied households,%,2011–15,2020–24,26.57,32.02,5.450000000000003,2.33,True,0.019806151118328508,0.027233457787701698,True
+Lower West Side (Pilsen),Renters severely cost-burdened (50%+),%,2011–15,2020–24,25.11,19.77,-5.34,-2.12,True,0.03400604529526552,0.045341393727020694,True
+Lower West Side (Pilsen),Age 20–34,%,2011–15,2020–24,30.76,33.14,2.379999999999999,1.57,False,0.11641511127710613,0.1506548498880197,False
+Lower West Side (Pilsen),Non-Hispanic Black population,count,2011–15,2020–24,1117.0,791.0,-326.0,-1.38,False,0.1675866448300285,0.21068035350060726,False
+Lower West Side (Pilsen),Non-Hispanic Black,%,2011–15,2020–24,3.25,2.37,-0.8799999999999999,-1.29,False,0.19705065809949573,0.240839693232717,False
+Lower West Side (Pilsen),Foreign-born,%,2011–15,2020–24,37.98,35.42,-2.559999999999995,-1.19,False,0.23404639204621747,0.2755791962120438,False
+Lower West Side (Pilsen),Householders who moved in 15+ years ago,%,2011–15,2020–24,25.8,28.93,3.129999999999999,1.18,False,0.23800021491040146,0.2755791962120438,False
+Lower West Side (Pilsen),Mexican origin (share of Latino pop.),%,2011–15,2020–24,91.87,89.91,-1.960000000000008,-0.96,False,0.33705521493367563,0.3802674219764546,False
+Lower West Side (Pilsen),Residents employed in Information industry,%,2011–15,2020–24,1.9,2.37,0.4700000000000002,0.73,False,0.46539018460179493,0.4994431249385117,False
+Lower West Side (Pilsen),"Uninsured, age 65+",%,2011–15,2020–24,4.19,2.05,-2.140000000000001,-0.73,False,0.46539018460179493,0.4994431249385117,False
+Lower West Side (Pilsen),Total population,count,2011–15,2020–24,34410.0,33446.0,-964.0,-0.68,False,0.4965044609071412,0.5201475304741479,False
+Lower West Side (Pilsen),"Uninsured, age children (under 18/19)",%,2011–15,2020–24,3.12,4.3,1.1799999999999995,0.58,False,0.5619146177971288,0.5749823996063643,False
 Lower West Side (Pilsen),Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,4.44,3.78,-0.6600000000000006,-0.46,False,0.6455162205006955,0.6455162205006955,False

@@ -349,12 +349,12 @@ el_all16 = pe[(pe.title_year == 2016) & (pe.level == "Elementary")].student_coun
 P = "City of Chicago Data Portal, CPS School Profile Information SY1617 (8i6r-et8s)"
 G = "City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)"
 ver = [
-    dict(indicator="Total yearly enrollment, Pilsen public schools, 2005", plan_value="6,534", plan_page=52,
+    dict(indicator="Total yearly enrollment, Pilsen public schools, 2005", plan_value="6,534", plan_page=53,
          recomputed="n/a", status="Not verifiable",
          note="No school-level enrollment for 2005 is published on the City portal (earliest profile dataset is "
               "SY2016-17); CPS's historical enrollment files are on cps.edu, which was not reachable.",
          primary_source="CPS, 2005-2016 enrollment (per plan); not on data portal"),
-    dict(indicator="Total yearly enrollment, Pilsen public schools, 2016", plan_value="4,618", plan_page=52,
+    dict(indicator="Total yearly enrollment, Pilsen public schools, 2016", plan_value="4,618", plan_page=53,
          recomputed=f"{all16:,} (11 district schools incl. Juarez); {el16:,} (10 district elementary); "
                     f"{el_all16:,} (all elementary incl. charter)",
          status="Not reproduced",
@@ -362,7 +362,7 @@ ver = [
               "declined 29%', so the chart appears to be elementary-only; our 10 district elementary schools give "
               f"{el16:,} ({100 * (el16 / 4618 - 1):+.1f}%). Differences may reflect pre-K inclusion, count date "
               "(20th day vs. profile refresh) or school list.", primary_source=P),
-    dict(indicator="Elementary enrollment change 2005-2016", plan_value="-29%", plan_page=52, recomputed="n/a",
+    dict(indicator="Elementary enrollment change 2005-2016", plan_value="-29%", plan_page=53, recomputed="n/a",
          status="Not verifiable", note="2005 baseline not available on the portal. Internally consistent with "
                                        "6,534->4,618 (-29.3%).", primary_source="CPS (per plan)"),
 ]
@@ -378,7 +378,7 @@ for y in range(2011, 2017):
                                     "after its 2015 dropout-coding audit, and the plan's (lower) values are consistent "
                                     "with that revised vintage, which is not on the portal.")
     ver.append(dict(indicator=f"Juarez 5-year cohort graduation rate, class of {y}", plan_value=f"{pv}%",
-                    plan_page=52, recomputed="n/a" if pd.isna(rv) else f"{rv}%", status=st, note=nt,
+                    plan_page=53, recomputed="n/a" if pd.isna(rv) else f"{rv}%", status=st, note=nt,
                     primary_source=f"City of Chicago Data Portal, CPS report card ({jg.socrata_id.get(y, 'n/a')})"))
 for y in range(2011, 2017):
     pv, rv = PLAN_C[y], jg.cps_value.get(y, np.nan)
@@ -386,17 +386,17 @@ for y in range(2011, 2017):
         st, nt = "Not verifiable", "District averages are not included in the 2011-2014 report-card datasets."
     else:
         st, nt = ("Confirmed", "") if abs(pv - rv) <= 0.15 else ("Corrected", f"{rv - pv:+.1f} pp")
-    ver.append(dict(indicator=f"CPS 5-year cohort graduation rate, class of {y}", plan_value=f"{pv}%", plan_page=52,
+    ver.append(dict(indicator=f"CPS 5-year cohort graduation rate, class of {y}", plan_value=f"{pv}%", plan_page=53,
                     recomputed="n/a" if pd.isna(rv) else f"{rv}%", status=st, note=nt, primary_source=G))
 d_portal = jg.school_value[2016] - jg.school_value[2011]
-ver.append(dict(indicator="Juarez graduation rate change 2011-2016", plan_value="+25 pp", plan_page=52,
+ver.append(dict(indicator="Juarez graduation rate change 2011-2016", plan_value="+25 pp", plan_page=53,
                 recomputed=f"{d_portal:+.1f} pp", status="Confirmed",
                 note=f"Plan chart implies {80.9 - 55.6:+.1f} pp; portal vintages give {d_portal:+.1f} pp, which also "
                      "rounds to 25.", primary_source="9xs2-f89t / qemx-3d9f / cp7s-7gxg"))
 t_row = tc[(tc.universe == "All CPS schools located in CA 31") & (tc.reading == "title-year reading")].iloc[0]
 t_row2 = tc[(tc.universe == "District neighborhood schools in CA 31") & (tc.reading == "title-year reading")].iloc[0]
 ver.append(dict(indicator="Target: +20% enrollment at Pilsen schools by Year 5 (Strategy 1, Action 1.2)",
-                plan_value="+20%", plan_page=56,
+                plan_value="+20%", plan_page=57,
                 recomputed=f"{t_row.change_pct:+.1f}% all CA-31 schools; {t_row2.change_pct:+.1f}% district "
                            f"neighborhood schools (SY2016-17 -> SY2022-23)",
                 status="Not met", note=f"Through SY2024-25: {t_row.change_to_latest_pct:+.1f}% (all) / "
@@ -471,8 +471,8 @@ jj = cc = jgr  # NaN years (2014, 2019) break the lines instead of being interpo
 ax.plot(jj.year, jj.juarez_5yr_portal, color=PILSEN, lw=2.4, marker="o", ms=3.5, label="Juarez (portal)")
 ax.plot(cc.year, cc.cps_5yr_portal, color=CHICAGO, lw=2.4, marker="o", ms=3.5, label="CPS (portal)")
 pj = jgr.dropna(subset=["juarez_5yr_plan"])
-ax.scatter(pj.year, pj.juarez_5yr_plan, facecolor="white", edgecolor=PILSEN, s=22, zorder=6, label="Juarez (2017 plan, p.52)")
-ax.scatter(pj.year, pj.cps_5yr_plan, facecolor="white", edgecolor=CHICAGO, s=22, zorder=6, label="CPS (2017 plan, p.52)")
+ax.scatter(pj.year, pj.juarez_5yr_plan, facecolor="white", edgecolor=PILSEN, s=22, zorder=6, label="Juarez (2017 plan, p.53)")
+ax.scatter(pj.year, pj.cps_5yr_plan, facecolor="white", edgecolor=CHICAGO, s=22, zorder=6, label="CPS (2017 plan, p.53)")
 ax.axvspan(2010.6, 2016.4, color=BASE, alpha=.15, lw=0)
 ax.text(2010.75, 92, "2017 plan period", fontsize=7, color=INK2)
 for yv in (2011, 2016, 2023):

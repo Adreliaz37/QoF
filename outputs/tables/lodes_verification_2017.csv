@@ -5,9 +5,9 @@ indicator,plan_value,plan_page,recomputed,difference_pct,note
 "Live in Pilsen, work outside, 2014 - incl. jobs in other states",11850,p.28,11850,0.0,"Exact match. OD JT00 2014; plan used OnTheMap (LODES7, 2010 blocks), recomputed with LODES8 (2020 blocks) aggregated to CA 31 via its 11 2020 tracts; adds 267 jobs in other states (RAC total minus in-state OD; confirmed with the other states' OD aux files), as OnTheMap does"
 "Total jobs located in Pilsen, 2014 (implied: 15,710 + 794)",16504,p.28,16504,0.0,"Exact match. OD JT00 2014; plan used OnTheMap (LODES7, 2010 blocks), recomputed with LODES8 (2020 blocks) aggregated to CA 31 via its 11 2020 tracts"
 "Employed residents, 2014 (implied: 11,850 + 794)",12644,p.28,12644,0.0,"Exact match. RAC JT00 2014 (IL residents' jobs in all states); in-state OD only: 12,377"
-"Jobs in Pilsen, Manufacturing (31-33), 2014",3169,p.27,2063,-34.9,"WAC JT00 2014; rank in LODES8: 3; the plan's value 3,169 equals LODES8 2014 jobs in Health care & social assistance (62)"
+"Jobs in Pilsen, Manufacturing (31-33), 2014",2063,p.27,2063,0.0,Exact match. WAC JT00 2014; rank in LODES8: 3
 "Jobs in Pilsen, Wholesale trade (42), 2014",2519,p.27,2519,0.0,Exact match. WAC JT00 2014; rank in LODES8: 2
-"Jobs in Pilsen, Administrative & support, waste mgmt (56), 2014",2063,p.27,1856,-10.0,"WAC JT00 2014; rank in LODES8: 4; the plan's value 2,063 equals LODES8 2014 jobs in Manufacturing (31-33)"
-"Jobs in Pilsen, Educational services (61), 2014",1856,p.27,1853,-0.2,"WAC JT00 2014; rank in LODES8: 5; the plan's value 1,856 equals LODES8 2014 jobs in Administrative & support, waste mgmt (56)"
-"Jobs in Pilsen, Health care & social assistance (62), 2014",1853,p.27,3169,71.0,"WAC JT00 2014; rank in LODES8: 1; the plan's value 1,853 equals LODES8 2014 jobs in Educational services (61)"
+"Jobs in Pilsen, Administrative & support, waste mgmt (56), 2014",1856,p.27,1856,0.0,Exact match. WAC JT00 2014; rank in LODES8: 4
+"Jobs in Pilsen, Educational services (61), 2014",1853,p.27,1853,0.0,Exact match. WAC JT00 2014; rank in LODES8: 5
+"Jobs in Pilsen, Health care & social assistance (62), 2014",3169,p.27,3169,0.0,Exact match. WAC JT00 2014; rank in LODES8: 1
 "Top 5 sectors' share of jobs in Pilsen, 2014 (%)",nearly 70,p.27,69.4,,"LODES8 top 5 = Health care & social assistance, Wholesale trade, Manufacturing, Administrative & support, waste mgmt, Educational services"

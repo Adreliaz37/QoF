@@ -11,8 +11,8 @@ Tract-level segmentation for Chicago (2020 tract geography).
        gain; (b) real median gross rent growth above the Chicago tract median.
      Types: Gentrifying (eligible + a + b) | Early signs (eligible + a or b) |
             Low-income, not gentrifying (eligible, neither) |
-            Higher-income, intensifying (not eligible, a + b) | Higher-income, stable (other).
-     Flag: Latino displacement signal = Latino population down >= 10% AND Latino share down >= 5 pp.
+            Above low-income line, both signals (not eligible, a + b) | Above low-income line, fewer signals (other).
+     Flag: Latino population-loss signal = Latino population down >= 10% AND Latino share down >= 5 pp.
 3) Profile segmentation (k-means, k=4) of 2020-24 tracts in the study area (Pilsen + peers) on
    standardized: % Latino, % foreign-born, % speaking Spanish, % BA+, median income, % renters,
    % renters cost-burdened, % households with broadband, % working from home.
@@ -153,16 +153,28 @@ T["eligible"] = T.med_income_15 <= inc40
 a = T.d_ba > T.d_ba.median(); b = T.g_rent > T.g_rent.median()
 T["typology"] = np.select(
     [T.eligible & a & b, T.eligible & (a | b), T.eligible, ~T.eligible & a & b],
-    ["Gentrifying", "Early signs of change", "Low-income, not gentrifying", "Higher-income, intensifying"],
-    "Higher-income, stable")
+    ["Gentrifying", "Early signs of change", "Low-income, not gentrifying", "Above low-income line, both signals"],
+    "Above low-income line, fewer signals")
 T["latino_displacement_signal"] = (T.latino_24 / T.latino_15 - 1 <= -0.10) & (T.pct_latino_24 - T.pct_latino_15 <= -5)
+# significance of the tract-level Latino population change (ACS sampling error; 2011-15 MOEs allocated to 2020 tracts)
+def _moe(year):
+    d = pd.read_csv(RAW / f"{year}_B03002.csv", dtype=str)
+    d["geoid"] = "17031" + d.tract.str.zfill(6)
+    m = pd.to_numeric(d.B03002_012M, errors="coerce").clip(lower=0)
+    return pd.Series(m.values, index=d.geoid)
+m15 = _moe(2015).reindex(r.GEOID_TRACT_10).fillna(0).values * r.w.values
+m15 = pd.Series(m15 ** 2, index=r.GEOID_TRACT_20.values).groupby(level=0).sum() ** 0.5
+m24 = _moe(2024)
+T["latino_moe_15"] = m15.reindex(T.index); T["latino_moe_24"] = m24.reindex(T.index)
+T["latino_change_z"] = (T.latino_24 - T.latino_15) / np.sqrt((T.latino_moe_15 / 1.645) ** 2 + (T.latino_moe_24 / 1.645) ** 2)
+T["latino_decline_significant"] = T.latino_displacement_signal & (T.latino_change_z < -1.645)
 T.to_csv(TAB / "tract_typology.csv")
 thr = dict(income_40th_pct_2011_15=round(inc40), median_gain_ba_pp=round(T.d_ba.median(), 2), median_real_rent_growth=round(T.g_rent.median() * 100, 1))
 json.dump(thr, open(TAB / "tract_typology_thresholds.json", "w"), indent=1)
 
 S = T[T.ca_num.isin(STUDY)].copy()
 summ = S.groupby(["ca_name", "typology"]).size().unstack(fill_value=0)
-summ["Latino displacement signal"] = S.groupby("ca_name").latino_displacement_signal.sum()
+summ["Latino population-loss signal"] = S.groupby("ca_name").latino_displacement_signal.sum()
 city = T.typology.value_counts(); city.name = "Chicago (all tracts)"
 summ.to_csv(TAB / "tract_typology_summary.csv")
 print(thr); print(summ.to_string()); print(city.to_string())

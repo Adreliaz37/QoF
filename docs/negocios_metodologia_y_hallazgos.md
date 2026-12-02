@@ -1,3 +1,5 @@
+> **Actualización (2 dic 2026):** tras una auditoría independiente se excluyeron las licencias de camiones recolectores de basura (no son locales), se corrigió la regla que mandaba comercios generales a "tiendas de alimentos" y se depuró el indicador de nombres en español. Las cifras de este documento ya reflejan esos cambios; las secciones de detalle pueden contener cifras anteriores, y las vigentes son las de `outputs/tables/biz_*.csv`.
+
 # Pilsen: negocios 2006–2026
 ### Metodología y hallazgos — Módulo de Economía Local del QoL Plan actualizado
 
@@ -9,13 +11,13 @@
 
 ## 1. Hallazgos principales
 
-1. **Hay menos negocios, pero 18th St se sostiene.** Los establecimientos fijos con licencia pasaron de **962 en 2016 a 818 en 2026 (−15%)**. El máximo fue 1,063 en 2013. En el corredor de 18th St (Halsted–Damen) la cifra casi no cambió: **158 en 2016 y 158 en 2026**. La pérdida se concentra fuera de la calle comercial principal.
+1. **Hay menos negocios, pero 18th St se sostiene.** Los establecimientos fijos con licencia pasaron de **897 en 2016 a 762 en 2026 (−15%)**. La cifra de 2026 es provisional: algunas renovaciones tardías todavía no aparecen. En el corredor de 18th St (Halsted–Damen) la cifra casi no cambió: **158 en 2016 y 158 en 2026**.
 
-2. **La economía se está reconvirtiendo.** Manufactura, mayoreo e industria perdieron **68 establecimientos (−27%)**. Restaurantes y cafés ganaron **31 (+28%)**. También bajaron las tiendas de alimentos y licorerías (−16) y el comercio minorista (−17), y subieron las oficinas y servicios profesionales (+10). Pilsen pasa de una base productiva y de abasto de barrio a una de consumo y visitantes.
+2. **La economía se está reconvirtiendo.** Manufactura, mayoreo e industria pasaron de 186 a 127 establecimientos (-59). Restaurantes y cafés pasaron de 109 a 140 (+31). Parte del cambio entre restaurantes y tiendas de alimentos refleja un cambio de etiquetas de actividad en las licencias de la ciudad (2013), por lo que hay que leerlo con un margen de unos ±10 establecimientos.
 
-3. **La rotación es muy alta.** **58% de los negocios activos hoy (475 de 818) abrieron después de 2016.** Solo **36% de los negocios de 2016 (343 de 962)** conservan su licencia en 2026.
+3. **La rotación es alta, pero no es nueva.** 58% de las ubicaciones con licencia activas hoy (440 de 762) se registraron por primera vez después de 2016; eso incluye cambios de dueño o de cuenta, no solo negocios nuevos. De los negocios de 2016, 36% conserva su licencia en 2026, casi igual que el 38% de los de 2006 que seguía en 2016.
 
-4. **El comercio con identidad mexicana retrocede en 18th St.** En el corredor, la proporción de negocios con nombre comercial en español bajó de **32.7% (2006) y 31.6% (2016) a 20.2% en 2021**. Hoy se recupera parcialmente a **24.7%** (indicador aproximado; ver §3.6).
+4. **El comercio con identidad mexicana retrocede en 18th St.** En el corredor, la proporción de negocios con nombre comercial en español pasó de alrededor de **26% (2016) a 20% (2026)** (indicador aproximado; se quitaron términos ambiguos como "SALON" o "MI", ver §3.6).
 
 5. **El inventario del plan, diez años después.** De los **199 negocios** que el plan registró a pie en 18th St (Apéndice B):
    - **56 (28%)** siguen en la misma dirección.

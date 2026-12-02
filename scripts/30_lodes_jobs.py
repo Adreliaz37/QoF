@@ -393,7 +393,7 @@ ver = [
      "RAC JT00 2014 (IL residents' jobs in all states); in-state OD only: "
      f"{int(i14.resident_workers_in_state):,}"),
 ]
-for code, plan in (("CNS05", 3169), ("CNS06", 2519), ("CNS14", 2063), ("CNS15", 1856), ("CNS16", 1853)):
+for code, plan in (("CNS05", 2063), ("CNS06", 2519), ("CNS14", 1856), ("CNS15", 1853), ("CNS16", 3169)):  # values as printed above each bar on plan p.27
     same = s14.drop("C000").index[s14.drop("C000").jobs_2014 == plan].tolist()
     hint = (f"; the plan's value {plan:,} equals LODES8 2014 jobs in {SECTORS[same[0]]}"
             if same and same[0] != code else "")

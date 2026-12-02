@@ -222,6 +222,8 @@ def acs_block(year):
         sel = [x for x, b in keep if b[0] >= lo and b[0] < hi]
         add(year, src, lab + " (nominal brackets)", "%", (t[sel].sum(axis=1) / tot * 100).to_dict())
     S("B17001", ["B17001_002"], ["B17001_001"], "Poverty rate")
+    if load(year, "B17010") is not None:
+        S("B17010", ["B17010_002"], ["B17010_001"], "Family poverty rate")
     if load(year, "B23025") is not None:
         S("B23025", ["B23025_005"], ["B23025_003"], "Unemployment rate (civilian labor force)")
         S("B23025", ["B23025_004"], ["B23025_001"], "Employment-to-population ratio (16+)")
@@ -321,6 +323,20 @@ for g, var, ind, cpiyear in [("P052", None, "Median household income", 1999), ("
             add(2000, "Census 2000 SF3", lab + " (nominal brackets)", "%", (tt[sel].sum(axis=1) / tot * 100).to_dict())
 d = load(2000, "sf3_P087"); tt = to_ca(d, "00", ["P087001", "P087002"])
 add(2000, "Census 2000 SF3", "Poverty rate", "%", (tt.P087002 / tt.P087001 * 100).to_dict())
+d = load(2000, "sf3_P090"); tt = to_ca(d, "00", ["P090001", "P090002"])
+add(2000, "Census 2000 SF3", "Family poverty rate", "%", (tt.P090002 / tt.P090001 * 100).to_dict())
+# households below $25,000 in 2015 dollars (= $17,573 in 1999 dollars), interpolated within the P052 bracket
+d = load(2000, "sf3_P052"); lb = labels(2000, "dec/sf3", "P052")
+vars_ = sorted(k for k in lb if re.fullmatch(r"P052\d{3}", k))[1:]
+bb = bracket_bounds([lb[x] for x in vars_]); tt = to_ca(d, "00", vars_)
+thr = 25000 * CPI[1999] / CPI[2015]
+def _below(row):
+    tot = sum(row[x] for x in vars_); acc = 0.0
+    for x, (lo, hi) in zip(vars_, bb):
+        if hi is not None and hi <= thr: acc += row[x]
+        elif lo < thr: acc += row[x] * (thr - lo) / ((hi or thr) - lo)
+    return acc / tot * 100
+add(2000, "Census 2000 SF3", "Household income < $25k (2015 dollars)", "%", {ca: _below(tt.loc[ca]) for ca in tt.index})
 d = load(2000, "sf3_P037"); lb = labels(2000, "dec/sf3", "P037")
 ba = [k for k, l in lb.items() if re.fullmatch(r"P037\d{3}", k) and re.search(r"(Bachelor's degree|Master's degree|Professional school degree|Doctorate degree)$", l)]
 lh = [k for k, l in lb.items() if re.fullmatch(r"P037\d{3}", k) and re.search(r"(No schooling completed|Nursery to 4th grade|5th and 6th grade|7th and 8th grade|9th grade|10th grade|11th grade|12th grade, no diploma)$", l)]
