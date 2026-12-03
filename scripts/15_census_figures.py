@@ -13,7 +13,7 @@ D = pd.read_csv(TAB / "census_indicators_ca.csv")
 ACS = D[D.source.str.startswith("ACS")]
 SRC_ACS = "Source: U.S. Census Bureau, ACS 5-year estimates (tract tables aggregated to community areas). Analysis: Pilsen QoL 2026 Update."
 SRC_ALL = "Source: U.S. Census Bureau, Census 2000/2010/2020 and ACS 5-year estimates. Dollars adjusted to 2024 with CPI-U."
-PER = {2010: "2006–10", 2015: "2011–15", 2017: "2013–17", 2019: "2015–19", 2024: "2020–24"}
+PER = {2010: "2006–\n2010", 2015: "2011–\n2015", 2017: "2013–\n2017", 2019: "2015–\n2019", 2024: "2020–\n2024"}
 THREE = ["Lower West Side (Pilsen)", "South Lawndale (Little Village)", "City of Chicago"]
 C3 = {THREE[0]: PILSEN, THREE[1]: PEER, THREE[2]: CHICAGO}
 

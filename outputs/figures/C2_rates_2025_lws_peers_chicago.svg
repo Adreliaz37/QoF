@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="718.94447pt" height="256.752pt" viewBox="0 0 718.94447 256.752" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756.394125pt" height="256.752pt" viewBox="0 0 756.394125 256.752" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T18:47:56.620807</dc:date>
+    <dc:date>2026-12-03T04:47:43.709597</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,719 +22,570 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 256.752 
-L 718.94447 256.752 
-L 718.94447 0 
+L 756.394125 256.752 
+L 756.394125 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 125.310625 202.264 
-L 236.76 202.264 
-L 236.76 68.352 
-L 125.310625 68.352 
+    <path d="M 151.88975 205.764 
+L 266.839125 205.764 
+L 266.839125 68.352 
+L 151.88975 68.352 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 125.310625 202.264 
-L 125.310625 68.352 
-" clip-path="url(#p5490d6c388)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 151.88975 205.764 
+L 151.88975 68.352 
+" clip-path="url(#pf0953da850)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_2">
-      <defs>
-       <path id="m72911d6d23" d="M 0 0 
-L 0 3.5 
-" style="stroke: #666666; stroke-width: 0.8"/>
-      </defs>
-      <g>
-       <use xlink:href="#m72911d6d23" x="125.310625" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_2"/>
      <g id="text_1">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="125.310625" y="216.284" transform="rotate(-0 125.310625 216.284)">0</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="151.88975" y="218.39" transform="rotate(-0 151.88975 218.39)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 166.042944 202.264 
-L 166.042944 68.352 
-" clip-path="url(#p5490d6c388)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 193.901242 205.764 
+L 193.901242 68.352 
+" clip-path="url(#pf0953da850)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_4">
-      <g>
-       <use xlink:href="#m72911d6d23" x="166.042944" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_4"/>
      <g id="text_2">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="166.042944" y="216.284" transform="rotate(-0 166.042944 216.284)">5</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="193.901242" y="218.39" transform="rotate(-0 193.901242 218.39)">5</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 206.775262 202.264 
-L 206.775262 68.352 
-" clip-path="url(#p5490d6c388)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 235.912735 205.764 
+L 235.912735 68.352 
+" clip-path="url(#pf0953da850)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_6">
-      <g>
-       <use xlink:href="#m72911d6d23" x="206.775262" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_6"/>
      <g id="text_3">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="206.775262" y="216.284" transform="rotate(-0 206.775262 216.284)">10</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="235.912735" y="218.39" transform="rotate(-0 235.912735 218.39)">10</text>
      </g>
     </g>
     <g id="text_4">
-     <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="181.035313" y="229.284" transform="rotate(-0 181.035313 229.284)">per 1,000 residents</text>
+     <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="209.364438" y="234.09" transform="rotate(-0 209.364438 234.09)">per 1,000 residents</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
-     <g id="line2d_7">
-      <defs>
-       <path id="m4179042385" d="M 0 0 
-L -3.5 0 
-" style="stroke: #666666; stroke-width: 0.8"/>
-      </defs>
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="190.227481" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_7"/>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="118.310625" y="193.347481" transform="rotate(-0 118.310625 193.347481)">Bridgeport</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="148.38975" y="197.468887" transform="rotate(-0 148.38975 197.468887)">Bridgeport</text>
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_8">
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="171.920987" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_8"/>
      <g id="text_6">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="118.310625" y="175.040987" transform="rotate(-0 118.310625 175.040987)">Brighton Park</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="148.38975" y="178.683925" transform="rotate(-0 148.38975 178.683925)">Brighton Park</text>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_9">
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="153.614494" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_9"/>
      <g id="text_7">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="118.310625" y="156.734494" transform="rotate(-0 118.310625 156.734494)">McKinley Park</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="148.38975" y="159.898962" transform="rotate(-0 148.38975 159.898962)">McKinley Park</text>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_10">
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="135.308" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_10"/>
      <g id="text_8">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="118.310625" y="138.428" transform="rotate(-0 118.310625 138.428)">South Lawndale (Little Village)</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="148.38975" y="141.114" transform="rotate(-0 148.38975 141.114)">South Lawndale (Little Village)</text>
      </g>
     </g>
     <g id="ytick_5">
-     <g id="line2d_11">
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="117.001506" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_11"/>
      <g id="text_9">
-      <text style="font-weight: 700; font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="118.310625" y="120.121506" transform="rotate(-0 118.310625 120.121506)">Lower West Side (Pilsen)</text>
+      <text style="font-weight: 700; font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="148.38975" y="122.329038" transform="rotate(-0 148.38975 122.329038)">Lower West Side (Pilsen)</text>
      </g>
     </g>
     <g id="ytick_6">
-     <g id="line2d_12">
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="98.695013" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_12"/>
      <g id="text_10">
-      <text style="font-weight: 700; font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="118.310625" y="101.815013" transform="rotate(-0 118.310625 101.815013)">Chicago</text>
+      <text style="font-weight: 700; font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="148.38975" y="103.544075" transform="rotate(-0 148.38975 103.544075)">Chicago</text>
      </g>
     </g>
     <g id="ytick_7">
-     <g id="line2d_13">
-      <g>
-       <use xlink:href="#m4179042385" x="125.310625" y="80.388519" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_13"/>
      <g id="text_11">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="118.310625" y="83.508519" transform="rotate(-0 118.310625 83.508519)">Near West Side</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="148.38975" y="84.759113" transform="rotate(-0 148.38975 84.759113)">Near West Side</text>
      </g>
     </g>
    </g>
    <g id="patch_3">
-    <path d="M 125.310625 196.177091 
-L 153.071414 196.177091 
-L 153.071414 184.27787 
-L 125.310625 184.27787 
+    <path d="M 151.88975 199.518 
+L 180.522349 199.518 
+L 180.522349 187.307774 
+L 151.88975 187.307774 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #00b894"/>
+" clip-path="url(#pf0953da850)" style="fill: #00b894"/>
    </g>
    <g id="patch_4">
-    <path d="M 125.310625 177.870597 
-L 156.773229 177.870597 
-L 156.773229 165.971377 
-L 125.310625 165.971377 
+    <path d="M 151.88975 180.733038 
+L 184.340418 180.733038 
+L 184.340418 168.522812 
+L 151.88975 168.522812 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #00b894"/>
+" clip-path="url(#pf0953da850)" style="fill: #00b894"/>
    </g>
    <g id="patch_5">
-    <path d="M 125.310625 159.564104 
-L 164.193451 159.564104 
-L 164.193451 147.664883 
-L 125.310625 147.664883 
+    <path d="M 151.88975 161.948075 
+L 191.993668 161.948075 
+L 191.993668 149.73785 
+L 151.88975 149.73785 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #00b894"/>
+" clip-path="url(#pf0953da850)" style="fill: #00b894"/>
    </g>
    <g id="patch_6">
-    <path d="M 125.310625 141.25761 
-L 179.392949 141.25761 
-L 179.392949 129.35839 
-L 125.310625 129.35839 
+    <path d="M 151.88975 143.163113 
+L 207.670496 143.163113 
+L 207.670496 130.952887 
+L 151.88975 130.952887 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #00b894"/>
+" clip-path="url(#pf0953da850)" style="fill: #00b894"/>
    </g>
    <g id="patch_7">
-    <path d="M 125.310625 122.951117 
-L 181.7911 122.951117 
-L 181.7911 111.051896 
-L 125.310625 111.051896 
+    <path d="M 151.88975 124.37815 
+L 210.14396 124.37815 
+L 210.14396 112.167925 
+L 151.88975 112.167925 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #257de0"/>
+" clip-path="url(#pf0953da850)" style="fill: #257de0"/>
    </g>
    <g id="patch_8">
-    <path d="M 125.310625 104.644623 
-L 189.916735 104.644623 
-L 189.916735 92.745403 
-L 125.310625 92.745403 
+    <path d="M 151.88975 105.593188 
+L 218.524776 105.593188 
+L 218.524776 93.382962 
+L 151.88975 93.382962 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #f47230"/>
+" clip-path="url(#pf0953da850)" style="fill: #f47230"/>
    </g>
    <g id="patch_9">
-    <path d="M 125.310625 86.33813 
-L 219.759248 86.33813 
-L 219.759248 74.438909 
-L 125.310625 74.438909 
+    <path d="M 151.88975 86.808226 
+L 249.304475 86.808226 
+L 249.304475 74.598 
+L 151.88975 74.598 
 z
-" clip-path="url(#p5490d6c388)" style="fill: #00b894"/>
+" clip-path="url(#pf0953da850)" style="fill: #00b894"/>
    </g>
    <g id="patch_10">
-    <path d="M 125.310625 202.264 
-L 125.310625 68.352 
-" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_11">
-    <path d="M 125.310625 202.264 
-L 236.76 202.264 
+    <path d="M 151.88975 205.764 
+L 266.839125 205.764 
 " style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_12">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="154.960386" y="192.467481" transform="rotate(-0 154.960386 192.467481)">3.4</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="182.470644" y="196.324887" transform="rotate(-0 182.470644 196.324887)">3.4</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="158.662201" y="174.160987" transform="rotate(-0 158.662201 174.160987)">3.9</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="186.288712" y="177.539925" transform="rotate(-0 186.288712 177.539925)">3.9</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="166.082424" y="155.854494" transform="rotate(-0 166.082424 155.854494)">4.8</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="193.941962" y="158.754962" transform="rotate(-0 193.941962 158.754962)">4.8</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="181.281921" y="137.548" transform="rotate(-0 181.281921 137.548)">6.6</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="209.618791" y="139.97" transform="rotate(-0 209.618791 139.97)">6.6</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="183.680073" y="119.241506" transform="rotate(-0 183.680073 119.241506)">6.9</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="212.092255" y="121.185038" transform="rotate(-0 212.092255 121.185038)">6.9</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="191.805707" y="100.935013" transform="rotate(-0 191.805707 100.935013)">7.9</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="220.47307" y="102.400075" transform="rotate(-0 220.47307 102.400075)">7.9</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="221.64822" y="82.628519" transform="rotate(-0 221.64822 82.628519)">11.6</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="251.252769" y="83.615113" transform="rotate(-0 251.252769 83.615113)">11.6</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="125.310625" y="62.352" transform="rotate(-0 125.310625 62.352)">Violent crime</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="151.88975" y="62.352" transform="rotate(-0 151.88975 62.352)">Violent crime</text>
    </g>
   </g>
   <g id="axes_2">
-   <g id="patch_12">
-    <path d="M 362.070625 202.264 
-L 473.52 202.264 
-L 473.52 68.352 
-L 362.070625 68.352 
+   <g id="patch_11">
+    <path d="M 388.64975 205.764 
+L 503.599125 205.764 
+L 503.599125 68.352 
+L 388.64975 68.352 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_4">
      <g id="line2d_14">
-      <path d="M 362.070625 202.264 
-L 362.070625 68.352 
-" clip-path="url(#p368679ac64)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 388.64975 205.764 
+L 388.64975 68.352 
+" clip-path="url(#p2432e50c14)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_15">
-      <g>
-       <use xlink:href="#m72911d6d23" x="362.070625" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_15"/>
      <g id="text_20">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="362.070625" y="216.284" transform="rotate(-0 362.070625 216.284)">0</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="388.64975" y="218.39" transform="rotate(-0 388.64975 218.39)">0</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_16">
-      <path d="M 391.094016 202.264 
-L 391.094016 68.352 
-" clip-path="url(#p368679ac64)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 418.584603 205.764 
+L 418.584603 68.352 
+" clip-path="url(#p2432e50c14)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_17">
-      <g>
-       <use xlink:href="#m72911d6d23" x="391.094016" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_17"/>
      <g id="text_21">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="391.094016" y="216.284" transform="rotate(-0 391.094016 216.284)">20</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="418.584603" y="218.39" transform="rotate(-0 418.584603 218.39)">20</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_18">
-      <path d="M 420.117406 202.264 
-L 420.117406 68.352 
-" clip-path="url(#p368679ac64)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 448.519455 205.764 
+L 448.519455 68.352 
+" clip-path="url(#p2432e50c14)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_19">
-      <g>
-       <use xlink:href="#m72911d6d23" x="420.117406" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_19"/>
      <g id="text_22">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="420.117406" y="216.284" transform="rotate(-0 420.117406 216.284)">40</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="448.519455" y="218.39" transform="rotate(-0 448.519455 218.39)">40</text>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_20">
-      <path d="M 449.140797 202.264 
-L 449.140797 68.352 
-" clip-path="url(#p368679ac64)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 478.454308 205.764 
+L 478.454308 68.352 
+" clip-path="url(#p2432e50c14)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_21">
-      <g>
-       <use xlink:href="#m72911d6d23" x="449.140797" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_21"/>
      <g id="text_23">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="449.140797" y="216.284" transform="rotate(-0 449.140797 216.284)">60</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="478.454308" y="218.39" transform="rotate(-0 478.454308 218.39)">60</text>
      </g>
     </g>
     <g id="text_24">
-     <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="417.795313" y="229.284" transform="rotate(-0 417.795313 229.284)">per 1,000 residents</text>
+     <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="446.124437" y="234.09" transform="rotate(-0 446.124437 234.09)">per 1,000 residents</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
     <g id="ytick_8">
-     <g id="line2d_22">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="190.227481" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_22"/>
      <g id="text_25">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="355.070625" y="193.347481" transform="rotate(-0 355.070625 193.347481)">South Lawndale (Little Village)</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="385.14975" y="197.468887" transform="rotate(-0 385.14975 197.468887)">South Lawndale (Little Village)</text>
      </g>
     </g>
     <g id="ytick_9">
-     <g id="line2d_23">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="171.920987" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_23"/>
      <g id="text_26">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="355.070625" y="175.040987" transform="rotate(-0 355.070625 175.040987)">Brighton Park</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="385.14975" y="178.683925" transform="rotate(-0 385.14975 178.683925)">Brighton Park</text>
      </g>
     </g>
     <g id="ytick_10">
-     <g id="line2d_24">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="153.614494" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_24"/>
      <g id="text_27">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="355.070625" y="156.734494" transform="rotate(-0 355.070625 156.734494)">Bridgeport</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="385.14975" y="159.898962" transform="rotate(-0 385.14975 159.898962)">Bridgeport</text>
      </g>
     </g>
     <g id="ytick_11">
-     <g id="line2d_25">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="135.308" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_25"/>
      <g id="text_28">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="355.070625" y="138.428" transform="rotate(-0 355.070625 138.428)">McKinley Park</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="385.14975" y="141.114" transform="rotate(-0 385.14975 141.114)">McKinley Park</text>
      </g>
     </g>
     <g id="ytick_12">
-     <g id="line2d_26">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="117.001506" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_26"/>
      <g id="text_29">
-      <text style="font-weight: 700; font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="355.070625" y="120.121506" transform="rotate(-0 355.070625 120.121506)">Lower West Side (Pilsen)</text>
+      <text style="font-weight: 700; font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="385.14975" y="122.329038" transform="rotate(-0 385.14975 122.329038)">Lower West Side (Pilsen)</text>
      </g>
     </g>
     <g id="ytick_13">
-     <g id="line2d_27">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="98.695013" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_27"/>
      <g id="text_30">
-      <text style="font-weight: 700; font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="355.070625" y="101.815013" transform="rotate(-0 355.070625 101.815013)">Chicago</text>
+      <text style="font-weight: 700; font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="385.14975" y="103.544075" transform="rotate(-0 385.14975 103.544075)">Chicago</text>
      </g>
     </g>
     <g id="ytick_14">
-     <g id="line2d_28">
-      <g>
-       <use xlink:href="#m4179042385" x="362.070625" y="80.388519" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_28"/>
      <g id="text_31">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="355.070625" y="83.508519" transform="rotate(-0 355.070625 83.508519)">Near West Side</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="385.14975" y="84.759113" transform="rotate(-0 385.14975 84.759113)">Near West Side</text>
      </g>
     </g>
    </g>
-   <g id="patch_13">
-    <path d="M 362.070625 196.177091 
-L 380.139361 196.177091 
-L 380.139361 184.27787 
-L 362.070625 184.27787 
+   <g id="patch_12">
+    <path d="M 388.64975 199.518 
+L 407.285924 199.518 
+L 407.285924 187.307774 
+L 388.64975 187.307774 
 z
-" clip-path="url(#p368679ac64)" style="fill: #00b894"/>
+" clip-path="url(#p2432e50c14)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 388.64975 180.733038 
+L 408.483176 180.733038 
+L 408.483176 168.522812 
+L 388.64975 168.522812 
+z
+" clip-path="url(#p2432e50c14)" style="fill: #00b894"/>
    </g>
    <g id="patch_14">
-    <path d="M 362.070625 177.870597 
-L 381.300159 177.870597 
-L 381.300159 165.971377 
-L 362.070625 165.971377 
+    <path d="M 388.64975 161.948075 
+L 416.059207 161.948075 
+L 416.059207 149.73785 
+L 388.64975 149.73785 
 z
-" clip-path="url(#p368679ac64)" style="fill: #00b894"/>
+" clip-path="url(#p2432e50c14)" style="fill: #00b894"/>
    </g>
    <g id="patch_15">
-    <path d="M 362.070625 159.564104 
-L 388.645514 159.564104 
-L 388.645514 147.664883 
-L 362.070625 147.664883 
+    <path d="M 388.64975 143.163113 
+L 425.215277 143.163113 
+L 425.215277 130.952887 
+L 388.64975 130.952887 
 z
-" clip-path="url(#p368679ac64)" style="fill: #00b894"/>
+" clip-path="url(#p2432e50c14)" style="fill: #00b894"/>
    </g>
    <g id="patch_16">
-    <path d="M 362.070625 141.25761 
-L 397.522798 141.25761 
-L 397.522798 129.35839 
-L 362.070625 129.35839 
+    <path d="M 388.64975 124.37815 
+L 431.266848 124.37815 
+L 431.266848 112.167925 
+L 388.64975 112.167925 
 z
-" clip-path="url(#p368679ac64)" style="fill: #00b894"/>
+" clip-path="url(#p2432e50c14)" style="fill: #257de0"/>
    </g>
    <g id="patch_17">
-    <path d="M 362.070625 122.951117 
-L 403.390109 122.951117 
-L 403.390109 111.051896 
-L 362.070625 111.051896 
+    <path d="M 388.64975 105.593188 
+L 433.669824 105.593188 
+L 433.669824 93.382962 
+L 388.64975 93.382962 
 z
-" clip-path="url(#p368679ac64)" style="fill: #257de0"/>
+" clip-path="url(#p2432e50c14)" style="fill: #f47230"/>
    </g>
    <g id="patch_18">
-    <path d="M 362.070625 104.644623 
-L 405.71992 104.644623 
-L 405.71992 92.745403 
-L 362.070625 92.745403 
+    <path d="M 388.64975 86.808226 
+L 486.064475 86.808226 
+L 486.064475 74.598 
+L 388.64975 74.598 
 z
-" clip-path="url(#p368679ac64)" style="fill: #f47230"/>
+" clip-path="url(#p2432e50c14)" style="fill: #00b894"/>
    </g>
    <g id="patch_19">
-    <path d="M 362.070625 86.33813 
-L 456.519248 86.33813 
-L 456.519248 74.438909 
-L 362.070625 74.438909 
-z
-" clip-path="url(#p368679ac64)" style="fill: #00b894"/>
-   </g>
-   <g id="patch_20">
-    <path d="M 362.070625 202.264 
-L 362.070625 68.352 
-" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_21">
-    <path d="M 362.070625 202.264 
-L 473.52 202.264 
+    <path d="M 388.64975 205.764 
+L 503.599125 205.764 
 " style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_32">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="382.028334" y="192.467481" transform="rotate(-0 382.028334 192.467481)">12.5</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="409.234219" y="196.324887" transform="rotate(-0 409.234219 196.324887)">12.5</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="383.189132" y="174.160987" transform="rotate(-0 383.189132 174.160987)">13.3</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="410.431471" y="177.539925" transform="rotate(-0 410.431471 177.539925)">13.3</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="390.534486" y="155.854494" transform="rotate(-0 390.534486 155.854494)">18.3</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="418.007501" y="158.754962" transform="rotate(-0 418.007501 158.754962)">18.3</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="399.41177" y="137.548" transform="rotate(-0 399.41177 137.548)">24.4</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="427.163571" y="139.97" transform="rotate(-0 427.163571 139.97)">24.4</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="405.279082" y="119.241506" transform="rotate(-0 405.279082 119.241506)">28.5</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="433.215142" y="121.185038" transform="rotate(-0 433.215142 121.185038)">28.5</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="407.608892" y="100.935013" transform="rotate(-0 407.608892 100.935013)">30.1</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="435.618119" y="102.400075" transform="rotate(-0 435.618119 102.400075)">30.1</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="458.40822" y="82.628519" transform="rotate(-0 458.40822 82.628519)">65.1</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="488.012769" y="83.615113" transform="rotate(-0 488.012769 83.615113)">65.1</text>
    </g>
    <g id="text_39">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="362.070625" y="62.352" transform="rotate(-0 362.070625 62.352)">Property crime</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="388.64975" y="62.352" transform="rotate(-0 388.64975 62.352)">Property crime</text>
    </g>
   </g>
   <g id="axes_3">
-   <g id="patch_22">
-    <path d="M 598.830625 202.264 
-L 710.28 202.264 
-L 710.28 68.352 
-L 598.830625 68.352 
+   <g id="patch_20">
+    <path d="M 625.40975 205.764 
+L 740.359125 205.764 
+L 740.359125 68.352 
+L 625.40975 68.352 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_5">
     <g id="xtick_8">
      <g id="line2d_29">
-      <path d="M 598.830625 202.264 
-L 598.830625 68.352 
-" clip-path="url(#p4c635774ad)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 625.40975 205.764 
+L 625.40975 68.352 
+" clip-path="url(#pce76126951)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_30">
-      <g>
-       <use xlink:href="#m72911d6d23" x="598.830625" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_30"/>
      <g id="text_40">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="598.830625" y="216.284" transform="rotate(-0 598.830625 216.284)">0</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="625.40975" y="218.39" transform="rotate(-0 625.40975 218.39)">0</text>
      </g>
     </g>
     <g id="xtick_9">
      <g id="line2d_31">
-      <path d="M 637.084008 202.264 
-L 637.084008 68.352 
-" clip-path="url(#p4c635774ad)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 664.864457 205.764 
+L 664.864457 68.352 
+" clip-path="url(#pce76126951)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_32">
-      <g>
-       <use xlink:href="#m72911d6d23" x="637.084008" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_32"/>
      <g id="text_41">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="637.084008" y="216.284" transform="rotate(-0 637.084008 216.284)">10</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="664.864457" y="218.39" transform="rotate(-0 664.864457 218.39)">10</text>
      </g>
     </g>
     <g id="xtick_10">
      <g id="line2d_33">
-      <path d="M 675.337391 202.264 
-L 675.337391 68.352 
-" clip-path="url(#p4c635774ad)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 704.319164 205.764 
+L 704.319164 68.352 
+" clip-path="url(#pce76126951)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
-     <g id="line2d_34">
-      <g>
-       <use xlink:href="#m72911d6d23" x="675.337391" y="202.264" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_34"/>
      <g id="text_42">
-      <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="675.337391" y="216.284" transform="rotate(-0 675.337391 216.284)">20</text>
+      <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="704.319164" y="218.39" transform="rotate(-0 704.319164 218.39)">20</text>
      </g>
     </g>
     <g id="text_43">
-     <text style="font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="654.555313" y="229.284" transform="rotate(-0 654.555313 229.284)">per 1,000 residents</text>
+     <text style="font-size: 11.7px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="682.884437" y="234.09" transform="rotate(-0 682.884437 234.09)">per 1,000 residents</text>
     </g>
    </g>
    <g id="matplotlib.axis_6">
     <g id="ytick_15">
-     <g id="line2d_35">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="190.227481" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_35"/>
      <g id="text_44">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="591.830625" y="193.347481" transform="rotate(-0 591.830625 193.347481)">Brighton Park</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="621.90975" y="197.468887" transform="rotate(-0 621.90975 197.468887)">Brighton Park</text>
      </g>
     </g>
     <g id="ytick_16">
-     <g id="line2d_36">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="171.920987" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_36"/>
      <g id="text_45">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="591.830625" y="175.040987" transform="rotate(-0 591.830625 175.040987)">McKinley Park</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="621.90975" y="178.683925" transform="rotate(-0 621.90975 178.683925)">McKinley Park</text>
      </g>
     </g>
     <g id="ytick_17">
-     <g id="line2d_37">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="153.614494" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_37"/>
      <g id="text_46">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="591.830625" y="156.734494" transform="rotate(-0 591.830625 156.734494)">Bridgeport</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="621.90975" y="159.898962" transform="rotate(-0 621.90975 159.898962)">Bridgeport</text>
      </g>
     </g>
     <g id="ytick_18">
-     <g id="line2d_38">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="135.308" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_38"/>
      <g id="text_47">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="591.830625" y="138.428" transform="rotate(-0 591.830625 138.428)">South Lawndale (Little Village)</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="621.90975" y="141.114" transform="rotate(-0 621.90975 141.114)">South Lawndale (Little Village)</text>
      </g>
     </g>
     <g id="ytick_19">
-     <g id="line2d_39">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="117.001506" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_39"/>
      <g id="text_48">
-      <text style="font-weight: 700; font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="591.830625" y="120.121506" transform="rotate(-0 591.830625 120.121506)">Lower West Side (Pilsen)</text>
+      <text style="font-weight: 700; font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="621.90975" y="122.329038" transform="rotate(-0 621.90975 122.329038)">Lower West Side (Pilsen)</text>
      </g>
     </g>
     <g id="ytick_20">
-     <g id="line2d_40">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="98.695013" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_40"/>
      <g id="text_49">
-      <text style="font-weight: 700; font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="591.830625" y="101.815013" transform="rotate(-0 591.830625 101.815013)">Chicago</text>
+      <text style="font-weight: 700; font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #191919" x="621.90975" y="103.544075" transform="rotate(-0 621.90975 103.544075)">Chicago</text>
      </g>
     </g>
     <g id="ytick_21">
-     <g id="line2d_41">
-      <g>
-       <use xlink:href="#m4179042385" x="598.830625" y="80.388519" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
-      </g>
-     </g>
+     <g id="line2d_41"/>
      <g id="text_50">
-      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="591.830625" y="83.508519" transform="rotate(-0 591.830625 83.508519)">Near West Side</text>
+      <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="621.90975" y="84.759113" transform="rotate(-0 621.90975 84.759113)">Near West Side</text>
      </g>
     </g>
    </g>
-   <g id="patch_23">
-    <path d="M 598.830625 196.177091 
-L 626.595383 196.177091 
-L 626.595383 184.27787 
-L 598.830625 184.27787 
+   <g id="patch_21">
+    <path d="M 625.40975 199.518 
+L 654.046443 199.518 
+L 654.046443 187.307774 
+L 625.40975 187.307774 
 z
-" clip-path="url(#p4c635774ad)" style="fill: #00b894"/>
+" clip-path="url(#pce76126951)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 625.40975 180.733038 
+L 658.117288 180.733038 
+L 658.117288 168.522812 
+L 625.40975 168.522812 
+z
+" clip-path="url(#pce76126951)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 625.40975 161.948075 
+L 659.548413 161.948075 
+L 659.548413 149.73785 
+L 625.40975 149.73785 
+z
+" clip-path="url(#pce76126951)" style="fill: #00b894"/>
    </g>
    <g id="patch_24">
-    <path d="M 598.830625 177.870597 
-L 630.542278 177.870597 
-L 630.542278 165.971377 
-L 598.830625 165.971377 
+    <path d="M 625.40975 143.163113 
+L 662.157296 143.163113 
+L 662.157296 130.952887 
+L 625.40975 130.952887 
 z
-" clip-path="url(#p4c635774ad)" style="fill: #00b894"/>
+" clip-path="url(#pce76126951)" style="fill: #00b894"/>
    </g>
    <g id="patch_25">
-    <path d="M 598.830625 159.564104 
-L 631.929827 159.564104 
-L 631.929827 147.664883 
-L 598.830625 147.664883 
+    <path d="M 625.40975 124.37815 
+L 674.507486 124.37815 
+L 674.507486 112.167925 
+L 625.40975 112.167925 
 z
-" clip-path="url(#p4c635774ad)" style="fill: #00b894"/>
+" clip-path="url(#pce76126951)" style="fill: #257de0"/>
    </g>
    <g id="patch_26">
-    <path d="M 598.830625 141.25761 
-L 634.459275 141.25761 
-L 634.459275 129.35839 
-L 598.830625 129.35839 
+    <path d="M 625.40975 105.593188 
+L 683.520677 105.593188 
+L 683.520677 93.382962 
+L 625.40975 93.382962 
 z
-" clip-path="url(#p4c635774ad)" style="fill: #00b894"/>
+" clip-path="url(#pce76126951)" style="fill: #f47230"/>
    </g>
    <g id="patch_27">
-    <path d="M 598.830625 122.951117 
-L 646.433424 122.951117 
-L 646.433424 111.051896 
-L 598.830625 111.051896 
+    <path d="M 625.40975 86.808226 
+L 722.824475 86.808226 
+L 722.824475 74.598 
+L 625.40975 74.598 
 z
-" clip-path="url(#p4c635774ad)" style="fill: #257de0"/>
+" clip-path="url(#pce76126951)" style="fill: #00b894"/>
    </g>
    <g id="patch_28">
-    <path d="M 598.830625 104.644623 
-L 655.17218 104.644623 
-L 655.17218 92.745403 
-L 598.830625 92.745403 
-z
-" clip-path="url(#p4c635774ad)" style="fill: #f47230"/>
-   </g>
-   <g id="patch_29">
-    <path d="M 598.830625 86.33813 
-L 693.279248 86.33813 
-L 693.279248 74.438909 
-L 598.830625 74.438909 
-z
-" clip-path="url(#p4c635774ad)" style="fill: #00b894"/>
-   </g>
-   <g id="patch_30">
-    <path d="M 598.830625 202.264 
-L 598.830625 68.352 
-" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_31">
-    <path d="M 598.830625 202.264 
-L 710.28 202.264 
+    <path d="M 625.40975 205.764 
+L 740.359125 205.764 
 " style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_51">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="628.484355" y="192.467481" transform="rotate(-0 628.484355 192.467481)">7.3</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="655.994737" y="196.324887" transform="rotate(-0 655.994737 196.324887)">7.3</text>
    </g>
    <g id="text_52">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="632.431251" y="174.160987" transform="rotate(-0 632.431251 174.160987)">8.3</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="660.065583" y="177.539925" transform="rotate(-0 660.065583 177.539925)">8.3</text>
    </g>
    <g id="text_53">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="633.8188" y="155.854494" transform="rotate(-0 633.8188 155.854494)">8.7</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="661.496707" y="158.754962" transform="rotate(-0 661.496707 158.754962)">8.7</text>
    </g>
    <g id="text_54">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="636.348247" y="137.548" transform="rotate(-0 636.348247 137.548)">9.3</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="664.10559" y="139.97" transform="rotate(-0 664.10559 139.97)">9.3</text>
    </g>
    <g id="text_55">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="648.322397" y="119.241506" transform="rotate(-0 648.322397 119.241506)">12.4</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="676.455781" y="121.185038" transform="rotate(-0 676.455781 121.185038)">12.4</text>
    </g>
    <g id="text_56">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="657.061152" y="100.935013" transform="rotate(-0 657.061152 100.935013)">14.7</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="685.468971" y="102.400075" transform="rotate(-0 685.468971 102.400075)">14.7</text>
    </g>
    <g id="text_57">
-    <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="695.16822" y="82.628519" transform="rotate(-0 695.16822 82.628519)">24.7</text>
+    <text style="font-size: 10.4px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="724.772769" y="83.615113" transform="rotate(-0 724.772769 83.615113)">24.7</text>
    </g>
    <g id="text_58">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="598.830625" y="62.352" transform="rotate(-0 598.830625 62.352)">Quality-of-life crime</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="625.40975" y="62.352" transform="rotate(-0 625.40975 62.352)">Quality-of-life crime</text>
    </g>
   </g>
   <g id="text_59">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="7.2" y="16.56" transform="rotate(-0 7.2 16.56)">Crime rates per 1,000 residents in 2025: Lower West Side, peer community areas and Chicago</text>
+   <text style="font-weight: 700; font-size: 15.6px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="37.279125" y="19.368" transform="rotate(-0 37.279125 19.368)">Crime rates per 1,000 residents in 2025: Lower West Side, peer community areas and Chicago</text>
   </g>
   <g id="text_60">
-   <text style="font-size: 6.5px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="7.2" y="248.122" transform="rotate(-0 7.2 248.122)">Source: City of Chicago, Crimes 2001–present (ijzp-q8t2); U.S. Census Bureau (2010 SF1, 2020 PL). Analysis: Pilsen QoL Plan update, public safety module.</text>
+   <text style="font-size: 8.45px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="37.279125" y="247.693" transform="rotate(-0 37.279125 247.693)">Source: City of Chicago, Crimes 2001–present (ijzp-q8t2); U.S. Census Bureau (2010 SF1, 2020 PL). Analysis: Pilsen QoL Plan update, public safety module.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p5490d6c388">
-   <rect x="125.310625" y="68.352" width="111.449375" height="133.912"/>
+  <clipPath id="pf0953da850">
+   <rect x="151.88975" y="68.352" width="114.949375" height="137.412"/>
   </clipPath>
-  <clipPath id="p368679ac64">
-   <rect x="362.070625" y="68.352" width="111.449375" height="133.912"/>
+  <clipPath id="p2432e50c14">
+   <rect x="388.64975" y="68.352" width="114.949375" height="137.412"/>
   </clipPath>
-  <clipPath id="p4c635774ad">
-   <rect x="598.830625" y="68.352" width="111.449375" height="133.912"/>
+  <clipPath id="pce76126951">
+   <rect x="625.40975" y="68.352" width="114.949375" height="137.412"/>
   </clipPath>
  </defs>
 </svg>

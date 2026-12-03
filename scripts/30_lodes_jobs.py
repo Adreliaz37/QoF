@@ -418,6 +418,7 @@ INK, INK2, GRID, MUTED = "#191919", "#666666", "#e6e6e6", "#b8b8b8"
 from matplotlib import font_manager as _fm
 for _f in (Path(__file__).resolve().parents[1] / "report/fonts").glob("*.ttf"):
     _fm.fontManager.addfont(str(_f))
+import sys as _sys; _sys.path.insert(0, str(Path(__file__).resolve().parent)); import viz_style  # noqa: E401  (text scaling at save)
 plt.rcParams.update({"font.family": "IBM Plex Sans", "font.size": 9, "axes.edgecolor": MUTED,
                      "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2,
                      "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True,

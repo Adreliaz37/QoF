@@ -50,3 +50,21 @@ def save(fig, name, src):
     for ext in ("svg", "png"):
         fig.savefig(FIG / f"{name}.{ext}", dpi=220, bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
+
+# ---- print legibility: every figure is placed at ~5-7 in wide in the report, often scaled down.
+# Scale all text by TEXT_SCALE once, right before saving (applies to every script that imports this module).
+import matplotlib.figure as _mf
+from matplotlib.text import Text as _Text
+TEXT_SCALE = 1.3
+_orig_savefig = _mf.Figure.savefig
+
+
+def _savefig_scaled(self, *a, **k):
+    if not getattr(self, "_qof_scaled", False):
+        for t in self.findobj(_Text):
+            t.set_fontsize(t.get_fontsize() * TEXT_SCALE)
+        self._qof_scaled = True
+    return _orig_savefig(self, *a, **k)
+
+
+_mf.Figure.savefig = _savefig_scaled

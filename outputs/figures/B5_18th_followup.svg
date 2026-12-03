@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="462.24pt" height="160.492pt" viewBox="0 0 462.24 160.492" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="494.164375pt" height="164.722pt" viewBox="0 0 494.164375 164.722" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-02T22:48:24.146977</dc:date>
+    <dc:date>2026-12-03T04:47:20.612056</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,88 +21,88 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 160.492 
-L 462.24 160.492 
-L 462.24 0 
+   <path d="M 0 164.722 
+L 494.164375 164.722 
+L 494.164375 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 67.32 85.177 
-L 177.237588 85.177 
-L 177.237588 41.287 
-L 67.32 41.287 
+    <path d="M 67.32 87.517 
+L 177.237588 87.517 
+L 177.237588 43.627 
+L 67.32 43.627 
 z
-" clip-path="url(#p3caf48138e)" style="fill: #257de0; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p201777165d)" style="fill: #257de0; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 177.237588 85.177 
-L 204.716985 85.177 
-L 204.716985 41.287 
-L 177.237588 41.287 
+    <path d="M 177.237588 87.517 
+L 204.716985 87.517 
+L 204.716985 43.627 
+L 177.237588 43.627 
 z
-" clip-path="url(#p3caf48138e)" style="fill: #00b894; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p201777165d)" style="fill: #00b894; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 204.716985 85.177 
-L 330.337085 85.177 
-L 330.337085 41.287 
-L 204.716985 41.287 
+    <path d="M 204.716985 87.517 
+L 330.337085 87.517 
+L 330.337085 43.627 
+L 204.716985 43.627 
 z
-" clip-path="url(#p3caf48138e)" style="fill: #f47230; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p201777165d)" style="fill: #f47230; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 330.337085 85.177 
-L 457.92 85.177 
-L 457.92 41.287 
-L 330.337085 41.287 
+    <path d="M 330.337085 87.517 
+L 457.92 87.517 
+L 457.92 43.627 
+L 330.337085 43.627 
 z
-" clip-path="url(#p3caf48138e)" style="fill: #b5b5b5; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p201777165d)" style="fill: #b5b5b5; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 600; font-size: 8.5px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="122.278794" y="65.612" transform="rotate(-0 122.278794 65.612)">56</text>
+    <text style="font-weight: 600; font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="122.278794" y="68.666" transform="rotate(-0 122.278794 68.666)">56</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(106.129419 106.7956)">Still open,</text>
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(99.770356 116.1556)">same address</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(101.284606 111.1444)">Still open,</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(93.017825 123.3124)">same address</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 600; font-size: 8.5px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="190.977286" y="65.612" transform="rotate(-0 190.977286 65.612)">14</text>
+    <text style="font-weight: 600; font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="190.977286" y="68.666" transform="rotate(-0 190.977286 68.666)">14</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(179.280099 106.7956)">Moved,</text>
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(170.666536 116.1556)">still in Pilsen</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(175.770943 111.1444)">Moved,</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(164.573311 123.3124)">still in Pilsen</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 600; font-size: 8.5px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="267.527035" y="65.612" transform="rotate(-0 267.527035 65.612)">64</text>
+    <text style="font-weight: 600; font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="267.527035" y="68.666" transform="rotate(-0 267.527035 68.666)">64</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(254.250348 106.7956)">Closed /</text>
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(244.44991 116.1556)">license lapsed</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(250.267341 111.1444)">Closed /</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(237.526773 123.3124)">license lapsed</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 600; font-size: 8.5px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #191919" x="394.128543" y="65.612" transform="rotate(-0 394.128543 65.612)">65</text>
+    <text style="font-weight: 600; font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #191919" x="394.128543" y="68.666" transform="rotate(-0 394.128543 68.666)">65</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(370.677918 106.7956)">No city license</text>
-    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(381.755793 116.1556)">to trace</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(363.64273 111.1444)">No city license</text>
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; fill: #191919" transform="translate(378.043968 123.3124)">to trace</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 7.5px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="67.32" y="24.88996" transform="rotate(-0 67.32 24.88996)">Plan Appendix B (GCI walking survey) matched to 2026 city licenses by address and name</text>
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="67.32" y="26.73496" transform="rotate(-0 67.32 26.73496)">Plan Appendix B (GCI walking survey) matched to 2026 city licenses by address and name</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 600; font-size: 10px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="67.32" y="12.12" transform="rotate(-0 67.32 12.12)">The 199 businesses inventoried on 18th Street in 2016, ten years later</text>
+    <text style="font-weight: 600; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="67.32" y="14.46" transform="rotate(-0 67.32 14.46)">The 199 businesses inventoried on 18th Street in 2016, ten years later</text>
    </g>
   </g>
   <g id="text_11">
-   <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="4.32" y="154.786" transform="rotate(-0 4.32 154.786)">Sources: 2017 Pilsen QoL Plan, Appendix B (pp. 95–98); City of Chicago Business Licenses. Analysis: Pilsen QoL 2026 Update.</text>
+   <text style="font-size: 8.19px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="4.32" y="158.6002" transform="rotate(-0 4.32 158.6002)">Sources: 2017 Pilsen QoL Plan, Appendix B (pp. 95–98); City of Chicago Business Licenses. Analysis: Pilsen QoL 2026 Update.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p3caf48138e">
-   <rect x="67.32" y="28.12" width="390.6" height="105.336"/>
+  <clipPath id="p201777165d">
+   <rect x="67.32" y="30.46" width="390.6" height="105.336"/>
   </clipPath>
  </defs>
 </svg>
