@@ -1,0 +1,22 @@
+geo,class_group,stock_2025,built_2017_or_later,built_2010_2016,share_2017_or_later,note
+Lower West Side (Pilsen),Single-family,997,14,31,0.014042126379137413,
+Lower West Side (Pilsen),2-6 flat,3433,59,3,0.017186134576172445,
+South Lawndale (Little Village),Single-family,2858,2,1,0.0006997900629811056,
+South Lawndale (Little Village),2-6 flat,5626,9,2,0.0015997156061144685,
+Near West Side,Single-family,795,68,29,0.08553459119496855,
+Near West Side,2-6 flat,1413,57,25,0.040339702760084924,
+Bridgeport,Single-family,3442,185,245,0.05374782103428239,
+Bridgeport,2-6 flat,3008,15,4,0.004986702127659575,
+McKinley Park,Single-family,1630,71,80,0.043558282208588955,
+McKinley Park,2-6 flat,1380,2,1,0.0014492753623188406,
+Brighton Park,Single-family,3043,70,23,0.023003614853762733,
+Brighton Park,2-6 flat,3908,1,2,0.00025588536335721597,
+City of Chicago,Single-family,289864,3329,3189,0.011484696271354842,
+City of Chicago,2-6 flat,129901,812,230,0.006250914157704714,
+Lower West Side (Pilsen),Condominium units,598,177,48,0.2959866220735786,48 condo buildings (PIN10) built 2017+
+South Lawndale (Little Village),Condominium units,32,0,0,0.0,0 condo buildings (PIN10) built 2017+
+Near West Side,Condominium units,14018,1007,210,0.07183621058638893,43 condo buildings (PIN10) built 2017+
+Bridgeport,Condominium units,582,14,30,0.024054982817869417,4 condo buildings (PIN10) built 2017+
+McKinley Park,Condominium units,159,83,0,0.5220125786163522,6 condo buildings (PIN10) built 2017+
+Brighton Park,Condominium units,36,0,0,0.0,0 condo buildings (PIN10) built 2017+
+City of Chicago,Condominium units,218828,7512,4237,0.03432833092657247,1152 condo buildings (PIN10) built 2017+

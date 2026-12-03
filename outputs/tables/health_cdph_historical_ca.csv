@@ -1,0 +1,7 @@
+geo,community_area,community_area_name,birth_rate,general_fertility_rate,low_birth_weight,prenatal_care_beginning_in_first_trimester,preterm_births,teen_birth_rate,assault_homicide,breast_cancer_in_females,cancer_all_sites,colorectal_cancer,diabetes_related,firearm_related,infant_mortality_rate,lung_cancer,prostate_cancer_in_males,stroke_cerebrovascular_disease,childhood_blood_lead_level_screening,childhood_lead_poisoning,gonorrhea_in_females,gonorrhea_in_males,tuberculosis,below_poverty_level,crowded_housing,dependency,no_high_school_diploma,per_capita_income,unemployment
+Near West Side,28,Near West Side,18.2,55.6,9,77.6,10.5,36.7,12.7,33.4,202,19.2,62.3,9.3,9.1,66.2,33.6,43.5,396.7,0.5,629.2,466.5,14.1,21.6,3.8,22.9,11.2,41488,10.7
+South Lawndale (Little Village),30,South Lawndale,19.5,94.9,7.6,85.1,9.6,77.5,11.1,13.2,127.4,9.2,65,8.6,5.9,15.9,32.7,37.3,605.9,0.8,289.5,106.8,7.9,28.1,17.6,33.1,58.7,10697,11.5
+Lower West Side (Pilsen),31,Lower West Side,16.5,68.2,4.5,80.8,8.8,49,11.7,27.2,141.3,11.9,61.9,11.7,5.4,27.8,14.3,39.2,589,0.8,92.3,78.7,11.4,27.2,10.4,35.2,44.3,15467,13
+Brighton Park,58,Brighton Park,20.6,90.6,7.2,82.7,8.3,58.1,11.1,26.8,139.1,12.8,69.7,10.6,5.9,27.7,15.1,38.3,580.4,0.9,97.2,52.7,11.5,23,13.2,39.8,48.2,13138,11.2
+McKinley Park,59,McKinley Park,16.7,73.9,7.3,80.5,9.9,47.9,5.1,32.7,148.4,14.2,61.4,6.5,7.3,38.3,0,51.7,529.6,0.8,141.4,.,11.5,16.1,6.9,33.7,31.8,17577,11.9
+Bridgeport,60,Bridgeport,11.7,51.7,8,80.3,11.4,28.4,4.9,16.5,168.9,16.1,49.8,4.5,8,54.4,15.8,40.1,384.9,0.7,110.8,65,9.9,17.3,4.8,32.3,25.6,24969,11.2

@@ -1,0 +1,16 @@
+cause_of_death,deaths_2004_2008,average_adjusted_rate_2004_2008,adjusted_rate_lower_ci,adjusted_rate_upper_ci,adjusted_rate_rank,warning
+Cancer (all sites),153.0,138.4,116.7,162,72,
+Coronary heart disease,119.0,117.6,97,140.1,65,
+"Injury, unintentional",54.0,32.8,24.2,42.7,27,
+Stroke (cerebrovascular disease),38.0,37.3,26.1,50.4,51,
+Lung cancer,26.0,25.7,16.7,36.7,75,
+Diabetes-related,26.0,23.4,15.1,33.5,51,
+Firearm-related,25.0,11.6,7.4,16.7,32,
+Assault (homicide),24.0,10.9,6.9,15.8,39,
+Liver disease and cirrhosis,20.0,15.7,9.3,23.7,10,
+Breast cancer in females,16.0,25.7,14.6,39.9,33,"Rate, confidence interval, and YPLL estimates are unreliable due to the very low number of reported deaths due to this cause during this period"
+"Kidney disease (nephritis, nephrotic syndrome and nephrosis)",14.0,14.3,7.7,22.8,66,"Rate, confidence interval, and YPLL estimates are unreliable due to the very low number of reported deaths due to this cause during this period"
+Colorectal cancer,12.0,11.8,6,19.4,71,"Rate, confidence interval, and YPLL estimates are unreliable due to the very low number of reported deaths due to this cause during this period"
+Suicide (intentional self-harm),9.0,5,2.1,8.9,49,"Rate, confidence interval, and YPLL estimates are unreliable due to the very low number of reported deaths due to this cause during this period"
+Prostate cancer in males,6.0,14.5,5.1,28.8,72,"Rate, confidence interval, and YPLL estimates are unreliable due to the very low number of reported deaths due to this cause during this period"
+Alzheimers disease,5.0,5.1,1.6,10.6,77,"Rate, confidence interval, and YPLL estimates are unreliable due to the very low number of reported deaths due to this cause during this period"

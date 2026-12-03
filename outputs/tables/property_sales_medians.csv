@@ -1,0 +1,953 @@
+geo,year,class_group,filter,n_sales,median_nominal,ci_lo_nominal,ci_hi_nominal,median_2024usd,ci_lo_2024usd,ci_hi_2024usd,suppressed_n_lt_20,cpi_note,partial_year
+Lower West Side (Pilsen),2010,Single-family,arms_length,24,154500.0,76000.0,185000.0,222259.19259272848,109331.3827640606,266135.60278093704,False,,False
+Lower West Side (Pilsen),2010,Single-family,arms_length_excl_distressed,19,,,,,,,True,,False
+Lower West Side (Pilsen),2010,2-6 flat,arms_length,54,145000.0,122500.0,166500.0,208592.76974722088,176224.92616575558,239522.0425028433,False,,False
+Lower West Side (Pilsen),2010,2-6 flat,arms_length_excl_distressed,44,154000.0,132500.0,175000.0,221539.90717980702,201399.91561800637,251749.894522508,False,,False
+Lower West Side (Pilsen),2010,Condominium,arms_length,14,,,,,,,True,,False
+Lower West Side (Pilsen),2010,Condominium,arms_length_excl_distressed,11,,,,,,,True,,False
+Lower West Side (Pilsen),2010,All (SF + 2-6 flat + condo),arms_length,92,152750.0,130731.25,170000.0,219741.6936475034,190520.72374756946,244557.04039329346,False,,False
+Lower West Side (Pilsen),2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,74,164250.0,143000.0,186006.24999999997,236285.25814469677,205715.62809553507,269012.74443262286,False,,False
+Lower West Side (Pilsen),2011,Single-family,arms_length,21,105000.0,56000.0,135000.0,146427.89823018687,78094.87905609966,188264.4405816688,False,,False
+Lower West Side (Pilsen),2011,Single-family,arms_length_excl_distressed,17,,,,,,,True,,False
+Lower West Side (Pilsen),2011,2-6 flat,arms_length,65,100000.0,84000.0,130000.0,139455.14117160655,117142.31858414949,181291.6835230885,False,,False
+Lower West Side (Pilsen),2011,2-6 flat,arms_length_excl_distressed,55,115000.0,90000.0,145000.0,160373.4123473475,125509.6270544459,202209.95469882948,False,,False
+Lower West Side (Pilsen),2011,Condominium,arms_length,13,,,,,,,True,,False
+Lower West Side (Pilsen),2011,Condominium,arms_length_excl_distressed,11,,,,,,,True,,False
+Lower West Side (Pilsen),2011,All (SF + 2-6 flat + condo),arms_length,99,105000.0,94000.0,133000.0,146427.89823018687,125509.6270544459,185475.33775823668,False,,False
+Lower West Side (Pilsen),2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,83,125000.0,96500.0,149000.0,174318.92646450817,133179.65981888425,207788.16034569373,False,,False
+Lower West Side (Pilsen),2012,Single-family,arms_length,24,106000.0,69925.0,125000.0,144825.3612899292,95639.38953108531,170784.62416265233,False,,False
+Lower West Side (Pilsen),2012,Single-family,arms_length_excl_distressed,20,110000.0,71000.0,131500.0,150290.46926313406,97005.66652438653,179665.42461911024,False,,False
+Lower West Side (Pilsen),2012,2-6 flat,arms_length,73,135000.0,105000.0,141500.0,184447.39409566452,143459.084296628,193328.19455212244,False,,False
+Lower West Side (Pilsen),2012,2-6 flat,arms_length_excl_distressed,48,145750.0,135000.0,166537.4999999998,199134.87177365262,184379.08024599947,225435.7038947011,False,,False
+Lower West Side (Pilsen),2012,Condominium,arms_length,25,150000.0,100000.0,190000.0,204941.54899518282,136627.6993301219,266424.0136937377,False,,False
+Lower West Side (Pilsen),2012,Condominium,arms_length_excl_distressed,18,,,,,,,True,,False
+Lower West Side (Pilsen),2012,All (SF + 2-6 flat + condo),arms_length,122,125000.0,105000.0,138000.0,170784.62416265233,142092.8073033268,188546.2250755682,False,,False
+Lower West Side (Pilsen),2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,86,140500.0,132500.0,162500.0,191961.9175588212,181031.70161241147,222020.01141144804,False,,False
+Lower West Side (Pilsen),2013,Single-family,arms_length,19,,,,,,,True,,False
+Lower West Side (Pilsen),2013,Single-family,arms_length_excl_distressed,16,,,,,,,True,,False
+Lower West Side (Pilsen),2013,2-6 flat,arms_length,108,150000.0,135000.0,169000.0,201982.98398416876,181784.68558575187,227904.1335954704,False,,False
+Lower West Side (Pilsen),2013,2-6 flat,arms_length_excl_distressed,85,163700.0,145000.0,180000.0,220430.76318805618,195250.21785136312,242379.58078100253,False,,False
+Lower West Side (Pilsen),2013,Condominium,arms_length,33,179000.0,135000.0,219000.0,241033.02755444142,188517.4517185575,294895.1566168864,False,,False
+Lower West Side (Pilsen),2013,Condominium,arms_length_excl_distressed,28,188500.0,137500.0,229500.0,253825.28320677212,188517.4517185575,307327.2092811117,False,,False
+Lower West Side (Pilsen),2013,All (SF + 2-6 flat + condo),arms_length,160,150000.0,135000.0,168250.0,201982.98398416876,181784.68558575187,226229.358019935,False,,False
+Lower West Side (Pilsen),2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,129,163700.0,145000.0,179000.0,220430.76318805618,195250.21785136312,241033.02755444142,False,,False
+Lower West Side (Pilsen),2014,Single-family,arms_length,32,122000.0,96850.5,159000.0,161657.11171938363,128332.55818506691,208034.15196674777,False,,False
+Lower West Side (Pilsen),2014,Single-family,arms_length_excl_distressed,26,145175.0,100000.0,180000.0,192365.3376546026,132505.82927818332,252423.6047749392,False,,False
+Lower West Side (Pilsen),2014,2-6 flat,arms_length,127,220000.0,189000.0,260000.0,291512.8244120033,238510.49270072996,344515.15612327657,False,,False
+Lower West Side (Pilsen),2014,2-6 flat,arms_length_excl_distressed,106,242500.0,215000.0,284500.0,321326.63599959447,284887.53294809407,376979.0842964315,False,,False
+Lower West Side (Pilsen),2014,Condominium,arms_length,26,242500.0,172000.0,264000.0,321326.63599959447,219959.67660178427,349815.38929440395,False,,False
+Lower West Side (Pilsen),2014,Condominium,arms_length_excl_distressed,22,252000.0,215000.0,277200.0,333914.6897810219,284887.53294809407,364523.5363442823,False,,False
+Lower West Side (Pilsen),2014,All (SF + 2-6 flat + condo),arms_length,185,210000.0,175000.0,230000.0,278262.241484185,235564.88811587592,308076.0530717762,False,,False
+Lower West Side (Pilsen),2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,154,227750.0,206500.0,255000.0,301782.02618106245,269616.2361237835,337889.8646593674,False,,False
+Lower West Side (Pilsen),2015,Single-family,arms_length,29,170000.0,107000.0,200000.0,224992.84861423442,141613.14589248874,264697.4689579229,False,,False
+Lower West Side (Pilsen),2015,Single-family,arms_length_excl_distressed,28,175000.0,116000.0,201900.0,231610.28533818253,153524.53199559526,266939.45651999646,False,,False
+Lower West Side (Pilsen),2015,2-6 flat,arms_length,109,200000.0,175000.0,250000.0,264697.4689579229,231610.28533818253,330871.83619740355,False,,False
+Lower West Side (Pilsen),2015,2-6 flat,arms_length_excl_distressed,108,200000.0,175000.0,250000.0,264697.4689579229,231610.28533818253,330871.83619740355,False,,False
+Lower West Side (Pilsen),2015,Condominium,arms_length,18,,,,,,,True,,False
+Lower West Side (Pilsen),2015,Condominium,arms_length_excl_distressed,18,,,,,,,True,,False
+Lower West Side (Pilsen),2015,All (SF + 2-6 flat + condo),arms_length,156,200000.0,180000.0,230000.0,264697.4689579229,238227.7220621306,303409.4737930191,False,,False
+Lower West Side (Pilsen),2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,154,200000.0,180000.0,230000.0,264697.4689579229,238227.7220621306,303409.4737930191,False,,False
+Lower West Side (Pilsen),2016,Single-family,arms_length,27,170000.0,155000.0,249000.0,222189.89446141155,202584.90377363993,325442.8454170087,False,,False
+Lower West Side (Pilsen),2016,Single-family,arms_length_excl_distressed,22,175000.0,160000.0,254500.0,228724.89135733544,209119.9006695638,332631.34200252494,False,,False
+Lower West Side (Pilsen),2016,2-6 flat,arms_length,131,300000.0,257000.0,325000.0,392099.81375543214,335898.84045048687,424774.79823505145,False,,False
+Lower West Side (Pilsen),2016,2-6 flat,arms_length_excl_distressed,121,300000.0,281500.0,332500.0,392099.81375543214,352889.8323798889,434693.2897738393,False,,False
+Lower West Side (Pilsen),2016,Condominium,arms_length,26,236250.0,217481.25,260000.0,308778.60333240277,283292.1154382997,339819.8385880412,False,,False
+Lower West Side (Pilsen),2016,Condominium,arms_length_excl_distressed,24,236250.0,220000.0,260000.0,308778.60333240277,284272.3649726883,339819.8385880412,False,,False
+Lower West Side (Pilsen),2016,All (SF + 2-6 flat + condo),arms_length,184,258500.0,225250.0,279250.0,337859.33951926406,297015.60891973984,367266.82555092144,False,,False
+Lower West Side (Pilsen),2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,167,260000.0,247500.0,290000.0,339819.8385880412,323482.3463482315,379029.81996358436,False,,False
+Lower West Side (Pilsen),2017,Single-family,arms_length,44,225000.0,162000.0,325000.0,287940.7025130548,206677.43758159268,415914.3480744125,False,,False
+Lower West Side (Pilsen),2017,Single-family,arms_length_excl_distressed,38,255000.0,171237.5,380050.0,326332.7961814621,218514.9997960183,486363.83995593997,False,,False
+Lower West Side (Pilsen),2017,2-6 flat,arms_length,139,355000.0,324900.0,400000.0,454306.4417428199,409515.66579634463,511894.58224543085,False,,False
+Lower West Side (Pilsen),2017,2-6 flat,arms_length_excl_distressed,127,370000.0,339000.0,420000.0,473502.48857702356,433830.65845300263,537489.3113577024,False,,False
+Lower West Side (Pilsen),2017,Condominium,arms_length,38,235000.0,220000.0,283300.0,300738.0670691906,281542.02023498697,360373.7859007833,False,,False
+Lower West Side (Pilsen),2017,Condominium,arms_length_excl_distressed,36,235000.0,220000.0,285000.0,300738.0670691906,281542.02023498697,364724.8898498694,False,,False
+Lower West Side (Pilsen),2017,All (SF + 2-6 flat + condo),arms_length,221,300000.0,272840.0,339900.0,383920.9366840731,349163.29454960837,433859.4525232538,False,,False
+Lower West Side (Pilsen),2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,201,325000.0,289000.0,355000.0,415914.3480744125,369715.8620267624,460769.1108436681,False,,False
+Lower West Side (Pilsen),2018,Single-family,arms_length,36,287450.0,210000.0,364000.0,359089.56361232465,262337.1311831212,454717.69405074336,False,,False
+Lower West Side (Pilsen),2018,Single-family,arms_length_excl_distressed,33,299900.0,210000.0,364000.0,374642.40781818115,262337.1311831212,455966.9184849487,False,,False
+Lower West Side (Pilsen),2018,2-6 flat,arms_length,125,375000.0,340000.0,415000.0,468459.1628270021,412244.0632877618,518428.14019521564,False,,False
+Lower West Side (Pilsen),2018,2-6 flat,arms_length_excl_distressed,117,390000.0,350000.0,428500.0,487197.5293400822,437228.5519718686,535292.6700569877,False,,False
+Lower West Side (Pilsen),2018,Condominium,arms_length,27,305000.0,256000.0,362500.0,381013.4524326283,319801.45515656675,452843.85739943536,False,,False
+Lower West Side (Pilsen),2018,Condominium,arms_length_excl_distressed,25,305000.0,259900.0,362500.0,381013.4524326283,339789.04610385216,468459.1628270021,False,,False
+Lower West Side (Pilsen),2018,All (SF + 2-6 flat + condo),arms_length,188,341500.0,305000.0,375000.0,426610.1442811232,381013.4524326283,468459.1628270021,False,,False
+Lower West Side (Pilsen),2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,175,350000.0,324900.0,384500.0,437228.5519718686,405873.0186733146,480326.7949519528,False,,False
+Lower West Side (Pilsen),2019,Single-family,arms_length,31,325000.0,255000.0,395000.0,398772.2808293925,312882.86649690795,484661.6951618771,False,,False
+Lower West Side (Pilsen),2019,Single-family,arms_length_excl_distressed,29,325000.0,259600.0,415000.0,398772.2808293925,318527.0280101855,509201.52782830124,False,,False
+Lower West Side (Pilsen),2019,2-6 flat,arms_length,126,415500.0,357000.0,475000.0,509815.0236449619,441716.98799563484,582821.0258275736,False,,False
+Lower West Side (Pilsen),2019,2-6 flat,arms_length_excl_distressed,119,420000.0,368000.0,495000.0,515336.48599490727,441716.98799563484,607360.8584939978,False,,False
+Lower West Side (Pilsen),2019,Condominium,arms_length,33,308000.0,263320.0,357000.0,377913.423062932,320244.8162968352,447238.45034558023,False,,False
+Lower West Side (Pilsen),2019,Condominium,arms_length_excl_distressed,33,308000.0,263320.0,364500.0,377913.423062932,323091.43688614044,438036.0130956712,False,,False
+Lower West Side (Pilsen),2019,All (SF + 2-6 flat + condo),arms_length,190,363500.0,325000.0,390512.49999999994,446011.4587122591,398772.2808293925,482821.2077118953,False,,False
+Lower West Side (Pilsen),2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,181,370000.0,329000.0,395000.0,453986.9043288469,403557.5481993452,490796.6533284831,False,,False
+Lower West Side (Pilsen),2020,Single-family,arms_length,30,311250.0,227500.0,372450.0,377247.1079281793,275738.8499716009,451423.88866779243,False,,False
+Lower West Side (Pilsen),2020,Single-family,arms_length_excl_distressed,29,317500.0,230000.0,375000.0,384822.35105926724,278768.9472240361,454514.5878652763,False,,False
+Lower West Side (Pilsen),2020,2-6 flat,arms_length,88,447500.0,425000.0,525000.0,542387.4081858963,515116.5329139798,642321.5306198347,False,,False
+Lower West Side (Pilsen),2020,2-6 flat,arms_length_excl_distressed,84,454500.0,425000.0,544950.0,550871.6804927147,515116.5329139798,660500.5990858194,False,,False
+Lower West Side (Pilsen),2020,Condominium,arms_length,41,325000.0,299000.0,368000.0,393912.64281657274,362399.6313912469,446030.3155584578,False,,False
+Lower West Side (Pilsen),2020,Condominium,arms_length_excl_distressed,40,320000.0,296000.0,359500.0,387852.4483117024,358763.5146883247,431364.64485667157,False,,False
+Lower West Side (Pilsen),2020,All (SF + 2-6 flat + condo),arms_length,159,400000.0,351000.0,425000.0,484815.56038962805,424213.61534092453,515116.5329139798,False,,False
+Lower West Side (Pilsen),2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,153,410000.0,367000.0,431000.0,496935.9493993687,444818.2766574837,525418.8635722593,False,,False
+Lower West Side (Pilsen),2021,Single-family,arms_length,30,377500.0,334500.0,545187.499999999,437013.68232645676,387234.64036609215,630920.4155441561,False,,False
+Lower West Side (Pilsen),2021,Single-family,arms_length_excl_distressed,28,410000.0,334500.0,565062.4999999997,474637.3768313835,387234.64036609215,700379.543860944,False,,False
+Lower West Side (Pilsen),2021,2-6 flat,arms_length,118,488750.0,459000.0,515000.0,565802.4827471676,529047.0273462005,593296.7210392293,False,,False
+Lower West Side (Pilsen),2021,2-6 flat,arms_length_excl_distressed,115,490000.0,459000.0,515000.0,567249.5479204339,531362.3316234269,596190.8513857622,False,,False
+Lower West Side (Pilsen),2021,Condominium,arms_length,60,385000.0,348974.5125,455000.0,445696.07336605527,404020.01754991326,526731.7230689743,False,,False
+Lower West Side (Pilsen),2021,Condominium,arms_length_excl_distressed,59,390000.0,349999.0,455000.0,451484.33405912097,405177.09086245706,526731.7230689743,False,,False
+Lower West Side (Pilsen),2021,All (SF + 2-6 flat + condo),arms_length,208,455000.0,422000.0,482500.0,526731.7230689743,492002.1589105805,555969.6748948222,False,,False
+Lower West Side (Pilsen),2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,202,459000.0,432000.0,487750.0,531362.3316234269,496343.3544303797,564355.4175739011,False,,False
+Lower West Side (Pilsen),2022,Single-family,arms_length,27,360000.0,260000.0,505000.0,385874.2888383934,278686.9863832841,541295.8773983018,False,,False
+Lower West Side (Pilsen),2022,Single-family,arms_length_excl_distressed,27,360000.0,260000.0,505000.0,385874.2888383934,278686.9863832841,541295.8773983018,False,,False
+Lower West Side (Pilsen),2022,2-6 flat,arms_length,109,535000.0,475000.0,595000.0,573452.0681348346,509139.686661769,637764.4496079001,False,,False
+Lower West Side (Pilsen),2022,2-6 flat,arms_length_excl_distressed,107,535000.0,475000.0,601550.0,573452.0681348346,509139.686661769,643123.8147306556,False,,False
+Lower West Side (Pilsen),2022,Condominium,arms_length,25,350000.0,310000.0,403500.0,375155.5585928825,332280.63761083875,432500.765406366,False,,False
+Lower West Side (Pilsen),2022,Condominium,arms_length_excl_distressed,25,350000.0,310000.0,412000.0,375155.5585928825,332280.63761083875,441611.6861150502,False,,False
+Lower West Side (Pilsen),2022,All (SF + 2-6 flat + condo),arms_length,161,466000.0,400000.0,510000.0,499492.8294408092,429285.14633271267,555230.226717466,False,,False
+Lower West Side (Pilsen),2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,159,466000.0,400500.0,510000.0,499492.8294408092,429285.14633271267,546655.2425210573,False,,False
+Lower West Side (Pilsen),2023,Single-family,arms_length,24,305000.0,265000.0,378000.0,313995.7893285899,272816.0136789388,389148.8798892033,False,,False
+Lower West Side (Pilsen),2023,Single-family,arms_length_excl_distressed,24,305000.0,265000.0,378000.0,313995.7893285899,272816.0136789388,389148.8798892033,False,,False
+Lower West Side (Pilsen),2023,2-6 flat,arms_length,91,450000.0,424730.0,500000.0,463272.47605857527,437329.21739929507,514747.1956206392,False,,False
+Lower West Side (Pilsen),2023,2-6 flat,arms_length_excl_distressed,86,459500.0,425000.0,500000.0,473052.6727753674,437535.11627754336,522468.40355494875,False,,False
+Lower West Side (Pilsen),2023,Condominium,arms_length,24,386950.0,335000.0,510000.0,398362.8546908127,347454.3570439315,532763.3474673616,False,,False
+Lower West Side (Pilsen),2023,Condominium,arms_length_excl_distressed,24,386950.0,335000.0,510000.0,398362.8546908127,344880.62106582825,525042.139533052,False,,False
+Lower West Side (Pilsen),2023,All (SF + 2-6 flat + condo),arms_length,139,425000.0,390000.0,460000.0,437535.11627754336,401502.8125840986,478714.89192719443,False,,False
+Lower West Side (Pilsen),2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,134,426000.0,397425.0,465000.0,438564.61066878465,405878.1637468741,478714.89192719443,False,,False
+Lower West Side (Pilsen),2024,Single-family,arms_length,15,,,,,,,True,,False
+Lower West Side (Pilsen),2024,Single-family,arms_length_excl_distressed,14,,,,,,,True,,False
+Lower West Side (Pilsen),2024,2-6 flat,arms_length,89,550000.0,467000.0,600000.0,550000.0,466999.99999999994,600000.0,False,,False
+Lower West Side (Pilsen),2024,2-6 flat,arms_length_excl_distressed,87,565000.0,492500.0,600000.0,565000.0,492499.99999999994,600000.0,False,,False
+Lower West Side (Pilsen),2024,Condominium,arms_length,28,400000.0,313125.0,449012.49999999994,400000.0,322250.0,461999.99999999994,False,,False
+Lower West Side (Pilsen),2024,Condominium,arms_length_excl_distressed,27,400000.0,326750.0,475000.0,400000.0,326750.0,474999.99999999994,False,,False
+Lower West Side (Pilsen),2024,All (SF + 2-6 flat + condo),arms_length,132,471000.0,420000.0,522500.0,470999.99999999994,413750.0,522499.99999999994,False,,False
+Lower West Side (Pilsen),2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,128,479000.0,420000.0,523750.0,478999.99999999994,420000.0,525000.0,False,,False
+Lower West Side (Pilsen),2025,Single-family,arms_length,29,500000.0,300000.0,550000.0,499999.99999999994,300000.0,550000.0,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,Single-family,arms_length_excl_distressed,29,500000.0,300000.0,550000.0,499999.99999999994,300000.0,550000.0,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,2-6 flat,arms_length,89,512500.0,460000.0,640000.0,512499.99999999994,459999.99999999994,640000.0,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,2-6 flat,arms_length_excl_distressed,86,553500.0,470000.0,647500.0,553500.0,469999.99999999994,647500.0,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,Condominium,arms_length,37,400000.0,360000.0,495000.0,400000.0,360000.0,494999.99999999994,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,Condominium,arms_length_excl_distressed,37,400000.0,360000.0,495000.0,400000.0,360000.0,494999.99999999994,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,All (SF + 2-6 flat + condo),arms_length,155,495000.0,440000.0,520000.0,494999.99999999994,439999.99999999994,519999.99999999994,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,152,497500.0,445000.0,524901.25,497499.99999999994,444999.99999999994,522559.99999999965,False,2024 CPI used (nominal),False
+Lower West Side (Pilsen),2026,Single-family,arms_length,17,,,,,,,True,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,Single-family,arms_length_excl_distressed,16,,,,,,,True,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,2-6 flat,arms_length,65,605000.0,550000.0,670000.0,605000.0,550000.0,670000.0,False,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,2-6 flat,arms_length_excl_distressed,62,617500.0,550000.0,670000.0,617500.0,550000.0,680000.0,False,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,Condominium,arms_length,35,462000.0,420000.0,525349.9999999981,461999.99999999994,420000.0,525000.0,False,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,Condominium,arms_length_excl_distressed,35,462000.0,420000.0,539000.0,461999.99999999994,420000.0,525000.0,False,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,All (SF + 2-6 flat + condo),arms_length,117,550000.0,506000.0,599900.0,550000.0,505999.99999999994,599900.0,False,2024 CPI used (nominal),True
+Lower West Side (Pilsen),2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,113,550000.0,510000.0,600000.0,550000.0,505999.99999999994,600124.9999999993,False,2024 CPI used (nominal),True
+South Lawndale (Little Village),2010,Single-family,arms_length,75,50000.0,45000.0,62000.0,71928.54129214514,64735.687162930626,89191.39120225997,False,,False
+South Lawndale (Little Village),2010,Single-family,arms_length_excl_distressed,54,61000.0,49000.0,73500.0,87752.82037641706,71928.54129214514,107892.8119382177,False,,False
+South Lawndale (Little Village),2010,2-6 flat,arms_length,154,58000.0,55000.0,65000.0,83437.10789888835,79121.39542135964,93507.10367978868,False,,False
+South Lawndale (Little Village),2010,2-6 flat,arms_length_excl_distressed,98,80000.0,60000.0,95000.0,115085.66606743222,86314.24955057415,136664.22845507576,False,,False
+South Lawndale (Little Village),2010,Condominium,arms_length,3,,,,,,,True,,False
+South Lawndale (Little Village),2010,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+South Lawndale (Little Village),2010,All (SF + 2-6 flat + condo),arms_length,232,57250.0,50000.0,61000.0,82358.17977950617,73367.11211798804,87033.53496349561,False,,False
+South Lawndale (Little Village),2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,154,70000.0,60000.0,85000.0,100699.95780900319,86314.24955057415,122278.52019664673,False,,False
+South Lawndale (Little Village),2011,Single-family,arms_length,64,46550.0,40000.0,57500.0,64916.36821538285,55782.056468642615,80186.70617367375,False,,False
+South Lawndale (Little Village),2011,Single-family,arms_length_excl_distressed,51,50000.0,41000.0,65000.0,69727.57058580327,57176.60788035868,90645.84176154424,False,,False
+South Lawndale (Little Village),2011,2-6 flat,arms_length,135,62500.0,56500.0,70000.0,87159.46323225409,76700.3276443836,97618.59882012456,False,,False
+South Lawndale (Little Village),2011,2-6 flat,arms_length_excl_distressed,99,70000.0,65000.0,84000.0,97618.59882012456,90645.84176154424,117142.31858414949,False,,False
+South Lawndale (Little Village),2011,Condominium,arms_length,5,,,,,,,True,,False
+South Lawndale (Little Village),2011,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+South Lawndale (Little Village),2011,All (SF + 2-6 flat + condo),arms_length,204,56750.0,50000.0,64000.0,79140.79261488671,69727.57058580327,90645.84176154424,False,,False
+South Lawndale (Little Village),2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,153,65000.0,60000.0,70000.0,90645.84176154424,83673.08470296391,97618.59882012456,False,,False
+South Lawndale (Little Village),2012,Single-family,arms_length,77,39000.0,32750.0,45000.0,53284.80273874753,44745.571530614914,62848.74169185607,False,,False
+South Lawndale (Little Village),2012,Single-family,arms_length_excl_distressed,40,53000.0,40000.0,75150.0,72412.6806449646,54651.07973204875,102675.71604658659,False,,False
+South Lawndale (Little Village),2012,2-6 flat,arms_length,148,55078.5,52300.0,62699.0,75252.48737554118,71934.48369730916,85669.34182018039,False,,False
+South Lawndale (Little Village),2012,2-6 flat,arms_length_excl_distressed,86,69450.0,60000.0,81750.0,94887.93718476965,81976.61959807313,112717.85194735054,False,,False
+South Lawndale (Little Village),2012,Condominium,arms_length,1,,,,,,,True,,False
+South Lawndale (Little Village),2012,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+South Lawndale (Little Village),2012,All (SF + 2-6 flat + condo),arms_length,226,52150.0,45000.0,58000.0,71251.34520065856,61482.46469855485,77877.78861816946,False,,False
+South Lawndale (Little Village),2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,127,65000.0,55000.0,73500.0,88808.00456457921,75145.23463156703,99738.22051098896,False,,False
+South Lawndale (Little Village),2013,Single-family,arms_length,81,43000.0,39900.0,50000.0,57901.788742128374,53727.4737397889,67193.00600540015,False,,False
+South Lawndale (Little Village),2013,Single-family,arms_length_excl_distressed,39,49900.0,43000.0,64000.0,67193.00600540015,57901.788742128374,86179.406499912,False,,False
+South Lawndale (Little Village),2013,2-6 flat,arms_length,163,65000.0,60000.0,75000.0,87525.95972647313,80793.1935936675,100991.49199208438,False,,False
+South Lawndale (Little Village),2013,2-6 flat,arms_length_excl_distressed,94,76000.0,65000.0,85000.0,102338.04521864551,87525.95972647313,114457.02425769562,False,,False
+South Lawndale (Little Village),2013,Condominium,arms_length,1,,,,,,,True,,False
+South Lawndale (Little Village),2013,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+South Lawndale (Little Village),2013,All (SF + 2-6 flat + condo),arms_length,245,60000.0,52000.0,64900.0,80793.1935936675,70020.76778117851,87394.6707868834,False,,False
+South Lawndale (Little Village),2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,134,65000.0,58500.0,75000.0,87525.95972647313,79446.64036710637,100991.49199208438,False,,False
+South Lawndale (Little Village),2014,Single-family,arms_length,68,47500.0,40500.0,54750.0,62940.26890713708,53664.86085766424,72546.94152980536,False,,False
+South Lawndale (Little Village),2014,Single-family,arms_length_excl_distressed,52,47750.0,40000.0,64000.0,63271.53348033254,53002.33171127332,83478.67244525548,False,,False
+South Lawndale (Little Village),2014,2-6 flat,arms_length,143,75000.0,65250.0,87200.0,99379.37195863748,86460.0536040146,115545.08313057583,False,,False
+South Lawndale (Little Village),2014,2-6 flat,arms_length_excl_distressed,109,85000.0,70000.0,97000.0,112629.9548864558,92754.0804947283,128530.65439983782,False,,False
+South Lawndale (Little Village),2014,Condominium,arms_length,1,,,,,,,True,,False
+South Lawndale (Little Village),2014,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+South Lawndale (Little Village),2014,All (SF + 2-6 flat + condo),arms_length,212,65000.0,58000.0,70035.0,86128.78903081914,76853.38098134632,92846.83457522304,False,,False
+South Lawndale (Little Village),2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,162,70000.0,60000.0,82500.0,92754.0804947283,79503.49756690998,109317.30915450121,False,,False
+South Lawndale (Little Village),2015,Single-family,arms_length,66,66000.0,51000.0,85000.0,87350.16475611454,67497.85458427033,112496.42430711721,False,,False
+South Lawndale (Little Village),2015,Single-family,arms_length_excl_distressed,64,68500.0,53375.0,86000.0,90658.88311808859,68821.34192905996,113819.91165190682,False,,False
+South Lawndale (Little Village),2015,2-6 flat,arms_length,113,92000.0,75100.0,109900.0,121760.83572064452,101246.7818764055,145451.2591923786,False,,False
+South Lawndale (Little Village),2015,2-6 flat,arms_length_excl_distressed,106,100000.0,86250.0,113024.99999999987,132348.73447896144,114150.78348810424,150877.55730601604,False,,False
+South Lawndale (Little Village),2015,Condominium,arms_length,2,,,,,,,True,,False
+South Lawndale (Little Village),2015,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+South Lawndale (Little Village),2015,All (SF + 2-6 flat + condo),arms_length,181,85000.0,70000.0,93000.0,112496.42430711721,92644.114135273,123084.32306543415,False,,False
+South Lawndale (Little Village),2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,172,87250.0,72000.0,100000.0,115474.27083289385,95291.08882485222,131025.24713417183,False,,False
+South Lawndale (Little Village),2016,Single-family,arms_length,78,75000.0,65000.0,98000.0,98024.95343885804,84936.33490585691,127448.77696275518,False,,False
+South Lawndale (Little Village),2016,Single-family,arms_length_excl_distressed,55,100000.0,85000.0,121000.0,130699.93791847739,111094.94723070577,158146.9248813576,False,,False
+South Lawndale (Little Village),2016,2-6 flat,arms_length,154,111000.0,97000.0,120000.0,145076.9310895099,122857.94164336874,156839.92550217285,False,,False
+South Lawndale (Little Village),2016,2-6 flat,arms_length_excl_distressed,105,134000.0,115000.0,152000.0,175137.9168107597,150304.92860624898,198663.9056360856,False,,False
+South Lawndale (Little Village),2016,Condominium,arms_length,1,,,,,,,True,,False
+South Lawndale (Little Village),2016,Condominium,arms_length_excl_distressed,0,,,,,,,True,,False
+South Lawndale (Little Village),2016,All (SF + 2-6 flat + condo),arms_length,233,100000.0,86000.0,110000.0,130699.93791847739,112401.94660989054,143769.93171032512,False,,False
+South Lawndale (Little Village),2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,160,120000.0,111000.0,132000.0,156839.92550217285,145076.9310895099,169909.9192940206,False,,False
+South Lawndale (Little Village),2017,Single-family,arms_length,73,96000.0,75000.0,115900.0,122854.69973890341,95980.23417101828,148388.6413695329,False,,False
+South Lawndale (Little Village),2017,Single-family,arms_length_excl_distressed,57,110000.0,95000.0,135000.0,140771.01011749348,121574.96328328984,172764.42150783289,False,,False
+South Lawndale (Little Village),2017,2-6 flat,arms_length,174,137000.0,125000.0,157000.0,175323.89441906003,159967.05695169713,202838.22821475196,False,,False
+South Lawndale (Little Village),2017,2-6 flat,arms_length_excl_distressed,134,160000.0,143000.0,175000.0,204757.83289817232,183002.31315274152,223953.879732376,False,,False
+South Lawndale (Little Village),2017,Condominium,arms_length,4,,,,,,,True,,False
+South Lawndale (Little Village),2017,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+South Lawndale (Little Village),2017,All (SF + 2-6 flat + condo),arms_length,251,125000.0,113000.0,135000.0,159967.05695169713,144610.2194843342,172764.42150783289,False,,False
+South Lawndale (Little Village),2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,194,141525.0,131987.5,155000.0,181114.70188071148,165725.8710019582,198359.15062010442,False,,False
+South Lawndale (Little Village),2018,Single-family,arms_length,72,129500.0,96950.0,146000.0,161774.56422959137,117427.09681530186,183635.9918281848,False,,False
+South Lawndale (Little Village),2018,Single-family,arms_length_excl_distressed,59,142000.0,115000.0,150124.99999999933,177389.8696571581,143660.80993361396,187539.81818507562,False,,False
+South Lawndale (Little Village),2018,2-6 flat,arms_length,188,175000.0,160000.0,190950.0,218614.2759859343,199875.9094728542,238539.40571150946,False,,False
+South Lawndale (Little Village),2018,2-6 flat,arms_length_excl_distressed,163,185000.0,167000.0,197500.0,231106.5203279877,208620.48051229157,246721.82575555443,False,,False
+South Lawndale (Little Village),2018,Condominium,arms_length,3,,,,,,,True,,False
+South Lawndale (Little Village),2018,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+South Lawndale (Little Village),2018,All (SF + 2-6 flat + condo),arms_length,263,156900.0,145000.0,167000.0,196003.31372681767,181137.54295977412,207371.25607808624,False,,False
+South Lawndale (Little Village),2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,225,164900.0,152000.0,176000.0,205997.10920046037,189882.1139992115,219863.50042013967,False,,False
+South Lawndale (Little Village),2019,Single-family,arms_length,74,135000.0,109460.35,144511.24999999994,165643.87049836305,131706.04879046927,177300.29101491452,False,,False
+South Lawndale (Little Village),2019,Single-family,arms_length_excl_distressed,59,140000.0,124000.0,165000.0,171778.82866496907,142331.0294652601,202453.61949799926,False,,False
+South Lawndale (Little Village),2019,2-6 flat,arms_length,190,189500.0,175000.0,209012.49999999994,232514.91451436887,214723.53583121137,257668.24299745364,False,,False
+South Lawndale (Little Village),2019,2-6 flat,arms_length_excl_distressed,171,195000.0,180000.0,215000.0,239263.36849763553,220858.49399781742,263803.20116405963,False,,False
+South Lawndale (Little Village),2019,Condominium,arms_length,2,,,,,,,True,,False
+South Lawndale (Little Village),2019,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+South Lawndale (Little Village),2019,All (SF + 2-6 flat + condo),arms_length,266,170000.0,157443.75,180000.0,208588.5776646053,192883.08475809384,220858.49399781742,False,,False
+South Lawndale (Little Village),2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,231,180000.0,165000.0,190000.0,220858.49399781742,202453.61949799926,233128.41033102947,False,,False
+South Lawndale (Little Village),2020,Single-family,arms_length,51,168000.0,155000.0,185000.0,203622.53536364375,187866.02965098084,224227.19668020296,False,,False
+South Lawndale (Little Village),2020,Single-family,arms_length_excl_distressed,49,170000.0,155000.0,190000.0,206046.6131655919,187866.02965098084,230287.39118507333,False,,False
+South Lawndale (Little Village),2020,2-6 flat,arms_length,119,219000.0,199975.0,245000.0,265436.51931332133,242377.47922228966,296949.53073864715,False,,False
+South Lawndale (Little Village),2020,2-6 flat,arms_length_excl_distressed,109,226000.0,200000.0,254900.0,273920.7916201398,242407.78019481403,308948.7158582905,False,,False
+South Lawndale (Little Village),2020,Condominium,arms_length,1,,,,,,,True,,False
+South Lawndale (Little Village),2020,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+South Lawndale (Little Village),2020,All (SF + 2-6 flat + condo),arms_length,171,200000.0,180000.0,210100.0,242407.78019481403,218167.00217533263,254528.16920455472,False,,False
+South Lawndale (Little Village),2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,159,200000.0,186000.0,220000.0,242407.78019481403,225439.23558117705,266648.5582142954,False,,False
+South Lawndale (Little Village),2021,Single-family,arms_length,70,180000.0,165500.0,207500.0,208377.3849503635,191591.4289404731,239055.16662361147,False,,False
+South Lawndale (Little Village),2021,Single-family,arms_length_excl_distressed,66,180000.0,170000.0,206500.0,208377.3849503635,194485.55928700592,239055.16662361147,False,,False
+South Lawndale (Little Village),2021,2-6 flat,arms_length,184,258750.0,238250.0,275000.0,299542.4908661475,276042.152452301,318354.3381186109,False,,False
+South Lawndale (Little Village),2021,2-6 flat,arms_length_excl_distressed,180,260000.0,239500.0,275000.0,300989.5560394139,277483.42936487426,318354.3381186109,False,,False
+South Lawndale (Little Village),2021,Condominium,arms_length,3,,,,,,,True,,False
+South Lawndale (Little Village),2021,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+South Lawndale (Little Village),2021,All (SF + 2-6 flat + condo),arms_length,257,225000.0,215000.0,245000.0,260471.73118795437,248895.20980182305,283624.77396021696,False,,False
+South Lawndale (Little Village),2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,249,227000.0,215000.0,247000.0,262787.03546518064,248895.20980182305,283624.77396021696,False,,False
+South Lawndale (Little Village),2022,Single-family,arms_length,65,185000.0,150000.0,200000.0,198296.50954195217,160780.9536826639,214374.60491021856,False,,False
+South Lawndale (Little Village),2022,Single-family,arms_length_excl_distressed,58,189000.0,177000.0,205000.0,202584.00164015655,189721.52534554343,219733.97003297403,False,,False
+South Lawndale (Little Village),2022,2-6 flat,arms_length,164,276185.0,260000.0,297000.0,296035.25128564355,278686.9863832841,316202.54224257235,False,,False
+South Lawndale (Little Village),2022,2-6 flat,arms_length_excl_distressed,160,276185.0,260000.0,294512.49999999994,296035.25128564355,278686.9863832841,316202.54224257235,False,,False
+South Lawndale (Little Village),2022,Condominium,arms_length,2,,,,,,,True,,False
+South Lawndale (Little Village),2022,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+South Lawndale (Little Village),2022,All (SF + 2-6 flat + condo),arms_length,231,247000.0,220000.0,262000.0,264752.6370641199,235812.0654012404,284046.35150603956,False,,False
+South Lawndale (Little Village),2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,220,250000.0,225000.0,269000.0,267968.25613777316,241171.43052399586,288869.7801165195,False,,False
+South Lawndale (Little Village),2023,Single-family,arms_length,56,190500.0,140800.0,216750.0,196118.68153146355,144952.810286772,223915.03009497805,False,,False
+South Lawndale (Little Village),2023,Single-family,arms_length_excl_distressed,52,193000.0,141600.0,222500.0,198692.41750956676,144952.810286772,229062.50205118442,False,,False
+South Lawndale (Little Village),2023,2-6 flat,arms_length,122,269000.0,250000.0,288500.0,276933.9912439039,257373.5978103196,296494.3846774882,False,,False
+South Lawndale (Little Village),2023,2-6 flat,arms_length_excl_distressed,114,270000.0,253000.0,290000.0,277963.48563514516,259934.46510853225,298553.3734599707,False,,False
+South Lawndale (Little Village),2023,Condominium,arms_length,2,,,,,,,True,,False
+South Lawndale (Little Village),2023,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+South Lawndale (Little Village),2023,All (SF + 2-6 flat + condo),arms_length,180,245000.0,225000.0,264500.0,252226.1258541132,229062.50205118442,272301.2664833182,False,,False
+South Lawndale (Little Village),2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,168,250000.0,229000.0,265000.0,257373.5978103196,235754.21559425275,272816.0136789388,False,,False
+South Lawndale (Little Village),2024,Single-family,arms_length,62,220000.0,185000.0,245900.0,219999.99999999997,185000.0,245939.99999999977,False,,False
+South Lawndale (Little Village),2024,Single-family,arms_length_excl_distressed,58,225000.0,200000.0,250000.0,224999.99999999997,195000.0,249999.99999999997,False,,False
+South Lawndale (Little Village),2024,2-6 flat,arms_length,97,309000.0,290000.0,340000.0,309000.0,290000.0,335000.0,False,,False
+South Lawndale (Little Village),2024,2-6 flat,arms_length_excl_distressed,94,309500.0,290000.0,340000.0,309500.0,290000.0,340000.0,False,,False
+South Lawndale (Little Village),2024,Condominium,arms_length,1,,,,,,,True,,False
+South Lawndale (Little Village),2024,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+South Lawndale (Little Village),2024,All (SF + 2-6 flat + condo),arms_length,160,270000.0,250000.0,288500.0,270000.0,249999.99999999997,288506.24999999994,False,,False
+South Lawndale (Little Village),2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,153,275000.0,256500.0,290000.0,275000.0,259912.49999999997,290000.0,False,,False
+South Lawndale (Little Village),2025,Single-family,arms_length,63,249900.0,205000.0,288000.0,249900.0,205200.0,280199.9999999989,False,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,Single-family,arms_length_excl_distressed,58,257500.0,206000.0,297500.0,257500.0,208000.0,297000.0,False,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,2-6 flat,arms_length,113,310000.0,295000.0,350000.0,310000.0,295000.0,350000.0,False,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,2-6 flat,arms_length_excl_distressed,110,309250.0,295000.0,350000.0,309250.0,293987.5,350000.0,False,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,Condominium,arms_length,2,,,,,,,True,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,Condominium,arms_length_excl_distressed,2,,,,,,,True,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,All (SF + 2-6 flat + condo),arms_length,178,296000.0,265000.0,307000.0,296000.0,267500.0,307000.0,False,2024 CPI used (nominal),False
+South Lawndale (Little Village),2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,170,298500.0,275000.0,309250.0,298500.0,272500.0,309006.24999999994,False,2024 CPI used (nominal),False
+South Lawndale (Little Village),2026,Single-family,arms_length,37,240000.0,220000.0,275000.0,239999.99999999997,219999.99999999997,275000.0,False,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,Single-family,arms_length_excl_distressed,36,244750.0,227500.0,277500.0,244749.99999999997,224999.99999999997,277256.24999999994,False,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,2-6 flat,arms_length,86,325000.0,294900.0,375000.0,325000.0,295000.0,375000.0,False,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,2-6 flat,arms_length_excl_distressed,81,325000.0,295000.0,390000.0,325000.0,295000.0,390000.0,False,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,Condominium,arms_length,0,,,,,,,True,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,Condominium,arms_length_excl_distressed,0,,,,,,,True,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,All (SF + 2-6 flat + condo),arms_length,123,294900.0,270000.0,322000.0,294900.0,270000.0,325000.0,False,2024 CPI used (nominal),True
+South Lawndale (Little Village),2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,117,295000.0,274500.0,322000.0,295000.0,274500.0,322000.0,False,2024 CPI used (nominal),True
+Near West Side,2010,Single-family,arms_length,25,255000.0,110000.0,307000.0,366835.56058994017,165255.82361870343,441641.24353377114,False,,False
+Near West Side,2010,Single-family,arms_length_excl_distressed,21,265000.0,115000.0,307000.0,381221.2688483692,165435.6449719338,441641.24353377114,False,,False
+Near West Side,2010,2-6 flat,arms_length,39,207500.0,134000.0,310000.0,298503.44636240235,192768.49066294896,445956.9560112998,False,,False
+Near West Side,2010,2-6 flat,arms_length_excl_distressed,30,286500.0,165000.0,420000.0,412150.54160399165,237364.18626407895,604199.7468540192,False,,False
+Near West Side,2010,Condominium,arms_length,371,251500.0,243500.0,266500.0,361800.56269949,351011.28150566824,384098.410500055,False,,False
+Near West Side,2010,Condominium,arms_length_excl_distressed,349,260000.0,250000.0,273500.0,374028.4147191547,359642.7064607257,392729.83545511245,False,,False
+Near West Side,2010,All (SF + 2-6 flat + condo),arms_length,435,250900.0,243000.0,265000.0,360937.4202039843,349572.71067982534,379782.6980225263,False,,False
+Near West Side,2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,400,261950.0,250000.0,275000.0,376833.6278295484,359642.7064607257,394887.69169387675,False,,False
+Near West Side,2011,Single-family,arms_length,21,170000.0,70000.0,220000.0,237073.7399917311,97618.59882012456,306801.3105775344,False,,False
+Near West Side,2011,Single-family,arms_length_excl_distressed,16,,,,,,,True,,False
+Near West Side,2011,2-6 flat,arms_length,29,320000.0,100000.0,380000.0,446256.4517491409,139455.14117160655,529929.5364521049,False,,False
+Near West Side,2011,2-6 flat,arms_length_excl_distressed,24,357500.0,180000.0,437000.0,498552.12968849344,251019.2541088918,582225.2143914573,False,,False
+Near West Side,2011,Condominium,arms_length,415,235000.0,215000.0,258000.0,327719.58175327536,299828.553518954,362583.367046177,False,,False
+Near West Side,2011,Condominium,arms_length_excl_distressed,358,259000.0,237487.5,270500.0,361188.8156344609,333262.9236148467,376528.8811633376,False,,False
+Near West Side,2011,All (SF + 2-6 flat + condo),arms_length,465,235000.0,210000.0,256000.0,327719.58175327536,292855.79646037373,357005.1613993127,False,,False
+Near West Side,2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,398,260000.0,240487.5,272000.0,362583.367046177,333995.06310599763,378620.7082809117,False,,False
+Near West Side,2012,Single-family,arms_length,30,182450.0,92450.0,269000.0,249277.23742780735,126076.62524935322,368894.78819132905,False,,False
+Near West Side,2012,Single-family,arms_length_excl_distressed,23,263000.0,70000.0,307500.0,359330.84923822054,234999.64284780962,461801.6237358119,False,,False
+Near West Side,2012,2-6 flat,arms_length,62,284950.0,210000.0,350000.0,389320.6292411823,293749.5535597621,478367.73227958835,False,,False
+Near West Side,2012,2-6 flat,arms_length_excl_distressed,52,322500.0,240000.0,424500.0,440624.33033964306,327906.4783922925,583741.8453879457,False,,False
+Near West Side,2012,Condominium,arms_length,470,204500.0,196493.75,210500.0,279403.64513009926,267790.2906870389,289650.7225798584,False,,False
+Near West Side,2012,Condominium,arms_length_excl_distressed,372,231756.5,210500.0,250000.0,316643.57399801386,287601.3070899066,341569.24832530465,False,,False
+Near West Side,2012,All (SF + 2-6 flat + condo),arms_length,562,207750.0,199000.0,215000.0,283844.0453583282,271872.0432045263,293749.553559762,False,,False
+Near West Side,2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,447,242500.0,216000.0,260000.0,331322.17087554553,295115.83055306325,348400.63329181075,False,,False
+Near West Side,2013,Single-family,arms_length,38,175000.0,88500.0,255000.0,235646.8146481969,119169.96055065957,326473.512971278,False,,False
+Near West Side,2013,Single-family,arms_length_excl_distressed,32,187450.0,134000.0,317500.0,252411.40231888293,180438.13235919076,440996.1816987685,False,,False
+Near West Side,2013,2-6 flat,arms_length,72,341500.0,279000.0,402537.49999999977,459847.92687062424,370302.1373043094,541987.673690853,False,,False
+Near West Side,2013,2-6 flat,arms_length_excl_distressed,55,379900.0,285000.0,415000.0,511555.5707705715,383767.66956992063,558819.5890228669,False,,False
+Near West Side,2013,Condominium,arms_length,528,262250.0,250000.0,275000.0,353133.58366565505,336638.3066402813,370302.1373043094,False,,False
+Near West Side,2013,Condominium,arms_length_excl_distressed,449,279500.0,269000.0,290000.0,376361.62682383443,362222.8179449426,390500.43570272624,False,,False
+Near West Side,2013,All (SF + 2-6 flat + condo),arms_length,638,265000.0,251000.0,275500.0,356836.6050386981,337311.58325356187,370302.1373043094,False,,False
+Near West Side,2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,536,280000.0,270500.0,293000.0,377034.903437115,363569.37117150374,394548.5113400756,False,,False
+Near West Side,2014,Single-family,arms_length,21,340000.0,225000.0,390000.0,450519.8195458232,298138.1158759124,516772.7341849149,False,,False
+Near West Side,2014,Single-family,arms_length_excl_distressed,18,,,,,,,True,,False
+Near West Side,2014,2-6 flat,arms_length,51,415000.0,330000.0,562500.0,549899.1915044608,437269.23661800486,745345.289689781,False,,False
+Near West Side,2014,2-6 flat,arms_length_excl_distressed,48,442500.0,381250.0,601250.0,586338.2945559612,500540.77009833744,796368.3155762115,False,,False
+Near West Side,2014,Condominium,arms_length,463,270000.0,260000.0,290000.0,357765.7390510949,344515.15612327657,384134.3990774534,False,,False
+Near West Side,2014,Condominium,arms_length_excl_distressed,418,280000.0,267750.0,301268.7499999999,371016.3219789132,355115.6224655312,400184.1676487733,False,,False
+Near West Side,2014,All (SF + 2-6 flat + condo),arms_length,535,279900.0,263487.5,300000.0,370883.81614963507,348490.3310016221,397517.4878345499,False,,False
+Near West Side,2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,484,295250.0,275000.0,314999.5125,391223.46094383614,364391.03051500407,417392.69969713106,False,,False
+Near West Side,2015,Single-family,arms_length,44,320000.0,257000.0,359250.0,423515.9503326765,340136.2476109309,489690.31757215736,False,,False
+Near West Side,2015,Single-family,arms_length_excl_distressed,43,325000.0,259375.00000000003,370000.0,430133.38705662463,344106.7096452997,489690.31757215736,False,,False
+Near West Side,2015,2-6 flat,arms_length,68,360000.0,302500.0,422250.0,476455.4441242612,403663.6401608324,558842.5313374146,False,,False
+Near West Side,2015,2-6 flat,arms_length_excl_distressed,66,374950.0,307500.0,432500.0,496241.5799288659,410281.0768847804,574658.2051076505,False,,False
+Near West Side,2015,Condominium,arms_length,468,300000.0,290000.0,311256.24999999994,397046.2034368843,383811.3299889881,413589.7952467545,False,,False
+Near West Side,2015,Condominium,arms_length_excl_distressed,466,300000.0,290123.75,312500.0,397046.2034368843,383811.3299889881,413589.7952467545,False,,False
+Near West Side,2015,All (SF + 2-6 flat + condo),arms_length,580,305000.0,295993.75,315000.0,403663.6401608324,391421.38222152845,416898.5136087285,False,,False
+Near West Side,2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,575,305000.0,297000.0,316000.0,403663.6401608324,393737.4850749102,418222.0009535181,False,,False
+Near West Side,2016,Single-family,arms_length,49,413000.0,350000.0,439000.0,539790.7436033116,467252.27805855667,573772.7274621157,False,,False
+Near West Side,2016,Single-family,arms_length_excl_distressed,45,419000.0,390000.0,439000.0,547632.7398784203,509729.7578820618,575079.7268413005,False,,False
+Near West Side,2016,2-6 flat,arms_length,61,410000.0,333900.0,515000.0,535869.7454657573,432616.7945101601,634874.9484389984,False,,False
+Near West Side,2016,2-6 flat,arms_length_excl_distressed,53,429250.0,331000.0,520000.0,561029.4835150641,432616.7945101601,679639.6771760824,False,,False
+Near West Side,2016,Condominium,arms_length,471,310000.0,300000.0,323000.0,405169.80754727987,392099.81375543214,419546.8007183124,False,,False
+Near West Side,2016,Condominium,arms_length_excl_distressed,448,314000.0,304550.0,325000.0,410397.80506401893,398634.810651356,424774.79823505145,False,,False
+Near West Side,2016,All (SF + 2-6 flat + condo),arms_length,581,320000.0,310000.0,333500.0,418239.8013391276,405169.80754727987,436407.092709796,False,,False
+Near West Side,2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,546,325000.0,313000.0,339000.0,424774.79823505145,408437.3059952418,443072.7895436383,False,,False
+Near West Side,2017,Single-family,arms_length,29,386500.0,256000.0,450000.0,494618.1400946476,327612.5326370757,575881.4050261097,False,,False
+Near West Side,2017,Single-family,arms_length_excl_distressed,29,386500.0,256000.0,450000.0,494618.1400946476,327612.5326370757,575881.4050261097,False,,False
+Near West Side,2017,2-6 flat,arms_length,64,477500.0,384970.0,553500.0,611074.157555483,491162.8516644909,705134.7870430809,False,,False
+Near West Side,2017,2-6 flat,arms_length_excl_distressed,60,492000.0,390000.0,558537.4999999998,629630.3361618798,498457.3494614883,714732.8104601827,False,,False
+Near West Side,2017,Condominium,arms_length,484,325000.0,315000.0,339511.24999999994,415914.3480744125,403116.9835182768,433830.65845300263,False,,False
+Near West Side,2017,Condominium,arms_length_excl_distressed,466,329000.0,315500.0,340000.0,421033.29389686685,403756.8517460836,435110.3949086162,False,,False
+Near West Side,2017,All (SF + 2-6 flat + condo),arms_length,577,332000.0,320000.0,348000.0,424872.50326370756,409515.66579634463,445348.2865535248,False,,False
+Near West Side,2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,555,339000.0,325000.0,350000.0,433830.65845300263,415914.3480744125,454306.4417428199,False,,False
+Near West Side,2018,Single-family,arms_length,32,385500.0,310000.0,520000.0,481576.01938615815,399105.0954561203,649596.7057867761,False,,False
+Near West Side,2018,Single-family,arms_length_excl_distressed,29,444000.0,355000.0,524900.0,554655.6487871704,443474.6741428953,655717.9055143824,False,,False
+Near West Side,2018,2-6 flat,arms_length,48,500000.0,455000.0,610000.0,624612.2171026694,568397.1175634292,768351.1035634208,False,,False
+Near West Side,2018,2-6 flat,arms_length_excl_distressed,44,513250.0,480000.0,637500.0,641164.44085589,602063.7160652629,796614.8063873157,False,,False
+Near West Side,2018,Condominium,arms_length,482,325000.0,315000.0,340000.0,405997.9411167351,393505.69677468174,424611.3851863947,False,,False
+Near West Side,2018,Condominium,arms_length_excl_distressed,473,328000.0,315000.0,340000.0,409745.6144193511,393505.69677468174,424736.3076298152,False,,False
+Near West Side,2018,All (SF + 2-6 flat + condo),arms_length,562,339450.0,325000.0,350000.0,424049.23419100227,405997.9411167351,437228.5519718686,False,,False
+Near West Side,2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,546,340000.0,328000.0,351500.0,424736.3076298152,409745.6144193511,439727.00084027933,False,,False
+Near West Side,2019,Single-family,arms_length,40,500000.0,403950.0,570000.0,613495.8166606037,493250.63659512554,693403.6467806466,False,,False
+Near West Side,2019,Single-family,arms_length_excl_distressed,39,525000.0,415000.0,575000.0,644170.607493634,509201.52782830124,705520.1891596944,False,,False
+Near West Side,2019,2-6 flat,arms_length,43,580000.0,473000.0,660000.0,711655.1473263004,580367.0425609312,809814.477991997,False,,False
+Near West Side,2019,2-6 flat,arms_length_excl_distressed,41,566200.0,440000.0,649000.0,694722.6627864678,539876.3186613313,796317.5700254638,False,,False
+Near West Side,2019,Condominium,arms_length,498,324950.0,315000.0,334500.0,398710.93124772643,386502.36449618044,410094.34612586396,False,,False
+Near West Side,2019,Condominium,arms_length_excl_distressed,490,325000.0,315000.0,335024.4374999999,398772.2808293925,386502.36449618044,411042.19716260454,False,,False
+Near West Side,2019,All (SF + 2-6 flat + condo),arms_length,581,335000.0,325000.0,352500.0,411042.19716260454,398772.2808293925,432514.55074572575,False,,False
+Near West Side,2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,570,337500.0,327000.0,355506.24999999994,414109.6762459076,399999.2724627137,439263.00472899235,False,,False
+Near West Side,2020,Single-family,arms_length,33,442900.0,305000.0,489000.0,536812.0292414157,369671.86479709134,592687.0225763202,False,,False
+Near West Side,2020,Single-family,arms_length_excl_distressed,32,438950.0,315000.0,489000.0,532024.475582568,381792.253806832,592687.0225763202,False,,False
+Near West Side,2020,2-6 flat,arms_length,57,700000.0,680000.0,750000.0,848427.2306818491,824186.4526623676,909029.1757305526,False,,False
+Near West Side,2020,2-6 flat,arms_length_excl_distressed,52,701000.0,650000.0,770000.0,849639.2695828232,787825.2856331455,933269.953750034,False,,False
+Near West Side,2020,Condominium,arms_length,440,325750.0,316250.0,340000.0,394821.67199230334,384216.3316087802,412093.2263311838,False,,False
+Near West Side,2020,Condominium,arms_length_excl_distressed,436,327500.0,319000.0,340000.0,396942.7400690079,387185.8269161667,414517.3041331319,False,,False
+Near West Side,2020,All (SF + 2-6 flat + condo),arms_length,530,350000.0,331000.0,370000.0,424213.61534092453,401184.87622241717,448454.3933604059,False,,False
+Near West Side,2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,520,350000.0,331000.0,370000.0,424213.61534092453,399972.8373214431,448454.3933604059,False,,False
+Near West Side,2021,Single-family,arms_length,65,600000.0,525800.0,620000.0,694591.2831678783,608670.3414400117,717744.3259401409,False,,False
+Near West Side,2021,Single-family,arms_length_excl_distressed,65,600000.0,525000.0,620000.0,694591.2831678783,607767.3727718935,717744.3259401409,False,,False
+Near West Side,2021,2-6 flat,arms_length,70,710250.0,615000.0,777500.0,822222.431449976,711956.0652470752,900074.537771709,False,,False
+Near West Side,2021,2-6 flat,arms_length_excl_distressed,68,710250.0,615000.0,777500.0,822222.431449976,711956.0652470752,900074.537771709,False,,False
+Near West Side,2021,Condominium,arms_length,680,335000.0,322500.0,345500.0,387813.46643539873,373342.8147027346,400547.63996014313,False,,False
+Near West Side,2021,Condominium,arms_length_excl_distressed,676,335000.0,321250.0,345000.0,387813.46643539873,371895.7495294681,399389.98782153,False,,False
+Near West Side,2021,All (SF + 2-6 flat + condo),arms_length,815,359500.0,345000.0,374500.0,416175.94383142045,399389.98782153,432976.37049304345,False,,False
+Near West Side,2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,809,357000.0,343500.0,372000.0,413281.81348488765,396495.8574749972,431804.2477026977,False,,False
+Near West Side,2022,Single-family,arms_length,25,525000.0,435000.0,770000.0,562733.3378893237,463197.0650834601,825342.2289043415,False,,False
+Near West Side,2022,Single-family,arms_length_excl_distressed,25,525000.0,432138.0,770000.0,562733.3378893237,463197.0650834601,783539.180946843,False,,False
+Near West Side,2022,2-6 flat,arms_length,66,702250.0,661000.0,785000.0,752722.8314910049,712755.366088056,841420.3242726078,False,,False
+Near West Side,2022,2-6 flat,arms_length_excl_distressed,60,719750.0,640000.0,787500.0,771480.609420649,702076.8310809657,846779.6893953633,False,,False
+Near West Side,2022,Condominium,arms_length,524,349500.0,335000.0,362500.0,374619.62208060693,359077.4632246161,385874.2888383934,False,,False
+Near West Side,2022,Condominium,arms_length_excl_distressed,519,350000.0,335000.0,362500.0,375155.5585928825,359077.4632246161,385941.2809024275,False,,False
+Near West Side,2022,All (SF + 2-6 flat + condo),arms_length,615,375000.0,352500.0,399000.0,401952.3842066598,377835.24115426023,427677.33679588605,False,,False
+Near West Side,2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,604,374750.0,351000.0,397000.0,401684.41595052206,375834.85812219174,427677.33679588605,False,,False
+Near West Side,2023,Single-family,arms_length,18,,,,,,,True,,False
+Near West Side,2023,Single-family,arms_length_excl_distressed,17,,,,,,,True,,False
+Near West Side,2023,2-6 flat,arms_length,53,582500.0,475000.0,692800.0,599680.4828980446,489009.8358396072,713233.7142519577,False,,False
+Near West Side,2023,2-6 flat,arms_length_excl_distressed,50,583750.0,476000.0,692800.0,600967.3508870963,491043.08726230875,713233.7142519577,False,,False
+Near West Side,2023,Condominium,arms_length,373,347000.0,334750.0,365007.0,357234.5537607236,344623.2474680179,380912.92475927307,False,,False
+Near West Side,2023,Condominium,arms_length_excl_distressed,366,349250.0,334875.0,368756.8749999998,359550.9161410165,344565.3384085106,380912.92475927307,False,,False
+Near West Side,2023,All (SF + 2-6 flat + condo),arms_length,444,370000.0,349500.0,385000.0,380912.92475927307,360014.1886170751,397642.2086169438,False,,False
+Near West Side,2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,433,372450.0,349900.0,389900.0,383435.18601781415,360220.0874953233,401501.7830897073,False,,False
+Near West Side,2024,Single-family,arms_length,28,697500.0,437500.0,714700.0,697500.0,437500.0,714700.0,False,,False
+Near West Side,2024,Single-family,arms_length_excl_distressed,28,697500.0,437500.0,714700.0,697500.0,437500.0,714700.0,False,,False
+Near West Side,2024,2-6 flat,arms_length,47,755000.0,630000.0,900000.0,755000.0,629875.0,879999.9999999999,False,,False
+Near West Side,2024,2-6 flat,arms_length_excl_distressed,45,768000.0,630000.0,900000.0,768000.0,630000.0,899999.9999999999,False,,False
+Near West Side,2024,Condominium,arms_length,410,365000.0,350000.0,385000.0,365000.0,350000.0,385000.0,False,,False
+Near West Side,2024,Condominium,arms_length_excl_distressed,405,368000.0,350425.0,386500.0,368000.0,350000.0,387500.0,False,,False
+Near West Side,2024,All (SF + 2-6 flat + condo),arms_length,485,391000.0,370000.0,410000.0,391000.0,370000.0,408000.0,False,,False
+Near West Side,2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,478,392500.0,371250.0,416250.0,392500.0,372500.0,410031.2499999998,False,,False
+Near West Side,2025,Single-family,arms_length,29,530000.0,385000.0,615000.0,530000.0,385000.0,615000.0,False,2024 CPI used (nominal),False
+Near West Side,2025,Single-family,arms_length_excl_distressed,28,537500.0,392500.0,622500.0,537500.0,392500.0,622500.0,False,2024 CPI used (nominal),False
+Near West Side,2025,2-6 flat,arms_length,52,708500.0,597500.0,819122.5,708500.0,602500.0,817540.5624999998,False,2024 CPI used (nominal),False
+Near West Side,2025,2-6 flat,arms_length_excl_distressed,51,735000.0,615000.0,840000.0,735000.0,615000.0,840000.0,False,2024 CPI used (nominal),False
+Near West Side,2025,Condominium,arms_length,372,374999.5,352250.0,389000.0,374999.5,350000.0,389500.0,False,2024 CPI used (nominal),False
+Near West Side,2025,Condominium,arms_length_excl_distressed,368,375000.0,353743.75,389500.0,375000.0,353743.75,390000.0,False,2024 CPI used (nominal),False
+Near West Side,2025,All (SF + 2-6 flat + condo),arms_length,453,390000.0,375000.0,420000.0,390000.0,375000.0,416250.0,False,2024 CPI used (nominal),False
+Near West Side,2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,447,392000.0,380000.0,423000.0,392000.0,380000.0,423000.0,False,2024 CPI used (nominal),False
+Near West Side,2026,Single-family,arms_length,19,,,,,,,True,2024 CPI used (nominal),True
+Near West Side,2026,Single-family,arms_length_excl_distressed,19,,,,,,,True,2024 CPI used (nominal),True
+Near West Side,2026,2-6 flat,arms_length,39,690000.0,600000.0,825000.0,690000.0,600000.0,825000.0,False,2024 CPI used (nominal),True
+Near West Side,2026,2-6 flat,arms_length_excl_distressed,38,688500.0,599950.0,810000.0,688500.0,599950.0,810000.0,False,2024 CPI used (nominal),True
+Near West Side,2026,Condominium,arms_length,353,386000.0,375000.0,405000.0,386000.0,375000.0,404102.0,False,2024 CPI used (nominal),True
+Near West Side,2026,Condominium,arms_length_excl_distressed,350,386750.0,375000.0,404113.2249999999,386750.0,375000.0,404102.0,False,2024 CPI used (nominal),True
+Near West Side,2026,All (SF + 2-6 flat + condo),arms_length,411,410000.0,389500.0,442500.0,410000.0,389500.0,442499.99999999994,False,2024 CPI used (nominal),True
+Near West Side,2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,407,410000.0,389500.0,442500.0,410000.0,389500.0,442499.99999999994,False,2024 CPI used (nominal),True
+Bridgeport,2010,Single-family,arms_length,76,246000.0,205000.0,288500.0,353888.42315735406,294907.0192977951,414668.0405492167,False,,False
+Bridgeport,2010,Single-family,arms_length_excl_distressed,70,246000.0,205000.0,288250.0,353888.42315735406,294907.0192977951,413229.46972337377,False,,False
+Bridgeport,2010,2-6 flat,arms_length,54,220500.0,182750.0,257000.0,317204.86709836003,262898.8184227905,369712.702241626,False,,False
+Bridgeport,2010,2-6 flat,arms_length_excl_distressed,47,240000.0,202000.0,272500.0,345256.9982022966,287714.16516858054,392010.550042191,False,,False
+Bridgeport,2010,Condominium,arms_length,14,,,,,,,True,,False
+Bridgeport,2010,Condominium,arms_length_excl_distressed,11,,,,,,,True,,False
+Bridgeport,2010,All (SF + 2-6 flat + condo),arms_length,144,215000.0,201000.0,249500.0,309292.7275562241,289872.0214073449,358923.42104780424,False,,False
+Bridgeport,2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,128,228000.0,206000.0,259750.0,327994.1482921818,296345.590123638,372230.2011868511,False,,False
+Bridgeport,2011,Single-family,arms_length,73,227500.0,195000.0,263000.0,317260.44616540486,271937.52528463275,366767.02128132514,False,,False
+Bridgeport,2011,Single-family,arms_length_excl_distressed,68,243500.0,205000.0,295000.0,339573.2687528619,285883.0394017934,397447.1523390786,False,,False
+Bridgeport,2011,2-6 flat,arms_length,75,200000.0,160000.0,245000.0,278910.2823432131,223128.22587457046,345848.7501055842,False,,False
+Bridgeport,2011,2-6 flat,arms_length_excl_distressed,61,218000.0,180000.0,257000.0,304012.20775410224,251019.2541088918,385593.4653394921,False,,False
+Bridgeport,2011,Condominium,arms_length,10,,,,,,,True,,False
+Bridgeport,2011,Condominium,arms_length_excl_distressed,8,,,,,,,True,,False
+Bridgeport,2011,All (SF + 2-6 flat + condo),arms_length,158,218000.0,185000.0,243000.0,304012.20775410224,257992.0111674721,338875.99304700387,False,,False
+Bridgeport,2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,137,230000.0,202000.0,255000.0,320746.824694695,281699.3851666452,358399.71281102876,False,,False
+Bridgeport,2012,Single-family,arms_length,76,233900.0,187000.0,300000.0,319572.188733155,255493.79774732792,409883.09799036564,False,,False
+Bridgeport,2012,Single-family,arms_length_excl_distressed,65,265000.0,204000.0,313000.0,362063.40322482295,278720.50663344865,423545.8679233778,False,,False
+Bridgeport,2012,2-6 flat,arms_length,91,190000.0,160000.0,228000.0,259592.62872723158,218604.318928195,314243.7084592803,False,,False
+Bridgeport,2012,2-6 flat,arms_length_excl_distressed,73,200000.0,164000.0,245000.0,273255.3986602438,224069.42690139986,334737.8633587986,False,,False
+Bridgeport,2012,Condominium,arms_length,12,,,,,,,True,,False
+Bridgeport,2012,Condominium,arms_length_excl_distressed,8,,,,,,,True,,False
+Bridgeport,2012,All (SF + 2-6 flat + condo),arms_length,179,200000.0,180000.0,228000.0,273255.3986602438,245929.8587942194,311511.15447267785,False,,False
+Bridgeport,2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,146,220000.0,190000.0,255000.0,300580.9385262681,259592.62872723158,349083.77178846137,False,,False
+Bridgeport,2013,Single-family,arms_length,111,240000.0,200000.0,285000.0,323172.77437467,269310.64531222504,383767.66956992063,False,,False
+Bridgeport,2013,Single-family,arms_length_excl_distressed,98,247500.0,220008.8875,327506.24999999994,333271.9235738785,296253.82882248657,437629.79863236565,False,,False
+Bridgeport,2013,2-6 flat,arms_length,85,218000.0,177500.0,250000.0,293548.60339032527,239013.19771459972,336638.3066402813,False,,False
+Bridgeport,2013,2-6 flat,arms_length_excl_distressed,72,221250.0,184000.0,250000.0,297924.9013766489,247765.79368724703,336638.3066402813,False,,False
+Bridgeport,2013,Condominium,arms_length,15,,,,,,,True,,False
+Bridgeport,2013,Condominium,arms_length_excl_distressed,12,,,,,,,True,,False
+Bridgeport,2013,All (SF + 2-6 flat + condo),arms_length,211,218000.0,198726.0,240000.0,293548.60339032527,267595.1365015861,323172.77437467,False,,False
+Bridgeport,2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,182,230000.0,213000.0,249000.0,309707.2421090588,288162.39048408077,336638.3066402813,False,,False
+Bridgeport,2014,Single-family,arms_length,110,322500.0,260300.0,380000.0,427331.29942214116,366577.37669809407,496896.85979318747,False,,False
+Bridgeport,2014,Single-family,arms_length_excl_distressed,100,330500.0,294000.0,384444.0,437931.7657643958,390892.1963706407,509410.7103102191,False,,False
+Bridgeport,2014,2-6 flat,arms_length,100,260000.0,238500.0,276500.0,344515.15612327657,317964.3005816606,366378.61795417685,False,,False
+Bridgeport,2014,2-6 flat,arms_length_excl_distressed,89,269000.0,250000.0,286000.0,356440.6807583131,331264.5731954583,378966.67173560424,False,,False
+Bridgeport,2014,Condominium,arms_length,12,,,,,,,True,,False
+Bridgeport,2014,Condominium,arms_length_excl_distressed,10,,,,,,,True,,False
+Bridgeport,2014,All (SF + 2-6 flat + condo),arms_length,222,268250.0,241000.0,298250.0,355446.8870387267,324639.28173154907,394204.8421025953,False,,False
+Bridgeport,2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,199,278000.0,250000.0,300000.0,368366.2053933496,331264.5731954583,397517.4878345499,False,,False
+Bridgeport,2015,Single-family,arms_length,120,341050.0,285000.0,403950.0,451375.358940498,377193.89326504007,539982.8366741627,False,,False
+Bridgeport,2015,Single-family,arms_length_excl_distressed,118,355000.0,286350.0,409951.25,469838.00740031316,380502.6116270141,542563.6369965024,False,,False
+Bridgeport,2015,2-6 flat,arms_length,106,275000.0,255000.0,307000.0,363959.0198171439,337489.27292135166,404987.127505622,False,,False
+Bridgeport,2015,2-6 flat,arms_length_excl_distressed,104,279000.0,262500.0,307000.0,369252.96919630235,347415.4280072737,408957.5895399908,False,,False
+Bridgeport,2015,Condominium,arms_length,12,,,,,,,True,,False
+Bridgeport,2015,Condominium,arms_length_excl_distressed,11,,,,,,,True,,False
+Bridgeport,2015,All (SF + 2-6 flat + condo),arms_length,238,290000.0,271000.0,320153.75,383811.3299889881,358665.0704379855,423912.99653611344,False,,False
+Bridgeport,2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,233,291000.0,275000.0,327000.0,385134.8173337777,363959.0198171439,432780.36174620385,False,,False
+Bridgeport,2016,Single-family,arms_length,130,355000.0,315000.0,399900.0,463984.77961059473,405169.80754727987,521507.4560377406,False,,False
+Bridgeport,2016,Single-family,arms_length_excl_distressed,123,368000.0,320000.0,400000.0,480975.7715399968,418239.8013391276,522799.75167390954,False,,False
+Bridgeport,2016,2-6 flat,arms_length,104,300000.0,273750.0,334512.49999999994,392099.81375543214,358117.82989662804,439805.29109567637,False,,False
+Bridgeport,2016,2-6 flat,arms_length_excl_distressed,93,315000.0,290000.0,355000.0,411704.8044432037,379029.81996358436,457449.7827146709,False,,False
+Bridgeport,2016,Condominium,arms_length,20,211000.0,164000.0,241450.0,275776.86900798726,214347.8981863029,315609.30883786705,False,,False
+Bridgeport,2016,Condominium,arms_length_excl_distressed,15,,,,,,,True,,False
+Bridgeport,2016,All (SF + 2-6 flat + condo),arms_length,254,311000.0,295000.0,339500.0,406476.80692646466,385564.8168595083,442419.2898540459,False,,False
+Bridgeport,2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,231,330000.0,300000.0,350000.0,431309.7951309753,392099.81375543214,457449.7827146709,False,,False
+Bridgeport,2017,Single-family,arms_length,137,350000.0,325000.0,370000.0,447907.759464752,409515.66579634463,473502.48857702356,False,,False
+Bridgeport,2017,Single-family,arms_length_excl_distressed,128,355000.0,330000.0,384012.49999999994,454306.4417428199,422313.0303524804,491418.79895561363,False,,False
+Bridgeport,2017,2-6 flat,arms_length,153,350000.0,337000.0,370000.0,447907.759464752,431271.1855417754,473502.48857702356,False,,False
+Bridgeport,2017,2-6 flat,arms_length_excl_distressed,139,355000.0,340000.0,380000.0,454306.4417428199,435110.3949086162,486347.84325024456,False,,False
+Bridgeport,2017,Condominium,arms_length,15,,,,,,,True,,False
+Bridgeport,2017,Condominium,arms_length_excl_distressed,15,,,,,,,True,,False
+Bridgeport,2017,All (SF + 2-6 flat + condo),arms_length,305,343000.0,330000.0,355000.0,438949.6042754569,422313.0303524804,458145.6511096606,False,,False
+Bridgeport,2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,282,349000.0,335000.0,367012.49999999994,446628.0230091384,428711.7126305483,470303.1474379896,False,,False
+Bridgeport,2018,Single-family,arms_length,149,380000.0,359000.0,428000.0,474705.2849980288,448471.57187971665,534668.057839885,False,,False
+Bridgeport,2018,Single-family,arms_length_excl_distressed,142,391500.0,363000.0,430000.0,489071.3659913902,454093.0818336407,546535.6899648358,False,,False
+Bridgeport,2018,2-6 flat,arms_length,127,400000.0,353000.0,425000.0,499689.77368213556,440976.22527448466,530920.384537269,False,,False
+Bridgeport,2018,2-6 flat,arms_length_excl_distressed,121,405000.0,363000.0,442000.0,505935.8958531623,453468.46961653803,549658.7510503491,False,,False
+Bridgeport,2018,Condominium,arms_length,15,,,,,,,True,,False
+Bridgeport,2018,Condominium,arms_length_excl_distressed,15,,,,,,,True,,False
+Bridgeport,2018,All (SF + 2-6 flat + condo),arms_length,291,375000.0,353000.0,401000.0,468459.1628270021,443474.6741428953,500938.9981163409,False,,False
+Bridgeport,2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,278,381000.0,361500.0,410000.0,475954.5094322341,451579.01765980246,505935.8958531623,False,,False
+Bridgeport,2019,Single-family,arms_length,124,444400.0,370000.0,532500.0,545275.0818479448,453986.9043288469,645397.5991269553,False,,False
+Bridgeport,2019,Single-family,arms_length_excl_distressed,121,450000.0,385000.0,539000.0,552146.2349945435,473618.7704619862,661348.4903601309,False,,False
+Bridgeport,2019,2-6 flat,arms_length,126,384500.0,362750.0,417500.0,471778.28301200445,445083.5462895599,512269.00691160426,False,,False
+Bridgeport,2019,2-6 flat,arms_length_excl_distressed,122,387500.0,365500.0,420062.49999999965,475459.25791196804,451532.92106220446,515336.48599490727,False,,False
+Bridgeport,2019,Condominium,arms_length,25,255000.0,200000.0,305000.0,312882.86649690795,245398.32666424155,374232.4481629683,False,,False
+Bridgeport,2019,Condominium,arms_length_excl_distressed,25,255000.0,200100.0,290000.0,312882.86649690795,245398.32666424155,355827.5736631502,False,,False
+Bridgeport,2019,All (SF + 2-6 flat + condo),arms_length,275,380000.0,357500.0,409000.0,466256.82066205895,438649.5089123318,503066.5696616952,False,,False
+Bridgeport,2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,268,384500.0,363000.0,412500.0,471778.28301200445,445091.21498726815,504293.56129501644,False,,False
+Bridgeport,2020,Single-family,arms_length,128,439750.0,400000.0,480000.0,532994.1067033473,484815.56038962805,581778.6724675536,False,,False
+Bridgeport,2020,Single-family,arms_length_excl_distressed,124,444444.0,404500.0,480024.9999999999,538683.4173045196,490875.7548944984,582990.7113685277,False,,False
+Bridgeport,2020,2-6 flat,arms_length,91,400000.0,365000.0,425000.0,484815.56038962805,445424.29610797076,521176.7274188501,False,,False
+Bridgeport,2020,2-6 flat,arms_length_excl_distressed,87,388000.0,365000.0,419000.0,470271.0935779392,442394.1988555356,509056.33840910945,False,,False
+Bridgeport,2020,Condominium,arms_length,13,,,,,,,True,,False
+Bridgeport,2020,Condominium,arms_length_excl_distressed,13,,,,,,,True,,False
+Bridgeport,2020,All (SF + 2-6 flat + condo),arms_length,232,409500.0,382500.0,432500.0,496329.92994888173,462392.8407216078,524275.0018594646,False,,False
+Bridgeport,2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,224,408000.0,381500.0,430000.0,494511.87159742066,462392.8407216078,518146.63016641495,False,,False
+Bridgeport,2021,Single-family,arms_length,145,450000.0,410000.0,508000.0,520943.46237590874,474637.37683138356,588087.2864154703,False,,False
+Bridgeport,2021,Single-family,arms_length_excl_distressed,144,453000.0,414500.0,511000.0,524416.4187917481,476938.21045687713,590431.5319961617,False,,False
+Bridgeport,2021,2-6 flat,arms_length,143,484000.0,458900.0,515000.0,560303.6350887552,531362.3316234269,593933.4297154662,False,,False
+Bridgeport,2021,2-6 flat,arms_length_excl_distressed,138,482000.0,455000.0,512512.49999999994,557988.330811529,529047.0273462005,593296.7210392293,False,,False
+Bridgeport,2021,Condominium,arms_length,24,287500.0,240975.0,316500.0,332824.989851275,288255.3825146695,362634.5324205631,False,,False
+Bridgeport,2021,Condominium,arms_length_excl_distressed,24,287500.0,249000.0,316500.0,332824.989851275,278965.22410229914,366396.9018710558,False,,False
+Bridgeport,2021,All (SF + 2-6 flat + condo),arms_length,312,452500.0,417000.0,480000.0,523837.59272244154,482740.9418016755,555673.0265343026,False,,False
+Bridgeport,2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,306,452500.0,415000.0,480000.0,523837.59272244154,480425.6375244492,555673.0265343026,False,,False
+Bridgeport,2022,Single-family,arms_length,118,491500.0,430000.0,530000.0,526825.5915668621,465675.2355162223,565413.0204507015,False,,False
+Bridgeport,2022,Single-family,arms_length_excl_distressed,113,494888.0,445000.0,540500.0,530457.0973740412,470552.2577779297,600248.8937486119,False,,False
+Bridgeport,2022,2-6 flat,arms_length,112,448000.0,398962.5,500000.0,480199.1149988895,431428.8923818149,535936.5122755463,False,,False
+Bridgeport,2022,2-6 flat,arms_length_excl_distressed,108,449000.0,407437.5,500031.2499999998,481270.9880234406,434108.5749431926,535936.5122755463,False,,False
+Bridgeport,2022,Condominium,arms_length,12,,,,,,,True,,False
+Bridgeport,2022,Condominium,arms_length_excl_distressed,12,,,,,,,True,,False
+Bridgeport,2022,All (SF + 2-6 flat + condo),arms_length,242,449000.0,420000.0,492000.0,481270.9880234406,450186.670311459,529505.2741282398,False,,False
+Bridgeport,2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,233,450000.0,425000.0,499000.0,482342.8610479917,450186.670311459,534864.6392509952,False,,False
+Bridgeport,2023,Single-family,arms_length,83,455000.0,401800.0,492000.0,468419.94801478164,413650.8464007457,506511.24049070897,False,,False
+Bridgeport,2023,Single-family,arms_length_excl_distressed,78,455000.0,405877.5,492262.49999999854,468419.94801478164,419518.964430821,517320.9315987424,False,,False
+Bridgeport,2023,2-6 flat,arms_length,85,457500.0,427000.0,525000.0,470993.6839928849,437535.11627754336,540484.5554016711,False,,False
+Bridgeport,2023,2-6 flat,arms_length_excl_distressed,82,466500.0,428450.0,529000.0,480259.13351405633,442579.63879462564,542543.5441841537,False,,False
+Bridgeport,2023,Condominium,arms_length,9,,,,,,,True,,False
+Bridgeport,2023,Condominium,arms_length_excl_distressed,9,,,,,,,True,,False
+Bridgeport,2023,All (SF + 2-6 flat + condo),arms_length,177,445000.0,420000.0,485000.0,458125.0041023689,432387.644321337,494157.3077958136,False,,False
+Bridgeport,2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,169,455000.0,425000.0,485000.0,468419.94801478164,437535.11627754336,499304.77975202,False,,False
+Bridgeport,2024,Single-family,arms_length,102,459750.0,390000.0,513000.0,459749.99999999994,392450.0,512499.99999999994,False,,False
+Bridgeport,2024,Single-family,arms_length_excl_distressed,100,467500.0,394950.0,519000.0,467499.99999999994,399840.0,518999.99999999994,False,,False
+Bridgeport,2024,2-6 flat,arms_length,80,547500.0,480000.0,580000.0,547500.0,484999.99999999994,584387.4999999999,False,,False
+Bridgeport,2024,2-6 flat,arms_length_excl_distressed,76,550000.0,485000.0,593750.0,550000.0,484999.99999999994,586875.0,False,,False
+Bridgeport,2024,Condominium,arms_length,12,,,,,,,True,,False
+Bridgeport,2024,Condominium,arms_length_excl_distressed,12,,,,,,,True,,False
+Bridgeport,2024,All (SF + 2-6 flat + condo),arms_length,194,485000.0,450000.0,520000.0,484999.99999999994,449999.99999999994,519999.99999999994,False,,False
+Bridgeport,2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,188,485000.0,450500.0,520000.0,484999.99999999994,449999.99999999994,519999.99999999994,False,,False
+Bridgeport,2025,Single-family,arms_length,98,565000.0,448000.0,615024.9999999999,565000.0,447999.99999999994,620500.0,False,2024 CPI used (nominal),False
+Bridgeport,2025,Single-family,arms_length_excl_distressed,97,555000.0,450000.0,615000.0,555000.0,449999.99999999994,610000.0,False,2024 CPI used (nominal),False
+Bridgeport,2025,2-6 flat,arms_length,95,518000.0,490000.0,550000.0,517999.99999999994,481999.99999999994,558000.0,False,2024 CPI used (nominal),False
+Bridgeport,2025,2-6 flat,arms_length_excl_distressed,94,521500.0,490000.0,555750.0,521500.0,489999.99999999994,558000.0,False,2024 CPI used (nominal),False
+Bridgeport,2025,Condominium,arms_length,8,,,,,,,True,2024 CPI used (nominal),False
+Bridgeport,2025,Condominium,arms_length_excl_distressed,8,,,,,,,True,2024 CPI used (nominal),False
+Bridgeport,2025,All (SF + 2-6 flat + condo),arms_length,201,518000.0,480000.0,555000.0,517999.99999999994,479999.99999999994,555000.0,False,2024 CPI used (nominal),False
+Bridgeport,2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,199,518000.0,480000.0,562500.0,517999.99999999994,479999.99999999994,558000.0,False,2024 CPI used (nominal),False
+Bridgeport,2026,Single-family,arms_length,69,589000.0,538000.0,725000.0,589000.0,538000.0,725000.0,False,2024 CPI used (nominal),True
+Bridgeport,2026,Single-family,arms_length_excl_distressed,69,589000.0,538000.0,725000.0,589000.0,538000.0,725000.0,False,2024 CPI used (nominal),True
+Bridgeport,2026,2-6 flat,arms_length,54,549950.0,434000.0,583250.0,549950.0,433999.99999999994,583250.0,False,2024 CPI used (nominal),True
+Bridgeport,2026,2-6 flat,arms_length_excl_distressed,52,549950.0,438000.0,588500.0,549950.0,437999.99999999994,589250.0,False,2024 CPI used (nominal),True
+Bridgeport,2026,Condominium,arms_length,8,,,,,,,True,2024 CPI used (nominal),True
+Bridgeport,2026,Condominium,arms_length_excl_distressed,8,,,,,,,True,2024 CPI used (nominal),True
+Bridgeport,2026,All (SF + 2-6 flat + condo),arms_length,131,560000.0,490000.0,588500.0,560000.0,489999.99999999994,588500.0,False,2024 CPI used (nominal),True
+Bridgeport,2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,129,560000.0,490000.0,589000.0,560000.0,489999.99999999994,589000.0,False,2024 CPI used (nominal),True
+McKinley Park,2010,Single-family,arms_length,32,158500.0,90000.0,200000.0,228013.47589610005,130909.94515170416,287714.16516858054,False,,False
+McKinley Park,2010,Single-family,arms_length_excl_distressed,23,183000.0,107000.0,215000.0,263258.4611292512,153927.0783651906,309292.7275562241,False,,False
+McKinley Park,2010,2-6 flat,arms_length,42,147500.0,126000.0,188500.0,212189.19681182812,181259.92405620572,271170.60067138716,False,,False
+McKinley Park,2010,2-6 flat,arms_length_excl_distressed,35,180000.0,140000.0,200000.0,258942.7486517225,192768.49066294896,287714.16516858054,False,,False
+McKinley Park,2010,Condominium,arms_length,6,,,,,,,True,,False
+McKinley Park,2010,Condominium,arms_length_excl_distressed,5,,,,,,,True,,False
+McKinley Park,2010,All (SF + 2-6 flat + condo),arms_length,80,153500.0,125500.0,184500.0,220820.62176688557,179821.35323036282,266854.88819385844,False,,False
+McKinley Park,2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,63,182000.0,150000.0,200000.0,261819.89030340832,215785.6238764354,287714.16516858054,False,,False
+McKinley Park,2011,Single-family,arms_length,39,85000.0,70000.0,150000.0,118536.86999586555,97618.59882012456,209182.7117574098,False,,False
+McKinley Park,2011,Single-family,arms_length_excl_distressed,35,120000.0,72000.0,180000.0,167346.16940592782,97618.59882012456,251019.2541088918,False,,False
+McKinley Park,2011,2-6 flat,arms_length,35,130000.0,120000.0,220000.0,181291.6835230885,163162.51517077963,306801.3105775344,False,,False
+McKinley Park,2011,2-6 flat,arms_length_excl_distressed,29,180000.0,124000.0,230000.0,251019.2541088918,172924.3750527921,320746.824694695,False,,False
+McKinley Park,2011,Condominium,arms_length,4,,,,,,,True,,False
+McKinley Park,2011,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+McKinley Park,2011,All (SF + 2-6 flat + condo),arms_length,78,122000.0,101500.0,164000.0,170135.27222935995,139455.14117160655,235679.18858001503,False,,False
+McKinley Park,2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,66,130000.0,118500.0,182500.0,181291.6835230885,165254.3422883537,254505.63263818197,False,,False
+McKinley Park,2012,Single-family,arms_length,42,137500.0,97000.0,175000.0,187863.08657891757,133895.14534351946,235682.78134446027,False,,False
+McKinley Park,2012,Single-family,arms_length_excl_distressed,32,160000.0,107000.0,247000.0,218604.318928195,147899.48452485693,336104.1403520998,False,,False
+McKinley Park,2012,2-6 flat,arms_length,24,152000.0,130000.0,190306.24999999968,207674.10298178525,177616.00912915842,263008.3212104846,False,,False
+McKinley Park,2012,2-6 flat,arms_length_excl_distressed,18,,,,,,,True,,False
+McKinley Park,2012,Condominium,arms_length,9,,,,,,,True,,False
+McKinley Park,2012,Condominium,arms_length_excl_distressed,7,,,,,,,True,,False
+McKinley Park,2012,All (SF + 2-6 flat + condo),arms_length,75,140000.0,116900.0,166000.0,191278.77906217062,159717.78051691246,226938.6085873317,False,,False
+McKinley Park,2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,57,155000.0,135000.0,185000.0,211772.9339616889,184447.39409566452,252761.24376072548,False,,False
+McKinley Park,2013,Single-family,arms_length,59,152000.0,115000.0,160000.0,204676.09043729102,154685.30190120926,216931.0713522238,False,,False
+McKinley Park,2013,Single-family,arms_length_excl_distressed,41,156000.0,139000.0,175000.0,210062.30334353552,187170.89849199637,235646.81464819692,False,,False
+McKinley Park,2013,2-6 flat,arms_length,39,135000.0,100000.0,168000.0,181784.68558575187,134655.32265611252,226220.94206226902,False,,False
+McKinley Park,2013,2-6 flat,arms_length_excl_distressed,28,150000.0,112000.0,189000.0,201982.98398416876,149400.0804869568,248439.0703005276,False,,False
+McKinley Park,2013,Condominium,arms_length,1,,,,,,,True,,False
+McKinley Park,2013,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+McKinley Park,2013,All (SF + 2-6 flat + condo),arms_length,99,140000.0,112000.0,156000.0,188517.4517185575,150813.961374846,210062.30334353552,False,,False
+McKinley Park,2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,70,154000.0,133500.0,169000.0,207369.19689041324,172358.812999824,226894.21867554958,False,,False
+McKinley Park,2014,Single-family,arms_length,27,104000.0,78000.0,127500.0,137806.06244931064,103354.54683698298,168944.9323296837,False,,False
+McKinley Park,2014,Single-family,arms_length_excl_distressed,22,116500.0,95000.0,138500.0,154369.29110908354,125880.53781427415,190477.12958738848,False,,False
+McKinley Park,2014,2-6 flat,arms_length,52,162500.0,143000.0,212549.99999999974,215321.97257704785,191470.92330697487,284225.0038017032,False,,False
+McKinley Park,2014,2-6 flat,arms_length_excl_distressed,46,168500.0,148000.0,223037.4999999998,223272.32233373885,196108.6273317113,300788.23246147606,False,,False
+McKinley Park,2014,Condominium,arms_length,7,,,,,,,True,,False
+McKinley Park,2014,Condominium,arms_length_excl_distressed,7,,,,,,,True,,False
+McKinley Park,2014,All (SF + 2-6 flat + condo),arms_length,86,143500.0,128500.0,165000.0,190145.86501419303,168944.9323296837,218634.61830900243,False,,False
+McKinley Park,2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,75,155000.0,135000.0,179000.0,205384.0353811841,178882.86952554746,237185.43440794814,False,,False
+McKinley Park,2015,Single-family,arms_length,45,160000.0,90000.0,195000.0,211757.9751663383,119113.8610310653,251462.59551002673,False,,False
+McKinley Park,2015,Single-family,arms_length_excl_distressed,41,163000.0,130000.0,199000.0,215728.43720070712,172053.35482264985,263373.9816131333,False,,False
+McKinley Park,2015,2-6 flat,arms_length,50,200000.0,157000.0,225000.0,264697.4689579229,207787.51313196943,297784.6525776632,False,,False
+McKinley Park,2015,2-6 flat,arms_length_excl_distressed,48,201000.0,160000.0,228518.74999999988,266020.9563027125,211757.9751663383,300100.755431045,False,,False
+McKinley Park,2015,Condominium,arms_length,5,,,,,,,True,,False
+McKinley Park,2015,Condominium,arms_length_excl_distressed,5,,,,,,,True,,False
+McKinley Park,2015,All (SF + 2-6 flat + condo),arms_length,100,168950.0,152500.0,199950.0,223603.18690220534,201831.82008041616,264697.4689579229,False,,False
+McKinley Park,2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,94,180500.0,158993.75,201500.0,238889.4657345254,210401.40063792895,266020.9563027125,False,,False
+McKinley Park,2016,Single-family,arms_length,58,185500.0,150000.0,219999.5,242448.38483877556,196049.90687771607,287539.86342065025,False,,False
+McKinley Park,2016,Single-family,arms_length_excl_distressed,48,192500.0,150000.0,224000.0,251597.38049306898,196049.90687771607,292767.8609373893,False,,False
+McKinley Park,2016,2-6 flat,arms_length,54,201500.0,169000.0,237500.0,263360.37490573194,221950.71357502072,309773.5566098072,False,,False
+McKinley Park,2016,2-6 flat,arms_length_excl_distressed,44,229950.0,200000.0,251500.0,300544.50724353874,254864.8789410309,327991.494206419,False,,False
+McKinley Park,2016,Condominium,arms_length,3,,,,,,,True,,False
+McKinley Park,2016,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+McKinley Park,2016,All (SF + 2-6 flat + condo),arms_length,115,200000.0,170634.0,220000.0,261399.87583695477,223018.5320678147,287539.86342065025,False,,False
+McKinley Park,2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,95,205000.0,190000.0,230000.0,267934.87273287866,248329.88204510705,307144.85410842183,False,,False
+McKinley Park,2017,Single-family,arms_length,62,216100.0,198400.0,267049.9999999997,276551.048058094,251852.13446475196,344888.974787859,False,,False
+McKinley Park,2017,Single-family,arms_length_excl_distressed,56,230000.0,201065.0,272500.0,294339.38479112275,258673.12977317235,351927.5252937337,False,,False
+McKinley Park,2017,2-6 flat,arms_length,44,225000.0,200000.0,275000.0,287940.7025130548,255947.29112271543,351927.5252937337,False,,False
+McKinley Park,2017,2-6 flat,arms_length_excl_distressed,38,235500.0,209500.0,285000.0,301377.9352969974,265545.3145398173,364724.8898498694,False,,False
+McKinley Park,2017,Condominium,arms_length,8,,,,,,,True,,False
+McKinley Park,2017,Condominium,arms_length_excl_distressed,7,,,,,,,True,,False
+McKinley Park,2017,All (SF + 2-6 flat + condo),arms_length,114,222500.0,205000.0,242000.0,284741.3613740209,262345.9734007833,309696.2222584856,False,,False
+McKinley Park,2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,101,231000.0,210000.0,264000.0,295619.12124673626,268744.6556788512,337850.42428198433,False,,False
+McKinley Park,2018,Single-family,arms_length,81,258000.0,235000.0,300000.0,322299.9040249774,293567.7420382546,374767.3302616016,False,,False
+McKinley Park,2018,Single-family,arms_length_excl_distressed,74,272500.0,247450.0,317000.0,340413.65832095477,309120.58624411107,393505.69677468174,False,,False
+McKinley Park,2018,2-6 flat,arms_length,52,288750.0,255000.0,323000.0,360713.55537679157,315429.16963684803,403499.49224832444,False,,False
+McKinley Park,2018,2-6 flat,arms_length_excl_distressed,50,293500.0,262450.0,324000.0,366647.37143926695,324798.3528933881,404748.7166825298,False,,False
+McKinley Park,2018,Condominium,arms_length,2,,,,,,,True,,False
+McKinley Park,2018,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+McKinley Park,2018,All (SF + 2-6 flat + condo),arms_length,135,269900.0,250000.0,299000.0,337165.674792021,312306.1085513347,373518.10582739627,False,,False
+McKinley Park,2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,126,279250.0,255000.0,308512.49999999994,348845.92325184087,318552.23072236136,384776.7410406718,False,,False
+McKinley Park,2019,Single-family,arms_length,55,250000.0,226000.0,290000.0,306747.9083303019,277300.10913059296,355827.5736631502,False,,False
+McKinley Park,2019,Single-family,arms_length_excl_distressed,51,250000.0,226000.0,315000.0,306747.9083303019,277300.10913059296,386502.36449618044,False,,False
+McKinley Park,2019,2-6 flat,arms_length,51,270000.0,250000.0,303000.0,331287.7409967261,306747.9083303019,371778.4648963259,False,,False
+McKinley Park,2019,2-6 flat,arms_length_excl_distressed,46,272750.0,251750.0,305000.0,334661.9679883594,306747.9083303019,371778.4648963259,False,,False
+McKinley Park,2019,Condominium,arms_length,5,,,,,,,True,,False
+McKinley Park,2019,Condominium,arms_length_excl_distressed,5,,,,,,,True,,False
+McKinley Park,2019,All (SF + 2-6 flat + condo),arms_length,111,265000.0,245000.0,290000.0,325152.78283012,300612.9501636959,355827.5736631502,False,,False
+McKinley Park,2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,102,269000.0,245000.0,292500.0,330060.7493634049,299692.706438705,358895.0527464532,False,,False
+McKinley Park,2020,Single-family,arms_length,44,322500.0,270000.0,378750.0,390882.5455641376,327250.5032629989,463604.8796225818,False,,False
+McKinley Park,2020,Single-family,arms_length_excl_distressed,42,330000.0,275000.0,386200.0,399972.83732144313,327250.5032629989,468089.4235561859,False,,False
+McKinley Park,2020,2-6 flat,arms_length,42,291894.0,269900.0,375000.0,353786.8829609252,319978.26985715446,454514.5878652763,False,,False
+McKinley Park,2020,2-6 flat,arms_length_excl_distressed,41,294900.0,270000.0,375000.0,357430.2718972533,327250.5032629989,454514.5878652763,False,,False
+McKinley Park,2020,Condominium,arms_length,5,,,,,,,True,,False
+McKinley Park,2020,Condominium,arms_length_excl_distressed,5,,,,,,,True,,False
+McKinley Park,2020,All (SF + 2-6 flat + condo),arms_length,91,308000.0,270000.0,347000.0,373307.98150001356,327250.5032629989,420577.49863800226,False,,False
+McKinley Park,2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,88,309000.0,271500.0,350000.0,374520.0204009876,329068.56161445996,424213.61534092453,False,,False
+McKinley Park,2021,Single-family,arms_length,63,296900.0,270000.0,360000.0,343706.91995423846,312566.07742554526,416754.769900727,False,,False
+McKinley Park,2021,Single-family,arms_length_excl_distressed,62,298450.0,277000.0,360000.0,345501.2807690888,320669.6423958372,416754.769900727,False,,False
+McKinley Park,2021,2-6 flat,arms_length,56,336250.0,280000.0,372500.0,389260.53160866513,324142.59881167655,431225.4216333912,False,,False
+McKinley Park,2021,2-6 flat,arms_length_excl_distressed,54,338750.0,285000.0,375000.0,392154.6619551979,329930.8595047422,434119.55197992397,False,,False
+McKinley Park,2021,Condominium,arms_length,7,,,,,,,True,,False
+McKinley Park,2021,Condominium,arms_length_excl_distressed,7,,,,,,,True,,False
+McKinley Park,2021,All (SF + 2-6 flat + condo),arms_length,126,304500.0,283444.0,337500.0,352505.0762076982,328113.4614123335,390707.5967819316,False,,False
+McKinley Park,2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,123,307000.0,285000.0,340000.0,355399.20655423106,329930.8595047422,393601.7271284644,False,,False
+McKinley Park,2022,Single-family,arms_length,51,338000.0,290000.0,360000.0,362293.0822982693,310843.1771198169,380514.92371563794,False,,False
+McKinley Park,2022,Single-family,arms_length_excl_distressed,51,338000.0,290000.0,360000.0,362293.0822982693,310843.1771198169,385874.2888383934,False,,False
+McKinley Park,2022,2-6 flat,arms_length,36,308250.0,244500.0,365000.0,330404.8598178743,262072.95450274216,391233.65396114887,False,,False
+McKinley Park,2022,2-6 flat,arms_length_excl_distressed,35,316500.0,250000.0,365000.0,339247.81227042084,267968.25613777316,396593.01908390434,False,,False
+McKinley Park,2022,Condominium,arms_length,10,,,,,,,True,,False
+McKinley Park,2022,Condominium,arms_length_excl_distressed,10,,,,,,,True,,False
+McKinley Park,2022,All (SF + 2-6 flat + condo),arms_length,97,316500.0,278000.0,350000.0,339247.81227042084,297980.7008252038,369796.19347012695,False,,False
+McKinley Park,2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,96,318000.0,285000.0,347524.9999999999,340855.6218072475,304411.93897251034,372502.67285711836,False,,False
+McKinley Park,2023,Single-family,arms_length,43,285000.0,248000.0,324500.0,293405.9015037643,257373.5978103196,334070.92995779484,False,,False
+McKinley Park,2023,Single-family,arms_length_excl_distressed,41,285000.0,250000.0,324500.0,293405.9015037643,257373.5978103196,334070.92995779484,False,,False
+McKinley Park,2023,2-6 flat,arms_length,33,350000.0,280000.0,459000.0,360323.0369344475,288258.42954755796,447830.0601899561,False,,False
+McKinley Park,2023,2-6 flat,arms_length_excl_distressed,32,352500.0,287312.5,459000.0,362896.77291255066,295979.63748186757,472537.9255797468,False,,False
+McKinley Park,2023,Condominium,arms_length,4,,,,,,,True,,False
+McKinley Park,2023,Condominium,arms_length_excl_distressed,4,,,,,,,True,,False
+McKinley Park,2023,All (SF + 2-6 flat + condo),arms_length,80,312500.0,280000.0,332012.49999999994,321716.9972628995,288258.42954755796,343336.37947896635,False,,False
+McKinley Park,2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,77,315000.0,280000.0,332174.99999999907,324290.73324100266,288258.42954755796,348998.5986307934,False,,False
+McKinley Park,2024,Single-family,arms_length,35,285000.0,225000.0,357000.0,285000.0,224999.99999999997,380000.0,False,,False
+McKinley Park,2024,Single-family,arms_length_excl_distressed,31,285000.0,225000.0,389900.0,285000.0,224999.99999999997,389900.0,False,,False
+McKinley Park,2024,2-6 flat,arms_length,35,368000.0,300000.0,415000.0,368000.0,300000.0,415000.0,False,,False
+McKinley Park,2024,2-6 flat,arms_length_excl_distressed,34,374000.0,318000.0,415000.0,374000.0,312500.0,415000.0,False,,False
+McKinley Park,2024,Condominium,arms_length,2,,,,,,,True,,False
+McKinley Park,2024,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+McKinley Park,2024,All (SF + 2-6 flat + condo),arms_length,72,327500.0,287500.0,380000.0,327500.0,287500.0,380000.0,False,,False
+McKinley Park,2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,67,339000.0,290000.0,385000.0,339000.0,290000.0,385000.0,False,,False
+McKinley Park,2025,Single-family,arms_length,50,395000.0,327500.0,449000.0,395000.0,327500.0,453500.0,False,2024 CPI used (nominal),False
+McKinley Park,2025,Single-family,arms_length_excl_distressed,48,397500.0,344000.0,482500.0,397500.0,340000.0,464499.99999999994,False,2024 CPI used (nominal),False
+McKinley Park,2025,2-6 flat,arms_length,43,450000.0,420000.0,495000.0,449999.99999999994,420000.0,496999.99999999994,False,2024 CPI used (nominal),False
+McKinley Park,2025,2-6 flat,arms_length_excl_distressed,40,460250.0,420000.0,508500.0,460249.99999999994,420000.0,508499.99999999994,False,2024 CPI used (nominal),False
+McKinley Park,2025,Condominium,arms_length,3,,,,,,,True,2024 CPI used (nominal),False
+McKinley Park,2025,Condominium,arms_length_excl_distressed,2,,,,,,,True,2024 CPI used (nominal),False
+McKinley Park,2025,All (SF + 2-6 flat + condo),arms_length,96,420000.0,354937.5,455250.0,420000.0,365000.0,459999.99999999994,False,2024 CPI used (nominal),False
+McKinley Park,2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,90,422500.0,385000.0,465000.0,422500.0,395000.0,463999.99999999994,False,2024 CPI used (nominal),False
+McKinley Park,2026,Single-family,arms_length,36,434500.0,295000.0,477000.0,434499.99999999994,287500.0,474999.99999999994,False,2024 CPI used (nominal),True
+McKinley Park,2026,Single-family,arms_length_excl_distressed,35,436000.0,295000.0,480000.0,435999.99999999994,295000.0,474149.9999999991,False,2024 CPI used (nominal),True
+McKinley Park,2026,2-6 flat,arms_length,31,459000.0,400000.0,565000.0,458999.99999999994,400000.0,565000.0,False,2024 CPI used (nominal),True
+McKinley Park,2026,2-6 flat,arms_length_excl_distressed,29,460000.0,400000.0,577005.0,459999.99999999994,400000.0,577005.0,False,2024 CPI used (nominal),True
+McKinley Park,2026,Condominium,arms_length,1,,,,,,,True,2024 CPI used (nominal),True
+McKinley Park,2026,Condominium,arms_length_excl_distressed,1,,,,,,,True,2024 CPI used (nominal),True
+McKinley Park,2026,All (SF + 2-6 flat + condo),arms_length,68,443000.0,392000.0,472012.49999999994,442999.99999999994,394500.0,474012.4999999999,False,2024 CPI used (nominal),True
+McKinley Park,2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,65,451800.0,395000.0,480000.0,451800.0,395000.0,479999.99999999994,False,2024 CPI used (nominal),True
+Brighton Park,2010,Single-family,arms_length,81,104000.0,79000.0,115000.0,149611.3658876619,113647.09524158931,165435.6449719338,False,,False
+Brighton Park,2010,Single-family,arms_length_excl_distressed,62,110000.0,80000.0,139000.0,158242.7908427193,115085.66606743222,199961.34479216347,False,,False
+Brighton Park,2010,2-6 flat,arms_length,144,102750.0,87000.0,118000.0,147813.15235535827,125874.94726125398,169032.07203654107,False,,False
+Brighton Park,2010,2-6 flat,arms_length_excl_distressed,108,118000.0,100500.0,130500.0,169751.35744946252,143857.0825842903,188452.77818542026,False,,False
+Brighton Park,2010,Condominium,arms_length,11,,,,,,,True,,False
+Brighton Park,2010,Condominium,arms_length_excl_distressed,5,,,,,,,True,,False
+Brighton Park,2010,All (SF + 2-6 flat + condo),arms_length,236,101250.0,90000.0,110000.0,145655.2961165939,129471.37432586125,158242.7908427193,False,,False
+Brighton Park,2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,175,112000.0,100500.0,125500.0,161119.9324944051,144576.36799721172,172700.42764244007,False,,False
+Brighton Park,2011,Single-family,arms_length,85,63000.0,50000.0,74000.0,87856.73893811212,69727.57058580327,103196.80446698883,False,,False
+Brighton Park,2011,Single-family,arms_length_excl_distressed,69,65000.0,52000.0,85000.0,90645.84176154424,72516.6734092354,118536.86999586555,False,,False
+Brighton Park,2011,2-6 flat,arms_length,122,90000.0,80000.0,106250.0,125509.6270544459,111564.11293728523,147822.44964190293,False,,False
+Brighton Park,2011,2-6 flat,arms_length_excl_distressed,88,95500.0,89000.0,115001.25,133179.65981888428,124115.07564272983,163232.24274136545,False,,False
+Brighton Park,2011,Condominium,arms_length,8,,,,,,,True,,False
+Brighton Park,2011,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+Brighton Park,2011,All (SF + 2-6 flat + condo),arms_length,215,80000.0,70000.0,89000.0,111564.11293728523,97618.59882012456,124115.07564272983,False,,False
+Brighton Park,2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,159,89000.0,80000.0,95000.0,124115.07564272983,111529.24915199234,132482.38411302623,False,,False
+Brighton Park,2012,Single-family,arms_length,89,67000.0,55000.0,83000.0,91540.55855118165,73778.95763826581,113400.99044400116,False,,False
+Brighton Park,2012,Single-family,arms_length_excl_distressed,61,88000.0,65000.0,124000.0,120232.37541050726,91540.55855118165,169418.34716935112,False,,False
+Brighton Park,2012,2-6 flat,arms_length,140,86250.0,76000.0,95199.0,117841.3906722301,103837.05149089263,129932.25892444926,False,,False
+Brighton Park,2012,2-6 flat,arms_length_excl_distressed,77,110000.0,86500.0,125000.0,150290.46926313406,117499.82142390481,177616.00912915842,False,,False
+Brighton Park,2012,Condominium,arms_length,2,,,,,,,True,,False
+Brighton Park,2012,Condominium,arms_length_excl_distressed,0,,,,,,,True,,False
+Brighton Park,2012,All (SF + 2-6 flat + condo),arms_length,231,79900.0,70000.0,89500.0,109165.53176476738,95639.38953108531,120232.37541050726,False,,False
+Brighton Park,2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,138,98500.0,84000.0,120000.0,134578.28384017007,114767.26743730238,164021.55304581096,False,,False
+Brighton Park,2013,Single-family,arms_length,78,70000.0,60779.25,85000.0,94258.72585927875,80833.59019046434,112437.19441785394,False,,False
+Brighton Park,2013,Single-family,arms_length_excl_distressed,52,85000.0,68500.0,110000.0,114457.02425769562,92238.89601943706,148120.85492172375,False,,False
+Brighton Park,2013,2-6 flat,arms_length,150,100000.0,80750.0,110500.0,134655.32265611252,108734.17304481086,148794.1315350043,False,,False
+Brighton Park,2013,2-6 flat,arms_length_excl_distressed,108,110000.0,90000.0,122000.0,148120.85492172375,127920.87333177369,164279.49364045725,False,,False
+Brighton Park,2013,Condominium,arms_length,3,,,,,,,True,,False
+Brighton Park,2013,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+Brighton Park,2013,All (SF + 2-6 flat + condo),arms_length,231,85000.0,76650.0,100000.0,114457.02425769562,103213.30481591025,134655.32265611252,False,,False
+Brighton Park,2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,161,105000.0,89900.0,111000.0,141388.08878891813,121055.13506784514,150140.68476156544,False,,False
+Brighton Park,2014,Single-family,arms_length,90,94950.0,75000.0,120000.0,125814.28489963507,99379.37195863748,158344.46598742902,False,,False
+Brighton Park,2014,Single-family,arms_length_excl_distressed,73,107625.0,90000.0,136200.0,142609.39876064478,119255.24635036498,182858.04440389294,False,,False
+Brighton Park,2014,2-6 flat,arms_length,133,130000.0,119500.0,138000.0,172257.57806163828,158344.46598742905,182858.04440389294,False,,False
+Brighton Park,2014,2-6 flat,arms_length_excl_distressed,108,135750.0,123750.0,150000.0,179876.66324513382,162982.17001216544,198758.74391727496,False,,False
+Brighton Park,2014,Condominium,arms_length,3,,,,,,,True,,False
+Brighton Park,2014,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+Brighton Park,2014,All (SF + 2-6 flat + condo),arms_length,226,119750.0,99000.0,129950.0,158675.7305606245,135818.4750101379,172257.57806163828,False,,False
+Brighton Park,2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,182,129950.0,116500.0,140000.0,172191.3251469992,152381.70366991078,185508.1609894566,False,,False
+Brighton Park,2015,Single-family,arms_length,89,136000.0,120000.0,148000.0,179994.27889138754,158818.48137475373,198523.10171844214,False,,False
+Brighton Park,2015,Single-family,arms_length_excl_distressed,86,136000.0,120250.0,150000.0,179994.27889138754,159149.35321095114,198523.10171844214,False,,False
+Brighton Park,2015,2-6 flat,arms_length,122,130000.0,120000.0,145000.0,172053.35482264985,158818.48137475373,194883.5115202707,False,,False
+Brighton Park,2015,2-6 flat,arms_length_excl_distressed,117,130000.0,123000.0,150000.0,172053.35482264985,162689.68185826333,202493.563752811,False,,False
+Brighton Park,2015,Condominium,arms_length,3,,,,,,,True,,False
+Brighton Park,2015,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+Brighton Park,2015,All (SF + 2-6 flat + condo),arms_length,214,130000.0,122000.0,140900.0,172053.35482264985,161134.58422813553,187806.16294400822,False,,False
+Brighton Park,2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,206,131300.0,125000.0,145000.0,173773.88837087638,164774.17442630697,191905.66499449406,False,,False
+Brighton Park,2016,Single-family,arms_length,89,144200.0,124000.0,160000.0,188469.3104784444,162067.92301891194,209119.9006695638,False,,False
+Brighton Park,2016,Single-family,arms_length_excl_distressed,72,159500.0,140000.0,175000.0,208466.4009799714,182979.91308586832,228724.89135733544,False,,False
+Brighton Park,2016,2-6 flat,arms_length,139,150000.0,140000.0,161000.0,196049.90687771607,182979.91308586832,210492.25001770744,False,,False
+Brighton Park,2016,2-6 flat,arms_length_excl_distressed,91,170000.0,159000.0,185000.0,222189.89446141155,207682.20135246054,241794.8851491832,False,,False
+Brighton Park,2016,Condominium,arms_length,3,,,,,,,True,,False
+Brighton Park,2016,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+Brighton Park,2016,All (SF + 2-6 flat + condo),arms_length,231,150000.0,140000.0,158000.0,196049.90687771607,182849.21314794986,207682.20135246054,False,,False
+Brighton Park,2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,165,165000.0,156000.0,175000.0,215654.89756548766,203891.9031528247,228724.89135733544,False,,False
+Brighton Park,2017,Single-family,arms_length,82,143450.0,123500.0,160000.0,183578.19455776762,157470.29112679503,204757.83289817232,False,,False
+Brighton Park,2017,Single-family,arms_length_excl_distressed,61,158000.0,142900.0,170000.0,202198.35998694517,182874.33950718015,217555.1974543081,False,,False
+Brighton Park,2017,2-6 flat,arms_length,132,172000.0,159500.0,181400.0,220114.67036553525,204757.83289817232,232656.0876305483,False,,False
+Brighton Park,2017,2-6 flat,arms_length_excl_distressed,107,180000.0,170000.0,195500.0,230352.5620104439,211156.5151762402,250188.47707245432,False,,False
+Brighton Park,2017,Condominium,arms_length,4,,,,,,,True,,False
+Brighton Park,2017,Condominium,arms_length_excl_distressed,4,,,,,,,True,,False
+Brighton Park,2017,All (SF + 2-6 flat + condo),arms_length,218,160000.0,149950.0,170000.0,204757.83289817232,191960.46834203656,217555.1974543081,False,,False
+Brighton Park,2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,172,170000.0,160000.0,180000.0,217555.1974543081,204757.83289817232,230352.5620104439,False,,False
+Brighton Park,2018,Single-family,arms_length,86,167250.0,155000.0,185000.0,208932.78662084293,192380.56286762218,231106.5203279877,False,,False
+Brighton Park,2018,Single-family,arms_length_excl_distressed,77,175000.0,157150.0,190000.0,218614.2759859343,196315.619835369,237352.6424990144,False,,False
+Brighton Park,2018,2-6 flat,arms_length,148,195000.0,178000.0,212950.0,243598.7646700411,221737.33707144766,265959.8820423166,False,,False
+Brighton Park,2018,2-6 flat,arms_length_excl_distressed,128,210000.0,190000.0,220000.0,262337.1311831212,236103.41806480906,274829.37552517455,False,,False
+Brighton Park,2018,Condominium,arms_length,1,,,,,,,True,,False
+Brighton Park,2018,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+Brighton Park,2018,All (SF + 2-6 flat + condo),arms_length,235,185000.0,172000.0,195000.0,231106.5203279877,214866.60268331826,243598.7646700411,False,,False
+Brighton Park,2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,206,190000.0,180000.0,210000.0,237352.6424990144,224860.39815696102,262337.1311831212,False,,False
+Brighton Park,2019,Single-family,arms_length,94,195250.0,184487.5,217000.0,239570.11640596582,225766.46053110223,266257.18443070207,False,,False
+Brighton Park,2019,Single-family,arms_length_excl_distressed,89,200000.0,185000.0,219900.0,245398.32666424155,226993.45216442345,269938.15933066566,False,,False
+Brighton Park,2019,2-6 flat,arms_length,117,220000.0,192500.0,235000.0,269938.15933066566,239263.36849763553,288343.0338304838,False,,False
+Brighton Park,2019,2-6 flat,arms_length_excl_distressed,104,226000.0,204950.0,257450.0,277300.1091305929,251412.11940705712,312882.86649690795,False,,False
+Brighton Park,2019,Condominium,arms_length,3,,,,,,,True,,False
+Brighton Park,2019,Condominium,arms_length_excl_distressed,3,,,,,,,True,,False
+Brighton Park,2019,All (SF + 2-6 flat + condo),arms_length,214,204000.0,190500.0,220000.0,250306.2931975264,233128.41033102947,269938.15933066566,False,,False
+Brighton Park,2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,196,215000.0,199900.0,222000.0,263803.20116405963,243557.83921425976,272392.1425973081,False,,False
+Brighton Park,2020,Single-family,arms_length,71,210000.0,190000.0,240000.0,254528.16920455472,230287.39118507333,290889.3362337768,False,,False
+Brighton Park,2020,Single-family,arms_length_excl_distressed,68,214000.0,200000.0,247450.0,259376.324808451,242407.78019481403,299919.0260460336,False,,False
+Brighton Park,2020,2-6 flat,arms_length,94,244375.0,220000.0,264000.0,296192.00642553833,266648.5582142954,319978.26985715446,False,,False
+Brighton Park,2020,2-6 flat,arms_length_excl_distressed,87,250000.0,230000.0,265000.0,303009.7252435175,278768.9472240361,321190.30875812855,False,,False
+Brighton Park,2020,Condominium,arms_length,1,,,,,,,True,,False
+Brighton Park,2020,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+Brighton Park,2020,All (SF + 2-6 flat + condo),arms_length,166,230000.0,215000.0,249950.0,278768.9472240361,260588.36370942506,303009.7252435175,False,,False
+Brighton Park,2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,156,235000.0,217944.0,250000.0,284829.1417289064,263550.5867834057,303009.7252435175,False,,False
+Brighton Park,2021,Single-family,arms_length,74,238950.0,210000.0,256900.0,276620.9785216075,243092.47845702476,297516.5996235745,False,,False
+Brighton Park,2021,Single-family,arms_length_excl_distressed,68,239950.0,210000.0,260000.0,277778.63066022063,243106.94910875743,303189.09510277887,False,,False
+Brighton Park,2021,2-6 flat,arms_length,146,265000.0,250000.0,287524.9999999999,306777.81673247955,289413.0346532826,333982.64198988816,False,,False
+Brighton Park,2021,2-6 flat,arms_length_excl_distressed,143,265000.0,250000.0,290000.0,306777.81673247955,289413.0346532826,332246.16378196847,False,,False
+Brighton Park,2021,Condominium,arms_length,1,,,,,,,True,,False
+Brighton Park,2021,Condominium,arms_length_excl_distressed,1,,,,,,,True,,False
+Brighton Park,2021,All (SF + 2-6 flat + condo),arms_length,221,258000.0,245000.0,268000.0,298674.2517621877,283624.77396021696,307935.4688710927,False,,False
+Brighton Park,2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,212,260000.0,247500.0,272500.0,300989.5560394139,286518.9043067498,315756.85613259766,False,,False
+Brighton Park,2022,Single-family,arms_length,80,231500.0,200000.0,258000.0,248138.60518357798,214374.60491021856,276543.24033418193,False,,False
+Brighton Park,2022,Single-family,arms_length_excl_distressed,78,238500.0,200000.0,258512.49999999994,255641.7163554356,214374.60491021856,277092.57525926427,False,,False
+Brighton Park,2022,2-6 flat,arms_length,125,300000.0,275000.0,309000.0,321561.9073653278,294765.0817515505,331208.76458628767,False,,False
+Brighton Park,2022,2-6 flat,arms_length_excl_distressed,115,300000.0,280000.0,310000.0,321561.9073653278,300017.2595718509,332280.63761083875,False,,False
+Brighton Park,2022,Condominium,arms_length,2,,,,,,,True,,False
+Brighton Park,2022,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+Brighton Park,2022,All (SF + 2-6 flat + condo),arms_length,207,270000.0,255000.0,280000.0,289405.716628795,273327.6212605286,302268.1929234081,False,,False
+Brighton Park,2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,195,275000.0,255000.0,285000.0,294765.0817515505,273327.6212605286,305483.8119970614,False,,False
+Brighton Park,2023,Single-family,arms_length,65,270000.0,253000.0,290000.0,277963.48563514516,260462.08098404342,298553.37345997075,False,,False
+Brighton Park,2023,Single-family,arms_length_excl_distressed,63,275000.0,255000.0,290000.0,283110.95759135153,262521.069766526,298553.37345997075,False,,False
+Brighton Park,2023,2-6 flat,arms_length,99,302000.0,270000.0,325000.0,310907.30615486606,277963.48563514516,334585.67715341545,False,,False
+Brighton Park,2023,2-6 flat,arms_length_excl_distressed,94,312500.0,275000.0,327500.0,321716.9972628995,285684.6935694547,336644.665935898,False,,False
+Brighton Park,2023,Condominium,arms_length,2,,,,,,,True,,False
+Brighton Park,2023,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+Brighton Park,2023,All (SF + 2-6 flat + condo),arms_length,166,287500.0,268318.5,306000.0,295979.63748186757,276560.28477988334,319143.2612847963,False,,False
+Brighton Park,2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,159,290000.0,270000.0,310800.0,298553.37345997075,277963.48563514516,319966.85679778934,False,,False
+Brighton Park,2024,Single-family,arms_length,71,269000.0,245000.0,289000.0,269000.0,244999.99999999997,289000.0,False,,False
+Brighton Park,2024,Single-family,arms_length_excl_distressed,64,271250.0,247500.0,290000.0,271250.0,247249.99999999997,290000.0,False,,False
+Brighton Park,2024,2-6 flat,arms_length,86,330000.0,305000.0,347500.0,330000.0,305000.0,344000.0,False,,False
+Brighton Park,2024,2-6 flat,arms_length_excl_distressed,79,331500.0,310000.0,355000.0,331500.0,310000.0,355000.0,False,,False
+Brighton Park,2024,Condominium,arms_length,2,,,,,,,True,,False
+Brighton Park,2024,Condominium,arms_length_excl_distressed,2,,,,,,,True,,False
+Brighton Park,2024,All (SF + 2-6 flat + condo),arms_length,159,293000.0,269000.0,315900.0,293000.0,270000.0,315100.0,False,,False
+Brighton Park,2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,145,310000.0,280000.0,330000.0,310000.0,280000.0,330000.0,False,,False
+Brighton Park,2025,Single-family,arms_length,64,292500.0,236790.0,320000.0,292500.0,236790.0,320000.0,False,2024 CPI used (nominal),False
+Brighton Park,2025,Single-family,arms_length_excl_distressed,60,297499.5,240000.0,320000.0,297499.5,239999.99999999997,320000.0,False,2024 CPI used (nominal),False
+Brighton Park,2025,2-6 flat,arms_length,92,329500.0,306500.0,355000.0,329500.0,306500.0,355000.0,False,2024 CPI used (nominal),False
+Brighton Park,2025,2-6 flat,arms_length_excl_distressed,86,336500.0,310000.0,367500.0,336500.0,310000.0,365000.0,False,2024 CPI used (nominal),False
+Brighton Park,2025,Condominium,arms_length,1,,,,,,,True,2024 CPI used (nominal),False
+Brighton Park,2025,Condominium,arms_length_excl_distressed,1,,,,,,,True,2024 CPI used (nominal),False
+Brighton Park,2025,All (SF + 2-6 flat + condo),arms_length,157,310000.0,299999.0,330000.0,310000.0,299999.0,330000.0,False,2024 CPI used (nominal),False
+Brighton Park,2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,147,320000.0,300000.0,335000.0,320000.0,300000.0,335000.0,False,2024 CPI used (nominal),False
+Brighton Park,2026,Single-family,arms_length,51,326000.0,290000.0,395000.0,326000.0,290000.0,395000.0,False,2024 CPI used (nominal),True
+Brighton Park,2026,Single-family,arms_length_excl_distressed,49,328000.0,308000.0,398000.0,328000.0,307700.0,398000.0,False,2024 CPI used (nominal),True
+Brighton Park,2026,2-6 flat,arms_length,67,370000.0,315000.0,412000.0,370000.0,315000.0,412000.0,False,2024 CPI used (nominal),True
+Brighton Park,2026,2-6 flat,arms_length_excl_distressed,62,374250.0,320000.0,441500.0,374250.0,321500.0,436049.99999999965,False,2024 CPI used (nominal),True
+Brighton Park,2026,Condominium,arms_length,3,,,,,,,True,2024 CPI used (nominal),True
+Brighton Park,2026,Condominium,arms_length_excl_distressed,3,,,,,,,True,2024 CPI used (nominal),True
+Brighton Park,2026,All (SF + 2-6 flat + condo),arms_length,121,335000.0,310000.0,385000.0,335000.0,315000.0,382000.0,False,2024 CPI used (nominal),True
+Brighton Park,2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,114,345950.0,319000.0,392500.0,345950.0,320000.0,390000.0,False,2024 CPI used (nominal),True
+City of Chicago,2010,Single-family,arms_length,8423,145000.0,140000.0,147500.0,208592.76974722088,201399.91561800637,212189.19681182815,False,,False
+City of Chicago,2010,Single-family,arms_length_excl_distressed,6796,163750.0,160000.0,165500.0,235565.9727317753,230171.33213486444,238802.75708992186,False,,False
+City of Chicago,2010,2-6 flat,arms_length,5198,110000.0,105000.0,119512.49999999993,158242.7908427193,151049.9367135048,171909.21368822688,False,,False
+City of Chicago,2010,2-6 flat,arms_length_excl_distressed,3877,150000.0,146000.0,160000.0,215785.6238764354,210031.3405730638,228732.76130902153,False,,False
+City of Chicago,2010,Condominium,arms_length,7623,220000.0,215000.0,225000.0,316485.5816854386,309292.7275562241,323678.4358146531,False,,False
+City of Chicago,2010,Condominium,arms_length_excl_distressed,6541,245000.0,240000.0,250000.0,352449.85233151115,345256.9982022966,359642.7064607257,False,,False
+City of Chicago,2010,All (SF + 2-6 flat + condo),arms_length,21244,160000.0,157000.0,160006.24999999997,230171.33213486444,225136.33424441426,230171.33213486444,False,,False
+City of Chicago,2010,All (SF + 2-6 flat + condo),arms_length_excl_distressed,17214,189000.0,185000.0,190000.0,271889.8860843086,266135.60278093704,273328.4569101515,False,,False
+City of Chicago,2011,Single-family,arms_length,7997,136000.0,135000.0,140000.0,189658.99199338487,188264.4405816688,195237.19764024913,False,,False
+City of Chicago,2011,Single-family,arms_length_excl_distressed,6620,155000.0,150000.0,155500.0,216155.4688159901,209182.7117574098,216852.74452184816,False,,False
+City of Chicago,2011,2-6 flat,arms_length,4535,121000.0,115000.0,127500.0,168740.7208176439,160373.4123473475,177108.0292879403,False,,False
+City of Chicago,2011,2-6 flat,arms_length_excl_distressed,3547,150000.0,145000.0,155000.0,209182.7117574098,202209.95469882948,216155.4688159901,False,,False
+City of Chicago,2011,Condominium,arms_length,7970,191500.0,185750.0,198000.0,267056.5953436265,259386.56257918818,275429.1508136095,False,,False
+City of Chicago,2011,Condominium,arms_length_excl_distressed,6665,229000.0,224000.0,235000.0,319352.273282979,312353.36838542897,327719.58175327536,False,,False
+City of Chicago,2011,All (SF + 2-6 flat + condo),arms_length,20502,150000.0,148000.0,151000.0,209182.7117574098,206393.60893397767,210577.26316912586,False,,False
+City of Chicago,2011,All (SF + 2-6 flat + condo),arms_length_excl_distressed,16832,175000.0,171000.0,176001.0,244046.49705031145,238468.29140344716,245441.04846202754,False,,False
+City of Chicago,2012,Single-family,arms_length,9418,135000.0,133000.0,138000.0,184447.39409566452,181714.8401090621,188546.2250755682,False,,False
+City of Chicago,2012,Single-family,arms_length_excl_distressed,6691,167000.0,164000.0,170000.0,228168.25788130352,223386.28840474927,232267.0888612072,False,,False
+City of Chicago,2012,2-6 flat,arms_length,4918,140000.0,138500.0,145000.0,191278.77906217062,189685.01694948477,198110.16402867672,False,,False
+City of Chicago,2012,2-6 flat,arms_length_excl_distressed,3469,180000.0,174000.0,189000.0,245929.8587942194,237732.19683441205,256860.07474062915,False,,False
+City of Chicago,2012,Condominium,arms_length,10168,189950.0,185000.0,193000.0,259524.31487756653,252761.24376072548,263691.4597071352,False,,False
+City of Chicago,2012,Condominium,arms_length_excl_distressed,8116,227000.0,222000.0,231950.0,310144.8774793766,303313.4925128706,316976.2624458827,False,,False
+City of Chicago,2012,All (SF + 2-6 flat + condo),arms_length,24504,153000.0,150000.0,155000.0,209040.37997508646,204941.54899518282,211772.9339616889,False,,False
+City of Chicago,2012,All (SF + 2-6 flat + condo),arms_length_excl_distressed,18276,194650.0,190000.0,196875.3125,265945.8167460823,259592.62872723158,267790.9738255355,False,,False
+City of Chicago,2013,Single-family,arms_length,11474,152950.0,150000.0,155000.0,205955.31600252408,201982.98398416876,208715.75011697438,False,,False
+City of Chicago,2013,Single-family,arms_length_excl_distressed,8150,190000.0,185000.0,194000.0,255845.11304661378,249112.34691380817,260656.3477251167,False,,False
+City of Chicago,2013,2-6 flat,arms_length,5810,163500.0,157743.75,169400.625,220161.45254274394,214101.96302321888,227567.49528883013,False,,False
+City of Chicago,2013,2-6 flat,arms_length_excl_distressed,4187,212000.0,200000.0,225000.0,285469.28403095854,269310.64531222504,302570.5100082848,False,,False
+City of Chicago,2013,Condominium,arms_length,12204,223500.0,220000.0,227000.0,300954.64613641147,296241.7098434475,305667.5824293754,False,,False
+City of Chicago,2013,Condominium,arms_length_excl_distressed,10157,255000.0,251000.0,260000.0,343371.0727730869,337984.8598668424,350103.8389058925,False,,False
+City of Chicago,2013,All (SF + 2-6 flat + condo),arms_length,29488,178000.0,175000.0,180000.0,239686.47432788028,235646.81464819692,242379.58078100253,False,,False
+City of Chicago,2013,All (SF + 2-6 flat + condo),arms_length_excl_distressed,22494,225000.0,220000.0,226000.0,302974.47597625316,296241.7098434475,304321.0292028143,False,,False
+City of Chicago,2014,Single-family,arms_length,10795,168000.0,165000.0,170000.0,222609.79318734794,218634.61830900243,225259.9097729116,False,,False
+City of Chicago,2014,Single-family,arms_length_excl_distressed,8872,192500.0,189000.0,195500.0,255073.72136050288,251628.5697992701,258717.6316656529,False,,False
+City of Chicago,2014,2-6 flat,arms_length,5420,192250.0,185000.0,200000.0,254742.45678730743,245135.78416463913,265011.65855636663,False,,False
+City of Chicago,2014,2-6 flat,arms_length_excl_distressed,4579,225750.0,219000.0,237500.0,299131.9095954988,291512.8244120033,314038.8153892944,False,,False
+City of Chicago,2014,Condominium,arms_length,11220,240000.0,236500.0,245000.0,318013.9902676399,313036.7400553782,324639.28173154907,False,,False
+City of Chicago,2014,Condominium,arms_length_excl_distressed,10015,263000.0,259000.0,267500.0,348490.3310016221,343190.09783049475,354453.0933191403,False,,False
+City of Chicago,2014,All (SF + 2-6 flat + condo),arms_length,27435,200000.0,199798.75,204502.5,265011.65855636663,264575.2174811816,270311.89172749396,False,,False
+City of Chicago,2014,All (SF + 2-6 flat + condo),arms_length_excl_distressed,23466,230000.0,225000.0,232500.0,304763.40733982157,298138.1158759124,308076.0530717762,False,,False
+City of Chicago,2015,Single-family,arms_length,10521,190000.0,187000.0,195000.0,251462.59551002673,247492.1334756579,258080.0322339748,False,,False
+City of Chicago,2015,Single-family,arms_length_excl_distressed,10214,195000.0,190000.0,199000.0,258080.0322339748,251462.59551002673,263373.9816131333,False,,False
+City of Chicago,2015,2-6 flat,arms_length,5311,230000.0,223650.0,240000.0,304402.0893016113,295137.67788808397,317636.96274950745,False,,False
+City of Chicago,2015,2-6 flat,arms_length_excl_distressed,5161,235000.0,228000.0,245000.0,311019.52602555935,301755.1146120321,324254.3994734555,False,,False
+City of Chicago,2015,Condominium,arms_length,11182,262500.0,257750.0,266951.25,347415.42800727376,341458.0805965395,352047.6337140374,False,,False
+City of Chicago,2015,Condominium,arms_length_excl_distressed,11064,265000.0,260000.0,269000.0,350724.14636924776,344106.7096452997,356018.09574840625,False,,False
+City of Chicago,2015,All (SF + 2-6 flat + condo),arms_length,27014,226000.0,225000.0,230000.0,299108.1399224528,297784.6525776632,304402.0893016113,False,,False
+City of Chicago,2015,All (SF + 2-6 flat + condo),arms_length_excl_distressed,26439,230000.0,227500.0,234000.0,304402.0893016113,301755.1146120321,309566.99866465275,False,,False
+City of Chicago,2016,Single-family,arms_length,12108,197000.0,194500.0,200000.0,257478.87769940047,253557.87956184614,261399.87583695477,False,,False
+City of Chicago,2016,Single-family,arms_length_excl_distressed,9484,232000.0,229000.0,235000.0,303223.8559708675,299302.8578333132,307144.85410842183,False,,False
+City of Chicago,2016,2-6 flat,arms_length,5982,233000.0,225000.0,242500.0,304530.8553500523,294074.8603165741,315548.0432419679,False,,False
+City of Chicago,2016,2-6 flat,arms_length_excl_distressed,4717,280000.0,271000.0,292500.0,365959.82617173664,354196.8317590737,381643.81872195395,False,,False
+City of Chicago,2016,Condominium,arms_length,12376,260000.0,257000.0,265000.0,339819.8385880412,335898.84045048687,346354.83548396506,False,,False
+City of Chicago,2016,Condominium,arms_length_excl_distressed,11417,275000.0,271000.0,280000.0,359424.8292758128,354850.33144866605,365959.82617173664,False,,False
+City of Chicago,2016,All (SF + 2-6 flat + condo),arms_length,30466,230000.0,228000.0,233000.0,300609.85721249797,297995.85845412844,304530.8553500523,False,,False
+City of Chicago,2016,All (SF + 2-6 flat + condo),arms_length_excl_distressed,25618,257500.0,255000.0,260000.0,336552.34014007926,333284.84169211733,339819.8385880412,False,,False
+City of Chicago,2017,Single-family,arms_length,12480,205000.0,200000.0,209000.0,262345.9734007833,255947.29112271543,267464.9192232376,False,,False
+City of Chicago,2017,Single-family,arms_length_excl_distressed,10460,230000.0,226748.125,235000.0,294339.3847911227,289604.35990535247,300738.0670691906,False,,False
+City of Chicago,2017,2-6 flat,arms_length,6167,249500.0,240000.0,255000.0,319294.24567558744,307136.7493472585,326332.7961814621,False,,False
+City of Chicago,2017,2-6 flat,arms_length_excl_distressed,5209,285000.0,275000.0,295219.9999999999,364724.8898498694,351927.5252937337,377522.2544060052,False,,False
+City of Chicago,2017,Condominium,arms_length,13029,262000.0,259200.0,265000.0,335290.9513707572,331707.6892950392,339130.1607375979,False,,False
+City of Chicago,2017,Condominium,arms_length_excl_distressed,12479,269000.0,265000.0,272500.0,344249.1065600522,339130.1607375979,349368.05238250655,False,,False
+City of Chicago,2017,All (SF + 2-6 flat + condo),arms_length,31676,235500.0,235000.0,239000.0,301377.93529699737,300738.0670691906,305857.0128916449,False,,False
+City of Chicago,2017,All (SF + 2-6 flat + condo),arms_length_excl_distressed,28148,255000.0,252998.75,258000.0,326332.7961814621,323133.4550424282,330172.00554830284,False,,False
+City of Chicago,2018,Single-family,arms_length,12899,210000.0,206500.0,215000.0,262337.1311831212,258589.45788050516,268458.3309107273,False,,False
+City of Chicago,2018,Single-family,arms_length_excl_distressed,11059,231000.0,229000.0,235000.0,288570.84430143324,286072.3954330226,293567.7420382546,False,,False
+City of Chicago,2018,2-6 flat,arms_length,6084,250000.0,242999.625,255000.0,312306.1085513347,303249.231403346,318552.23072236136,False,,False
+City of Chicago,2018,2-6 flat,arms_length_excl_distressed,5341,277500.0,269900.0,285000.0,346659.7804919815,336041.3728012361,356028.9637485215,False,,False
+City of Chicago,2018,Condominium,arms_length,13116,255000.0,250000.0,260000.0,318552.23072236136,312306.1085513347,324798.3528933881,False,,False
+City of Chicago,2018,Condominium,arms_length_excl_distressed,12661,261000.0,258000.0,265000.0,326047.5773275934,322299.9040249774,331044.4750644148,False,,False
+City of Chicago,2018,All (SF + 2-6 flat + condo),arms_length,32099,235000.0,232450.0,236000.0,293567.7420382546,289820.0687356386,294194.0719389543,False,,False
+City of Chicago,2018,All (SF + 2-6 flat + condo),arms_length_excl_distressed,29061,250000.0,248000.0,251312.8,312306.1085513347,309807.659682924,314179.9452026427,False,,False
+City of Chicago,2019,Single-family,arms_length,12183,221000.0,219438.75,225000.0,271165.1509639869,269324.6635140051,276073.11749727174,False,,False
+City of Chicago,2019,Single-family,arms_length_excl_distressed,10764,239500.0,235000.0,241000.0,293864.49618042924,288343.0338304838,296326.1481447799,False,,False
+City of Chicago,2019,2-6 flat,arms_length,5867,275000.0,270000.0,282000.0,337422.6991633321,331287.7409967261,345398.14477991994,False,,False
+City of Chicago,2019,2-6 flat,arms_length_excl_distressed,5280,295000.0,289000.0,300000.0,361962.5318297563,354600.58202982903,368097.4899963623,False,,False
+City of Chicago,2019,Condominium,arms_length,12096,267500.0,263410.0,270000.0,328220.2619134231,322698.79956347763,331287.7409967261,False,,False
+City of Chicago,2019,Condominium,arms_length_excl_distressed,11789,270000.0,267500.0,275000.0,331287.7409967261,328220.2619134231,337422.6991633321,False,,False
+City of Chicago,2019,All (SF + 2-6 flat + condo),arms_length,30146,249000.0,245000.0,250000.0,305520.9166969807,300612.9501636959,306747.9083303019,False,,False
+City of Chicago,2019,All (SF + 2-6 flat + condo),arms_length_excl_distressed,27833,260000.0,257996.525,264000.0,319017.824663514,316563.8413968716,323312.2953801382,False,,False
+City of Chicago,2020,Single-family,arms_length,12024,256000.0,254000.0,260000.0,310281.9586493619,307857.8808474138,315130.1142532582,False,,False
+City of Chicago,2020,Single-family,arms_length_excl_distressed,11273,265000.0,260000.0,268509.99999999994,321190.30875812855,315130.1142532582,326038.46436202485,False,,False
+City of Chicago,2020,2-6 flat,arms_length,5205,314000.0,305000.0,320024.9999999999,380580.214905858,369671.86479709134,387852.4483117024,False,,False
+City of Chicago,2020,2-6 flat,arms_length_excl_distressed,4850,325000.0,320000.0,330000.0,393912.64281657274,387852.4483117024,399972.8373214431,False,,False
+City of Chicago,2020,Condominium,arms_length,11501,295000.0,290000.0,299900.0,357551.4757873506,351491.2812824803,363552.55309482606,False,,False
+City of Chicago,2020,Condominium,arms_length_excl_distressed,11325,296250.0,292500.0,300000.0,359066.52441356826,353915.35908442846,363611.670292221,False,,False
+City of Chicago,2020,All (SF + 2-6 flat + condo),arms_length,28730,280000.0,275675.0,281305.0,339370.8922727396,334036.4060598275,340885.9408989572,False,,False
+City of Chicago,2020,All (SF + 2-6 flat + condo),arms_length_excl_distressed,27448,287000.0,285000.0,290000.0,347855.16457955807,345431.08677760995,351491.2812824803,False,,False
+City of Chicago,2021,Single-family,arms_length,13662,285000.0,280000.0,289000.0,329930.8595047422,324142.59881167655,333403.8159205816,False,,False
+City of Chicago,2021,Single-family,arms_length_excl_distressed,13067,290000.0,287500.0,295000.0,335719.12019780785,332824.989851275,341507.3808908735,False,,False
+City of Chicago,2021,2-6 flat,arms_length,6849,375000.0,365000.0,380000.0,434119.55197992397,424265.0381499797,439907.8126729896,False,,False
+City of Chicago,2021,2-6 flat,arms_length_excl_distressed,6568,380000.0,372000.0,385000.0,439907.8126729896,431797.0123768314,445696.07336605527,False,,False
+City of Chicago,2021,Condominium,arms_length,15777,300000.0,295000.0,304000.0,347295.64158393914,341507.3808908735,351926.2501383917,False,,False
+City of Chicago,2021,Condominium,arms_length_excl_distressed,15614,300000.0,299000.0,305000.0,347295.64158393914,346137.98944532603,353083.9022770048,False,,False
+City of Chicago,2021,All (SF + 2-6 flat + condo),arms_length,36288,305000.0,300000.0,307000.0,353083.9022770048,347295.64158393914,355399.20655423106,False,,False
+City of Chicago,2021,All (SF + 2-6 flat + condo),arms_length_excl_distressed,35249,310000.0,305744.75,310000.0,358872.16297007044,354241.55441561795,358872.16297007044,False,,False
+City of Chicago,2022,Single-family,arms_length,12075,286000.0,283987.5,290000.0,306555.6850216125,304411.93897251034,310843.1771198169,False,,False
+City of Chicago,2022,Single-family,arms_length_excl_distressed,11367,295000.0,290000.0,300000.0,316202.54224257235,310843.1771198169,321561.9073653278,False,,False
+City of Chicago,2022,2-6 flat,arms_length,5855,380000.0,373000.0,390000.0,407311.74932941527,401952.3842066598,418030.4795749262,False,,False
+City of Chicago,2022,2-6 flat,arms_length_excl_distressed,5536,390000.0,383916.2875,399900.0,418030.4795749262,409978.0334779861,428642.022517982,False,,False
+City of Chicago,2022,Condominium,arms_length,13292,295000.0,290000.0,300000.0,316202.54224257235,310843.1771198169,321561.9073653278,False,,False
+City of Chicago,2022,Condominium,arms_length_excl_distressed,13114,298000.0,293146.25,302000.0,319418.1613162256,314860.02127932216,322633.7803898789,False,,False
+City of Chicago,2022,All (SF + 2-6 flat + condo),arms_length,31222,305000.0,300000.0,306000.0,326921.2724880833,321561.9073653278,327993.14551263436,False,,False
+City of Chicago,2022,All (SF + 2-6 flat + condo),arms_length_excl_distressed,30017,310000.0,308000.0,315000.0,332280.63761083875,330136.8915617365,337640.0027335942,False,,False
+City of Chicago,2023,Single-family,arms_length,9966,275000.0,270000.0,280000.0,283110.95759135153,277963.48563514516,288258.42954755796,False,,False
+City of Chicago,2023,Single-family,arms_length_excl_distressed,9114,289000.0,285000.0,292000.0,297523.87906872947,293405.9015037643,300612.36224245327,False,,False
+City of Chicago,2023,2-6 flat,arms_length,4740,375000.0,365000.0,380000.0,386060.39671547944,375765.45280306664,391207.8686716858,False,,False
+City of Chicago,2023,2-6 flat,arms_length_excl_distressed,4416,389500.0,380000.0,400000.0,400988.065388478,391207.8686716858,411797.7564965114,False,,False
+City of Chicago,2023,Condominium,arms_length,10297,290000.0,285000.0,295000.0,298553.37345997075,293405.9015037643,303700.8454161771,False,,False
+City of Chicago,2023,Condominium,arms_length_excl_distressed,10077,292500.0,288000.0,299000.0,301127.10943807394,296494.3846774882,307818.8229811422,False,,False
+City of Chicago,2023,All (SF + 2-6 flat + condo),arms_length,25003,296400.0,294900.0,300000.0,305142.13756391493,303597.89597705303,308848.3173723835,False,,False
+City of Chicago,2023,All (SF + 2-6 flat + condo),arms_length_excl_distressed,23607,305000.0,300000.0,309900.0,313995.7893285899,308848.3173723835,318628.5140891757,False,,False
+City of Chicago,2024,Single-family,arms_length,9688,300000.0,297500.0,305000.0,300000.0,297000.0,304444.15,False,,False
+City of Chicago,2024,Single-family,arms_length_excl_distressed,8975,310000.0,307000.0,315000.0,310000.0,307000.0,315000.0,False,,False
+City of Chicago,2024,2-6 flat,arms_length,4698,415000.0,403000.0,425000.0,415000.0,402487.5,425000.0,False,,False
+City of Chicago,2024,2-6 flat,arms_length_excl_distressed,4393,430000.0,420000.0,440000.0,429999.99999999994,420000.0,439999.99999999994,False,,False
+City of Chicago,2024,Condominium,arms_length,9988,317500.0,310000.0,324700.0,317500.0,310000.0,324439.5,False,,False
+City of Chicago,2024,Condominium,arms_length_excl_distressed,9805,320000.0,315000.0,325000.0,320000.0,315000.0,325000.0,False,,False
+City of Chicago,2024,All (SF + 2-6 flat + condo),arms_length,24374,325000.0,321000.0,326500.0,325000.0,320995.0,326000.0,False,,False
+City of Chicago,2024,All (SF + 2-6 flat + condo),arms_length_excl_distressed,23173,334000.0,330000.0,337500.0,334000.0,330000.0,337207.49999999994,False,,False
+City of Chicago,2025,Single-family,arms_length,9747,307000.0,300000.0,310000.0,307000.0,300000.0,311122.4999999999,False,2024 CPI used (nominal),False
+City of Chicago,2025,Single-family,arms_length_excl_distressed,9051,320000.0,315675.0,325000.0,320000.0,316000.0,325000.0,False,2024 CPI used (nominal),False
+City of Chicago,2025,2-6 flat,arms_length,4657,450000.0,438877.325,453000.0,449999.99999999994,438499.99999999994,453049.99999999965,False,2024 CPI used (nominal),False
+City of Chicago,2025,2-6 flat,arms_length_excl_distressed,4384,460000.0,450000.0,475000.0,459999.99999999994,449999.99999999994,474999.99999999994,False,2024 CPI used (nominal),False
+City of Chicago,2025,Condominium,arms_length,10126,338000.0,330000.0,344000.0,338000.0,330000.0,343018.7499999999,False,2024 CPI used (nominal),False
+City of Chicago,2025,Condominium,arms_length_excl_distressed,9972,340000.0,335000.0,345512.74999999994,340000.0,335000.0,345000.0,False,2024 CPI used (nominal),False
+City of Chicago,2025,All (SF + 2-6 flat + condo),arms_length,24530,340000.0,339900.0,345000.0,340000.0,339000.0,345000.0,False,2024 CPI used (nominal),False
+City of Chicago,2025,All (SF + 2-6 flat + condo),arms_length_excl_distressed,23407,350000.0,350000.0,355000.0,350000.0,350000.0,355000.0,False,2024 CPI used (nominal),False
+City of Chicago,2026,Single-family,arms_length,7378,339900.0,330000.0,345000.0,339900.0,330000.0,345000.0,False,2024 CPI used (nominal),True
+City of Chicago,2026,Single-family,arms_length_excl_distressed,6913,350000.0,345000.0,355000.0,350000.0,345000.0,355000.0,False,2024 CPI used (nominal),True
+City of Chicago,2026,2-6 flat,arms_length,3581,480000.0,470000.0,495000.0,479999.99999999994,469999.99999999994,494999.99999999994,False,2024 CPI used (nominal),True
+City of Chicago,2026,2-6 flat,arms_length_excl_distressed,3415,495000.0,480000.0,505000.0,494999.99999999994,479999.99999999994,505049.99999999965,False,2024 CPI used (nominal),True
+City of Chicago,2026,Condominium,arms_length,8077,365000.0,360000.0,375000.0,365000.0,360000.0,375000.0,False,2024 CPI used (nominal),True
+City of Chicago,2026,Condominium,arms_length_excl_distressed,7960,369900.0,360000.0,376000.0,369900.0,360000.0,376012.49999999994,False,2024 CPI used (nominal),True
+City of Chicago,2026,All (SF + 2-6 flat + condo),arms_length,19036,371000.0,365000.0,375000.0,371000.0,365000.0,375000.0,False,2024 CPI used (nominal),True
+City of Chicago,2026,All (SF + 2-6 flat + condo),arms_length_excl_distressed,18288,380000.0,375000.0,385000.0,380000.0,375000.0,385000.0,False,2024 CPI used (nominal),True

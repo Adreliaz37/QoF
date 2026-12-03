@@ -1,0 +1,20 @@
+key,cause,deaths_2012-2016,deaths_2015-2019,deaths_2020-2024
+VRHD,Heart disease (all),169.0,183.0,166.0
+VRCHD,  of which coronary heart disease,84.0,89.0,55.0
+VRCA,Cancer (all sites),155.0,143.0,140.0
+VRLB,  of which lung cancer,28.0,21.0,20.0
+VRIN,Injury (all intents),79.0,92.0,109.0
+VRAC,  of which unintentional (accidents),41.0,47.0,74.0
+VRST,Stroke,37.0,51.0,49.0
+VRDIA,Diabetes (underlying),27.0,26.0,24.0
+VRDIB,Diabetes-related (any mention),77.0,67.0,103.0
+CDCOVD,COVID-19,,,88.0
+VFHO,Homicide,21.0,22.0,23.0
+VRDO,Drug overdose,27.0,30.0,41.0
+VRNE,Kidney disease,20.0,17.0,17.0
+VRLV,Chronic liver disease,20.0,18.0,27.0
+VRFLU,Influenza & pneumonia,16.0,16.0,14.0
+VRLR,Chronic lower respiratory,15.0,11.0,8.0
+VRAD,Alzheimer's disease,5.0,7.0,20.0
+VRSU,Suicide,14.0,19.0,8.0
+VRDTH,All causes,692.0,716.0,817.0

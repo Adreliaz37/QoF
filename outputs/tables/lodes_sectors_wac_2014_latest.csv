@@ -1,0 +1,22 @@
+sector_code,sector,jobs_2014,pct_2014,chicago_pct_2014,jobs_2024,pct_2024,chicago_pct_2024,change,pct_change,location_quotient_2024,rank_2014,rank_2024
+CNS16,Health care & social assistance (62),3169,19.2,13.3,3977,18.4,13.8,808,25.5,1.33,1.0,1.0
+CNS06,Wholesale trade (42),2519,15.3,3.0,3631,16.8,2.9,1112,44.1,5.79,2.0,2.0
+CNS14,"Administrative & support, waste mgmt (56)",1856,11.2,8.4,3147,14.6,7.6,1291,69.6,1.92,4.0,3.0
+CNS08,Transportation & warehousing (48-49),985,6.0,5.2,2013,9.3,5.9,1028,104.4,1.58,7.0,4.0
+CNS18,Accommodation & food services (72),885,5.4,9.2,1933,8.9,8.7,1048,118.4,1.02,8.0,5.0
+CNS05,Manufacturing (31-33),2063,12.5,4.7,1789,8.3,4.4,-274,-13.3,1.89,3.0,6.0
+CNS15,Educational services (61),1853,11.2,10.1,1142,5.3,9.5,-711,-38.4,0.56,5.0,7.0
+CNS07,Retail trade (44-45),1047,6.3,7.4,917,4.2,6.4,-130,-12.4,0.66,6.0,8.0
+CNS19,Other services (81),643,3.9,4.5,903,4.2,4.0,260,40.4,1.05,9.0,9.0
+CNS12,"Professional, scientific & technical services (54)",360,2.2,11.8,761,3.5,13.8,401,111.4,0.25,11.0,10.0
+CNS10,Finance & insurance (52),153,0.9,8.5,358,1.7,8.5,205,134.0,0.2,14.0,11.0
+CNS04,Construction (23),397,2.4,1.6,331,1.5,1.9,-66,-16.6,0.79,10.0,12.0
+CNS11,"Real estate, rental & leasing (53)",183,1.1,2.1,261,1.2,2.1,78,42.6,0.57,13.0,13.0
+CNS17,"Arts, entertainment & recreation (71)",197,1.2,1.7,220,1.0,2.0,23,11.7,0.5,12.0,14.0
+CNS09,Information (51),53,0.3,3.1,165,0.8,3.3,112,211.3,0.24,16.0,15.0
+CNS20,Public administration (92),110,0.7,4.2,61,0.3,3.6,-49,-44.5,0.08,15.0,16.0
+CNS02,"Mining, oil & gas (21)",0,0.0,0.0,1,0.0,0.0,1,,,19.0,17.0
+CNS13,Management of companies (55),1,0.0,1.0,1,0.0,1.2,0,0.0,0.0,18.0,17.0
+CNS03,Utilities (22),30,0.2,0.3,0,0.0,0.4,-30,-100.0,0.0,17.0,19.0
+CNS01,"Agriculture, forestry, fishing & hunting (11)",0,0.0,0.0,0,0.0,0.0,0,,,19.0,19.0
+C000,All jobs,16504,100.0,100.0,21611,100.0,100.0,5107,30.9,,,

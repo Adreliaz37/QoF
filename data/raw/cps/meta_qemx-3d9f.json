@@ -1,0 +1,4277 @@
+{
+  "id" : "qemx-3d9f",
+  "name" : "Chicago Public Schools – High School Progress Report Card (2012-2013)",
+  "assetType" : "dataset",
+  "attribution" : "Chicago Public Schools",
+  "attributionLink" : "http://cps.edu/Schools/Pages/2012SchoolProgressReportCards.aspx",
+  "averageRating" : 0,
+  "category" : "Education",
+  "createdAt" : 1367859765,
+  "description" : "This dataset shows the 2012 School Progress Report Card data elements for each CPS high school.  The report card is an annual summary of how the school is doing.  For more information on the School Progress Report Cards, please see http://cps.edu/Schools/Pages/SchoolProgressReportCards.aspx.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 5942,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1414518069,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 6586778,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1385480836,
+  "publicationGroup" : 840908,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1385480591,
+  "tableId" : 1375167,
+  "totalTimesRated" : 0,
+  "viewCount" : 6817,
+  "viewLastModified" : 1385497327,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1385497327,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 939957,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1385497327,
+    "targetAudience" : "public",
+    "workflowId" : 2226,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 118224822,
+    "name" : "School ID",
+    "dataTypeName" : "text",
+    "fieldName" : "school_id",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184820,
+    "width" : 137,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "610547",
+      "null" : "0",
+      "top" : [ {
+        "item" : "610499",
+        "count" : "1"
+      }, {
+        "item" : "609719",
+        "count" : "1"
+      }, {
+        "item" : "610524",
+        "count" : "1"
+      }, {
+        "item" : "609768",
+        "count" : "1"
+      }, {
+        "item" : "610547",
+        "count" : "1"
+      }, {
+        "item" : "610389",
+        "count" : "1"
+      }, {
+        "item" : "610340",
+        "count" : "1"
+      }, {
+        "item" : "400022",
+        "count" : "1"
+      }, {
+        "item" : "609728",
+        "count" : "1"
+      }, {
+        "item" : "610385",
+        "count" : "1"
+      }, {
+        "item" : "609679",
+        "count" : "1"
+      }, {
+        "item" : "609691",
+        "count" : "1"
+      }, {
+        "item" : "609724",
+        "count" : "1"
+      }, {
+        "item" : "610323",
+        "count" : "1"
+      }, {
+        "item" : "609760",
+        "count" : "1"
+      }, {
+        "item" : "609740",
+        "count" : "1"
+      }, {
+        "item" : "609739",
+        "count" : "1"
+      }, {
+        "item" : "609692",
+        "count" : "1"
+      }, {
+        "item" : "609723",
+        "count" : "1"
+      }, {
+        "item" : "609761",
+        "count" : "1"
+      } ],
+      "smallest" : "400018",
+      "count" : "92",
+      "cardinality" : "92"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224371,
+    "name" : "School Short Name",
+    "dataTypeName" : "text",
+    "fieldName" : "school_short_name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184821,
+    "width" : 188,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Young HS",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Raby HS",
+        "count" : "1"
+      }, {
+        "item" : "Hyde Park HS",
+        "count" : "1"
+      }, {
+        "item" : "Foreman HS",
+        "count" : "1"
+      }, {
+        "item" : "Hancock HS",
+        "count" : "1"
+      }, {
+        "item" : "School Of Leadrshp HS",
+        "count" : "1"
+      }, {
+        "item" : "Senn HS",
+        "count" : "1"
+      }, {
+        "item" : "Simeon HS",
+        "count" : "1"
+      }, {
+        "item" : "Wells HS",
+        "count" : "1"
+      }, {
+        "item" : "Bogan HS",
+        "count" : "1"
+      }, {
+        "item" : "Alcott HS",
+        "count" : "1"
+      }, {
+        "item" : "Marshall HS",
+        "count" : "1"
+      }, {
+        "item" : "Spry HS",
+        "count" : "1"
+      }, {
+        "item" : "Chgo Agr HS",
+        "count" : "1"
+      }, {
+        "item" : "Lake View HS",
+        "count" : "1"
+      }, {
+        "item" : "Harper HS",
+        "count" : "1"
+      }, {
+        "item" : "Amundsen HS",
+        "count" : "1"
+      }, {
+        "item" : "Kelly HS",
+        "count" : "1"
+      }, {
+        "item" : "Chicago Vocational HS",
+        "count" : "1"
+      }, {
+        "item" : "Clemente HS",
+        "count" : "1"
+      }, {
+        "item" : "Crane HS",
+        "count" : "1"
+      } ],
+      "smallest" : "Air Force HS",
+      "count" : "92",
+      "cardinality" : "92"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224372,
+    "name" : "School Name",
+    "dataTypeName" : "text",
+    "fieldName" : "school_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184822,
+    "width" : 313,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "World Language Academy High School",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Michele Clark Academic Prep Magnet High School",
+        "count" : "1"
+      }, {
+        "item" : "George Westinghouse High School",
+        "count" : "1"
+      }, {
+        "item" : "Walter Payton College Preparatory High School",
+        "count" : "1"
+      }, {
+        "item" : "Charles Allen Prosser Career Academy High School",
+        "count" : "1"
+      }, {
+        "item" : "Carl Schurz High School",
+        "count" : "1"
+      }, {
+        "item" : "Ogden International High School",
+        "count" : "1"
+      }, {
+        "item" : "Gurdon S Hubbard High School",
+        "count" : "1"
+      }, {
+        "item" : "Lake View High School",
+        "count" : "1"
+      }, {
+        "item" : "Roger C Sullivan High School",
+        "count" : "1"
+      }, {
+        "item" : "Albert G Lane Technical High School",
+        "count" : "1"
+      }, {
+        "item" : "Kenwood Academy High School",
+        "count" : "1"
+      }, {
+        "item" : "DeVry University Advantage Academy HS",
+        "count" : "1"
+      }, {
+        "item" : "George H Corliss High School",
+        "count" : "1"
+      }, {
+        "item" : "Multicultural Academy of Scholarship",
+        "count" : "1"
+      }, {
+        "item" : "Chicago High School for the Arts",
+        "count" : "1"
+      }, {
+        "item" : "John F Kennedy High School",
+        "count" : "1"
+      }, {
+        "item" : "High School of Leadership at South Shore",
+        "count" : "1"
+      }, {
+        "item" : "Dr  Martin Luther King  Jr  College Prep HS",
+        "count" : "1"
+      }, {
+        "item" : "Austin Polytechnical Academy High School",
+        "count" : "1"
+      }, {
+        "item" : "William Rainey Harper High School",
+        "count" : "1"
+      } ],
+      "smallest" : "Air Force Academy High School",
+      "count" : "92",
+      "cardinality" : "92"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224849,
+    "name" : "Street Address",
+    "dataTypeName" : "text",
+    "fieldName" : "street_address",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 16592791,
+    "width" : 216,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "9652 S Michigan Ave",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3120 S Kostner Ave",
+        "count" : "4"
+      }, {
+        "item" : "231 N Pine Ave",
+        "count" : "3"
+      }, {
+        "item" : "4934 S Wabash Ave",
+        "count" : "2"
+      }, {
+        "item" : "145 S Campbell Ave",
+        "count" : "2"
+      }, {
+        "item" : "5900 N Glenwood Ave",
+        "count" : "2"
+      }, {
+        "item" : "936 N Ashland Ave",
+        "count" : "1"
+      }, {
+        "item" : "5039 N Kimball Ave",
+        "count" : "1"
+      }, {
+        "item" : "3223 W Franklin Blvd",
+        "count" : "1"
+      }, {
+        "item" : "4338 W Wabansia Ave",
+        "count" : "1"
+      }, {
+        "item" : "2001 N Orchard St",
+        "count" : "1"
+      }, {
+        "item" : "2100 E 87th St",
+        "count" : "1"
+      }, {
+        "item" : "211 S Laflin St",
+        "count" : "1"
+      }, {
+        "item" : "3030 N Mobile Ave",
+        "count" : "1"
+      }, {
+        "item" : "2345 S Christiana Ave",
+        "count" : "1"
+      }, {
+        "item" : "2245 W Jackson Blvd",
+        "count" : "1"
+      }, {
+        "item" : "6631 N Bosworth Ave",
+        "count" : "1"
+      }, {
+        "item" : "4136 S California Ave",
+        "count" : "1"
+      }, {
+        "item" : "4445 S Drexel Blvd",
+        "count" : "1"
+      }, {
+        "item" : "5101 W Harrison St",
+        "count" : "1"
+      }, {
+        "item" : "2935 W Polk St",
+        "count" : "1"
+      } ],
+      "smallest" : "10330 S Elizabeth St",
+      "count" : "92",
+      "cardinality" : "84"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224376,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "fieldName" : "city",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184826,
+    "width" : 148,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Chicago",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Chicago",
+        "count" : "92"
+      } ],
+      "smallest" : "Chicago",
+      "count" : "92",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224377,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184827,
+    "width" : 112,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "IL",
+      "null" : "0",
+      "top" : [ {
+        "item" : "IL",
+        "count" : "92"
+      } ],
+      "smallest" : "IL",
+      "count" : "92",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224378,
+    "name" : "ZIP",
+    "dataTypeName" : "text",
+    "fieldName" : "zip",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184828,
+    "width" : 136,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "60660",
+      "null" : "0",
+      "top" : [ {
+        "item" : "60623",
+        "count" : "8"
+      }, {
+        "item" : "60644",
+        "count" : "5"
+      }, {
+        "item" : "60628",
+        "count" : "4"
+      }, {
+        "item" : "60612",
+        "count" : "4"
+      }, {
+        "item" : "60615",
+        "count" : "4"
+      }, {
+        "item" : "60625",
+        "count" : "4"
+      }, {
+        "item" : "60624",
+        "count" : "4"
+      }, {
+        "item" : "60621",
+        "count" : "3"
+      }, {
+        "item" : "60617",
+        "count" : "3"
+      }, {
+        "item" : "60629",
+        "count" : "3"
+      }, {
+        "item" : "60653",
+        "count" : "3"
+      }, {
+        "item" : "60632",
+        "count" : "3"
+      }, {
+        "item" : "60609",
+        "count" : "3"
+      }, {
+        "item" : "60618",
+        "count" : "3"
+      }, {
+        "item" : "60639",
+        "count" : "3"
+      }, {
+        "item" : "60622",
+        "count" : "3"
+      }, {
+        "item" : "60641",
+        "count" : "2"
+      }, {
+        "item" : "60616",
+        "count" : "2"
+      }, {
+        "item" : "60608",
+        "count" : "2"
+      }, {
+        "item" : "60649",
+        "count" : "2"
+      } ],
+      "smallest" : "60605",
+      "count" : "92",
+      "cardinality" : "40"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224379,
+    "name" : "Website",
+    "dataTypeName" : "text",
+    "fieldName" : "website",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184829,
+    "width" : 243,
+    "cachedContents" : {
+      "non_null" : "90",
+      "largest" : "http://www.wyoung.org",
+      "null" : "2",
+      "top" : [ {
+        "item" : "http://www.lvlhs.org",
+        "count" : "2"
+      }, {
+        "item" : "http://www.hancockhs.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.amundsenhs.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.chiarts.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.dyett.cps.k12.il.us",
+        "count" : "1"
+      }, {
+        "item" : "http://www.rccachicago.org/",
+        "count" : "1"
+      }, {
+        "item" : "http://www.morganparkcps.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.sullivanhs.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.bowenhs.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.newcorlisshs.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.fengerhighschool.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.wellshighschoolchicago.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.curiehs.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.carvermilitary.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.brookscollegeprep.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.alcotths.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.uplifths.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.solorioacademy.cps.k12.il.us",
+        "count" : "1"
+      }, {
+        "item" : "http://www.lindblomeagles.org",
+        "count" : "1"
+      }, {
+        "item" : "http://www.orracademy.org",
+        "count" : "1"
+      } ],
+      "smallest" : "http://austinpolytech.org",
+      "count" : "92",
+      "cardinality" : "89"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224380,
+    "name" : "Managed By Network",
+    "dataTypeName" : "text",
+    "fieldName" : "managed_by_network",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184830,
+    "width" : 316,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "West Side High School Network",
+      "null" : "0",
+      "top" : [ {
+        "item" : "West Side High School Network",
+        "count" : "24"
+      }, {
+        "item" : "North-Northwest Side High School Network",
+        "count" : "22"
+      }, {
+        "item" : "Southwest Side High School Network",
+        "count" : "15"
+      }, {
+        "item" : "South Side High School Network",
+        "count" : "15"
+      }, {
+        "item" : "Far South Side High School Network",
+        "count" : "9"
+      }, {
+        "item" : "AUSL Schools",
+        "count" : "5"
+      }, {
+        "item" : "Charter/Contract Schools",
+        "count" : "2"
+      } ],
+      "smallest" : "AUSL Schools",
+      "count" : "92",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224381,
+    "name" : "Geographic Network",
+    "dataTypeName" : "text",
+    "fieldName" : "geographic_network",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184831,
+    "width" : 316,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "West Side High School Network",
+      "null" : "0",
+      "top" : [ {
+        "item" : "West Side High School Network",
+        "count" : "28"
+      }, {
+        "item" : "North-Northwest Side High School Network",
+        "count" : "22"
+      }, {
+        "item" : "South Side High School Network",
+        "count" : "17"
+      }, {
+        "item" : "Southwest Side High School Network",
+        "count" : "16"
+      }, {
+        "item" : "Far South Side High School Network",
+        "count" : "9"
+      } ],
+      "smallest" : "Far South Side High School Network",
+      "count" : "92",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224382,
+    "name" : "School Track",
+    "dataTypeName" : "text",
+    "description" : "Which schedule.  See http://www.cps.edu/calendar/Pages/Calendar.aspx.",
+    "fieldName" : "school_track",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184832,
+    "width" : 165,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Track E",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Standard",
+        "count" : "72"
+      }, {
+        "item" : "Track E",
+        "count" : "18"
+      }, {
+        "item" : "Nonstandard",
+        "count" : "2"
+      } ],
+      "smallest" : "Nonstandard",
+      "count" : "92",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224383,
+    "name" : "Overall Rating",
+    "dataTypeName" : "text",
+    "description" : "The Overall Rating on the school progress report is based on the school’s rating under the 2012-2013 Performance, Remediation and Probation Policy. Level 1 is highest.",
+    "fieldName" : "overall_rating",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184833,
+    "width" : 163,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Not Enough Data",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Level 3",
+        "count" : "43"
+      }, {
+        "item" : "Level 2",
+        "count" : "29"
+      }, {
+        "item" : "Level 1",
+        "count" : "17"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "3"
+      } ],
+      "smallest" : "Level 1",
+      "count" : "92",
+      "cardinality" : "4"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224384,
+    "name" : "On Probation",
+    "dataTypeName" : "text",
+    "description" : "Is the school on probation?",
+    "fieldName" : "on_probation",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184834,
+    "width" : 185,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Yes",
+        "count" : "53"
+      }, {
+        "item" : "No",
+        "count" : "39"
+      } ],
+      "smallest" : "No",
+      "count" : "92",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224385,
+    "name" : "Years on Probation",
+    "dataTypeName" : "number",
+    "description" : "How many years has the school been on probation?",
+    "fieldName" : "years_on_probation",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184835,
+    "width" : 189,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "4.695652173913043",
+      "largest" : "17",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "39"
+      }, {
+        "item" : "17",
+        "count" : "11"
+      }, {
+        "item" : "9",
+        "count" : "10"
+      }, {
+        "item" : "1",
+        "count" : "7"
+      }, {
+        "item" : "5",
+        "count" : "7"
+      }, {
+        "item" : "4",
+        "count" : "4"
+      }, {
+        "item" : "11",
+        "count" : "3"
+      }, {
+        "item" : "3",
+        "count" : "3"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "2",
+        "count" : "2"
+      }, {
+        "item" : "12",
+        "count" : "1"
+      }, {
+        "item" : "10",
+        "count" : "1"
+      }, {
+        "item" : "6",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "92",
+      "sum" : "432",
+      "cardinality" : "14"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224386,
+    "name" : "Growth Overall Level",
+    "dataTypeName" : "text",
+    "description" : "Student growth compared to similar schools nationally",
+    "fieldName" : "growth_overall_level",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184836,
+    "width" : 209,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Not Enough Data",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Average",
+        "count" : "34"
+      }, {
+        "item" : "Above Average",
+        "count" : "22"
+      }, {
+        "item" : "Below Average",
+        "count" : "16"
+      }, {
+        "item" : "Far Above Average",
+        "count" : "10"
+      }, {
+        "item" : "Far Below Average",
+        "count" : "6"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "4"
+      } ],
+      "smallest" : "Above Average",
+      "count" : "92",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 118417648,
+    "name" : "Growth EXPLORE",
+    "dataTypeName" : "number",
+    "fieldName" : "growth_explore",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184837,
+    "width" : 183,
+    "cachedContents" : {
+      "non_null" : "81",
+      "average" : "54.82716049382716",
+      "largest" : "84.30",
+      "null" : "11",
+      "top" : [ {
+        "item" : "50.00",
+        "count" : "5"
+      }, {
+        "item" : "47.50",
+        "count" : "3"
+      }, {
+        "item" : "57.80",
+        "count" : "2"
+      }, {
+        "item" : "47.70",
+        "count" : "2"
+      }, {
+        "item" : "61.50",
+        "count" : "2"
+      }, {
+        "item" : "55.20",
+        "count" : "2"
+      }, {
+        "item" : "49.40",
+        "count" : "1"
+      }, {
+        "item" : "58.50",
+        "count" : "1"
+      }, {
+        "item" : "53.50",
+        "count" : "1"
+      }, {
+        "item" : "31.60",
+        "count" : "1"
+      }, {
+        "item" : "61.40",
+        "count" : "1"
+      }, {
+        "item" : "49.10",
+        "count" : "1"
+      }, {
+        "item" : "63.40",
+        "count" : "1"
+      }, {
+        "item" : "36.80",
+        "count" : "1"
+      }, {
+        "item" : "65.20",
+        "count" : "1"
+      }, {
+        "item" : "74.10",
+        "count" : "1"
+      }, {
+        "item" : "41.60",
+        "count" : "1"
+      }, {
+        "item" : "52.20",
+        "count" : "1"
+      }, {
+        "item" : "41.00",
+        "count" : "1"
+      }, {
+        "item" : "60.20",
+        "count" : "1"
+      } ],
+      "smallest" : "23.30",
+      "count" : "92",
+      "sum" : "4441.00",
+      "cardinality" : "71"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118417649,
+    "name" : "Growth PLAN",
+    "dataTypeName" : "number",
+    "fieldName" : "growth_plan",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184838,
+    "width" : 159,
+    "cachedContents" : {
+      "non_null" : "82",
+      "average" : "58.69024390243902",
+      "largest" : "82.90",
+      "null" : "10",
+      "top" : [ {
+        "item" : "59.30",
+        "count" : "3"
+      }, {
+        "item" : "68.80",
+        "count" : "2"
+      }, {
+        "item" : "51.20",
+        "count" : "2"
+      }, {
+        "item" : "57.30",
+        "count" : "2"
+      }, {
+        "item" : "69.60",
+        "count" : "2"
+      }, {
+        "item" : "54.70",
+        "count" : "2"
+      }, {
+        "item" : "74.50",
+        "count" : "1"
+      }, {
+        "item" : "67.90",
+        "count" : "1"
+      }, {
+        "item" : "64.40",
+        "count" : "1"
+      }, {
+        "item" : "59.00",
+        "count" : "1"
+      }, {
+        "item" : "63.40",
+        "count" : "1"
+      }, {
+        "item" : "65.20",
+        "count" : "1"
+      }, {
+        "item" : "49.30",
+        "count" : "1"
+      }, {
+        "item" : "69.90",
+        "count" : "1"
+      }, {
+        "item" : "68.10",
+        "count" : "1"
+      }, {
+        "item" : "63.60",
+        "count" : "1"
+      }, {
+        "item" : "52.90",
+        "count" : "1"
+      }, {
+        "item" : "51.30",
+        "count" : "1"
+      }, {
+        "item" : "51.10",
+        "count" : "1"
+      }, {
+        "item" : "70.20",
+        "count" : "1"
+      } ],
+      "smallest" : "39.10",
+      "count" : "92",
+      "sum" : "4812.60",
+      "cardinality" : "75"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118417650,
+    "name" : "Growth ACT",
+    "dataTypeName" : "number",
+    "fieldName" : "growth_act",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184839,
+    "width" : 152,
+    "cachedContents" : {
+      "non_null" : "69",
+      "average" : "57.38260869565217",
+      "largest" : "73.00",
+      "null" : "23",
+      "top" : [ {
+        "item" : "65.50",
+        "count" : "2"
+      }, {
+        "item" : "54.30",
+        "count" : "2"
+      }, {
+        "item" : "57.40",
+        "count" : "2"
+      }, {
+        "item" : "53.10",
+        "count" : "2"
+      }, {
+        "item" : "54.40",
+        "count" : "2"
+      }, {
+        "item" : "62.40",
+        "count" : "2"
+      }, {
+        "item" : "62.70",
+        "count" : "2"
+      }, {
+        "item" : "68.30",
+        "count" : "1"
+      }, {
+        "item" : "70.90",
+        "count" : "1"
+      }, {
+        "item" : "73.00",
+        "count" : "1"
+      }, {
+        "item" : "66.20",
+        "count" : "1"
+      }, {
+        "item" : "50.90",
+        "count" : "1"
+      }, {
+        "item" : "45.50",
+        "count" : "1"
+      }, {
+        "item" : "62.80",
+        "count" : "1"
+      }, {
+        "item" : "58.00",
+        "count" : "1"
+      }, {
+        "item" : "63.40",
+        "count" : "1"
+      }, {
+        "item" : "52.20",
+        "count" : "1"
+      }, {
+        "item" : "52.90",
+        "count" : "1"
+      }, {
+        "item" : "59.40",
+        "count" : "1"
+      }, {
+        "item" : "61.70",
+        "count" : "1"
+      } ],
+      "smallest" : "29.30",
+      "count" : "92",
+      "sum" : "3959.40",
+      "cardinality" : "62"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118417651,
+    "name" : "Growth All Grades",
+    "dataTypeName" : "number",
+    "fieldName" : "growth_all_grades",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184840,
+    "width" : 202,
+    "cachedContents" : {
+      "non_null" : "88",
+      "average" : "56.61363636363636",
+      "largest" : "77.70",
+      "null" : "4",
+      "top" : [ {
+        "item" : "58.70",
+        "count" : "3"
+      }, {
+        "item" : "49.40",
+        "count" : "3"
+      }, {
+        "item" : "42.50",
+        "count" : "2"
+      }, {
+        "item" : "63.20",
+        "count" : "2"
+      }, {
+        "item" : "54.20",
+        "count" : "2"
+      }, {
+        "item" : "61.90",
+        "count" : "2"
+      }, {
+        "item" : "55.00",
+        "count" : "2"
+      }, {
+        "item" : "53.40",
+        "count" : "2"
+      }, {
+        "item" : "57.30",
+        "count" : "2"
+      }, {
+        "item" : "50.80",
+        "count" : "1"
+      }, {
+        "item" : "73.00",
+        "count" : "1"
+      }, {
+        "item" : "46.40",
+        "count" : "1"
+      }, {
+        "item" : "63.50",
+        "count" : "1"
+      }, {
+        "item" : "61.10",
+        "count" : "1"
+      }, {
+        "item" : "45.50",
+        "count" : "1"
+      }, {
+        "item" : "48.80",
+        "count" : "1"
+      }, {
+        "item" : "60.10",
+        "count" : "1"
+      }, {
+        "item" : "61.40",
+        "count" : "1"
+      }, {
+        "item" : "59.00",
+        "count" : "1"
+      }, {
+        "item" : "69.50",
+        "count" : "1"
+      } ],
+      "smallest" : "28.20",
+      "count" : "92",
+      "sum" : "4982.00",
+      "cardinality" : "77"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224391,
+    "name" : "Student Performance Level",
+    "dataTypeName" : "text",
+    "fieldName" : "student_performance_level",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184841,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Not Enough Data",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Far Below Average",
+        "count" : "40"
+      }, {
+        "item" : "Below Average",
+        "count" : "37"
+      }, {
+        "item" : "Average",
+        "count" : "6"
+      }, {
+        "item" : "Far Above Average",
+        "count" : "4"
+      }, {
+        "item" : "Above Average",
+        "count" : "3"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "2"
+      } ],
+      "smallest" : "Above Average",
+      "count" : "92",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224392,
+    "name" : "Over Time EXPLORE 2010",
+    "dataTypeName" : "number",
+    "fieldName" : "over_time_explore_2010",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184842,
+    "width" : 252,
+    "cachedContents" : {
+      "non_null" : "89",
+      "average" : "14.15898876404494",
+      "largest" : "22.42",
+      "null" : "3",
+      "top" : [ {
+        "item" : "12.75",
+        "count" : "2"
+      }, {
+        "item" : "13.31",
+        "count" : "2"
+      }, {
+        "item" : "13.27",
+        "count" : "2"
+      }, {
+        "item" : "13",
+        "count" : "2"
+      }, {
+        "item" : "18.1",
+        "count" : "1"
+      }, {
+        "item" : "13.42",
+        "count" : "1"
+      }, {
+        "item" : "13.28",
+        "count" : "1"
+      }, {
+        "item" : "15.19",
+        "count" : "1"
+      }, {
+        "item" : "13.97",
+        "count" : "1"
+      }, {
+        "item" : "12.58",
+        "count" : "1"
+      }, {
+        "item" : "11.81",
+        "count" : "1"
+      }, {
+        "item" : "13.69",
+        "count" : "1"
+      }, {
+        "item" : "13.6",
+        "count" : "1"
+      }, {
+        "item" : "16.14",
+        "count" : "1"
+      }, {
+        "item" : "11.94",
+        "count" : "1"
+      }, {
+        "item" : "12.59",
+        "count" : "1"
+      }, {
+        "item" : "11.52",
+        "count" : "1"
+      }, {
+        "item" : "15.04",
+        "count" : "1"
+      }, {
+        "item" : "14.75",
+        "count" : "1"
+      }, {
+        "item" : "12.08",
+        "count" : "1"
+      } ],
+      "smallest" : "11.47",
+      "count" : "92",
+      "sum" : "1260.15",
+      "cardinality" : "85"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224393,
+    "name" : "Over Time PLAN 2011",
+    "dataTypeName" : "number",
+    "fieldName" : "over_time_plan_2011",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184843,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "89",
+      "average" : "15.19033707865169",
+      "largest" : "24.7",
+      "null" : "3",
+      "top" : [ {
+        "item" : "13.75",
+        "count" : "2"
+      }, {
+        "item" : "14.28",
+        "count" : "2"
+      }, {
+        "item" : "13.78",
+        "count" : "2"
+      }, {
+        "item" : "14.23",
+        "count" : "2"
+      }, {
+        "item" : "14.98",
+        "count" : "2"
+      }, {
+        "item" : "15.89",
+        "count" : "2"
+      }, {
+        "item" : "13.38",
+        "count" : "2"
+      }, {
+        "item" : "14.14",
+        "count" : "2"
+      }, {
+        "item" : "13.5",
+        "count" : "2"
+      }, {
+        "item" : "13.07",
+        "count" : "1"
+      }, {
+        "item" : "21.13",
+        "count" : "1"
+      }, {
+        "item" : "14.25",
+        "count" : "1"
+      }, {
+        "item" : "16.14",
+        "count" : "1"
+      }, {
+        "item" : "14.04",
+        "count" : "1"
+      }, {
+        "item" : "13.77",
+        "count" : "1"
+      }, {
+        "item" : "12.96",
+        "count" : "1"
+      }, {
+        "item" : "16.28",
+        "count" : "1"
+      }, {
+        "item" : "16.67",
+        "count" : "1"
+      }, {
+        "item" : "12.89",
+        "count" : "1"
+      }, {
+        "item" : "13.96",
+        "count" : "1"
+      } ],
+      "smallest" : "12.29",
+      "count" : "92",
+      "sum" : "1351.94",
+      "cardinality" : "80"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224394,
+    "name" : "Over Time ACT 2012",
+    "dataTypeName" : "number",
+    "fieldName" : "over_time_act_2012",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184844,
+    "width" : 210,
+    "cachedContents" : {
+      "non_null" : "90",
+      "average" : "17.07444444444444",
+      "largest" : "29.6",
+      "null" : "2",
+      "top" : [ {
+        "item" : "14.7",
+        "count" : "5"
+      }, {
+        "item" : "16.4",
+        "count" : "4"
+      }, {
+        "item" : "16.9",
+        "count" : "4"
+      }, {
+        "item" : "16.5",
+        "count" : "3"
+      }, {
+        "item" : "14.1",
+        "count" : "3"
+      }, {
+        "item" : "15.4",
+        "count" : "3"
+      }, {
+        "item" : "15.5",
+        "count" : "3"
+      }, {
+        "item" : "15",
+        "count" : "3"
+      }, {
+        "item" : "18",
+        "count" : "3"
+      }, {
+        "item" : "17.5",
+        "count" : "2"
+      }, {
+        "item" : "16.2",
+        "count" : "2"
+      }, {
+        "item" : "13.8",
+        "count" : "2"
+      }, {
+        "item" : "19.3",
+        "count" : "2"
+      }, {
+        "item" : "18.1",
+        "count" : "2"
+      }, {
+        "item" : "15.2",
+        "count" : "2"
+      }, {
+        "item" : "13.5",
+        "count" : "2"
+      }, {
+        "item" : "14.8",
+        "count" : "2"
+      }, {
+        "item" : "16.8",
+        "count" : "2"
+      }, {
+        "item" : "15.1",
+        "count" : "2"
+      }, {
+        "item" : "14.5",
+        "count" : "2"
+      } ],
+      "smallest" : "13.5",
+      "count" : "92",
+      "sum" : "1536.7",
+      "cardinality" : "54"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224395,
+    "name" : "Average Score EXPLORE 2012",
+    "dataTypeName" : "number",
+    "fieldName" : "average_score_explore_2012",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184845,
+    "width" : 258,
+    "cachedContents" : {
+      "non_null" : "89",
+      "average" : "14.35258426966292",
+      "largest" : "22.2",
+      "null" : "3",
+      "top" : [ {
+        "item" : "15.61",
+        "count" : "2"
+      }, {
+        "item" : "13.93",
+        "count" : "2"
+      }, {
+        "item" : "12.29",
+        "count" : "2"
+      }, {
+        "item" : "12.71",
+        "count" : "2"
+      }, {
+        "item" : "15.89",
+        "count" : "1"
+      }, {
+        "item" : "16.49",
+        "count" : "1"
+      }, {
+        "item" : "14.56",
+        "count" : "1"
+      }, {
+        "item" : "13.07",
+        "count" : "1"
+      }, {
+        "item" : "15.06",
+        "count" : "1"
+      }, {
+        "item" : "12.49",
+        "count" : "1"
+      }, {
+        "item" : "13.69",
+        "count" : "1"
+      }, {
+        "item" : "13.95",
+        "count" : "1"
+      }, {
+        "item" : "12.59",
+        "count" : "1"
+      }, {
+        "item" : "12.81",
+        "count" : "1"
+      }, {
+        "item" : "11.63",
+        "count" : "1"
+      }, {
+        "item" : "20.8",
+        "count" : "1"
+      }, {
+        "item" : "14.44",
+        "count" : "1"
+      }, {
+        "item" : "12.89",
+        "count" : "1"
+      }, {
+        "item" : "14.88",
+        "count" : "1"
+      }, {
+        "item" : "16.41",
+        "count" : "1"
+      } ],
+      "smallest" : "11.06",
+      "count" : "92",
+      "sum" : "1277.38",
+      "cardinality" : "85"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224396,
+    "name" : "Average Score PLAN 2012",
+    "dataTypeName" : "number",
+    "fieldName" : "average_score_plan_2012",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184846,
+    "width" : 247,
+    "cachedContents" : {
+      "non_null" : "90",
+      "average" : "15.538",
+      "largest" : "24.59",
+      "null" : "2",
+      "top" : [ {
+        "item" : "13.79",
+        "count" : "2"
+      }, {
+        "item" : "13.59",
+        "count" : "2"
+      }, {
+        "item" : "14.53",
+        "count" : "2"
+      }, {
+        "item" : "14.1",
+        "count" : "2"
+      }, {
+        "item" : "16.27",
+        "count" : "2"
+      }, {
+        "item" : "13.66",
+        "count" : "1"
+      }, {
+        "item" : "16.08",
+        "count" : "1"
+      }, {
+        "item" : "14.54",
+        "count" : "1"
+      }, {
+        "item" : "14.24",
+        "count" : "1"
+      }, {
+        "item" : "14.66",
+        "count" : "1"
+      }, {
+        "item" : "17.17",
+        "count" : "1"
+      }, {
+        "item" : "23.74",
+        "count" : "1"
+      }, {
+        "item" : "13.53",
+        "count" : "1"
+      }, {
+        "item" : "21.09",
+        "count" : "1"
+      }, {
+        "item" : "15.53",
+        "count" : "1"
+      }, {
+        "item" : "14.73",
+        "count" : "1"
+      }, {
+        "item" : "14.12",
+        "count" : "1"
+      }, {
+        "item" : "14.07",
+        "count" : "1"
+      }, {
+        "item" : "14.18",
+        "count" : "1"
+      }, {
+        "item" : "15.19",
+        "count" : "1"
+      } ],
+      "smallest" : "12.65",
+      "count" : "92",
+      "sum" : "1398.42",
+      "cardinality" : "85"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224397,
+    "name" : "Average Score ACT 2012",
+    "dataTypeName" : "number",
+    "fieldName" : "average_score_act_2012",
+    "position" : 26,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184847,
+    "width" : 227,
+    "cachedContents" : {
+      "non_null" : "90",
+      "average" : "17.07444444444444",
+      "largest" : "29.6",
+      "null" : "2",
+      "top" : [ {
+        "item" : "14.7",
+        "count" : "5"
+      }, {
+        "item" : "16.4",
+        "count" : "4"
+      }, {
+        "item" : "16.9",
+        "count" : "4"
+      }, {
+        "item" : "16.5",
+        "count" : "3"
+      }, {
+        "item" : "14.1",
+        "count" : "3"
+      }, {
+        "item" : "15.4",
+        "count" : "3"
+      }, {
+        "item" : "15.5",
+        "count" : "3"
+      }, {
+        "item" : "15",
+        "count" : "3"
+      }, {
+        "item" : "18",
+        "count" : "3"
+      }, {
+        "item" : "17.5",
+        "count" : "2"
+      }, {
+        "item" : "16.2",
+        "count" : "2"
+      }, {
+        "item" : "13.8",
+        "count" : "2"
+      }, {
+        "item" : "19.3",
+        "count" : "2"
+      }, {
+        "item" : "18.1",
+        "count" : "2"
+      }, {
+        "item" : "15.2",
+        "count" : "2"
+      }, {
+        "item" : "13.5",
+        "count" : "2"
+      }, {
+        "item" : "14.8",
+        "count" : "2"
+      }, {
+        "item" : "16.8",
+        "count" : "2"
+      }, {
+        "item" : "15.1",
+        "count" : "2"
+      }, {
+        "item" : "14.5",
+        "count" : "2"
+      } ],
+      "smallest" : "13.5",
+      "count" : "92",
+      "sum" : "1536.7",
+      "cardinality" : "54"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224398,
+    "name" : "5-Year Cohort Graduation Rate 2011 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "_5_year_cohort_graduation_rate_2011_percent",
+    "position" : 27,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184848,
+    "width" : 361,
+    "cachedContents" : {
+      "non_null" : "75",
+      "average" : "62.996",
+      "largest" : "97.60",
+      "null" : "17",
+      "top" : [ {
+        "item" : "67.40",
+        "count" : "2"
+      }, {
+        "item" : "49.50",
+        "count" : "2"
+      }, {
+        "item" : "52.80",
+        "count" : "2"
+      }, {
+        "item" : "78.70",
+        "count" : "2"
+      }, {
+        "item" : "56.20",
+        "count" : "2"
+      }, {
+        "item" : "40.10",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "75.40",
+        "count" : "1"
+      }, {
+        "item" : "93.90",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "43.20",
+        "count" : "1"
+      }, {
+        "item" : "88.10",
+        "count" : "1"
+      }, {
+        "item" : "40.30",
+        "count" : "1"
+      }, {
+        "item" : "33.70",
+        "count" : "1"
+      }, {
+        "item" : "36.80",
+        "count" : "1"
+      }, {
+        "item" : "69.50",
+        "count" : "1"
+      }, {
+        "item" : "69.70",
+        "count" : "1"
+      }, {
+        "item" : "73.70",
+        "count" : "1"
+      }, {
+        "item" : "47.90",
+        "count" : "1"
+      }, {
+        "item" : "83.60",
+        "count" : "1"
+      } ],
+      "smallest" : "33.70",
+      "count" : "92",
+      "sum" : "4724.70",
+      "cardinality" : "70"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224399,
+    "name" : "5-Year Cohort Graduation Rate 2012 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "_5_year_cohort_graduation_rate_2012_percent",
+    "position" : 28,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184849,
+    "width" : 347,
+    "cachedContents" : {
+      "non_null" : "80",
+      "average" : "65.345",
+      "largest" : "98.30",
+      "null" : "12",
+      "top" : [ {
+        "item" : "62.80",
+        "count" : "2"
+      }, {
+        "item" : "73.50",
+        "count" : "2"
+      }, {
+        "item" : "87.10",
+        "count" : "2"
+      }, {
+        "item" : "73.90",
+        "count" : "2"
+      }, {
+        "item" : "58.50",
+        "count" : "2"
+      }, {
+        "item" : "88.20",
+        "count" : "2"
+      }, {
+        "item" : "90.90",
+        "count" : "2"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "70.90",
+        "count" : "1"
+      }, {
+        "item" : "45.50",
+        "count" : "1"
+      }, {
+        "item" : "71.90",
+        "count" : "1"
+      }, {
+        "item" : "45.10",
+        "count" : "1"
+      }, {
+        "item" : "48.20",
+        "count" : "1"
+      }, {
+        "item" : "42.60",
+        "count" : "1"
+      }, {
+        "item" : "47.90",
+        "count" : "1"
+      }, {
+        "item" : "68.50",
+        "count" : "1"
+      }, {
+        "item" : "65.30",
+        "count" : "1"
+      }, {
+        "item" : "70.20",
+        "count" : "1"
+      }, {
+        "item" : "81.70",
+        "count" : "1"
+      }, {
+        "item" : "81.20",
+        "count" : "1"
+      } ],
+      "smallest" : "33.90",
+      "count" : "92",
+      "sum" : "5227.60",
+      "cardinality" : "73"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224400,
+    "name" : "One-Year Dropout Rate 2011 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "one_year_dropout_rate_2011_percent",
+    "position" : 29,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184850,
+    "width" : 311,
+    "cachedContents" : {
+      "non_null" : "91",
+      "average" : "6.443956043956044",
+      "largest" : "32.80",
+      "null" : "1",
+      "top" : [ {
+        "item" : "2.60",
+        "count" : "3"
+      }, {
+        "item" : "6.80",
+        "count" : "3"
+      }, {
+        "item" : "1.10",
+        "count" : "3"
+      }, {
+        "item" : "5.30",
+        "count" : "3"
+      }, {
+        "item" : "7.20",
+        "count" : "3"
+      }, {
+        "item" : "1.30",
+        "count" : "3"
+      }, {
+        "item" : "1.90",
+        "count" : "3"
+      }, {
+        "item" : "4.80",
+        "count" : "2"
+      }, {
+        "item" : "3.50",
+        "count" : "2"
+      }, {
+        "item" : "3",
+        "count" : "2"
+      }, {
+        "item" : "1.40",
+        "count" : "2"
+      }, {
+        "item" : "1.50",
+        "count" : "2"
+      }, {
+        "item" : "12.60",
+        "count" : "2"
+      }, {
+        "item" : "9",
+        "count" : "2"
+      }, {
+        "item" : "0.80",
+        "count" : "2"
+      }, {
+        "item" : "2.30",
+        "count" : "2"
+      }, {
+        "item" : "2.90",
+        "count" : "2"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "14.50",
+        "count" : "1"
+      }, {
+        "item" : "0.70",
+        "count" : "1"
+      } ],
+      "smallest" : "0.10",
+      "count" : "92",
+      "sum" : "586.40",
+      "cardinality" : "66"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224401,
+    "name" : "One-Year Dropout Rate 2012 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "one_year_dropout_rate_2012_percent",
+    "position" : 30,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184851,
+    "width" : 308,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "5.655434782608696",
+      "largest" : "24",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.40",
+        "count" : "4"
+      }, {
+        "item" : "0.80",
+        "count" : "3"
+      }, {
+        "item" : "3.50",
+        "count" : "3"
+      }, {
+        "item" : "6.70",
+        "count" : "2"
+      }, {
+        "item" : "5.10",
+        "count" : "2"
+      }, {
+        "item" : "1.90",
+        "count" : "2"
+      }, {
+        "item" : "3.90",
+        "count" : "2"
+      }, {
+        "item" : "1.30",
+        "count" : "2"
+      }, {
+        "item" : "1.10",
+        "count" : "2"
+      }, {
+        "item" : "4",
+        "count" : "2"
+      }, {
+        "item" : "2.90",
+        "count" : "2"
+      }, {
+        "item" : "18.60",
+        "count" : "2"
+      }, {
+        "item" : "1.80",
+        "count" : "2"
+      }, {
+        "item" : "11.20",
+        "count" : "2"
+      }, {
+        "item" : "4.10",
+        "count" : "2"
+      }, {
+        "item" : "6",
+        "count" : "2"
+      }, {
+        "item" : "2.70",
+        "count" : "2"
+      }, {
+        "item" : "0.60",
+        "count" : "2"
+      }, {
+        "item" : "5.50",
+        "count" : "2"
+      }, {
+        "item" : "7.60",
+        "count" : "1"
+      } ],
+      "smallest" : "0.20",
+      "count" : "92",
+      "sum" : "520.30",
+      "cardinality" : "69"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224402,
+    "name" : "Freshman On-Track to Graduate 2011 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "freshman_on_track_to_graduate_2011_percent",
+    "position" : 31,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184852,
+    "width" : 361,
+    "cachedContents" : {
+      "non_null" : "87",
+      "average" : "72.83333333333333",
+      "largest" : "98.10",
+      "null" : "5",
+      "top" : [ {
+        "item" : "90.70",
+        "count" : "3"
+      }, {
+        "item" : "70.30",
+        "count" : "2"
+      }, {
+        "item" : "68.60",
+        "count" : "2"
+      }, {
+        "item" : "71.10",
+        "count" : "2"
+      }, {
+        "item" : "40.90",
+        "count" : "2"
+      }, {
+        "item" : "88.10",
+        "count" : "2"
+      }, {
+        "item" : "92.80",
+        "count" : "2"
+      }, {
+        "item" : "87.40",
+        "count" : "2"
+      }, {
+        "item" : "48.80",
+        "count" : "1"
+      }, {
+        "item" : "86.30",
+        "count" : "1"
+      }, {
+        "item" : "64.40",
+        "count" : "1"
+      }, {
+        "item" : "59",
+        "count" : "1"
+      }, {
+        "item" : "79.50",
+        "count" : "1"
+      }, {
+        "item" : "69.50",
+        "count" : "1"
+      }, {
+        "item" : "91.40",
+        "count" : "1"
+      }, {
+        "item" : "77.40",
+        "count" : "1"
+      }, {
+        "item" : "74.10",
+        "count" : "1"
+      }, {
+        "item" : "63.60",
+        "count" : "1"
+      }, {
+        "item" : "68.50",
+        "count" : "1"
+      }, {
+        "item" : "65.30",
+        "count" : "1"
+      } ],
+      "smallest" : "32.10",
+      "count" : "92",
+      "sum" : "6336.50",
+      "cardinality" : "78"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224403,
+    "name" : "Freshman On-Track to Graduate 2012 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "freshman_on_track_to_graduate_2012_percent",
+    "position" : 32,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184853,
+    "width" : 360,
+    "cachedContents" : {
+      "non_null" : "87",
+      "average" : "75.60459770114943",
+      "largest" : "100",
+      "null" : "5",
+      "top" : [ {
+        "item" : "86.30",
+        "count" : "2"
+      }, {
+        "item" : "73.10",
+        "count" : "2"
+      }, {
+        "item" : "92.30",
+        "count" : "2"
+      }, {
+        "item" : "77.30",
+        "count" : "2"
+      }, {
+        "item" : "92.60",
+        "count" : "2"
+      }, {
+        "item" : "95.10",
+        "count" : "1"
+      }, {
+        "item" : "58.50",
+        "count" : "1"
+      }, {
+        "item" : "68.70",
+        "count" : "1"
+      }, {
+        "item" : "63.50",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "84.50",
+        "count" : "1"
+      }, {
+        "item" : "97.40",
+        "count" : "1"
+      }, {
+        "item" : "71.90",
+        "count" : "1"
+      }, {
+        "item" : "92",
+        "count" : "1"
+      }, {
+        "item" : "99.10",
+        "count" : "1"
+      }, {
+        "item" : "88.30",
+        "count" : "1"
+      }, {
+        "item" : "73.90",
+        "count" : "1"
+      }, {
+        "item" : "63.40",
+        "count" : "1"
+      }, {
+        "item" : "71.50",
+        "count" : "1"
+      }, {
+        "item" : "100",
+        "count" : "1"
+      } ],
+      "smallest" : "42.90",
+      "count" : "92",
+      "sum" : "6577.60",
+      "cardinality" : "82"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224404,
+    "name" : "College Eligibility 2011 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "college_eligibility_2011_percent",
+    "position" : 33,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184854,
+    "width" : 277,
+    "cachedContents" : {
+      "non_null" : "82",
+      "average" : "22.41707317073171",
+      "largest" : "98",
+      "null" : "10",
+      "top" : [ {
+        "item" : "14.80",
+        "count" : "3"
+      }, {
+        "item" : "16.70",
+        "count" : "3"
+      }, {
+        "item" : "24.40",
+        "count" : "2"
+      }, {
+        "item" : "12.20",
+        "count" : "2"
+      }, {
+        "item" : "5.90",
+        "count" : "2"
+      }, {
+        "item" : "7.90",
+        "count" : "2"
+      }, {
+        "item" : "12.50",
+        "count" : "2"
+      }, {
+        "item" : "11.10",
+        "count" : "1"
+      }, {
+        "item" : "20.50",
+        "count" : "1"
+      }, {
+        "item" : "10.80",
+        "count" : "1"
+      }, {
+        "item" : "6.90",
+        "count" : "1"
+      }, {
+        "item" : "6.70",
+        "count" : "1"
+      }, {
+        "item" : "51.10",
+        "count" : "1"
+      }, {
+        "item" : "14.90",
+        "count" : "1"
+      }, {
+        "item" : "14.70",
+        "count" : "1"
+      }, {
+        "item" : "11.30",
+        "count" : "1"
+      }, {
+        "item" : "31.90",
+        "count" : "1"
+      }, {
+        "item" : "33.90",
+        "count" : "1"
+      }, {
+        "item" : "32.70",
+        "count" : "1"
+      }, {
+        "item" : "14.60",
+        "count" : "1"
+      } ],
+      "smallest" : "2.50",
+      "count" : "92",
+      "sum" : "1838.20",
+      "cardinality" : "73"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224405,
+    "name" : "College Eligibility 2012 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "college_eligibility_2012_percent",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184855,
+    "width" : 273,
+    "cachedContents" : {
+      "non_null" : "83",
+      "average" : "23.51445783132530",
+      "largest" : "97.60",
+      "null" : "9",
+      "top" : [ {
+        "item" : "6.90",
+        "count" : "3"
+      }, {
+        "item" : "14.50",
+        "count" : "2"
+      }, {
+        "item" : "8.20",
+        "count" : "2"
+      }, {
+        "item" : "8.10",
+        "count" : "2"
+      }, {
+        "item" : "8.80",
+        "count" : "2"
+      }, {
+        "item" : "26.30",
+        "count" : "1"
+      }, {
+        "item" : "14.40",
+        "count" : "1"
+      }, {
+        "item" : "25.10",
+        "count" : "1"
+      }, {
+        "item" : "7.80",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "20.30",
+        "count" : "1"
+      }, {
+        "item" : "38.60",
+        "count" : "1"
+      }, {
+        "item" : "19.80",
+        "count" : "1"
+      }, {
+        "item" : "22.70",
+        "count" : "1"
+      }, {
+        "item" : "15.40",
+        "count" : "1"
+      }, {
+        "item" : "29.90",
+        "count" : "1"
+      }, {
+        "item" : "15.30",
+        "count" : "1"
+      }, {
+        "item" : "11",
+        "count" : "1"
+      }, {
+        "item" : "8.70",
+        "count" : "1"
+      }, {
+        "item" : "12.10",
+        "count" : "1"
+      } ],
+      "smallest" : "3.60",
+      "count" : "92",
+      "sum" : "1951.70",
+      "cardinality" : "77"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224406,
+    "name" : "College Enrollment 2011 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "college_enrollment_2011_percent",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184856,
+    "width" : 291,
+    "cachedContents" : {
+      "non_null" : "77",
+      "average" : "56.98701298701299",
+      "largest" : "90.70",
+      "null" : "15",
+      "top" : [ {
+        "item" : "51.30",
+        "count" : "3"
+      }, {
+        "item" : "57.40",
+        "count" : "2"
+      }, {
+        "item" : "40.30",
+        "count" : "2"
+      }, {
+        "item" : "64.20",
+        "count" : "2"
+      }, {
+        "item" : "51.90",
+        "count" : "2"
+      }, {
+        "item" : "55.70",
+        "count" : "2"
+      }, {
+        "item" : "78.50",
+        "count" : "2"
+      }, {
+        "item" : "58.50",
+        "count" : "1"
+      }, {
+        "item" : "79.60",
+        "count" : "1"
+      }, {
+        "item" : "63.50",
+        "count" : "1"
+      }, {
+        "item" : "46.40",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "50.90",
+        "count" : "1"
+      }, {
+        "item" : "62.80",
+        "count" : "1"
+      }, {
+        "item" : "48.80",
+        "count" : "1"
+      }, {
+        "item" : "41.50",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "45.10",
+        "count" : "1"
+      }, {
+        "item" : "88.30",
+        "count" : "1"
+      }, {
+        "item" : "49.10",
+        "count" : "1"
+      } ],
+      "smallest" : "31.30",
+      "count" : "92",
+      "sum" : "4388.00",
+      "cardinality" : "69"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224407,
+    "name" : "College Enrollment 2012 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "college_enrollment_2012_percent",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184857,
+    "width" : 279,
+    "cachedContents" : {
+      "non_null" : "82",
+      "average" : "59.13414634146341",
+      "largest" : "92.20",
+      "null" : "10",
+      "top" : [ {
+        "item" : "39.20",
+        "count" : "2"
+      }, {
+        "item" : "46.60",
+        "count" : "2"
+      }, {
+        "item" : "83",
+        "count" : "2"
+      }, {
+        "item" : "75.80",
+        "count" : "2"
+      }, {
+        "item" : "57.70",
+        "count" : "2"
+      }, {
+        "item" : "50",
+        "count" : "2"
+      }, {
+        "item" : "63.20",
+        "count" : "2"
+      }, {
+        "item" : "53.80",
+        "count" : "2"
+      }, {
+        "item" : "77.20",
+        "count" : "1"
+      }, {
+        "item" : "47.20",
+        "count" : "1"
+      }, {
+        "item" : "67.90",
+        "count" : "1"
+      }, {
+        "item" : "74.50",
+        "count" : "1"
+      }, {
+        "item" : "48.80",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "49.10",
+        "count" : "1"
+      }, {
+        "item" : "74.10",
+        "count" : "1"
+      }, {
+        "item" : "49.30",
+        "count" : "1"
+      }, {
+        "item" : "63.60",
+        "count" : "1"
+      }, {
+        "item" : "86.90",
+        "count" : "1"
+      }, {
+        "item" : "47.40",
+        "count" : "1"
+      } ],
+      "smallest" : "30.20",
+      "count" : "92",
+      "sum" : "4849.00",
+      "cardinality" : "74"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224408,
+    "name" : "College Retention 2009 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "college_retention_2009_percent",
+    "position" : 37,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184858,
+    "width" : 275,
+    "cachedContents" : {
+      "non_null" : "74",
+      "average" : "68.40405405405405",
+      "largest" : "96.10",
+      "null" : "18",
+      "top" : [ {
+        "item" : "73",
+        "count" : "2"
+      }, {
+        "item" : "47.50",
+        "count" : "2"
+      }, {
+        "item" : "72",
+        "count" : "2"
+      }, {
+        "item" : "50",
+        "count" : "2"
+      }, {
+        "item" : "63.90",
+        "count" : "2"
+      }, {
+        "item" : "61.50",
+        "count" : "2"
+      }, {
+        "item" : "87.20",
+        "count" : "1"
+      }, {
+        "item" : "66.20",
+        "count" : "1"
+      }, {
+        "item" : "95.80",
+        "count" : "1"
+      }, {
+        "item" : "43.20",
+        "count" : "1"
+      }, {
+        "item" : "84.90",
+        "count" : "1"
+      }, {
+        "item" : "79.10",
+        "count" : "1"
+      }, {
+        "item" : "69.50",
+        "count" : "1"
+      }, {
+        "item" : "69.90",
+        "count" : "1"
+      }, {
+        "item" : "60",
+        "count" : "1"
+      }, {
+        "item" : "73.20",
+        "count" : "1"
+      }, {
+        "item" : "71.40",
+        "count" : "1"
+      }, {
+        "item" : "85.10",
+        "count" : "1"
+      }, {
+        "item" : "80.20",
+        "count" : "1"
+      }, {
+        "item" : "70.20",
+        "count" : "1"
+      } ],
+      "smallest" : "42.90",
+      "count" : "92",
+      "sum" : "5061.90",
+      "cardinality" : "68"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224409,
+    "name" : "College Retention 2010 - Percent",
+    "dataTypeName" : "number",
+    "fieldName" : "college_retention_2010_percent",
+    "position" : 38,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184859,
+    "width" : 286,
+    "cachedContents" : {
+      "non_null" : "77",
+      "average" : "66.55844155844156",
+      "largest" : "97.10",
+      "null" : "15",
+      "top" : [ {
+        "item" : "64.80",
+        "count" : "3"
+      }, {
+        "item" : "63",
+        "count" : "2"
+      }, {
+        "item" : "69.40",
+        "count" : "2"
+      }, {
+        "item" : "64.20",
+        "count" : "2"
+      }, {
+        "item" : "71",
+        "count" : "2"
+      }, {
+        "item" : "61.60",
+        "count" : "2"
+      }, {
+        "item" : "49.40",
+        "count" : "1"
+      }, {
+        "item" : "53.10",
+        "count" : "1"
+      }, {
+        "item" : "70.90",
+        "count" : "1"
+      }, {
+        "item" : "61.10",
+        "count" : "1"
+      }, {
+        "item" : "67.90",
+        "count" : "1"
+      }, {
+        "item" : "47.70",
+        "count" : "1"
+      }, {
+        "item" : "92.10",
+        "count" : "1"
+      }, {
+        "item" : "83.50",
+        "count" : "1"
+      }, {
+        "item" : "74.60",
+        "count" : "1"
+      }, {
+        "item" : "60",
+        "count" : "1"
+      }, {
+        "item" : "42.60",
+        "count" : "1"
+      }, {
+        "item" : "73.40",
+        "count" : "1"
+      }, {
+        "item" : "83.60",
+        "count" : "1"
+      }, {
+        "item" : "78.40",
+        "count" : "1"
+      } ],
+      "smallest" : "27.90",
+      "count" : "92",
+      "sum" : "5125.00",
+      "cardinality" : "70"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224410,
+    "name" : "Overall Foundation",
+    "dataTypeName" : "text",
+    "description" : "Overall status from the \"My Voice, My School\" survey completed by teachers and 6th-12th grade students. For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "overall_foundation",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184860,
+    "width" : 193,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Well-organized",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Partially Organized",
+        "count" : "26"
+      }, {
+        "item" : "Organized",
+        "count" : "19"
+      }, {
+        "item" : "Well-organized",
+        "count" : "17"
+      }, {
+        "item" : "Not Yet Organized",
+        "count" : "14"
+      }, {
+        "item" : "Moderately Organized",
+        "count" : "13"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "3"
+      } ],
+      "smallest" : "Moderately Organized",
+      "count" : "92",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224411,
+    "name" : "Involved Families",
+    "dataTypeName" : "text",
+    "description" : "Does the school partner with families and communities? For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "involved_families",
+    "position" : 40,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184861,
+    "width" : 179,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Weak",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Neutral",
+        "count" : "35"
+      }, {
+        "item" : "Weak",
+        "count" : "20"
+      }, {
+        "item" : "Strong",
+        "count" : "19"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "11"
+      }, {
+        "item" : "Very Strong",
+        "count" : "4"
+      }, {
+        "item" : "Very Weak",
+        "count" : "3"
+      } ],
+      "smallest" : "Neutral",
+      "count" : "92",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224412,
+    "name" : "Supportive Environment",
+    "dataTypeName" : "text",
+    "description" : "Is the school safe and supportive with high expectations? For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "supportive_environment",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184862,
+    "width" : 219,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Weak",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Neutral",
+        "count" : "53"
+      }, {
+        "item" : "Weak",
+        "count" : "17"
+      }, {
+        "item" : "Strong",
+        "count" : "13"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "7"
+      }, {
+        "item" : "Very Strong",
+        "count" : "2"
+      } ],
+      "smallest" : "Neutral",
+      "count" : "92",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224413,
+    "name" : "Ambitious Instruction",
+    "dataTypeName" : "text",
+    "description" : "Is instruction focused, challenging, and engaging? For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "ambitious_instruction",
+    "position" : 42,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184863,
+    "width" : 209,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Weak",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Neutral",
+        "count" : "51"
+      }, {
+        "item" : "Strong",
+        "count" : "19"
+      }, {
+        "item" : "Weak",
+        "count" : "9"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "7"
+      }, {
+        "item" : "Very Strong",
+        "count" : "6"
+      } ],
+      "smallest" : "Neutral",
+      "count" : "92",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224414,
+    "name" : "Effective Leaders",
+    "dataTypeName" : "text",
+    "description" : "Does leadership focus on results and school improvement? For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "effective_leaders",
+    "position" : 43,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184864,
+    "width" : 182,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Weak",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Neutral",
+        "count" : "32"
+      }, {
+        "item" : "Weak",
+        "count" : "20"
+      }, {
+        "item" : "Strong",
+        "count" : "18"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "11"
+      }, {
+        "item" : "Very Strong",
+        "count" : "6"
+      }, {
+        "item" : "Very Weak",
+        "count" : "5"
+      } ],
+      "smallest" : "Neutral",
+      "count" : "92",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224415,
+    "name" : "Collaborative Teachers",
+    "dataTypeName" : "text",
+    "description" : "Do teachers work well together and strive for excellence? For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "collaborative_teachers",
+    "position" : 44,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184865,
+    "width" : 213,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Weak",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Neutral",
+        "count" : "38"
+      }, {
+        "item" : "Weak",
+        "count" : "23"
+      }, {
+        "item" : "Strong",
+        "count" : "15"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "11"
+      }, {
+        "item" : "Very Weak",
+        "count" : "3"
+      }, {
+        "item" : "Very Strong",
+        "count" : "2"
+      } ],
+      "smallest" : "Neutral",
+      "count" : "92",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224416,
+    "name" : "Safety",
+    "dataTypeName" : "text",
+    "description" : "Do students feel safe and does the school support positive behavior? For more information, visit https://cps.5-essentials.org/2012.",
+    "fieldName" : "safety",
+    "position" : 45,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184866,
+    "width" : 172,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Weak",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Neutral",
+        "count" : "40"
+      }, {
+        "item" : "Weak",
+        "count" : "22"
+      }, {
+        "item" : "Strong",
+        "count" : "16"
+      }, {
+        "item" : "Not Enough Data",
+        "count" : "7"
+      }, {
+        "item" : "Very Strong",
+        "count" : "7"
+      } ],
+      "smallest" : "Neutral",
+      "count" : "92",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224417,
+    "name" : "Misconducts Resulting in Suspensions 2011 - Percent",
+    "dataTypeName" : "number",
+    "description" : "Number of misconducts resulting in suspension divided by the number of misconducts reported.",
+    "fieldName" : "misconducts_resulting_in_suspensions_2011_percent",
+    "position" : 46,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184867,
+    "width" : 400,
+    "cachedContents" : {
+      "non_null" : "89",
+      "average" : "51.84269662921348",
+      "largest" : "96.20",
+      "null" : "3",
+      "top" : [ {
+        "item" : "69.50",
+        "count" : "2"
+      }, {
+        "item" : "73.20",
+        "count" : "2"
+      }, {
+        "item" : "15.50",
+        "count" : "2"
+      }, {
+        "item" : "56.80",
+        "count" : "2"
+      }, {
+        "item" : "83",
+        "count" : "2"
+      }, {
+        "item" : "18.10",
+        "count" : "1"
+      }, {
+        "item" : "42.30",
+        "count" : "1"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "68.70",
+        "count" : "1"
+      }, {
+        "item" : "63.50",
+        "count" : "1"
+      }, {
+        "item" : "94.20",
+        "count" : "1"
+      }, {
+        "item" : "38.10",
+        "count" : "1"
+      }, {
+        "item" : "86.30",
+        "count" : "1"
+      }, {
+        "item" : "30.80",
+        "count" : "1"
+      }, {
+        "item" : "23.60",
+        "count" : "1"
+      }, {
+        "item" : "74.20",
+        "count" : "1"
+      }, {
+        "item" : "73.70",
+        "count" : "1"
+      }, {
+        "item" : "14.50",
+        "count" : "1"
+      }, {
+        "item" : "78.40",
+        "count" : "1"
+      } ],
+      "smallest" : "10.50",
+      "count" : "92",
+      "sum" : "4614.00",
+      "cardinality" : "84"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224418,
+    "name" : "Misconducts Resulting in Suspensions 2012 - Percent",
+    "dataTypeName" : "number",
+    "description" : "Number of misconducts resulting in suspension divided by the number of misconducts reported.",
+    "fieldName" : "misconducts_resulting_in_suspensions_2012_percent",
+    "position" : 47,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184868,
+    "width" : 396,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "52.21739130434783",
+      "largest" : "97.80",
+      "null" : "0",
+      "top" : [ {
+        "item" : "43.10",
+        "count" : "2"
+      }, {
+        "item" : "59",
+        "count" : "2"
+      }, {
+        "item" : "36.50",
+        "count" : "2"
+      }, {
+        "item" : "24.50",
+        "count" : "1"
+      }, {
+        "item" : "35.40",
+        "count" : "1"
+      }, {
+        "item" : "33",
+        "count" : "1"
+      }, {
+        "item" : "67.70",
+        "count" : "1"
+      }, {
+        "item" : "21.60",
+        "count" : "1"
+      }, {
+        "item" : "48.30",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "35.90",
+        "count" : "1"
+      }, {
+        "item" : "92.50",
+        "count" : "1"
+      }, {
+        "item" : "40.10",
+        "count" : "1"
+      }, {
+        "item" : "77.20",
+        "count" : "1"
+      }, {
+        "item" : "70.90",
+        "count" : "1"
+      }, {
+        "item" : "50.80",
+        "count" : "1"
+      }, {
+        "item" : "82.70",
+        "count" : "1"
+      }, {
+        "item" : "46.40",
+        "count" : "1"
+      }, {
+        "item" : "55.50",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      } ],
+      "smallest" : "4.50",
+      "count" : "92",
+      "sum" : "4804.00",
+      "cardinality" : "89"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224419,
+    "name" : "Average Days of Suspension 2011",
+    "dataTypeName" : "number",
+    "description" : "Average length of suspensions, in days, divided by the number of suspensions.",
+    "fieldName" : "average_days_of_suspension_2011",
+    "position" : 48,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184869,
+    "width" : 286,
+    "cachedContents" : {
+      "non_null" : "89",
+      "average" : "3.375280898876404",
+      "largest" : "6",
+      "null" : "3",
+      "top" : [ {
+        "item" : "2.5",
+        "count" : "7"
+      }, {
+        "item" : "3.1",
+        "count" : "5"
+      }, {
+        "item" : "3.3",
+        "count" : "5"
+      }, {
+        "item" : "4.3",
+        "count" : "5"
+      }, {
+        "item" : "3.8",
+        "count" : "5"
+      }, {
+        "item" : "2.9",
+        "count" : "5"
+      }, {
+        "item" : "3",
+        "count" : "4"
+      }, {
+        "item" : "2.1",
+        "count" : "4"
+      }, {
+        "item" : "2.7",
+        "count" : "4"
+      }, {
+        "item" : "2.4",
+        "count" : "4"
+      }, {
+        "item" : "2.6",
+        "count" : "3"
+      }, {
+        "item" : "4",
+        "count" : "3"
+      }, {
+        "item" : "4.5",
+        "count" : "2"
+      }, {
+        "item" : "4.6",
+        "count" : "2"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "3.4",
+        "count" : "2"
+      }, {
+        "item" : "3.5",
+        "count" : "2"
+      }, {
+        "item" : "1.8",
+        "count" : "2"
+      }, {
+        "item" : "4.1",
+        "count" : "2"
+      }, {
+        "item" : "3.2",
+        "count" : "2"
+      } ],
+      "smallest" : "1.7",
+      "count" : "92",
+      "sum" : "300.4",
+      "cardinality" : "37"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224420,
+    "name" : "Average Days of Suspension 2012",
+    "dataTypeName" : "number",
+    "description" : "Average length of suspensions, in days, divided by the number of suspensions.",
+    "fieldName" : "average_days_of_suspension_2012",
+    "position" : 49,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184870,
+    "width" : 283,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "3.410869565217391",
+      "largest" : "6",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.2",
+        "count" : "6"
+      }, {
+        "item" : "2.5",
+        "count" : "6"
+      }, {
+        "item" : "4",
+        "count" : "5"
+      }, {
+        "item" : "3.1",
+        "count" : "5"
+      }, {
+        "item" : "2.8",
+        "count" : "5"
+      }, {
+        "item" : "3.3",
+        "count" : "4"
+      }, {
+        "item" : "2.6",
+        "count" : "4"
+      }, {
+        "item" : "2.4",
+        "count" : "4"
+      }, {
+        "item" : "3.8",
+        "count" : "3"
+      }, {
+        "item" : "4.5",
+        "count" : "3"
+      }, {
+        "item" : "3.6",
+        "count" : "3"
+      }, {
+        "item" : "4.8",
+        "count" : "3"
+      }, {
+        "item" : "3.7",
+        "count" : "3"
+      }, {
+        "item" : "4.4",
+        "count" : "3"
+      }, {
+        "item" : "3.5",
+        "count" : "3"
+      }, {
+        "item" : "2.9",
+        "count" : "3"
+      }, {
+        "item" : "4.3",
+        "count" : "2"
+      }, {
+        "item" : "1.9",
+        "count" : "2"
+      }, {
+        "item" : "2",
+        "count" : "2"
+      }, {
+        "item" : "2.1",
+        "count" : "2"
+      } ],
+      "smallest" : "1.5",
+      "count" : "92",
+      "sum" : "313.8",
+      "cardinality" : "37"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224421,
+    "name" : "Student Attendance 2011 - Percent",
+    "dataTypeName" : "number",
+    "description" : "Average daily attendance of students -- the number of days in which students were present divided by the number of days in which students were scheduled to attend.",
+    "fieldName" : "student_attendance_2011_percent",
+    "position" : 50,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184871,
+    "width" : 288,
+    "cachedContents" : {
+      "non_null" : "91",
+      "average" : "83.58461538461538",
+      "largest" : "96.70",
+      "null" : "1",
+      "top" : [ {
+        "item" : "91.30",
+        "count" : "2"
+      }, {
+        "item" : "79.20",
+        "count" : "2"
+      }, {
+        "item" : "92.90",
+        "count" : "2"
+      }, {
+        "item" : "87.50",
+        "count" : "2"
+      }, {
+        "item" : "74.10",
+        "count" : "2"
+      }, {
+        "item" : "92.70",
+        "count" : "2"
+      }, {
+        "item" : "89.30",
+        "count" : "2"
+      }, {
+        "item" : "91.60",
+        "count" : "2"
+      }, {
+        "item" : "92.20",
+        "count" : "2"
+      }, {
+        "item" : "81.20",
+        "count" : "2"
+      }, {
+        "item" : "74.40",
+        "count" : "2"
+      }, {
+        "item" : "79.10",
+        "count" : "1"
+      }, {
+        "item" : "66.80",
+        "count" : "1"
+      }, {
+        "item" : "91.40",
+        "count" : "1"
+      }, {
+        "item" : "92.80",
+        "count" : "1"
+      }, {
+        "item" : "95.70",
+        "count" : "1"
+      }, {
+        "item" : "83",
+        "count" : "1"
+      }, {
+        "item" : "94.60",
+        "count" : "1"
+      }, {
+        "item" : "78.40",
+        "count" : "1"
+      }, {
+        "item" : "87.60",
+        "count" : "1"
+      } ],
+      "smallest" : "57.90",
+      "count" : "92",
+      "sum" : "7606.20",
+      "cardinality" : "80"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224422,
+    "name" : "Student Attendance 2012 - Percent",
+    "dataTypeName" : "number",
+    "description" : "Average daily attendance of students -- the number of days in which students were present divided by the number of days in which students were scheduled to attend.",
+    "fieldName" : "student_attendance_2012_percent",
+    "position" : 51,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184872,
+    "width" : 286,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "84.26739130434783",
+      "largest" : "97.60",
+      "null" : "0",
+      "top" : [ {
+        "item" : "93.90",
+        "count" : "3"
+      }, {
+        "item" : "93.30",
+        "count" : "2"
+      }, {
+        "item" : "82.10",
+        "count" : "2"
+      }, {
+        "item" : "93.50",
+        "count" : "2"
+      }, {
+        "item" : "88.70",
+        "count" : "2"
+      }, {
+        "item" : "88.90",
+        "count" : "2"
+      }, {
+        "item" : "82",
+        "count" : "2"
+      }, {
+        "item" : "86.30",
+        "count" : "2"
+      }, {
+        "item" : "83.10",
+        "count" : "2"
+      }, {
+        "item" : "92.20",
+        "count" : "2"
+      }, {
+        "item" : "90.10",
+        "count" : "2"
+      }, {
+        "item" : "87.20",
+        "count" : "2"
+      }, {
+        "item" : "85.30",
+        "count" : "2"
+      }, {
+        "item" : "89.60",
+        "count" : "2"
+      }, {
+        "item" : "77.40",
+        "count" : "1"
+      }, {
+        "item" : "91.40",
+        "count" : "1"
+      }, {
+        "item" : "83",
+        "count" : "1"
+      }, {
+        "item" : "68.50",
+        "count" : "1"
+      }, {
+        "item" : "80.20",
+        "count" : "1"
+      }, {
+        "item" : "73.60",
+        "count" : "1"
+      } ],
+      "smallest" : "58",
+      "count" : "92",
+      "sum" : "7752.60",
+      "cardinality" : "77"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224423,
+    "name" : "Teacher Attendance 2011 - Percent",
+    "dataTypeName" : "number",
+    "description" : "Average daily attendance of teachers -- the number of days in which teachers were present divided by the number of days they were scheduled to work.",
+    "fieldName" : "teacher_attendance_2011_percent",
+    "position" : 52,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184873,
+    "width" : 290,
+    "cachedContents" : {
+      "non_null" : "85",
+      "average" : "95.49882352941176",
+      "largest" : "97.40",
+      "null" : "7",
+      "top" : [ {
+        "item" : "95.20",
+        "count" : "7"
+      }, {
+        "item" : "96",
+        "count" : "5"
+      }, {
+        "item" : "95.90",
+        "count" : "5"
+      }, {
+        "item" : "96.10",
+        "count" : "5"
+      }, {
+        "item" : "94.70",
+        "count" : "5"
+      }, {
+        "item" : "95.60",
+        "count" : "4"
+      }, {
+        "item" : "96.20",
+        "count" : "4"
+      }, {
+        "item" : "95.30",
+        "count" : "4"
+      }, {
+        "item" : "95.40",
+        "count" : "4"
+      }, {
+        "item" : "96.40",
+        "count" : "3"
+      }, {
+        "item" : "95.10",
+        "count" : "3"
+      }, {
+        "item" : "94.20",
+        "count" : "3"
+      }, {
+        "item" : "94.30",
+        "count" : "3"
+      }, {
+        "item" : "96.50",
+        "count" : "3"
+      }, {
+        "item" : "95.80",
+        "count" : "3"
+      }, {
+        "item" : "96.90",
+        "count" : "2"
+      }, {
+        "item" : "95.70",
+        "count" : "2"
+      }, {
+        "item" : "94.60",
+        "count" : "2"
+      }, {
+        "item" : "94.50",
+        "count" : "2"
+      }, {
+        "item" : "96.80",
+        "count" : "2"
+      } ],
+      "smallest" : "93.50",
+      "count" : "92",
+      "sum" : "8117.40",
+      "cardinality" : "31"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224424,
+    "name" : "Teacher Attendance 2012 - Percent",
+    "dataTypeName" : "number",
+    "description" : "Average daily attendance of teachers -- the number of days in which teachers were present divided by the number of days they were scheduled to work.",
+    "fieldName" : "teacher_attendance_2012_percent",
+    "position" : 53,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184874,
+    "width" : 290,
+    "cachedContents" : {
+      "non_null" : "87",
+      "average" : "95.32758620689655",
+      "largest" : "97.30",
+      "null" : "5",
+      "top" : [ {
+        "item" : "95.20",
+        "count" : "8"
+      }, {
+        "item" : "95.60",
+        "count" : "7"
+      }, {
+        "item" : "95.30",
+        "count" : "5"
+      }, {
+        "item" : "94.30",
+        "count" : "4"
+      }, {
+        "item" : "94.90",
+        "count" : "4"
+      }, {
+        "item" : "96.20",
+        "count" : "4"
+      }, {
+        "item" : "95",
+        "count" : "4"
+      }, {
+        "item" : "96.40",
+        "count" : "3"
+      }, {
+        "item" : "95.10",
+        "count" : "3"
+      }, {
+        "item" : "95.80",
+        "count" : "3"
+      }, {
+        "item" : "93.90",
+        "count" : "3"
+      }, {
+        "item" : "94.60",
+        "count" : "3"
+      }, {
+        "item" : "94.70",
+        "count" : "3"
+      }, {
+        "item" : "96.30",
+        "count" : "3"
+      }, {
+        "item" : "96",
+        "count" : "3"
+      }, {
+        "item" : "95.70",
+        "count" : "2"
+      }, {
+        "item" : "94.20",
+        "count" : "2"
+      }, {
+        "item" : "95.40",
+        "count" : "2"
+      }, {
+        "item" : "93.70",
+        "count" : "2"
+      }, {
+        "item" : "95.90",
+        "count" : "2"
+      } ],
+      "smallest" : "93.10",
+      "count" : "92",
+      "sum" : "8293.50",
+      "cardinality" : "36"
+    },
+    "format" : {
+      "percentScale" : "100",
+      "precisionStyle" : "percentage",
+      "view" : "percent_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224425,
+    "name" : "Healthy School Certified",
+    "dataTypeName" : "text",
+    "description" : "Is the school certified by the USDA’s Healthier US School Challenge?",
+    "fieldName" : "healthy_school_certified",
+    "position" : 54,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184875,
+    "width" : 222,
+    "cachedContents" : {
+      "non_null" : "92",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "77"
+      }, {
+        "item" : "Pending",
+        "count" : "14"
+      }, {
+        "item" : "Yes",
+        "count" : "1"
+      } ],
+      "smallest" : "No",
+      "count" : "92",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224426,
+    "name" : "Blue Ribbon Award",
+    "dataTypeName" : "text",
+    "description" : "Did the school win a U.S. Department of Education Blue Ribbon? See http://www2.ed.gov/programs/nclbbrs/index.html.",
+    "fieldName" : "blue_ribbon_award",
+    "position" : 55,
+    "renderTypeName" : "text",
+    "tableColumnId" : 10184876,
+    "width" : 188,
+    "cachedContents" : {
+      "non_null" : "5",
+      "largest" : "Yes",
+      "null" : "87",
+      "top" : [ {
+        "item" : "Yes",
+        "count" : "5"
+      } ],
+      "smallest" : "Yes",
+      "count" : "92",
+      "cardinality" : "1"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118224427,
+    "name" : "Blue Ribbon Award Year",
+    "dataTypeName" : "number",
+    "description" : "Year in which the school won a U.S. Department of Education Blue Ribbon.",
+    "fieldName" : "blue_ribbon_award_year",
+    "position" : 56,
+    "renderTypeName" : "number",
+    "tableColumnId" : 10184877,
+    "width" : 234,
+    "cachedContents" : {
+      "non_null" : "5",
+      "average" : "2010.4",
+      "largest" : "2012",
+      "null" : "87",
+      "top" : [ {
+        "item" : "2012",
+        "count" : "2"
+      }, {
+        "item" : "2008",
+        "count" : "1"
+      }, {
+        "item" : "2009",
+        "count" : "1"
+      }, {
+        "item" : "2011",
+        "count" : "1"
+      } ],
+      "smallest" : "2008",
+      "count" : "92",
+      "sum" : "10052",
+      "cardinality" : "4"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 118414326,
+    "name" : "X Coordinate",
+    "dataTypeName" : "number",
+    "fieldName" : "x_coordinate",
+    "position" : 57,
+    "renderTypeName" : "number",
+    "tableColumnId" : 16610218,
+    "width" : 154,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "1162975.296739130",
+      "largest" : "1201607.873",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1147521.302",
+        "count" : "4"
+      }, {
+        "item" : "1139494.763",
+        "count" : "3"
+      }, {
+        "item" : "1159815.389",
+        "count" : "2"
+      }, {
+        "item" : "1177513.255",
+        "count" : "2"
+      }, {
+        "item" : "1165871.81",
+        "count" : "2"
+      }, {
+        "item" : "1149548.53",
+        "count" : "1"
+      }, {
+        "item" : "1146795.845",
+        "count" : "1"
+      }, {
+        "item" : "1180388.648",
+        "count" : "1"
+      }, {
+        "item" : "1167224.006",
+        "count" : "1"
+      }, {
+        "item" : "1186813.047",
+        "count" : "1"
+      }, {
+        "item" : "1166475.742",
+        "count" : "1"
+      }, {
+        "item" : "1174484.638",
+        "count" : "1"
+      }, {
+        "item" : "1172475.474",
+        "count" : "1"
+      }, {
+        "item" : "1147041.135",
+        "count" : "1"
+      }, {
+        "item" : "1154090.859",
+        "count" : "1"
+      }, {
+        "item" : "1150928.132",
+        "count" : "1"
+      }, {
+        "item" : "1159059.411",
+        "count" : "1"
+      }, {
+        "item" : "1148477.255",
+        "count" : "1"
+      }, {
+        "item" : "1158975.392",
+        "count" : "1"
+      }, {
+        "item" : "1150280.45",
+        "count" : "1"
+      } ],
+      "smallest" : "1131556.247",
+      "count" : "92",
+      "sum" : "106993727.300",
+      "cardinality" : "84"
+    },
+    "format" : { }
+  }, {
+    "id" : 118414327,
+    "name" : "Y Coordinate",
+    "dataTypeName" : "number",
+    "fieldName" : "y_coordinate",
+    "position" : 58,
+    "renderTypeName" : "number",
+    "tableColumnId" : 16610219,
+    "width" : 154,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "1887262.275032609",
+      "largest" : "1944269.292",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1883405.128",
+        "count" : "4"
+      }, {
+        "item" : "1901274.258",
+        "count" : "3"
+      }, {
+        "item" : "1939308.369",
+        "count" : "2"
+      }, {
+        "item" : "1899102.492",
+        "count" : "2"
+      }, {
+        "item" : "1872170.444",
+        "count" : "2"
+      }, {
+        "item" : "1846527.528",
+        "count" : "1"
+      }, {
+        "item" : "1866707.447",
+        "count" : "1"
+      }, {
+        "item" : "1889615.348",
+        "count" : "1"
+      }, {
+        "item" : "1898925.511",
+        "count" : "1"
+      }, {
+        "item" : "1861341.255",
+        "count" : "1"
+      }, {
+        "item" : "1854648.757",
+        "count" : "1"
+      }, {
+        "item" : "1916879.493",
+        "count" : "1"
+      }, {
+        "item" : "1888031.41",
+        "count" : "1"
+      }, {
+        "item" : "1896186.78",
+        "count" : "1"
+      }, {
+        "item" : "1893722.861",
+        "count" : "1"
+      }, {
+        "item" : "1893487.722",
+        "count" : "1"
+      }, {
+        "item" : "1913569.392",
+        "count" : "1"
+      }, {
+        "item" : "1863208.025",
+        "count" : "1"
+      }, {
+        "item" : "1867197.827",
+        "count" : "1"
+      }, {
+        "item" : "1836139.004",
+        "count" : "1"
+      } ],
+      "smallest" : "1818214.083",
+      "count" : "92",
+      "sum" : "173628129.303",
+      "cardinality" : "84"
+    },
+    "format" : { }
+  }, {
+    "id" : 118414340,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "fieldName" : "longitude",
+    "position" : 59,
+    "renderTypeName" : "number",
+    "tableColumnId" : 16610220,
+    "width" : 153,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "-87.67741805641304",
+      "largest" : "-87.5375501",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-87.73419465",
+        "count" : "4"
+      }, {
+        "item" : "-87.76321191",
+        "count" : "3"
+      }, {
+        "item" : "-87.66526222",
+        "count" : "2"
+      }, {
+        "item" : "-87.68865058",
+        "count" : "2"
+      }, {
+        "item" : "-87.62448408",
+        "count" : "2"
+      }, {
+        "item" : "-87.73525151",
+        "count" : "1"
+      }, {
+        "item" : "-87.68052441",
+        "count" : "1"
+      }, {
+        "item" : "-87.71483051",
+        "count" : "1"
+      }, {
+        "item" : "-87.69105603",
+        "count" : "1"
+      }, {
+        "item" : "-87.55775263",
+        "count" : "1"
+      }, {
+        "item" : "-87.61364086",
+        "count" : "1"
+      }, {
+        "item" : "-87.64292985",
+        "count" : "1"
+      }, {
+        "item" : "-87.72109673",
+        "count" : "1"
+      }, {
+        "item" : "-87.63711641",
+        "count" : "1"
+      }, {
+        "item" : "-87.61192836",
+        "count" : "1"
+      }, {
+        "item" : "-87.72449161",
+        "count" : "1"
+      }, {
+        "item" : "-87.63760833",
+        "count" : "1"
+      }, {
+        "item" : "-87.57960727",
+        "count" : "1"
+      }, {
+        "item" : "-87.5906566",
+        "count" : "1"
+      }, {
+        "item" : "-87.71804991",
+        "count" : "1"
+      } ],
+      "smallest" : "-87.7915383",
+      "count" : "92",
+      "sum" : "-8066.32246119",
+      "cardinality" : "84"
+    },
+    "format" : { }
+  }, {
+    "id" : 118414350,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "fieldName" : "latitude",
+    "position" : 60,
+    "renderTypeName" : "number",
+    "tableColumnId" : 16610230,
+    "width" : 135,
+    "cachedContents" : {
+      "non_null" : "92",
+      "average" : "41.84627966347826",
+      "largest" : "42.00268694",
+      "null" : "0",
+      "top" : [ {
+        "item" : "41.83601953",
+        "count" : "4"
+      }, {
+        "item" : "41.88520477",
+        "count" : "3"
+      }, {
+        "item" : "41.87885054",
+        "count" : "2"
+      }, {
+        "item" : "41.80456384",
+        "count" : "2"
+      }, {
+        "item" : "41.98905063",
+        "count" : "2"
+      }, {
+        "item" : "41.94661693",
+        "count" : "1"
+      }, {
+        "item" : "41.83109008",
+        "count" : "1"
+      }, {
+        "item" : "41.74579217",
+        "count" : "1"
+      }, {
+        "item" : "41.81369471",
+        "count" : "1"
+      }, {
+        "item" : "41.91830362",
+        "count" : "1"
+      }, {
+        "item" : "41.8935757",
+        "count" : "1"
+      }, {
+        "item" : "41.79518118",
+        "count" : "1"
+      }, {
+        "item" : "41.75876403",
+        "count" : "1"
+      }, {
+        "item" : "41.80304615",
+        "count" : "1"
+      }, {
+        "item" : "41.71840075",
+        "count" : "1"
+      }, {
+        "item" : "41.85267306",
+        "count" : "1"
+      }, {
+        "item" : "41.82390751",
+        "count" : "1"
+      }, {
+        "item" : "41.77511222",
+        "count" : "1"
+      }, {
+        "item" : "41.6881094",
+        "count" : "1"
+      }, {
+        "item" : "41.92789092",
+        "count" : "1"
+      } ],
+      "smallest" : "41.65627709",
+      "count" : "92",
+      "sum" : "3849.85772904",
+      "cardinality" : "84"
+    },
+    "format" : { }
+  }, {
+    "id" : 118224428,
+    "name" : "Location",
+    "dataTypeName" : "location",
+    "fieldName" : "location",
+    "position" : 61,
+    "renderTypeName" : "location",
+    "tableColumnId" : 10184878,
+    "width" : 196,
+    "format" : {
+      "view" : "coords",
+      "align" : "left"
+    }
+  }, {
+    "id" : 383829421,
+    "name" : "Boundaries - ZIP Codes",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_rpca_8um6",
+    "position" : 66,
+    "renderTypeName" : "number",
+    "tableColumnId" : 73012747,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_rpca-8um6",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 383829423,
+    "name" : "Community Areas",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_vrxf_vc4k",
+    "position" : 67,
+    "renderTypeName" : "number",
+    "tableColumnId" : 73012749,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_vrxf-vc4k",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 383829425,
+    "name" : "Zip Codes",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_6mkv_f3dw",
+    "position" : 68,
+    "renderTypeName" : "number",
+    "tableColumnId" : 73012751,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_6mkv-f3dw",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 383829428,
+    "name" : "Census Tracts",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_bdys_3d7i",
+    "position" : 69,
+    "renderTypeName" : "number",
+    "tableColumnId" : 73012754,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_bdys-3d7i",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 383829433,
+    "name" : "Wards",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_43wa_7qmu",
+    "position" : 70,
+    "renderTypeName" : "number",
+    "tableColumnId" : 73012759,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_43wa-7qmu",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 383829439,
+    "name" : "Historical Wards 2003-2015",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_awaf_s7ux",
+    "position" : 71,
+    "renderTypeName" : "number",
+    "tableColumnId" : 73012765,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_awaf-s7ux",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "custom_fields" : {
+      "Metadata" : {
+        "Last Updated Date via Automated Load" : "",
+        "Time Period" : "2012",
+        "Frequency" : "Annual",
+        "Data Owner" : "Chicago Public Schools"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "vewm-vupz",
+    "displayName" : "Jonathan Levy",
+    "screenName" : "Jonathan Levy",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "vewm-vupz",
+    "displayName" : "Jonathan Levy",
+    "screenName" : "Jonathan Levy",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "cps", "education", "report cards" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

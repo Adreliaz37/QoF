@@ -1,0 +1,165 @@
+latest_year,universe,job_type,dimension,code,category,pilsen_2014,pilsen_2014_pct,pilsen_latest,pilsen_latest_pct,change,chicago_2014_pct,chicago_latest_pct
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Age,CA01,29 or younger,3723,29.4,3967,28.7,244,24.2,24.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Age,CA02,30 to 54,6894,54.5,7568,54.7,674,57.3,54.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Age,CA03,55 or older,2027,16.0,2298,16.6,271,18.5,20.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Monthly earnings (nominal),CE01,"$1,250 or less",3425,27.1,1820,13.2,-1605,23.7,13.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Monthly earnings (nominal),CE02,"$1,251 to $3,333",5645,44.6,3562,25.8,-2083,34.4,22.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Monthly earnings (nominal),CE03,"More than $3,333",3574,28.3,8451,61.1,4877,41.9,63.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Race,CR01,White alone,10832,85.7,11065,80.0,233,65.8,64.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Race,CR02,Black alone,939,7.4,1404,10.1,465,25.8,24.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Race,CR03,American Indian/Alaska Native alone,149,1.2,232,1.7,83,0.6,0.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Race,CR04,Asian alone,462,3.7,738,5.3,276,6.2,8.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Race,CR05,Native Hawaiian/Pacific Islander alone,35,0.3,35,0.3,0,0.2,0.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Race,CR07,Two or more races,227,1.8,359,2.6,132,1.5,2.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Ethnicity,CT01,Not Hispanic or Latino,5660,44.8,6744,48.8,1084,78.9,75.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Ethnicity,CT02,Hispanic or Latino,6984,55.2,7089,51.2,105,21.1,24.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Educational attainment (workers 30+),CD01,Less than high school,2268,25.4,2308,23.4,40,15.7,16.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Educational attainment (workers 30+),CD02,High school or equivalent,2117,23.7,2343,23.7,226,23.7,23.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Educational attainment (workers 30+),CD03,Some college or associate degree,2465,27.6,2668,27.0,203,29.9,28.6
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Educational attainment (workers 30+),CD04,Bachelor's degree or higher,2071,23.2,2547,25.8,476,30.8,30.6
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Sex,CS01,Male,6540,51.7,6984,50.5,444,48.4,47.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Sex,CS02,Female,6104,48.3,6849,49.5,745,51.6,52.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS01,"Agriculture, forestry, fishing & hunting (11)",3,0.0,12,0.1,9,0.1,0.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS02,"Mining, oil & gas (21)",2,0.0,0,0.0,-2,0.0,0.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS03,Utilities (22),27,0.2,43,0.3,16,0.3,0.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS04,Construction (23),241,1.9,338,2.4,97,1.8,2.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS05,Manufacturing (31-33),1304,10.3,996,7.2,-308,6.8,6.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS06,Wholesale trade (42),579,4.6,614,4.4,35,3.9,3.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS07,Retail trade (44-45),1227,9.7,1215,8.8,-12,9.0,7.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS08,Transportation & warehousing (48-49),442,3.5,595,4.3,153,4.2,5.4
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS09,Information (51),240,1.9,319,2.3,79,2.5,2.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS10,Finance & insurance (52),551,4.4,701,5.1,150,6.1,6.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS11,"Real estate, rental & leasing (53)",172,1.4,220,1.6,48,1.7,1.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS12,"Professional, scientific & technical services (54)",863,6.8,1202,8.7,339,8.9,10.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS13,Management of companies (55),127,1.0,142,1.0,15,1.5,1.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS14,"Administrative & support, waste mgmt (56)",1476,11.7,1220,8.8,-256,8.7,7.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS15,Educational services (61),1278,10.1,1338,9.7,60,10.1,9.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS16,Health care & social assistance (62),1327,10.5,1858,13.4,531,14.2,15.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS17,"Arts, entertainment & recreation (71)",282,2.2,326,2.4,44,1.9,2.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS18,Accommodation & food services (72),1557,12.3,1646,11.9,89,9.6,9.2
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS19,Other services (81),565,4.5,607,4.4,42,4.1,3.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Industry (NAICS sector),CNS20,Public administration (92),381,3.0,441,3.2,60,4.6,4.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT00,Total,C000,All jobs,12644,100.0,13833,100.0,1189,100.0,100.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Age,CA01,29 or younger,3436,29.9,3707,29.1,271,24.4,25.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Age,CA02,30 to 54,6173,53.8,6894,54.2,721,57.1,54.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Age,CA03,55 or older,1872,16.3,2122,16.7,250,18.5,20.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Monthly earnings (nominal),CE01,"$1,250 or less",2572,22.4,1199,9.4,-1373,19.5,10.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Monthly earnings (nominal),CE02,"$1,251 to $3,333",5350,46.6,3181,25.0,-2169,35.4,22.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Monthly earnings (nominal),CE03,"More than $3,333",3559,31.0,8343,65.6,4784,45.1,67.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Race,CR01,White alone,9859,85.9,10205,80.2,346,66.0,64.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Race,CR02,Black alone,842,7.3,1265,9.9,423,25.7,24.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Race,CR03,American Indian/Alaska Native alone,135,1.2,214,1.7,79,0.6,0.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Race,CR04,Asian alone,397,3.5,674,5.3,277,6.1,7.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Race,CR05,Native Hawaiian/Pacific Islander alone,34,0.3,34,0.3,0,0.2,0.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Race,CR07,Two or more races,214,1.9,331,2.6,117,1.4,2.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Ethnicity,CT01,Not Hispanic or Latino,5050,44.0,6153,48.4,1103,78.8,75.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Ethnicity,CT02,Hispanic or Latino,6431,56.0,6570,51.6,139,21.2,24.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Educational attainment (workers 30+),CD01,Less than high school,2061,25.6,2110,23.4,49,15.4,16.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Educational attainment (workers 30+),CD02,High school or equivalent,1900,23.6,2125,23.6,225,23.5,23.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Educational attainment (workers 30+),CD03,Some college or associate degree,2206,27.4,2443,27.1,237,29.8,28.6
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Educational attainment (workers 30+),CD04,Bachelor's degree or higher,1878,23.3,2338,25.9,460,31.3,30.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Sex,CS01,Male,5920,51.6,6423,50.5,503,48.4,48.2
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Sex,CS02,Female,5561,48.4,6300,49.5,739,51.6,51.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS01,"Agriculture, forestry, fishing & hunting (11)",3,0.0,11,0.1,8,0.1,0.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS02,"Mining, oil & gas (21)",2,0.0,0,0.0,-2,0.0,0.0
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS03,Utilities (22),27,0.2,43,0.3,16,0.3,0.4
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS04,Construction (23),226,2.0,320,2.5,94,1.8,2.1
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS05,Manufacturing (31-33),1264,11.0,959,7.5,-305,7.1,6.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS06,Wholesale trade (42),554,4.8,590,4.6,36,4.1,3.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS07,Retail trade (44-45),1113,9.7,1112,8.7,-1,8.9,7.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS08,Transportation & warehousing (48-49),415,3.6,567,4.5,152,4.3,5.6
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS09,Information (51),222,1.9,301,2.4,79,2.6,2.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS10,Finance & insurance (52),530,4.6,677,5.3,147,6.4,6.4
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS11,"Real estate, rental & leasing (53)",159,1.4,206,1.6,47,1.7,1.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS12,"Professional, scientific & technical services (54)",814,7.1,1132,8.9,318,9.3,10.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS13,Management of companies (55),120,1.0,132,1.0,12,1.5,1.4
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS14,"Administrative & support, waste mgmt (56)",1236,10.8,1080,8.5,-156,8.4,7.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS15,Educational services (61),1161,10.1,1264,9.9,103,10.0,9.9
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS16,Health care & social assistance (62),1217,10.6,1709,13.4,492,13.9,15.2
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS17,"Arts, entertainment & recreation (71)",225,2.0,265,2.1,40,1.7,1.8
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS18,Accommodation & food services (72),1320,11.5,1388,10.9,68,8.9,8.5
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS19,Other services (81),500,4.4,537,4.2,37,4.0,3.7
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Industry (NAICS sector),CNS20,Public administration (92),373,3.2,430,3.4,57,4.9,4.3
+2024,"Resident workers (RAC: Pilsen residents, jobs in any state)",JT01,Total,C000,All jobs,11481,100.0,12723,100.0,1242,100.0,100.0
+2024,Jobs located in Pilsen (WAC),JT00,Age,CA01,29 or younger,3481,21.1,4863,22.5,1382,21.6,21.5
+2024,Jobs located in Pilsen (WAC),JT00,Age,CA02,30 to 54,9428,57.1,11467,53.1,2039,58.1,55.8
+2024,Jobs located in Pilsen (WAC),JT00,Age,CA03,55 or older,3595,21.8,5281,24.4,1686,20.3,22.7
+2024,Jobs located in Pilsen (WAC),JT00,Monthly earnings (nominal),CE01,"$1,250 or less",4547,27.6,3167,14.7,-1380,21.3,12.1
+2024,Jobs located in Pilsen (WAC),JT00,Monthly earnings (nominal),CE02,"$1,251 to $3,333",6309,38.2,6003,27.8,-306,30.7,19.4
+2024,Jobs located in Pilsen (WAC),JT00,Monthly earnings (nominal),CE03,"More than $3,333",5648,34.2,12441,57.6,6793,48.0,68.6
+2024,Jobs located in Pilsen (WAC),JT00,Race,CR01,White alone,11554,70.0,14621,67.7,3067,70.0,67.9
+2024,Jobs located in Pilsen (WAC),JT00,Race,CR02,Black alone,3402,20.6,4788,22.2,1386,21.2,20.5
+2024,Jobs located in Pilsen (WAC),JT00,Race,CR03,American Indian/Alaska Native alone,123,0.7,231,1.1,108,0.5,0.7
+2024,Jobs located in Pilsen (WAC),JT00,Race,CR04,Asian alone,1149,7.0,1551,7.2,402,6.9,8.9
+2024,Jobs located in Pilsen (WAC),JT00,Race,CR05,Native Hawaiian/Pacific Islander alone,42,0.3,46,0.2,4,0.2,0.1
+2024,Jobs located in Pilsen (WAC),JT00,Race,CR07,Two or more races,234,1.4,374,1.7,140,1.3,2.0
+2024,Jobs located in Pilsen (WAC),JT00,Ethnicity,CT01,Not Hispanic or Latino,11106,67.3,13774,63.7,2668,83.5,79.9
+2024,Jobs located in Pilsen (WAC),JT00,Ethnicity,CT02,Hispanic or Latino,5398,32.7,7837,36.3,2439,16.5,20.1
+2024,Jobs located in Pilsen (WAC),JT00,Educational attainment (workers 30+),CD01,Less than high school,2667,20.5,3939,23.5,1272,13.0,14.7
+2024,Jobs located in Pilsen (WAC),JT00,Educational attainment (workers 30+),CD02,High school or equivalent,3261,25.0,4308,25.7,1047,22.3,22.6
+2024,Jobs located in Pilsen (WAC),JT00,Educational attainment (workers 30+),CD03,Some college or associate degree,3869,29.7,4695,28.0,826,29.4,28.2
+2024,Jobs located in Pilsen (WAC),JT00,Educational attainment (workers 30+),CD04,Bachelor's degree or higher,3226,24.8,3806,22.7,580,35.3,34.5
+2024,Jobs located in Pilsen (WAC),JT00,Sex,CS01,Male,8527,51.7,10686,49.4,2159,48.9,48.3
+2024,Jobs located in Pilsen (WAC),JT00,Sex,CS02,Female,7977,48.3,10925,50.6,2948,51.1,51.7
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS01,"Agriculture, forestry, fishing & hunting (11)",0,0.0,0,0.0,0,0.0,0.0
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS02,"Mining, oil & gas (21)",0,0.0,1,0.0,1,0.0,0.0
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS03,Utilities (22),30,0.2,0,0.0,-30,0.3,0.4
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS04,Construction (23),397,2.4,331,1.5,-66,1.6,1.9
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS05,Manufacturing (31-33),2063,12.5,1789,8.3,-274,4.7,4.4
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS06,Wholesale trade (42),2519,15.3,3631,16.8,1112,3.0,2.9
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS07,Retail trade (44-45),1047,6.3,917,4.2,-130,7.4,6.4
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS08,Transportation & warehousing (48-49),985,6.0,2013,9.3,1028,5.2,5.9
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS09,Information (51),53,0.3,165,0.8,112,3.1,3.3
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS10,Finance & insurance (52),153,0.9,358,1.7,205,8.5,8.5
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS11,"Real estate, rental & leasing (53)",183,1.1,261,1.2,78,2.1,2.1
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS12,"Professional, scientific & technical services (54)",360,2.2,761,3.5,401,11.8,13.8
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS13,Management of companies (55),1,0.0,1,0.0,0,1.0,1.2
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS14,"Administrative & support, waste mgmt (56)",1856,11.2,3147,14.6,1291,8.4,7.6
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS15,Educational services (61),1853,11.2,1142,5.3,-711,10.1,9.5
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS16,Health care & social assistance (62),3169,19.2,3977,18.4,808,13.3,13.8
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS17,"Arts, entertainment & recreation (71)",197,1.2,220,1.0,23,1.7,2.0
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS18,Accommodation & food services (72),885,5.4,1933,8.9,1048,9.2,8.7
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS19,Other services (81),643,3.9,903,4.2,260,4.5,4.0
+2024,Jobs located in Pilsen (WAC),JT00,Industry (NAICS sector),CNS20,Public administration (92),110,0.7,61,0.3,-49,4.2,3.6
+2024,Jobs located in Pilsen (WAC),JT00,Total,C000,All jobs,16504,100.0,21611,100.0,5107,100.0,100.0
+2024,Jobs located in Pilsen (WAC),JT01,Age,CA01,29 or younger,3047,21.3,4435,22.8,1388,21.6,21.6
+2024,Jobs located in Pilsen (WAC),JT01,Age,CA02,30 to 54,8020,56.2,10204,52.5,2184,58.0,55.7
+2024,Jobs located in Pilsen (WAC),JT01,Age,CA03,55 or older,3213,22.5,4785,24.6,1572,20.4,22.7
+2024,Jobs located in Pilsen (WAC),JT01,Monthly earnings (nominal),CE01,"$1,250 or less",2833,19.8,1999,10.3,-834,17.3,8.5
+2024,Jobs located in Pilsen (WAC),JT01,Monthly earnings (nominal),CE02,"$1,251 to $3,333",5869,41.1,5302,27.3,-567,31.3,18.5
+2024,Jobs located in Pilsen (WAC),JT01,Monthly earnings (nominal),CE03,"More than $3,333",5578,39.1,12123,62.4,6545,51.4,73.0
+2024,Jobs located in Pilsen (WAC),JT01,Race,CR01,White alone,10182,71.3,13218,68.0,3036,70.1,68.2
+2024,Jobs located in Pilsen (WAC),JT01,Race,CR02,Black alone,2752,19.3,4226,21.8,1474,21.2,20.2
+2024,Jobs located in Pilsen (WAC),JT01,Race,CR03,American Indian/Alaska Native alone,110,0.8,213,1.1,103,0.5,0.7
+2024,Jobs located in Pilsen (WAC),JT01,Race,CR04,Asian alone,996,7.0,1400,7.2,404,6.7,8.8
+2024,Jobs located in Pilsen (WAC),JT01,Race,CR05,Native Hawaiian/Pacific Islander alone,38,0.3,44,0.2,6,0.2,0.1
+2024,Jobs located in Pilsen (WAC),JT01,Race,CR07,Two or more races,202,1.4,323,1.7,121,1.3,1.9
+2024,Jobs located in Pilsen (WAC),JT01,Ethnicity,CT01,Not Hispanic or Latino,9437,66.1,12183,62.7,2746,83.5,79.8
+2024,Jobs located in Pilsen (WAC),JT01,Ethnicity,CT02,Hispanic or Latino,4843,33.9,7241,37.3,2398,16.5,20.2
+2024,Jobs located in Pilsen (WAC),JT01,Educational attainment (workers 30+),CD01,Less than high school,2345,20.9,3552,23.7,1207,12.7,14.5
+2024,Jobs located in Pilsen (WAC),JT01,Educational attainment (workers 30+),CD02,High school or equivalent,2795,24.9,3855,25.7,1060,22.0,22.5
+2024,Jobs located in Pilsen (WAC),JT01,Educational attainment (workers 30+),CD03,Some college or associate degree,3326,29.6,4200,28.0,874,29.4,28.1
+2024,Jobs located in Pilsen (WAC),JT01,Educational attainment (workers 30+),CD04,Bachelor's degree or higher,2767,24.6,3382,22.6,615,35.9,34.9
+2024,Jobs located in Pilsen (WAC),JT01,Sex,CS01,Male,7613,53.3,9661,49.7,2048,49.0,48.5
+2024,Jobs located in Pilsen (WAC),JT01,Sex,CS02,Female,6667,46.7,9763,50.3,3096,51.0,51.5
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS01,"Agriculture, forestry, fishing & hunting (11)",0,0.0,0,0.0,0,0.0,0.0
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS02,"Mining, oil & gas (21)",0,0.0,1,0.0,1,0.0,0.0
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS03,Utilities (22),30,0.2,0,0.0,-30,0.4,0.4
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS04,Construction (23),377,2.6,320,1.6,-57,1.6,1.9
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS05,Manufacturing (31-33),1930,13.5,1690,8.7,-240,4.8,4.6
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS06,Wholesale trade (42),2403,16.8,3422,17.6,1019,3.1,3.0
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS07,Retail trade (44-45),947,6.6,816,4.2,-131,7.2,6.2
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS08,Transportation & warehousing (48-49),954,6.7,1843,9.5,889,5.4,6.1
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS09,Information (51),49,0.3,155,0.8,106,3.2,3.4
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS10,Finance & insurance (52),145,1.0,342,1.8,197,9.0,9.0
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS11,"Real estate, rental & leasing (53)",167,1.2,252,1.3,85,2.1,2.1
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS12,"Professional, scientific & technical services (54)",327,2.3,697,3.6,370,12.3,14.2
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS13,Management of companies (55),1,0.0,1,0.0,0,1.1,1.3
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS14,"Administrative & support, waste mgmt (56)",1415,9.9,2600,13.4,1185,8.0,7.4
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS15,Educational services (61),1032,7.2,1081,5.6,49,10.0,9.5
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS16,Health care & social assistance (62),2887,20.2,3607,18.6,720,13.0,13.4
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS17,"Arts, entertainment & recreation (71)",171,1.2,197,1.0,26,1.5,1.6
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS18,Accommodation & food services (72),751,5.3,1535,7.9,784,8.5,7.9
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS19,Other services (81),585,4.1,804,4.1,219,4.4,3.9
+2024,Jobs located in Pilsen (WAC),JT01,Industry (NAICS sector),CNS20,Public administration (92),109,0.8,61,0.3,-48,4.5,3.8
+2024,Jobs located in Pilsen (WAC),JT01,Total,C000,All jobs,14280,100.0,19424,100.0,5144,100.0,100.0

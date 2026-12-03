@@ -1,0 +1,715 @@
+geo,indicator,unit,base,end,v0,v1,change,z,significant_90
+Bridgeport,Age 20–34,%,2006–10,2020–24,24.74,26.41,1.6700000000000017,0.8,False
+Bridgeport,Age 20–34,%,2011–15,2020–24,25.48,26.41,0.9299999999999997,0.52,False
+Bridgeport,Age 65+,%,2006–10,2020–24,11.93,15.61,3.6799999999999997,2.29,True
+Bridgeport,Age 65+,%,2011–15,2020–24,10.44,15.61,5.17,4.38,True
+Bridgeport,Bachelor's degree or higher (25+),%,2006–10,2020–24,22.97,39.69,16.72,6.52,True
+Bridgeport,Bachelor's degree or higher (25+),%,2011–15,2020–24,24.65,39.69,15.04,7.57,True
+Bridgeport,Commutes by public transit,%,2006–10,2020–24,20.37,16.57,-3.8000000000000007,-1.82,True
+Bridgeport,Commutes by public transit,%,2011–15,2020–24,20.58,16.57,-4.009999999999998,-2.14,True
+Bridgeport,"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,6.31,10.05,3.740000000000001,2.64,True
+Bridgeport,"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,5.44,10.05,4.61,4.25,True
+Bridgeport,Employment-to-population ratio (16+),%,2011–15,2020–24,60.4,64.4,4.000000000000007,2.24,True
+Bridgeport,Family households,%,2006–10,2020–24,62.04,56.29,-5.75,-2.44,True
+Bridgeport,Family households,%,2011–15,2020–24,62.22,56.29,-5.93,-2.71,True
+Bridgeport,Family poverty rate,%,2006–10,2020–24,15.76,13.22,-2.539999999999999,-0.93,False
+Bridgeport,Family poverty rate,%,2011–15,2020–24,16.15,13.22,-2.929999999999998,-1.12,False
+Bridgeport,Foreign-born,%,2006–10,2020–24,36.85,32.57,-4.280000000000001,-1.91,True
+Bridgeport,Foreign-born,%,2011–15,2020–24,34.97,32.57,-2.3999999999999986,-1.15,False
+Bridgeport,Hispanic or Latino,%,2006–10,2020–24,26.33,24.23,-2.099999999999998,-0.7,False
+Bridgeport,Hispanic or Latino,%,2011–15,2020–24,28.2,24.23,-3.969999999999999,-1.41,False
+Bridgeport,Hispanic or Latino population,count,2006–10,2020–24,8292.21,8159.0,-133.20999999999913,-0.13,False
+Bridgeport,Hispanic or Latino population,count,2011–15,2020–24,9540.54,8159.0,-1381.5400000000009,-1.38,False
+Bridgeport,Household income $100k+ (nominal brackets),%,2006–10,2020–24,13.37,37.03,23.660000000000004,,
+Bridgeport,Household income $100k+ (nominal brackets),%,2011–15,2020–24,16.88,37.03,20.150000000000002,,
+Bridgeport,Household income $25k–50k (nominal brackets),%,2006–10,2020–24,26.25,12.92,-13.33,,
+Bridgeport,Household income $25k–50k (nominal brackets),%,2011–15,2020–24,25.57,12.92,-12.65,,
+Bridgeport,Household income $50k–100k (nominal brackets),%,2006–10,2020–24,29.63,31.66,2.030000000000001,,
+Bridgeport,Household income $50k–100k (nominal brackets),%,2011–15,2020–24,27.73,31.66,3.9299999999999997,,
+Bridgeport,Household income < $25k (nominal brackets),%,2006–10,2020–24,30.76,18.39,-12.370000000000001,,
+Bridgeport,Household income < $25k (nominal brackets),%,2011–15,2020–24,29.81,18.39,-11.419999999999998,,
+Bridgeport,Householders who moved in 15+ years ago,%,2006–10,2020–24,21.23,35.78,14.55,4.06,True
+Bridgeport,Householders who moved in 15+ years ago,%,2011–15,2020–24,29.15,35.78,6.630000000000003,2.37,True
+Bridgeport,Households,count,2006–10,2020–24,11964.54,14124.0,2159.459999999999,4.68,True
+Bridgeport,Households,count,2011–15,2020–24,12499.38,14124.0,1624.6200000000008,3.65,True
+Bridgeport,Housing units,count,2006–10,2020–24,14038.51,15049.0,1010.4899999999998,2.34,True
+Bridgeport,Housing units,count,2011–15,2020–24,13808.46,15049.0,1240.5400000000009,2.93,True
+Bridgeport,Less than high school (25+),%,2006–10,2020–24,26.1,17.02,-9.080000000000002,-4.1,True
+Bridgeport,Less than high school (25+),%,2011–15,2020–24,21.04,17.02,-4.02,-2.47,True
+Bridgeport,Limited-English-speaking households,%,2006–10,2020–24,18.87,16.93,-1.9400000000000013,-0.6,False
+Bridgeport,Limited-English-speaking households,%,2011–15,2020–24,17.03,16.93,-0.10000000000000142,-0.05,False
+Bridgeport,"Management, business, science & arts occupations",%,2006–10,2020–24,27.87,49.53,21.66,8.38,True
+Bridgeport,"Management, business, science & arts occupations",%,2011–15,2020–24,31.75,49.53,17.78,7.45,True
+Bridgeport,Median gross rent (2024 $),$2024,2006–10,2020–24,1132.11,1361.25,229.1400000000001,,
+Bridgeport,Median gross rent (2024 $),$2024,2011–15,2020–24,1124.64,1361.25,236.6099999999999,,
+Bridgeport,Median gross rent (nominal $),$,2006–10,2020–24,786.97,1361.25,574.28,,
+Bridgeport,Median gross rent (nominal $),$,2011–15,2020–24,849.76,1361.25,511.49,,
+Bridgeport,Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,421327.9,426701.97,5374.069999999949,,
+Bridgeport,Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,354236.07,426701.97,72465.89999999997,,
+Bridgeport,Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,292879.5,426701.97,133822.46999999997,,
+Bridgeport,Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,267653.54,426701.97,159048.43,,
+Bridgeport,Median household income (2024 $),$2024,2006–10,2020–24,61136.44,74634.94,13498.5,,
+Bridgeport,Median household income (2024 $),$2024,2011–15,2020–24,56939.27,74634.94,17695.670000000006,,
+Bridgeport,Median household income (nominal $),$,2006–10,2020–24,42498.04,74634.94,32136.9,,
+Bridgeport,Median household income (nominal $),$,2011–15,2020–24,43022.15,74634.94,31612.79,,
+Bridgeport,Mexican origin (share of Latino pop.),%,2006–10,2020–24,89.93,75.39,-14.540000000000006,-3.0,True
+Bridgeport,Mexican origin (share of Latino pop.),%,2011–15,2020–24,87.1,75.39,-11.709999999999994,-2.38,True
+Bridgeport,Non-Hispanic Asian,%,2006–10,2020–24,35.6,37.74,2.1400000000000006,0.82,False
+Bridgeport,Non-Hispanic Asian,%,2011–15,2020–24,34.55,37.74,3.190000000000005,1.31,False
+Bridgeport,Non-Hispanic Black,%,2006–10,2020–24,1.38,2.82,1.44,1.49,False
+Bridgeport,Non-Hispanic Black,%,2011–15,2020–24,2.81,2.82,0.009999999999999787,0.01,False
+Bridgeport,Non-Hispanic Black population,count,2006–10,2020–24,435.0,950.0,515.0,1.62,False
+Bridgeport,Non-Hispanic Black population,count,2011–15,2020–24,951.0,950.0,-1.0,-0.0,False
+Bridgeport,Non-Hispanic White,%,2006–10,2020–24,35.52,32.1,-3.4200000000000017,-1.76,True
+Bridgeport,Non-Hispanic White,%,2011–15,2020–24,31.9,32.1,0.20000000000000284,0.11,False
+Bridgeport,Non-Hispanic White population,count,2006–10,2020–24,11188.72,10811.0,-377.71999999999935,-0.49,False
+Bridgeport,Non-Hispanic White population,count,2011–15,2020–24,10795.64,10811.0,15.360000000000582,0.02,False
+Bridgeport,Owner-occupied households,%,2006–10,2020–24,49.52,50.37,0.8499999999999943,0.36,False
+Bridgeport,Owner-occupied households,%,2011–15,2020–24,44.75,50.37,5.619999999999997,2.63,True
+Bridgeport,Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,59.86,35.78,-24.08,-2.52,True
+Bridgeport,Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,52.47,35.78,-16.689999999999998,-3.73,True
+Bridgeport,Poverty rate,%,2006–10,2020–24,18.38,17.61,-0.7699999999999996,-0.32,False
+Bridgeport,Poverty rate,%,2011–15,2020–24,21.03,17.61,-3.4200000000000017,-1.42,False
+Bridgeport,"Production, transportation & material moving occupations",%,2006–10,2020–24,14.19,12.05,-2.139999999999999,-1.2,False
+Bridgeport,"Production, transportation & material moving occupations",%,2011–15,2020–24,13.37,12.05,-1.3199999999999985,-0.76,False
+Bridgeport,Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,3.83,9.85,6.02,1.76,True
+Bridgeport,Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,5.64,9.85,4.21,1.33,False
+Bridgeport,Renters cost-burdened (30%+ of income),%,2006–10,2020–24,48.24,41.24,-7.0,-1.77,True
+Bridgeport,Renters cost-burdened (30%+ of income),%,2011–15,2020–24,53.37,41.24,-12.129999999999995,-3.75,True
+Bridgeport,Renters severely cost-burdened (50%+),%,2006–10,2020–24,25.18,26.52,1.3399999999999999,0.43,False
+Bridgeport,Renters severely cost-burdened (50%+),%,2011–15,2020–24,31.32,26.52,-4.800000000000001,-1.59,False
+Bridgeport,Residents employed in Information industry,%,2006–10,2020–24,1.88,2.4,0.52,0.35,False
+Bridgeport,Residents employed in Information industry,%,2011–15,2020–24,1.39,2.4,1.01,1.66,True
+Bridgeport,"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,10.83,15.29,4.459999999999999,2.23,True
+Bridgeport,"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,11.78,15.29,3.51,1.79,True
+Bridgeport,Service occupations,%,2006–10,2020–24,26.57,19.33,-7.240000000000002,-3.23,True
+Bridgeport,Service occupations,%,2011–15,2020–24,28.13,19.33,-8.8,-4.14,True
+Bridgeport,Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,34.64,30.42,-4.219999999999999,-0.39,False
+Bridgeport,Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,35.07,30.42,-4.649999999999999,-0.99,False
+Bridgeport,Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,17.24,14.11,-3.129999999999999,-1.54,False
+Bridgeport,Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,19.52,14.11,-5.41,-2.75,True
+Bridgeport,Total population,count,2006–10,2020–24,31497.88,33675.0,2177.119999999999,1.65,True
+Bridgeport,Total population,count,2011–15,2020–24,33837.16,33675.0,-162.1600000000035,-0.13,False
+Bridgeport,Under 18,%,2006–10,2020–24,20.38,17.33,-3.0500000000000007,-2.03,True
+Bridgeport,Under 18,%,2011–15,2020–24,20.71,17.33,-3.3800000000000026,-2.34,True
+Bridgeport,Unemployment rate (civilian labor force),%,2011–15,2020–24,11.23,5.8,-5.430000000000001,-4.02,True
+Bridgeport,Uninsured (all ages),%,2011–15,2020–24,19.53,6.6,-12.930000000000001,-11.42,True
+Bridgeport,"Uninsured, age 65+",%,2011–15,2020–24,6.06,2.17,-3.8899999999999997,-1.57,False
+Bridgeport,"Uninsured, age children (under 18/19)",%,2011–15,2020–24,2.72,2.07,-0.6500000000000004,-0.41,False
+Bridgeport,"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,26.63,8.9,-17.729999999999997,-11.5,True
+Bridgeport,Vacant housing units,%,2006–10,2020–24,14.77,6.15,-8.62,-5.55,True
+Bridgeport,Vacant housing units,%,2011–15,2020–24,9.48,6.15,-3.33,-2.52,True
+Bridgeport,Works from home (workers 16+),%,2006–10,2020–24,1.98,16.01,14.030000000000001,8.99,True
+Bridgeport,Works from home (workers 16+),%,2011–15,2020–24,2.19,16.01,13.820000000000002,9.29,True
+Brighton Park,Age 20–34,%,2006–10,2020–24,26.87,25.14,-1.7300000000000004,-1.12,False
+Brighton Park,Age 20–34,%,2011–15,2020–24,22.23,25.14,2.91,2.09,True
+Brighton Park,Age 65+,%,2006–10,2020–24,6.15,10.11,3.959999999999999,3.11,True
+Brighton Park,Age 65+,%,2011–15,2020–24,6.71,10.11,3.3999999999999995,4.26,True
+Brighton Park,Bachelor's degree or higher (25+),%,2006–10,2020–24,8.74,16.16,7.42,2.91,True
+Brighton Park,Bachelor's degree or higher (25+),%,2011–15,2020–24,8.74,16.16,7.42,4.95,True
+Brighton Park,Commutes by public transit,%,2006–10,2020–24,17.3,12.41,-4.890000000000001,-2.36,True
+Brighton Park,Commutes by public transit,%,2011–15,2020–24,18.09,12.41,-5.68,-2.73,True
+Brighton Park,"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,1.36,5.16,3.8,2.46,True
+Brighton Park,"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,1.39,5.16,3.7700000000000005,3.8,True
+Brighton Park,Employment-to-population ratio (16+),%,2011–15,2020–24,55.51,59.61,4.100000000000001,2.45,True
+Brighton Park,Family households,%,2006–10,2020–24,79.69,77.17,-2.519999999999996,-0.88,False
+Brighton Park,Family households,%,2011–15,2020–24,80.19,77.17,-3.019999999999996,-1.15,False
+Brighton Park,Family poverty rate,%,2006–10,2020–24,22.62,15.08,-7.540000000000001,-2.52,True
+Brighton Park,Family poverty rate,%,2011–15,2020–24,24.73,15.08,-9.65,-3.34,True
+Brighton Park,Foreign-born,%,2006–10,2020–24,45.12,43.49,-1.6299999999999955,-0.85,False
+Brighton Park,Foreign-born,%,2011–15,2020–24,46.69,43.49,-3.1999999999999957,-1.85,True
+Brighton Park,Hispanic or Latino,%,2006–10,2020–24,83.23,78.78,-4.450000000000003,-1.59,False
+Brighton Park,Hispanic or Latino,%,2011–15,2020–24,85.11,78.78,-6.329999999999998,-2.34,True
+Brighton Park,Hispanic or Latino population,count,2006–10,2020–24,36755.0,33872.0,-2883.0,-1.41,False
+Brighton Park,Hispanic or Latino population,count,2011–15,2020–24,37620.0,33872.0,-3748.0,-1.9,True
+Brighton Park,Household income $100k+ (nominal brackets),%,2006–10,2020–24,8.01,28.22,20.21,,
+Brighton Park,Household income $100k+ (nominal brackets),%,2011–15,2020–24,7.17,28.22,21.049999999999997,,
+Brighton Park,Household income $25k–50k (nominal brackets),%,2006–10,2020–24,30.49,24.42,-6.069999999999997,,
+Brighton Park,Household income $25k–50k (nominal brackets),%,2011–15,2020–24,39.29,24.42,-14.869999999999997,,
+Brighton Park,Household income $50k–100k (nominal brackets),%,2006–10,2020–24,30.34,33.74,3.400000000000002,,
+Brighton Park,Household income $50k–100k (nominal brackets),%,2011–15,2020–24,24.12,33.74,9.620000000000001,,
+Brighton Park,Household income < $25k (nominal brackets),%,2006–10,2020–24,31.16,13.62,-17.54,,
+Brighton Park,Household income < $25k (nominal brackets),%,2011–15,2020–24,29.43,13.62,-15.81,,
+Brighton Park,Householders who moved in 15+ years ago,%,2006–10,2020–24,14.95,45.1,30.150000000000002,7.19,True
+Brighton Park,Householders who moved in 15+ years ago,%,2011–15,2020–24,31.83,45.1,13.270000000000003,3.93,True
+Brighton Park,Households,count,2006–10,2020–24,11676.0,13564.0,1888.0,4.42,True
+Brighton Park,Households,count,2011–15,2020–24,12030.0,13564.0,1534.0,3.69,True
+Brighton Park,Housing units,count,2006–10,2020–24,13481.0,14497.0,1016.0,2.7,True
+Brighton Park,Housing units,count,2011–15,2020–24,13993.0,14497.0,504.0,1.37,False
+Brighton Park,Less than high school (25+),%,2006–10,2020–24,48.18,30.87,-17.31,-6.78,True
+Brighton Park,Less than high school (25+),%,2011–15,2020–24,44.31,30.87,-13.440000000000001,-6.49,True
+Brighton Park,Limited-English-speaking households,%,2006–10,2020–24,33.03,24.6,-8.43,-2.1,True
+Brighton Park,Limited-English-speaking households,%,2011–15,2020–24,26.63,24.6,-2.0299999999999976,-0.72,False
+Brighton Park,"Management, business, science & arts occupations",%,2006–10,2020–24,11.51,22.28,10.770000000000001,6.01,True
+Brighton Park,"Management, business, science & arts occupations",%,2011–15,2020–24,12.69,22.28,9.590000000000002,5.49,True
+Brighton Park,Median gross rent (2024 $),$2024,2006–10,2020–24,1121.65,1136.84,15.189999999999827,,
+Brighton Park,Median gross rent (2024 $),$2024,2011–15,2020–24,1065.7,1136.84,71.13999999999987,,
+Brighton Park,Median gross rent (nominal $),$,2006–10,2020–24,779.69,1136.84,357.14999999999986,,
+Brighton Park,Median gross rent (nominal $),$,2011–15,2020–24,805.22,1136.84,331.6199999999999,,
+Brighton Park,Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,317983.21,248048.09,-69935.12000000002,,
+Brighton Park,Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,219173.26,248048.09,28874.829999999987,,
+Brighton Park,Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,221041.06,248048.09,27007.03,,
+Brighton Park,Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,165602.84,248048.09,82445.25,,
+Brighton Park,Median household income (2024 $),$2024,2006–10,2020–24,56630.31,66070.73,9440.419999999998,,
+Brighton Park,Median household income (2024 $),$2024,2011–15,2020–24,47748.04,66070.73,18322.689999999995,,
+Brighton Park,Median household income (nominal $),$,2006–10,2020–24,39365.67,66070.73,26705.059999999998,,
+Brighton Park,Median household income (nominal $),$,2011–15,2020–24,36077.44,66070.73,29993.289999999994,,
+Brighton Park,Mexican origin (share of Latino pop.),%,2006–10,2020–24,91.12,89.39,-1.730000000000004,-1.1,False
+Brighton Park,Mexican origin (share of Latino pop.),%,2011–15,2020–24,93.77,89.39,-4.3799999999999955,-2.68,True
+Brighton Park,Non-Hispanic Asian,%,2006–10,2020–24,5.26,11.84,6.58,4.01,True
+Brighton Park,Non-Hispanic Asian,%,2011–15,2020–24,6.69,11.84,5.1499999999999995,3.2,True
+Brighton Park,Non-Hispanic Black,%,2006–10,2020–24,1.01,2.17,1.16,1.04,False
+Brighton Park,Non-Hispanic Black,%,2011–15,2020–24,1.53,2.17,0.6399999999999999,0.62,False
+Brighton Park,Non-Hispanic Black population,count,2006–10,2020–24,448.0,933.0,485.0,1.0,False
+Brighton Park,Non-Hispanic Black population,count,2011–15,2020–24,677.0,933.0,256.0,0.57,False
+Brighton Park,Non-Hispanic White,%,2006–10,2020–24,10.06,6.45,-3.6100000000000003,-2.69,True
+Brighton Park,Non-Hispanic White,%,2011–15,2020–24,6.43,6.45,0.020000000000000462,0.02,False
+Brighton Park,Non-Hispanic White population,count,2006–10,2020–24,4441.0,2772.0,-1669.0,-2.77,True
+Brighton Park,Non-Hispanic White population,count,2011–15,2020–24,2844.0,2772.0,-72.0,-0.14,False
+Brighton Park,Owner-occupied households,%,2006–10,2020–24,47.05,56.36,9.310000000000002,3.12,True
+Brighton Park,Owner-occupied households,%,2011–15,2020–24,46.17,56.36,10.189999999999998,3.62,True
+Brighton Park,Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,60.66,38.4,-22.259999999999998,-4.29,True
+Brighton Park,Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,63.03,38.4,-24.630000000000003,-4.85,True
+Brighton Park,Poverty rate,%,2006–10,2020–24,23.76,17.87,-5.890000000000001,-2.05,True
+Brighton Park,Poverty rate,%,2011–15,2020–24,27.73,17.87,-9.86,-3.29,True
+Brighton Park,"Production, transportation & material moving occupations",%,2006–10,2020–24,32.26,25.23,-7.029999999999998,-2.77,True
+Brighton Park,"Production, transportation & material moving occupations",%,2011–15,2020–24,28.7,25.23,-3.469999999999999,-1.52,False
+Brighton Park,Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,2.53,5.42,2.89,1.43,False
+Brighton Park,Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,1.87,5.42,3.55,1.84,True
+Brighton Park,Renters cost-burdened (30%+ of income),%,2006–10,2020–24,51.69,41.19,-10.5,-2.29,True
+Brighton Park,Renters cost-burdened (30%+ of income),%,2011–15,2020–24,57.97,41.19,-16.78,-3.63,True
+Brighton Park,Renters severely cost-burdened (50%+),%,2006–10,2020–24,29.32,23.99,-5.330000000000002,-1.33,False
+Brighton Park,Renters severely cost-burdened (50%+),%,2011–15,2020–24,26.93,23.99,-2.9400000000000013,-0.69,False
+Brighton Park,Residents employed in Information industry,%,2006–10,2020–24,1.48,0.55,-0.9299999999999999,-0.68,False
+Brighton Park,Residents employed in Information industry,%,2011–15,2020–24,1.14,0.55,-0.5899999999999999,-1.27,False
+Brighton Park,"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,10.18,13.36,3.1799999999999997,1.82,True
+Brighton Park,"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,10.38,13.36,2.9799999999999986,1.79,True
+Brighton Park,Service occupations,%,2006–10,2020–24,22.42,21.41,-1.0100000000000016,-0.48,False
+Brighton Park,Service occupations,%,2011–15,2020–24,26.02,21.41,-4.609999999999999,-2.26,True
+Brighton Park,Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,55.0,46.09,-8.909999999999997,-3.84,True
+Brighton Park,Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,48.31,46.09,-2.219999999999999,-1.03,False
+Brighton Park,Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,75.29,69.15,-6.140000000000001,-2.75,True
+Brighton Park,Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,77.7,69.15,-8.549999999999997,-4.04,True
+Brighton Park,Total population,count,2006–10,2020–24,44160.0,42994.0,-1166.0,-0.57,False
+Brighton Park,Total population,count,2011–15,2020–24,44202.0,42994.0,-1208.0,-0.61,False
+Brighton Park,Under 18,%,2006–10,2020–24,33.63,23.01,-10.620000000000001,-6.41,True
+Brighton Park,Under 18,%,2011–15,2020–24,31.13,23.01,-8.119999999999997,-5.02,True
+Brighton Park,Unemployment rate (civilian labor force),%,2011–15,2020–24,13.22,7.73,-5.49,-3.16,True
+Brighton Park,Uninsured (all ages),%,2011–15,2020–24,29.31,16.79,-12.52,-8.93,True
+Brighton Park,"Uninsured, age 65+",%,2011–15,2020–24,11.3,4.32,-6.98,-2.07,True
+Brighton Park,"Uninsured, age children (under 18/19)",%,2011–15,2020–24,3.94,4.5,0.56,0.33,False
+Brighton Park,"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,43.95,23.45,-20.500000000000004,-9.49,True
+Brighton Park,Vacant housing units,%,2006–10,2020–24,13.39,6.44,-6.95,-4.35,True
+Brighton Park,Vacant housing units,%,2011–15,2020–24,14.03,6.44,-7.589999999999999,-5.18,True
+Brighton Park,Works from home (workers 16+),%,2006–10,2020–24,1.11,8.79,7.679999999999999,5.49,True
+Brighton Park,Works from home (workers 16+),%,2011–15,2020–24,1.43,8.79,7.359999999999999,5.98,True
+City of Chicago,Age 20–34,%,2006–10,2020–24,26.77,26.87,0.10000000000000142,0.45,False
+City of Chicago,Age 20–34,%,2011–15,2020–24,27.26,26.87,-0.39000000000000057,-1.96,True
+City of Chicago,Age 65+,%,2006–10,2020–24,10.35,13.82,3.4700000000000006,18.88,True
+City of Chicago,Age 65+,%,2011–15,2020–24,10.95,13.82,2.870000000000001,22.69,True
+City of Chicago,Bachelor's degree or higher (25+),%,2006–10,2020–24,32.24,44.35,12.11,38.5,True
+City of Chicago,Bachelor's degree or higher (25+),%,2011–15,2020–24,35.55,44.35,8.800000000000004,33.82,True
+City of Chicago,Commutes by public transit,%,2006–10,2020–24,26.6,17.71,-8.89,-30.86,True
+City of Chicago,Commutes by public transit,%,2011–15,2020–24,27.64,17.71,-9.93,-35.5,True
+City of Chicago,"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,4.46,7.94,3.4800000000000004,17.13,True
+City of Chicago,"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,5.06,7.94,2.880000000000001,18.77,True
+City of Chicago,Employment-to-population ratio (16+),%,2011–15,2020–24,58.34,62.13,3.789999999999999,17.41,True
+City of Chicago,Family households,%,2006–10,2020–24,56.29,49.97,-6.32,-21.47,True
+City of Chicago,Family households,%,2011–15,2020–24,54.54,49.97,-4.57,-15.93,True
+City of Chicago,Family poverty rate,%,2006–10,2020–24,17.2,12.88,-4.3199999999999985,-12.4,True
+City of Chicago,Family poverty rate,%,2011–15,2020–24,18.36,12.88,-5.479999999999999,-16.88,True
+City of Chicago,Foreign-born,%,2006–10,2020–24,21.09,20.91,-0.17999999999999972,-0.73,False
+City of Chicago,Foreign-born,%,2011–15,2020–24,21.04,20.91,-0.129999999999999,-0.54,False
+City of Chicago,Hispanic or Latino,%,2006–10,2020–24,27.88,29.71,1.8300000000000018,5.47,True
+City of Chicago,Hispanic or Latino,%,2011–15,2020–24,29.1,29.71,0.6099999999999994,1.9,True
+City of Chicago,Hispanic or Latino population,count,2006–10,2020–24,753213.06,805262.0,52048.939999999944,5.24,True
+City of Chicago,Hispanic or Latino population,count,2011–15,2020–24,790443.29,805262.0,14818.709999999963,1.55,False
+City of Chicago,Household income $100k+ (nominal brackets),%,2006–10,2020–24,19.37,39.8,20.429999999999996,,
+City of Chicago,Household income $100k+ (nominal brackets),%,2011–15,2020–24,22.37,39.8,17.429999999999996,,
+City of Chicago,Household income $25k–50k (nominal brackets),%,2006–10,2020–24,23.34,15.98,-7.359999999999999,,
+City of Chicago,Household income $25k–50k (nominal brackets),%,2011–15,2020–24,22.41,15.98,-6.43,,
+City of Chicago,Household income $50k–100k (nominal brackets),%,2006–10,2020–24,28.17,25.43,-2.740000000000002,,
+City of Chicago,Household income $50k–100k (nominal brackets),%,2011–15,2020–24,26.63,25.43,-1.1999999999999993,,
+City of Chicago,Household income < $25k (nominal brackets),%,2006–10,2020–24,29.12,18.78,-10.34,,
+City of Chicago,Household income < $25k (nominal brackets),%,2011–15,2020–24,28.59,18.78,-9.809999999999999,,
+City of Chicago,Householders who moved in 15+ years ago,%,2006–10,2020–24,19.01,30.75,11.739999999999998,28.89,True
+City of Chicago,Householders who moved in 15+ years ago,%,2011–15,2020–24,27.03,30.75,3.719999999999999,11.99,True
+City of Chicago,Households,count,2006–10,2020–24,1032388.62,1159889.0,127500.38,29.74,True
+City of Chicago,Households,count,2011–15,2020–24,1034865.27,1159889.0,125023.72999999998,29.62,True
+City of Chicago,Housing units,count,2006–10,2020–24,1197084.85,1276686.0,79601.1499999999,20.79,True
+City of Chicago,Housing units,count,2011–15,2020–24,1191866.92,1276686.0,84819.08000000007,22.62,True
+City of Chicago,Less than high school (25+),%,2006–10,2020–24,20.62,12.78,-7.840000000000002,-22.17,True
+City of Chicago,Less than high school (25+),%,2011–15,2020–24,17.68,12.78,-4.9,-25.28,True
+City of Chicago,Limited-English-speaking households,%,2006–10,2020–24,9.7,7.42,-2.2799999999999994,-6.07,True
+City of Chicago,Limited-English-speaking households,%,2011–15,2020–24,8.94,7.42,-1.5199999999999996,-7.62,True
+City of Chicago,"Management, business, science & arts occupations",%,2006–10,2020–24,36.29,49.2,12.910000000000004,48.22,True
+City of Chicago,"Management, business, science & arts occupations",%,2011–15,2020–24,38.58,49.2,10.620000000000005,39.09,True
+City of Chicago,Median gross rent (2024 $),$2024,2006–10,2020–24,1273.69,1440.38,166.69000000000005,,
+City of Chicago,Median gross rent (2024 $),$2024,2011–15,2020–24,1277.0,1440.38,163.3800000000001,,
+City of Chicago,Median gross rent (nominal $),$,2006–10,2020–24,885.39,1440.38,554.9900000000001,,
+City of Chicago,Median gross rent (nominal $),$,2011–15,2020–24,964.88,1440.38,475.5000000000001,,
+City of Chicago,Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,387228.49,334104.19,-53124.29999999999,,
+City of Chicago,Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,295038.6,334104.19,39065.590000000026,,
+City of Chicago,Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,269175.82,334104.19,64928.369999999995,,
+City of Chicago,Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,222925.14,334104.19,111179.04999999999,,
+City of Chicago,Median household income (2024 $),$2024,2006–10,2020–24,67514.23,78203.61,10689.380000000005,,
+City of Chicago,Median household income (2024 $),$2024,2011–15,2020–24,64310.36,78203.61,13893.25,,
+City of Chicago,Median household income (nominal $),$,2006–10,2020–24,46931.46,78203.61,31272.15,,
+City of Chicago,Median household income (nominal $),$,2011–15,2020–24,48591.59,78203.61,29612.020000000004,,
+City of Chicago,Mexican origin (share of Latino pop.),%,2006–10,2020–24,74.03,72.36,-1.6700000000000017,-2.34,True
+City of Chicago,Mexican origin (share of Latino pop.),%,2011–15,2020–24,74.67,72.36,-2.3100000000000023,-3.5,True
+City of Chicago,Non-Hispanic Asian,%,2006–10,2020–24,5.3,7.25,1.9500000000000002,12.15,True
+City of Chicago,Non-Hispanic Asian,%,2011–15,2020–24,5.89,7.25,1.3600000000000003,8.67,True
+City of Chicago,Non-Hispanic Black,%,2006–10,2020–24,33.67,27.44,-6.23,-20.5,True
+City of Chicago,Non-Hispanic Black,%,2011–15,2020–24,30.93,27.44,-3.4899999999999984,-12.03,True
+City of Chicago,Non-Hispanic Black population,count,2006–10,2020–24,909799.0,743708.0,-166091.0,-17.92,True
+City of Chicago,Non-Hispanic Black population,count,2011–15,2020–24,840173.5,743708.0,-96465.5,-11.07,True
+City of Chicago,Non-Hispanic White,%,2006–10,2020–24,31.77,32.08,0.3099999999999987,1.48,False
+City of Chicago,Non-Hispanic White,%,2011–15,2020–24,32.19,32.08,-0.10999999999999943,-0.53,False
+City of Chicago,Non-Hispanic White population,count,2006–10,2020–24,858382.77,869512.0,11129.229999999981,1.52,False
+City of Chicago,Non-Hispanic White population,count,2011–15,2020–24,874325.12,869512.0,-4813.119999999995,-0.67,False
+City of Chicago,Owner-occupied households,%,2006–10,2020–24,47.8,46.03,-1.769999999999996,-6.17,True
+City of Chicago,Owner-occupied households,%,2011–15,2020–24,44.28,46.03,1.75,6.18,True
+City of Chicago,Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,49.85,33.32,-16.53,-26.28,True
+City of Chicago,Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,41.82,33.32,-8.5,-14.47,True
+City of Chicago,Poverty rate,%,2006–10,2020–24,20.95,16.83,-4.120000000000001,-12.95,True
+City of Chicago,Poverty rate,%,2011–15,2020–24,22.33,16.83,-5.5,-17.98,True
+City of Chicago,"Production, transportation & material moving occupations",%,2006–10,2020–24,13.83,11.84,-1.9900000000000002,-8.42,True
+City of Chicago,"Production, transportation & material moving occupations",%,2011–15,2020–24,12.78,11.84,-0.9399999999999995,-4.44,True
+City of Chicago,Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,13.31,11.25,-2.0600000000000005,-4.64,True
+City of Chicago,Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,13.2,11.25,-1.9499999999999993,-4.88,True
+City of Chicago,Renters cost-burdened (30%+ of income),%,2006–10,2020–24,53.18,48.34,-4.839999999999996,-9.41,True
+City of Chicago,Renters cost-burdened (30%+ of income),%,2011–15,2020–24,52.45,48.34,-4.109999999999999,-8.46,True
+City of Chicago,Renters severely cost-burdened (50%+),%,2006–10,2020–24,29.32,25.45,-3.870000000000001,-9.52,True
+City of Chicago,Renters severely cost-burdened (50%+),%,2011–15,2020–24,28.28,25.45,-2.830000000000002,-6.9,True
+City of Chicago,Residents employed in Information industry,%,2006–10,2020–24,2.64,2.13,-0.5100000000000002,-2.97,True
+City of Chicago,Residents employed in Information industry,%,2011–15,2020–24,2.33,2.13,-0.20000000000000018,-2.21,True
+City of Chicago,"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,14.59,18.2,3.6099999999999994,14.62,True
+City of Chicago,"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,15.48,18.2,2.719999999999999,11.35,True
+City of Chicago,Service occupations,%,2006–10,2020–24,19.38,16.91,-2.469999999999999,-9.26,True
+City of Chicago,Service occupations,%,2011–15,2020–24,20.29,16.91,-3.379999999999999,-13.28,True
+City of Chicago,Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,47.84,42.88,-4.960000000000001,-5.2,True
+City of Chicago,Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,43.4,42.88,-0.519999999999996,-0.98,False
+City of Chicago,Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,24.19,23.68,-0.5100000000000016,-1.85,True
+City of Chicago,Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,24.7,23.68,-1.0199999999999996,-3.95,True
+City of Chicago,Total population,count,2006–10,2020–24,2702034.63,2710553.0,8518.370000000112,0.6,False
+City of Chicago,Total population,count,2011–15,2020–24,2715995.12,2710553.0,-5442.120000000112,-0.4,False
+City of Chicago,Under 18,%,2006–10,2020–24,23.61,19.39,-4.219999999999999,-21.32,True
+City of Chicago,Under 18,%,2011–15,2020–24,22.21,19.39,-2.8200000000000003,-15.46,True
+City of Chicago,Unemployment rate (civilian labor force),%,2011–15,2020–24,12.08,8.0,-4.08,-21.05,True
+City of Chicago,Uninsured (all ages),%,2011–15,2020–24,16.77,9.75,-7.02,-44.12,True
+City of Chicago,"Uninsured, age 65+",%,2011–15,2020–24,2.47,1.76,-0.7100000000000002,-2.75,True
+City of Chicago,"Uninsured, age children (under 18/19)",%,2011–15,2020–24,4.02,4.09,0.07000000000000028,0.3,False
+City of Chicago,"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,23.33,13.2,-10.129999999999999,-45.29,True
+City of Chicago,Vacant housing units,%,2006–10,2020–24,13.76,9.15,-4.609999999999999,-22.81,True
+City of Chicago,Vacant housing units,%,2011–15,2020–24,13.17,9.15,-4.02,-20.33,True
+City of Chicago,Works from home (workers 16+),%,2006–10,2020–24,4.0,20.99,16.99,71.83,True
+City of Chicago,Works from home (workers 16+),%,2011–15,2020–24,4.39,20.99,16.599999999999998,72.44,True
+Lower West Side (Pilsen),Age 20–34,%,2006–10,2020–24,29.95,33.14,3.1900000000000013,1.93,True
+Lower West Side (Pilsen),Age 20–34,%,2011–15,2020–24,30.76,33.14,2.379999999999999,1.57,False
+Lower West Side (Pilsen),Age 65+,%,2006–10,2020–24,8.26,12.11,3.8499999999999996,2.2,True
+Lower West Side (Pilsen),Age 65+,%,2011–15,2020–24,8.39,12.11,3.719999999999999,3.09,True
+Lower West Side (Pilsen),Bachelor's degree or higher (25+),%,2006–10,2020–24,19.07,41.53,22.46,8.15,True
+Lower West Side (Pilsen),Bachelor's degree or higher (25+),%,2011–15,2020–24,23.09,41.53,18.44,9.65,True
+Lower West Side (Pilsen),Commutes by public transit,%,2006–10,2020–24,24.46,21.43,-3.030000000000001,-1.25,False
+Lower West Side (Pilsen),Commutes by public transit,%,2011–15,2020–24,31.9,21.43,-10.469999999999999,-4.52,True
+Lower West Side (Pilsen),"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,2.26,9.83,7.57,4.54,True
+Lower West Side (Pilsen),"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,4.44,9.83,5.39,4.65,True
+Lower West Side (Pilsen),Employment-to-population ratio (16+),%,2011–15,2020–24,61.33,66.52,5.189999999999998,3.62,True
+Lower West Side (Pilsen),Family households,%,2006–10,2020–24,61.05,48.26,-12.79,-4.54,True
+Lower West Side (Pilsen),Family households,%,2011–15,2020–24,56.8,48.26,-8.54,-3.07,True
+Lower West Side (Pilsen),Family poverty rate,%,2006–10,2020–24,27.22,14.75,-12.469999999999999,-3.76,True
+Lower West Side (Pilsen),Family poverty rate,%,2011–15,2020–24,24.88,14.75,-10.129999999999999,-3.03,True
+Lower West Side (Pilsen),Foreign-born,%,2006–10,2020–24,41.91,35.42,-6.489999999999995,-3.07,True
+Lower West Side (Pilsen),Foreign-born,%,2011–15,2020–24,37.98,35.42,-2.559999999999995,-1.19,False
+Lower West Side (Pilsen),Hispanic or Latino,%,2006–10,2020–24,82.2,68.23,-13.969999999999999,-4.99,True
+Lower West Side (Pilsen),Hispanic or Latino,%,2011–15,2020–24,80.48,68.23,-12.25,-4.05,True
+Lower West Side (Pilsen),Hispanic or Latino population,count,2006–10,2020–24,29189.0,22821.0,-6368.0,-4.22,True
+Lower West Side (Pilsen),Hispanic or Latino population,count,2011–15,2020–24,27693.0,22821.0,-4872.0,-3.34,True
+Lower West Side (Pilsen),Household income $100k+ (nominal brackets),%,2006–10,2020–24,6.85,39.16,32.309999999999995,,
+Lower West Side (Pilsen),Household income $100k+ (nominal brackets),%,2011–15,2020–24,8.99,39.16,30.169999999999995,,
+Lower West Side (Pilsen),Household income $25k–50k (nominal brackets),%,2006–10,2020–24,33.27,17.28,-15.990000000000002,,
+Lower West Side (Pilsen),Household income $25k–50k (nominal brackets),%,2011–15,2020–24,30.66,17.28,-13.379999999999999,,
+Lower West Side (Pilsen),Household income $50k–100k (nominal brackets),%,2006–10,2020–24,23.62,26.02,2.3999999999999986,,
+Lower West Side (Pilsen),Household income $50k–100k (nominal brackets),%,2011–15,2020–24,26.01,26.02,0.00999999999999801,,
+Lower West Side (Pilsen),Household income < $25k (nominal brackets),%,2006–10,2020–24,36.26,17.54,-18.72,,
+Lower West Side (Pilsen),Household income < $25k (nominal brackets),%,2011–15,2020–24,34.35,17.54,-16.810000000000002,,
+Lower West Side (Pilsen),Householders who moved in 15+ years ago,%,2006–10,2020–24,18.54,28.93,10.39,3.03,True
+Lower West Side (Pilsen),Householders who moved in 15+ years ago,%,2011–15,2020–24,25.8,28.93,3.129999999999999,1.18,False
+Lower West Side (Pilsen),Households,count,2006–10,2020–24,11867.0,14718.0,2851.0,6.66,True
+Lower West Side (Pilsen),Households,count,2011–15,2020–24,11958.0,14718.0,2760.0,6.81,True
+Lower West Side (Pilsen),Housing units,count,2006–10,2020–24,14526.0,16193.0,1667.0,4.32,True
+Lower West Side (Pilsen),Housing units,count,2011–15,2020–24,13829.0,16193.0,2364.0,6.34,True
+Lower West Side (Pilsen),Less than high school (25+),%,2006–10,2020–24,44.28,21.56,-22.720000000000002,-7.73,True
+Lower West Side (Pilsen),Less than high school (25+),%,2011–15,2020–24,35.1,21.56,-13.540000000000003,-6.61,True
+Lower West Side (Pilsen),Limited-English-speaking households,%,2006–10,2020–24,26.04,14.08,-11.959999999999999,-2.9,True
+Lower West Side (Pilsen),Limited-English-speaking households,%,2011–15,2020–24,22.08,14.08,-7.999999999999998,-3.6,True
+Lower West Side (Pilsen),"Management, business, science & arts occupations",%,2006–10,2020–24,23.66,47.47,23.81,11.27,True
+Lower West Side (Pilsen),"Management, business, science & arts occupations",%,2011–15,2020–24,26.56,47.47,20.91,9.67,True
+Lower West Side (Pilsen),Median gross rent (2024 $),$2024,2006–10,2020–24,1069.24,1335.39,266.1500000000001,,
+Lower West Side (Pilsen),Median gross rent (2024 $),$2024,2011–15,2020–24,1077.29,1335.39,258.10000000000014,,
+Lower West Side (Pilsen),Median gross rent (nominal $),$,2006–10,2020–24,743.26,1335.39,592.1300000000001,,
+Lower West Side (Pilsen),Median gross rent (nominal $),$,2011–15,2020–24,813.98,1335.39,521.4100000000001,,
+Lower West Side (Pilsen),Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,400464.06,362149.53,-38314.52999999997,,
+Lower West Side (Pilsen),Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,262417.42,362149.53,99732.11000000004,,
+Lower West Side (Pilsen),Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,278376.33,362149.53,83773.20000000001,,
+Lower West Side (Pilsen),Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,198277.24,362149.53,163872.29000000004,,
+Lower West Side (Pilsen),Median household income (2024 $),$2024,2006–10,2020–24,49808.63,80267.06,30458.43,,
+Lower West Side (Pilsen),Median household income (2024 $),$2024,2011–15,2020–24,47764.32,80267.06,32502.739999999998,,
+Lower West Side (Pilsen),Median household income (nominal $),$,2006–10,2020–24,34623.69,80267.06,45643.369999999995,,
+Lower West Side (Pilsen),Median household income (nominal $),$,2011–15,2020–24,36089.74,80267.06,44177.32,,
+Lower West Side (Pilsen),Mexican origin (share of Latino pop.),%,2006–10,2020–24,94.86,89.91,-4.950000000000003,-2.59,True
+Lower West Side (Pilsen),Mexican origin (share of Latino pop.),%,2011–15,2020–24,91.87,89.91,-1.960000000000008,-0.96,False
+Lower West Side (Pilsen),Non-Hispanic Asian,%,2006–10,2020–24,0.55,4.5,3.95,4.2,True
+Lower West Side (Pilsen),Non-Hispanic Asian,%,2011–15,2020–24,1.74,4.5,2.76,3.36,True
+Lower West Side (Pilsen),Non-Hispanic Black,%,2006–10,2020–24,2.79,2.37,-0.41999999999999993,-0.6,False
+Lower West Side (Pilsen),Non-Hispanic Black,%,2011–15,2020–24,3.25,2.37,-0.8799999999999999,-1.29,False
+Lower West Side (Pilsen),Non-Hispanic Black population,count,2006–10,2020–24,992.0,791.0,-201.0,-0.81,False
+Lower West Side (Pilsen),Non-Hispanic Black population,count,2011–15,2020–24,1117.0,791.0,-326.0,-1.38,False
+Lower West Side (Pilsen),Non-Hispanic White,%,2006–10,2020–24,13.37,21.6,8.230000000000002,4.62,True
+Lower West Side (Pilsen),Non-Hispanic White,%,2011–15,2020–24,13.42,21.6,8.180000000000001,5.28,True
+Lower West Side (Pilsen),Non-Hispanic White population,count,2006–10,2020–24,4746.0,7225.0,2479.0,3.68,True
+Lower West Side (Pilsen),Non-Hispanic White population,count,2011–15,2020–24,4617.0,7225.0,2608.0,4.45,True
+Lower West Side (Pilsen),Owner-occupied households,%,2006–10,2020–24,30.27,32.02,1.7500000000000036,0.72,False
+Lower West Side (Pilsen),Owner-occupied households,%,2011–15,2020–24,26.57,32.02,5.450000000000003,2.33,True
+Lower West Side (Pilsen),Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,69.09,32.79,-36.300000000000004,-1.83,True
+Lower West Side (Pilsen),Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,49.46,32.79,-16.67,-2.46,True
+Lower West Side (Pilsen),Poverty rate,%,2006–10,2020–24,29.02,16.99,-12.030000000000001,-4.36,True
+Lower West Side (Pilsen),Poverty rate,%,2011–15,2020–24,28.62,16.99,-11.630000000000003,-4.25,True
+Lower West Side (Pilsen),"Production, transportation & material moving occupations",%,2006–10,2020–24,24.74,10.2,-14.54,-6.76,True
+Lower West Side (Pilsen),"Production, transportation & material moving occupations",%,2011–15,2020–24,19.11,10.2,-8.91,-4.87,True
+Lower West Side (Pilsen),Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,2.17,3.78,1.6099999999999999,1.36,False
+Lower West Side (Pilsen),Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,4.44,3.78,-0.6600000000000006,-0.46,False
+Lower West Side (Pilsen),Renters cost-burdened (30%+ of income),%,2006–10,2020–24,50.02,35.75,-14.270000000000003,-4.57,True
+Lower West Side (Pilsen),Renters cost-burdened (30%+ of income),%,2011–15,2020–24,50.87,35.75,-15.119999999999997,-4.85,True
+Lower West Side (Pilsen),Renters severely cost-burdened (50%+),%,2006–10,2020–24,29.26,19.77,-9.490000000000002,-3.7,True
+Lower West Side (Pilsen),Renters severely cost-burdened (50%+),%,2011–15,2020–24,25.11,19.77,-5.34,-2.12,True
+Lower West Side (Pilsen),Residents employed in Information industry,%,2006–10,2020–24,0.91,2.37,1.46,0.81,False
+Lower West Side (Pilsen),Residents employed in Information industry,%,2011–15,2020–24,1.9,2.37,0.4700000000000002,0.73,False
+Lower West Side (Pilsen),"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,12.59,18.52,5.93,3.1,True
+Lower West Side (Pilsen),"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,10.49,18.52,8.03,4.97,True
+Lower West Side (Pilsen),Service occupations,%,2006–10,2020–24,21.92,19.4,-2.520000000000003,-1.12,False
+Lower West Side (Pilsen),Service occupations,%,2011–15,2020–24,26.7,19.4,-7.300000000000001,-3.25,True
+Lower West Side (Pilsen),Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,53.12,39.69,-13.43,-4.9,True
+Lower West Side (Pilsen),Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,47.14,39.69,-7.450000000000003,-3.26,True
+Lower West Side (Pilsen),Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,75.48,58.49,-16.990000000000002,-7.25,True
+Lower West Side (Pilsen),Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,71.33,58.49,-12.839999999999996,-5.12,True
+Lower West Side (Pilsen),Total population,count,2006–10,2020–24,35508.0,33446.0,-2062.0,-1.33,False
+Lower West Side (Pilsen),Total population,count,2011–15,2020–24,34410.0,33446.0,-964.0,-0.68,False
+Lower West Side (Pilsen),Under 18,%,2006–10,2020–24,26.93,16.73,-10.2,-6.97,True
+Lower West Side (Pilsen),Under 18,%,2011–15,2020–24,24.66,16.73,-7.93,-5.28,True
+Lower West Side (Pilsen),Unemployment rate (civilian labor force),%,2011–15,2020–24,11.35,6.95,-4.3999999999999995,-3.0,True
+Lower West Side (Pilsen),Uninsured (all ages),%,2011–15,2020–24,28.54,11.97,-16.57,-11.58,True
+Lower West Side (Pilsen),"Uninsured, age 65+",%,2011–15,2020–24,4.19,2.05,-2.1400000000000006,-0.73,False
+Lower West Side (Pilsen),"Uninsured, age children (under 18/19)",%,2011–15,2020–24,3.12,4.3,1.1799999999999997,0.58,False
+Lower West Side (Pilsen),"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,40.94,15.6,-25.339999999999996,-12.72,True
+Lower West Side (Pilsen),Vacant housing units,%,2006–10,2020–24,18.31,9.11,-9.2,-5.6,True
+Lower West Side (Pilsen),Vacant housing units,%,2011–15,2020–24,13.53,9.11,-4.42,-2.99,True
+Lower West Side (Pilsen),Works from home (workers 16+),%,2006–10,2020–24,2.48,18.68,16.2,9.56,True
+Lower West Side (Pilsen),Works from home (workers 16+),%,2011–15,2020–24,2.19,18.68,16.49,10.9,True
+McKinley Park,Age 20–34,%,2006–10,2020–24,23.98,19.83,-4.150000000000002,-1.7,True
+McKinley Park,Age 20–34,%,2011–15,2020–24,24.3,19.83,-4.470000000000002,-2.52,True
+McKinley Park,Age 65+,%,2006–10,2020–24,8.13,15.89,7.76,3.66,True
+McKinley Park,Age 65+,%,2011–15,2020–24,9.49,15.89,6.4,4.74,True
+McKinley Park,Bachelor's degree or higher (25+),%,2006–10,2020–24,11.76,32.38,20.620000000000005,5.6,True
+McKinley Park,Bachelor's degree or higher (25+),%,2011–15,2020–24,19.5,32.38,12.880000000000003,4.83,True
+McKinley Park,Commutes by public transit,%,2006–10,2020–24,29.11,15.85,-13.26,-3.44,True
+McKinley Park,Commutes by public transit,%,2011–15,2020–24,26.25,15.85,-10.4,-2.81,True
+McKinley Park,"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,2.98,7.12,4.140000000000001,1.38,False
+McKinley Park,"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,4.87,7.12,2.25,1.14,False
+McKinley Park,Employment-to-population ratio (16+),%,2011–15,2020–24,57.67,60.01,2.3399999999999963,0.77,False
+McKinley Park,Family households,%,2006–10,2020–24,73.87,64.49,-9.38000000000001,-2.6,True
+McKinley Park,Family households,%,2011–15,2020–24,71.51,64.49,-7.02000000000001,-2.14,True
+McKinley Park,Family poverty rate,%,2006–10,2020–24,14.24,11.75,-2.49,-0.7,False
+McKinley Park,Family poverty rate,%,2011–15,2020–24,23.88,11.75,-12.129999999999999,-3.29,True
+McKinley Park,Foreign-born,%,2006–10,2020–24,35.43,38.05,2.6199999999999974,0.82,False
+McKinley Park,Foreign-born,%,2011–15,2020–24,35.5,38.05,2.549999999999997,0.88,False
+McKinley Park,Hispanic or Latino,%,2006–10,2020–24,60.69,56.96,-3.729999999999997,-0.76,False
+McKinley Park,Hispanic or Latino,%,2011–15,2020–24,58.84,56.96,-1.8800000000000026,-0.39,False
+McKinley Park,Hispanic or Latino population,count,2006–10,2020–24,9484.0,8461.0,-1023.0,-1.1,False
+McKinley Park,Hispanic or Latino population,count,2011–15,2020–24,9612.0,8461.0,-1151.0,-1.3,False
+McKinley Park,Household income $100k+ (nominal brackets),%,2006–10,2020–24,9.76,44.74,34.980000000000004,,
+McKinley Park,Household income $100k+ (nominal brackets),%,2011–15,2020–24,11.81,44.74,32.93,,
+McKinley Park,Household income $25k–50k (nominal brackets),%,2006–10,2020–24,29.37,17.29,-12.080000000000002,,
+McKinley Park,Household income $25k–50k (nominal brackets),%,2011–15,2020–24,30.58,17.29,-13.29,,
+McKinley Park,Household income $50k–100k (nominal brackets),%,2006–10,2020–24,33.3,21.9,-11.399999999999999,,
+McKinley Park,Household income $50k–100k (nominal brackets),%,2011–15,2020–24,29.83,21.9,-7.93,,
+McKinley Park,Household income < $25k (nominal brackets),%,2006–10,2020–24,27.56,16.07,-11.489999999999998,,
+McKinley Park,Household income < $25k (nominal brackets),%,2011–15,2020–24,27.78,16.07,-11.71,,
+McKinley Park,Householders who moved in 15+ years ago,%,2006–10,2020–24,20.98,48.29,27.31,3.95,True
+McKinley Park,Householders who moved in 15+ years ago,%,2011–15,2020–24,35.27,48.29,13.019999999999996,2.56,True
+McKinley Park,Households,count,2006–10,2020–24,5018.0,5686.0,668.0,2.29,True
+McKinley Park,Households,count,2011–15,2020–24,5166.0,5686.0,520.0,1.87,True
+McKinley Park,Housing units,count,2006–10,2020–24,5672.0,6249.0,577.0,2.15,True
+McKinley Park,Housing units,count,2011–15,2020–24,5620.0,6249.0,629.0,2.4,True
+McKinley Park,Less than high school (25+),%,2006–10,2020–24,31.79,21.32,-10.469999999999999,-2.92,True
+McKinley Park,Less than high school (25+),%,2011–15,2020–24,31.42,21.32,-10.100000000000001,-4.34,True
+McKinley Park,Limited-English-speaking households,%,2006–10,2020–24,16.52,11.4,-5.119999999999999,-0.94,False
+McKinley Park,Limited-English-speaking households,%,2011–15,2020–24,17.21,11.4,-5.8100000000000005,-2.16,True
+McKinley Park,"Management, business, science & arts occupations",%,2006–10,2020–24,22.14,42.97,20.83,6.59,True
+McKinley Park,"Management, business, science & arts occupations",%,2011–15,2020–24,23.97,42.97,19.0,6.63,True
+McKinley Park,Median gross rent (2024 $),$2024,2006–10,2020–24,1150.39,1224.95,74.55999999999995,,
+McKinley Park,Median gross rent (2024 $),$2024,2011–15,2020–24,1141.85,1224.95,83.10000000000014,,
+McKinley Park,Median gross rent (nominal $),$,2006–10,2020–24,799.68,1224.95,425.2700000000001,,
+McKinley Park,Median gross rent (nominal $),$,2011–15,2020–24,862.76,1224.95,362.19000000000005,,
+McKinley Park,Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,356611.01,303495.58,-53115.42999999999,,
+McKinley Park,Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,259455.46,303495.58,44040.120000000024,,
+McKinley Park,Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,247892.56,303495.58,55603.02000000002,,
+McKinley Park,Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,196039.24,303495.58,107456.34000000003,,
+McKinley Park,Median household income (2024 $),$2024,2006–10,2020–24,61103.42,79959.79,18856.369999999995,,
+McKinley Park,Median household income (2024 $),$2024,2011–15,2020–24,58005.47,79959.79,21954.319999999992,,
+McKinley Park,Median household income (nominal $),$,2006–10,2020–24,42475.08,79959.79,37484.70999999999,,
+McKinley Park,Median household income (nominal $),$,2011–15,2020–24,43827.75,79959.79,36132.03999999999,,
+McKinley Park,Mexican origin (share of Latino pop.),%,2006–10,2020–24,87.37,91.54,4.170000000000002,1.2,False
+McKinley Park,Mexican origin (share of Latino pop.),%,2011–15,2020–24,92.66,91.54,-1.1199999999999903,-0.38,False
+McKinley Park,Non-Hispanic Asian,%,2006–10,2020–24,16.25,23.79,7.539999999999999,2.87,True
+McKinley Park,Non-Hispanic Asian,%,2011–15,2020–24,19.2,23.79,4.59,1.71,True
+McKinley Park,Non-Hispanic Black,%,2006–10,2020–24,1.27,3.24,1.9700000000000002,1.32,False
+McKinley Park,Non-Hispanic Black,%,2011–15,2020–24,3.1,3.24,0.14000000000000012,0.1,False
+McKinley Park,Non-Hispanic Black population,count,2006–10,2020–24,198.0,482.0,284.0,1.24,False
+McKinley Park,Non-Hispanic Black population,count,2011–15,2020–24,507.0,482.0,-25.0,-0.11,False
+McKinley Park,Non-Hispanic White,%,2006–10,2020–24,21.1,13.52,-7.580000000000002,-3.05,True
+McKinley Park,Non-Hispanic White,%,2011–15,2020–24,17.15,13.52,-3.629999999999999,-1.79,True
+McKinley Park,Non-Hispanic White population,count,2006–10,2020–24,3297.0,2008.0,-1289.0,-3.11,True
+McKinley Park,Non-Hispanic White population,count,2011–15,2020–24,2802.0,2008.0,-794.0,-2.33,True
+McKinley Park,Owner-occupied households,%,2006–10,2020–24,58.49,70.15,11.660000000000004,2.65,True
+McKinley Park,Owner-occupied households,%,2011–15,2020–24,55.81,70.15,14.340000000000003,3.38,True
+McKinley Park,Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,61.47,28.38,-33.09,-6.79,True
+McKinley Park,Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,57.77,28.38,-29.390000000000004,-5.62,True
+McKinley Park,Poverty rate,%,2006–10,2020–24,15.54,13.89,-1.6499999999999986,-0.55,False
+McKinley Park,Poverty rate,%,2011–15,2020–24,26.8,13.89,-12.91,-3.74,True
+McKinley Park,"Production, transportation & material moving occupations",%,2006–10,2020–24,20.35,15.18,-5.170000000000002,-1.65,True
+McKinley Park,"Production, transportation & material moving occupations",%,2011–15,2020–24,19.02,15.18,-3.84,-1.4,False
+McKinley Park,Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,7.39,3.01,-4.38,-1.52,False
+McKinley Park,Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,5.3,3.01,-2.29,-1.3,False
+McKinley Park,Renters cost-burdened (30%+ of income),%,2006–10,2020–24,55.05,62.22,7.170000000000002,1.02,False
+McKinley Park,Renters cost-burdened (30%+ of income),%,2011–15,2020–24,54.35,62.22,7.869999999999997,1.22,False
+McKinley Park,Renters severely cost-burdened (50%+),%,2006–10,2020–24,29.7,33.04,3.34,0.49,False
+McKinley Park,Renters severely cost-burdened (50%+),%,2011–15,2020–24,30.75,33.04,2.289999999999999,0.37,False
+McKinley Park,Residents employed in Information industry,%,2006–10,2020–24,2.58,1.41,-1.1700000000000002,-0.5,False
+McKinley Park,Residents employed in Information industry,%,2011–15,2020–24,1.79,1.41,-0.3800000000000001,-0.39,False
+McKinley Park,"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,15.07,10.33,-4.74,-2.0,True
+McKinley Park,"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,11.61,10.33,-1.2799999999999994,-0.68,False
+McKinley Park,Service occupations,%,2006–10,2020–24,24.51,18.42,-6.09,-1.93,True
+McKinley Park,Service occupations,%,2011–15,2020–24,24.42,18.42,-6.0,-2.19,True
+McKinley Park,Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,43.81,34.46,-9.350000000000001,-1.76,True
+McKinley Park,Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,35.92,34.46,-1.4600000000000009,-0.41,False
+McKinley Park,Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,50.4,47.88,-2.519999999999996,-0.56,False
+McKinley Park,Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,49.68,47.88,-1.7999999999999972,-0.4,False
+McKinley Park,Total population,count,2006–10,2020–24,15626.0,14854.0,-772.0,-0.82,False
+McKinley Park,Total population,count,2011–15,2020–24,16336.0,14854.0,-1482.0,-1.7,True
+McKinley Park,Under 18,%,2006–10,2020–24,25.61,18.65,-6.960000000000001,-3.01,True
+McKinley Park,Under 18,%,2011–15,2020–24,26.99,18.65,-8.34,-4.15,True
+McKinley Park,Unemployment rate (civilian labor force),%,2011–15,2020–24,13.81,8.22,-5.59,-2.9,True
+McKinley Park,Uninsured (all ages),%,2011–15,2020–24,21.49,11.45,-10.04,-5.43,True
+McKinley Park,"Uninsured, age 65+",%,2011–15,2020–24,5.54,5.08,-0.45999999999999996,-0.13,False
+McKinley Park,"Uninsured, age children (under 18/19)",%,2011–15,2020–24,6.96,3.22,-3.7399999999999998,-1.46,False
+McKinley Park,"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,30.04,15.69,-14.35,-5.42,True
+McKinley Park,Vacant housing units,%,2006–10,2020–24,11.53,9.01,-2.5199999999999996,-1.07,False
+McKinley Park,Vacant housing units,%,2011–15,2020–24,8.08,9.01,0.9299999999999997,0.48,False
+McKinley Park,Works from home (workers 16+),%,2006–10,2020–24,1.98,13.85,11.87,5.43,True
+McKinley Park,Works from home (workers 16+),%,2011–15,2020–24,2.35,13.85,11.5,5.15,True
+Near West Side,Age 20–34,%,2006–10,2020–24,39.43,41.29,1.8599999999999994,1.12,False
+Near West Side,Age 20–34,%,2011–15,2020–24,43.71,41.29,-2.4200000000000017,-1.54,False
+Near West Side,Age 65+,%,2006–10,2020–24,6.37,7.35,0.9799999999999995,0.57,False
+Near West Side,Age 65+,%,2011–15,2020–24,6.34,7.35,1.0099999999999998,1.52,False
+Near West Side,Bachelor's degree or higher (25+),%,2006–10,2020–24,57.26,71.76,14.500000000000007,7.94,True
+Near West Side,Bachelor's degree or higher (25+),%,2011–15,2020–24,65.91,71.76,5.8500000000000085,2.89,True
+Near West Side,Commutes by public transit,%,2006–10,2020–24,25.63,13.97,-11.659999999999998,-6.84,True
+Near West Side,Commutes by public transit,%,2011–15,2020–24,25.11,13.97,-11.139999999999999,-7.28,True
+Near West Side,"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,10.58,13.05,2.4700000000000006,1.6,False
+Near West Side,"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,10.64,13.05,2.41,1.98,True
+Near West Side,Employment-to-population ratio (16+),%,2011–15,2020–24,64.51,71.74,7.22999999999999,6.19,True
+Near West Side,Family households,%,2006–10,2020–24,37.56,32.61,-4.950000000000003,-2.85,True
+Near West Side,Family households,%,2011–15,2020–24,37.64,32.61,-5.030000000000001,-2.93,True
+Near West Side,Family poverty rate,%,2006–10,2020–24,15.69,9.49,-6.199999999999999,-2.54,True
+Near West Side,Family poverty rate,%,2011–15,2020–24,14.06,9.49,-4.57,-2.49,True
+Near West Side,Foreign-born,%,2006–10,2020–24,15.71,18.06,2.349999999999998,1.89,True
+Near West Side,Foreign-born,%,2011–15,2020–24,16.28,18.06,1.7799999999999976,1.41,False
+Near West Side,Hispanic or Latino,%,2006–10,2020–24,8.01,11.57,3.5600000000000005,2.86,True
+Near West Side,Hispanic or Latino,%,2011–15,2020–24,10.02,11.57,1.5500000000000007,1.33,False
+Near West Side,Hispanic or Latino population,count,2006–10,2020–24,3990.79,7888.0,3897.21,4.91,True
+Near West Side,Hispanic or Latino population,count,2011–15,2020–24,6189.7,7888.0,1698.3000000000002,2.14,True
+Near West Side,Household income $100k+ (nominal brackets),%,2006–10,2020–24,29.07,54.08,25.009999999999998,,
+Near West Side,Household income $100k+ (nominal brackets),%,2011–15,2020–24,37.64,54.08,16.439999999999998,,
+Near West Side,Household income $25k–50k (nominal brackets),%,2006–10,2020–24,13.59,10.63,-2.959999999999999,,
+Near West Side,Household income $25k–50k (nominal brackets),%,2011–15,2020–24,11.15,10.63,-0.5199999999999996,,
+Near West Side,Household income $50k–100k (nominal brackets),%,2006–10,2020–24,27.95,17.57,-10.379999999999999,,
+Near West Side,Household income $50k–100k (nominal brackets),%,2011–15,2020–24,24.91,17.57,-7.34,,
+Near West Side,Household income < $25k (nominal brackets),%,2006–10,2020–24,29.39,17.72,-11.670000000000002,,
+Near West Side,Household income < $25k (nominal brackets),%,2011–15,2020–24,26.31,17.72,-8.59,,
+Near West Side,Householders who moved in 15+ years ago,%,2006–10,2020–24,6.43,15.52,9.09,3.35,True
+Near West Side,Householders who moved in 15+ years ago,%,2011–15,2020–24,10.18,15.52,5.34,3.9,True
+Near West Side,Households,count,2006–10,2020–24,23648.99,36382.0,12733.009999999998,16.47,True
+Near West Side,Households,count,2011–15,2020–24,27667.05,36382.0,8714.95,11.36,True
+Near West Side,Housing units,count,2006–10,2020–24,26939.59,38955.0,12015.41,17.46,True
+Near West Side,Housing units,count,2011–15,2020–24,30553.57,38955.0,8401.43,12.52,True
+Near West Side,Less than high school (25+),%,2006–10,2020–24,11.21,4.46,-6.750000000000001,-2.24,True
+Near West Side,Less than high school (25+),%,2011–15,2020–24,8.22,4.46,-3.7600000000000007,-4.63,True
+Near West Side,Limited-English-speaking households,%,2006–10,2020–24,4.15,3.46,-0.6900000000000004,-0.29,False
+Near West Side,Limited-English-speaking households,%,2011–15,2020–24,3.63,3.46,-0.16999999999999993,-0.18,False
+Near West Side,"Management, business, science & arts occupations",%,2006–10,2020–24,57.7,66.95,9.25,5.1,True
+Near West Side,"Management, business, science & arts occupations",%,2011–15,2020–24,62.58,66.95,4.3700000000000045,2.46,True
+Near West Side,Median gross rent (2024 $),$2024,2006–10,2020–24,1579.89,2148.99,569.0999999999997,,
+Near West Side,Median gross rent (2024 $),$2024,2011–15,2020–24,1901.33,2148.99,247.65999999999985,,
+Near West Side,Median gross rent (nominal $),$,2006–10,2020–24,1098.24,2148.99,1050.7499999999998,,
+Near West Side,Median gross rent (nominal $),$,2011–15,2020–24,1436.61,2148.99,712.3799999999999,,
+Near West Side,Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,509826.51,451083.24,-58743.27000000002,,
+Near West Side,Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,426836.76,451083.24,24246.47999999998,,
+Near West Side,Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,354397.92,451083.24,96685.32,,
+Near West Side,Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,322509.13,451083.24,128574.10999999999,,
+Near West Side,Median household income (2024 $),$2024,2006–10,2020–24,91061.82,111332.42,20270.59999999999,,
+Near West Side,Median household income (2024 $),$2024,2011–15,2020–24,95504.56,111332.42,15827.86,,
+Near West Side,Median household income (nominal $),$,2006–10,2020–24,63300.2,111332.42,48032.22,,
+Near West Side,Median household income (nominal $),$,2011–15,2020–24,72161.3,111332.42,39171.119999999995,,
+Near West Side,Mexican origin (share of Latino pop.),%,2006–10,2020–24,67.44,58.38,-9.059999999999995,-1.19,False
+Near West Side,Mexican origin (share of Latino pop.),%,2011–15,2020–24,65.64,58.38,-7.259999999999998,-1.32,False
+Near West Side,Non-Hispanic Asian,%,2006–10,2020–24,14.17,17.15,2.9799999999999986,2.25,True
+Near West Side,Non-Hispanic Asian,%,2011–15,2020–24,15.56,17.15,1.589999999999998,1.23,False
+Near West Side,Non-Hispanic Black,%,2006–10,2020–24,35.43,24.26,-11.169999999999998,-4.79,True
+Near West Side,Non-Hispanic Black,%,2011–15,2020–24,30.38,24.26,-6.119999999999997,-3.99,True
+Near West Side,Non-Hispanic Black population,count,2006–10,2020–24,17648.76,16540.0,-1108.7599999999984,-0.78,False
+Near West Side,Non-Hispanic Black population,count,2011–15,2020–24,18775.54,16540.0,-2235.540000000001,-2.02,True
+Near West Side,Non-Hispanic White,%,2006–10,2020–24,39.97,41.92,1.9500000000000028,1.35,False
+Near West Side,Non-Hispanic White,%,2011–15,2020–24,41.91,41.92,0.010000000000005116,0.01,False
+Near West Side,Non-Hispanic White population,count,2006–10,2020–24,19909.93,28578.0,8668.07,6.94,True
+Near West Side,Non-Hispanic White population,count,2011–15,2020–24,25901.15,28578.0,2676.8499999999985,2.07,True
+Near West Side,Owner-occupied households,%,2006–10,2020–24,41.67,34.65,-7.020000000000003,-3.82,True
+Near West Side,Owner-occupied households,%,2011–15,2020–24,37.06,34.65,-2.4100000000000037,-1.35,False
+Near West Side,Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,36.21,29.87,-6.34,-1.24,False
+Near West Side,Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,26.28,29.87,3.59,0.93,False
+Near West Side,Poverty rate,%,2006–10,2020–24,27.48,16.16,-11.32,-5.34,True
+Near West Side,Poverty rate,%,2011–15,2020–24,25.06,16.16,-8.899999999999999,-5.38,True
+Near West Side,"Production, transportation & material moving occupations",%,2006–10,2020–24,5.27,3.89,-1.3799999999999994,-1.15,False
+Near West Side,"Production, transportation & material moving occupations",%,2011–15,2020–24,3.35,3.89,0.54,0.84,False
+Near West Side,Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,15.75,14.29,-1.4600000000000009,-0.24,False
+Near West Side,Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,14.47,14.29,-0.1800000000000015,-0.04,False
+Near West Side,Renters cost-burdened (30%+ of income),%,2006–10,2020–24,50.69,38.34,-12.349999999999994,-4.39,True
+Near West Side,Renters cost-burdened (30%+ of income),%,2011–15,2020–24,47.72,38.34,-9.379999999999995,-4.03,True
+Near West Side,Renters severely cost-burdened (50%+),%,2006–10,2020–24,28.46,19.72,-8.740000000000002,-4.74,True
+Near West Side,Renters severely cost-burdened (50%+),%,2011–15,2020–24,23.69,19.72,-3.9700000000000024,-2.21,True
+Near West Side,Residents employed in Information industry,%,2006–10,2020–24,3.41,2.56,-0.8500000000000001,-0.77,False
+Near West Side,Residents employed in Information industry,%,2011–15,2020–24,2.39,2.56,0.16999999999999993,0.26,False
+Near West Side,"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,19.61,22.49,2.879999999999999,1.75,True
+Near West Side,"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,22.99,22.49,-0.5,-0.32,False
+Near West Side,Service occupations,%,2006–10,2020–24,10.8,10.51,-0.2900000000000009,-0.2,False
+Near West Side,Service occupations,%,2011–15,2020–24,11.92,10.51,-1.4100000000000001,-1.17,False
+Near West Side,Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,35.99,25.23,-10.760000000000002,-0.4,False
+Near West Side,Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,19.97,25.23,5.260000000000002,0.86,False
+Near West Side,Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,7.01,8.4,1.3900000000000006,1.18,False
+Near West Side,Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,6.72,8.4,1.6800000000000006,1.93,True
+Near West Side,Total population,count,2006–10,2020–24,49815.21,68165.0,18349.79,9.43,True
+Near West Side,Total population,count,2011–15,2020–24,61803.84,68165.0,6361.1600000000035,3.65,True
+Near West Side,Under 18,%,2006–10,2020–24,16.49,11.48,-5.009999999999998,-4.18,True
+Near West Side,Under 18,%,2011–15,2020–24,15.08,11.48,-3.5999999999999996,-4.03,True
+Near West Side,Unemployment rate (civilian labor force),%,2011–15,2020–24,10.01,6.13,-3.88,-3.58,True
+Near West Side,Uninsured (all ages),%,2011–15,2020–24,7.85,4.1,-3.75,-5.42,True
+Near West Side,"Uninsured, age 65+",%,2011–15,2020–24,2.16,0.5,-1.6600000000000001,-0.72,False
+Near West Side,"Uninsured, age children (under 18/19)",%,2011–15,2020–24,3.58,3.46,-0.1200000000000001,-0.07,False
+Near West Side,"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,9.1,4.55,-4.55,-5.78,True
+Near West Side,Vacant housing units,%,2006–10,2020–24,12.21,6.61,-5.6000000000000005,-4.47,True
+Near West Side,Vacant housing units,%,2011–15,2020–24,9.45,6.61,-2.839999999999999,-2.35,True
+Near West Side,Works from home (workers 16+),%,2006–10,2020–24,5.77,26.9,21.13,13.02,True
+Near West Side,Works from home (workers 16+),%,2011–15,2020–24,5.48,26.9,21.419999999999998,13.69,True
+South Lawndale (Little Village),Age 20–34,%,2006–10,2020–24,31.47,26.21,-5.259999999999998,-4.48,True
+South Lawndale (Little Village),Age 20–34,%,2011–15,2020–24,26.92,26.21,-0.7100000000000009,-0.66,False
+South Lawndale (Little Village),Age 65+,%,2006–10,2020–24,4.4,12.4,8.0,6.31,True
+South Lawndale (Little Village),Age 65+,%,2011–15,2020–24,6.42,12.4,5.98,7.04,True
+South Lawndale (Little Village),Bachelor's degree or higher (25+),%,2006–10,2020–24,5.25,15.18,9.93,5.06,True
+South Lawndale (Little Village),Bachelor's degree or higher (25+),%,2011–15,2020–24,5.81,15.18,9.370000000000001,9.26,True
+South Lawndale (Little Village),Commutes by public transit,%,2006–10,2020–24,14.69,15.67,0.9800000000000004,0.42,False
+South Lawndale (Little Village),Commutes by public transit,%,2011–15,2020–24,16.3,15.67,-0.6300000000000008,-0.27,False
+South Lawndale (Little Village),"Computer, engineering & science occupations (employed residents)",%,2006–10,2020–24,0.78,3.71,2.9299999999999997,1.72,True
+South Lawndale (Little Village),"Computer, engineering & science occupations (employed residents)",%,2011–15,2020–24,1.04,3.71,2.67,3.56,True
+South Lawndale (Little Village),Employment-to-population ratio (16+),%,2011–15,2020–24,46.18,48.45,2.270000000000003,1.53,False
+South Lawndale (Little Village),Family households,%,2006–10,2020–24,82.24,68.77,-13.469999999999999,-5.78,True
+South Lawndale (Little Village),Family households,%,2011–15,2020–24,78.23,68.77,-9.460000000000008,-4.28,True
+South Lawndale (Little Village),Family poverty rate,%,2006–10,2020–24,28.55,16.77,-11.780000000000001,-4.41,True
+South Lawndale (Little Village),Family poverty rate,%,2011–15,2020–24,34.29,16.77,-17.52,-7.04,True
+South Lawndale (Little Village),Foreign-born,%,2006–10,2020–24,42.85,35.04,-7.810000000000002,-4.74,True
+South Lawndale (Little Village),Foreign-born,%,2011–15,2020–24,40.78,35.04,-5.740000000000002,-3.77,True
+South Lawndale (Little Village),Hispanic or Latino,%,2006–10,2020–24,80.93,80.73,-0.20000000000000284,-0.09,False
+South Lawndale (Little Village),Hispanic or Latino,%,2011–15,2020–24,85.24,80.73,-4.509999999999991,-2.38,True
+South Lawndale (Little Village),Hispanic or Latino population,count,2006–10,2020–24,58996.0,56416.0,-2580.0,-0.97,False
+South Lawndale (Little Village),Hispanic or Latino population,count,2011–15,2020–24,62928.0,56416.0,-6512.0,-2.65,True
+South Lawndale (Little Village),Household income $100k+ (nominal brackets),%,2006–10,2020–24,6.68,27.24,20.56,,
+South Lawndale (Little Village),Household income $100k+ (nominal brackets),%,2011–15,2020–24,4.92,27.24,22.32,,
+South Lawndale (Little Village),Household income $25k–50k (nominal brackets),%,2006–10,2020–24,33.57,24.19,-9.379999999999999,,
+South Lawndale (Little Village),Household income $25k–50k (nominal brackets),%,2011–15,2020–24,35.0,24.19,-10.809999999999999,,
+South Lawndale (Little Village),Household income $50k–100k (nominal brackets),%,2006–10,2020–24,22.73,26.92,4.190000000000001,,
+South Lawndale (Little Village),Household income $50k–100k (nominal brackets),%,2011–15,2020–24,19.26,26.92,7.66,,
+South Lawndale (Little Village),Household income < $25k (nominal brackets),%,2006–10,2020–24,37.02,21.65,-15.370000000000005,,
+South Lawndale (Little Village),Household income < $25k (nominal brackets),%,2011–15,2020–24,40.82,21.65,-19.17,,
+South Lawndale (Little Village),Householders who moved in 15+ years ago,%,2006–10,2020–24,19.79,45.12,25.33,6.36,True
+South Lawndale (Little Village),Householders who moved in 15+ years ago,%,2011–15,2020–24,31.89,45.12,13.229999999999997,4.48,True
+South Lawndale (Little Village),Households,count,2006–10,2020–24,15787.0,20780.0,4993.0,6.98,True
+South Lawndale (Little Village),Households,count,2011–15,2020–24,18048.0,20780.0,2732.0,3.96,True
+South Lawndale (Little Village),Housing units,count,2006–10,2020–24,20324.0,22344.0,2020.0,3.06,True
+South Lawndale (Little Village),Housing units,count,2011–15,2020–24,21489.0,22344.0,855.0,1.33,False
+South Lawndale (Little Village),Less than high school (25+),%,2006–10,2020–24,58.65,35.36,-23.29,-11.06,True
+South Lawndale (Little Village),Less than high school (25+),%,2011–15,2020–24,50.74,35.36,-15.380000000000003,-8.86,True
+South Lawndale (Little Village),Limited-English-speaking households,%,2006–10,2020–24,38.3,27.3,-10.999999999999996,-2.37,True
+South Lawndale (Little Village),Limited-English-speaking households,%,2011–15,2020–24,32.1,27.3,-4.800000000000001,-1.57,False
+South Lawndale (Little Village),"Management, business, science & arts occupations",%,2006–10,2020–24,9.31,24.21,14.9,8.97,True
+South Lawndale (Little Village),"Management, business, science & arts occupations",%,2011–15,2020–24,10.63,24.21,13.58,8.51,True
+South Lawndale (Little Village),Median gross rent (2024 $),$2024,2006–10,2020–24,1033.56,1062.04,28.480000000000018,,
+South Lawndale (Little Village),Median gross rent (2024 $),$2024,2011–15,2020–24,983.86,1062.04,78.17999999999995,,
+South Lawndale (Little Village),Median gross rent (nominal $),$,2006–10,2020–24,718.46,1062.04,343.5799999999999,,
+South Lawndale (Little Village),Median gross rent (nominal $),$,2011–15,2020–24,743.39,1062.04,318.65,,
+South Lawndale (Little Village),Median home value (owner-occupied) (2024 $),$2024,2006–10,2020–24,312838.8,230563.62,-82275.18,,
+South Lawndale (Little Village),Median home value (owner-occupied) (2024 $),$2024,2011–15,2020–24,189378.4,230563.62,41185.22,,
+South Lawndale (Little Village),Median home value (owner-occupied) (nominal $),$,2006–10,2020–24,217465.0,230563.62,13098.619999999995,,
+South Lawndale (Little Village),Median home value (owner-occupied) (nominal $),$,2011–15,2020–24,143090.45,230563.62,87473.16999999998,,
+South Lawndale (Little Village),Median household income (2024 $),$2024,2006–10,2020–24,48526.2,54569.47,6043.270000000004,,
+South Lawndale (Little Village),Median household income (2024 $),$2024,2011–15,2020–24,40631.8,54569.47,13937.669999999998,,
+South Lawndale (Little Village),Median household income (nominal $),$,2006–10,2020–24,33732.23,54569.47,20837.239999999998,,
+South Lawndale (Little Village),Median household income (nominal $),$,2011–15,2020–24,30700.56,54569.47,23868.91,,
+South Lawndale (Little Village),Mexican origin (share of Latino pop.),%,2006–10,2020–24,94.36,90.13,-4.230000000000004,-2.29,True
+South Lawndale (Little Village),Mexican origin (share of Latino pop.),%,2011–15,2020–24,94.12,90.13,-3.990000000000009,-2.18,True
+South Lawndale (Little Village),Non-Hispanic Asian,%,2006–10,2020–24,0.04,0.95,0.9099999999999999,1.5,False
+South Lawndale (Little Village),Non-Hispanic Asian,%,2011–15,2020–24,0.25,0.95,0.7,1.53,False
+South Lawndale (Little Village),Non-Hispanic Black,%,2006–10,2020–24,14.5,11.87,-2.630000000000001,-3.64,True
+South Lawndale (Little Village),Non-Hispanic Black,%,2011–15,2020–24,11.05,11.87,0.8199999999999985,1.11,False
+South Lawndale (Little Village),Non-Hispanic Black population,count,2006–10,2020–24,10570.0,8292.0,-2278.0,-3.67,True
+South Lawndale (Little Village),Non-Hispanic Black population,count,2011–15,2020–24,8158.0,8292.0,134.0,0.22,False
+South Lawndale (Little Village),Non-Hispanic White,%,2006–10,2020–24,4.42,6.15,1.7300000000000004,1.87,True
+South Lawndale (Little Village),Non-Hispanic White,%,2011–15,2020–24,3.07,6.15,3.0800000000000005,3.57,True
+South Lawndale (Little Village),Non-Hispanic White population,count,2006–10,2020–24,3222.0,4295.0,1073.0,1.6,False
+South Lawndale (Little Village),Non-Hispanic White population,count,2011–15,2020–24,2267.0,4295.0,2028.0,3.25,True
+South Lawndale (Little Village),Owner-occupied households,%,2006–10,2020–24,37.63,46.45,8.82,2.95,True
+South Lawndale (Little Village),Owner-occupied households,%,2011–15,2020–24,35.75,46.45,10.700000000000003,3.79,True
+South Lawndale (Little Village),Owners with mortgage cost-burdened (30%+),%,2006–10,2020–24,70.42,33.88,-36.54,-2.46,True
+South Lawndale (Little Village),Owners with mortgage cost-burdened (30%+),%,2011–15,2020–24,68.12,33.88,-34.24,-5.83,True
+South Lawndale (Little Village),Poverty rate,%,2006–10,2020–24,29.49,20.23,-9.259999999999998,-3.4,True
+South Lawndale (Little Village),Poverty rate,%,2011–15,2020–24,36.54,20.23,-16.31,-6.31,True
+South Lawndale (Little Village),"Production, transportation & material moving occupations",%,2006–10,2020–24,40.81,25.79,-15.020000000000003,-6.45,True
+South Lawndale (Little Village),"Production, transportation & material moving occupations",%,2011–15,2020–24,35.63,25.79,-9.840000000000003,-4.41,True
+South Lawndale (Little Village),Puerto Rican origin (share of Latino pop.),%,2006–10,2020–24,1.55,3.12,1.57,1.94,True
+South Lawndale (Little Village),Puerto Rican origin (share of Latino pop.),%,2011–15,2020–24,3.06,3.12,0.06000000000000005,0.07,False
+South Lawndale (Little Village),Renters cost-burdened (30%+ of income),%,2006–10,2020–24,55.41,50.39,-5.019999999999996,-1.27,False
+South Lawndale (Little Village),Renters cost-burdened (30%+ of income),%,2011–15,2020–24,58.73,50.39,-8.339999999999996,-2.34,True
+South Lawndale (Little Village),Renters severely cost-burdened (50%+),%,2006–10,2020–24,24.43,22.65,-1.7800000000000011,-0.64,False
+South Lawndale (Little Village),Renters severely cost-burdened (50%+),%,2011–15,2020–24,29.13,22.65,-6.48,-2.49,True
+South Lawndale (Little Village),Residents employed in Information industry,%,2006–10,2020–24,1.23,1.31,0.08000000000000007,0.05,False
+South Lawndale (Little Village),Residents employed in Information industry,%,2011–15,2020–24,0.5,1.31,0.81,1.55,False
+South Lawndale (Little Village),"Residents employed in Professional, scientific, mgmt & admin services",%,2006–10,2020–24,13.51,13.88,0.370000000000001,0.21,False
+South Lawndale (Little Village),"Residents employed in Professional, scientific, mgmt & admin services",%,2011–15,2020–24,13.1,13.88,0.7800000000000011,0.48,False
+South Lawndale (Little Village),Service occupations,%,2006–10,2020–24,21.03,24.97,3.9399999999999977,1.79,True
+South Lawndale (Little Village),Service occupations,%,2011–15,2020–24,24.5,24.97,0.46999999999999886,0.22,False
+South Lawndale (Little Village),Spanish speakers who speak English less than 'very well',%,2006–10,2020–24,56.97,49.44,-7.530000000000001,-3.51,True
+South Lawndale (Little Village),Spanish speakers who speak English less than 'very well',%,2011–15,2020–24,48.98,49.44,0.46000000000000085,0.24,False
+South Lawndale (Little Village),Speaks Spanish at home (pop. 5+),%,2006–10,2020–24,76.19,71.28,-4.909999999999997,-2.63,True
+South Lawndale (Little Village),Speaks Spanish at home (pop. 5+),%,2011–15,2020–24,78.92,71.28,-7.640000000000001,-4.32,True
+South Lawndale (Little Village),Total population,count,2006–10,2020–24,72902.0,69884.0,-3018.0,-1.12,False
+South Lawndale (Little Village),Total population,count,2011–15,2020–24,73826.0,69884.0,-3942.0,-1.56,False
+South Lawndale (Little Village),Under 18,%,2006–10,2020–24,28.68,19.83,-8.850000000000001,-6.74,True
+South Lawndale (Little Village),Under 18,%,2011–15,2020–24,28.84,19.83,-9.010000000000002,-7.29,True
+South Lawndale (Little Village),Unemployment rate (civilian labor force),%,2011–15,2020–24,13.16,7.26,-5.9,-4.8,True
+South Lawndale (Little Village),Uninsured (all ages),%,2011–15,2020–24,31.99,15.81,-16.18,-13.52,True
+South Lawndale (Little Village),"Uninsured, age 65+",%,2011–15,2020–24,6.16,1.39,-4.7700000000000005,-2.31,True
+South Lawndale (Little Village),"Uninsured, age children (under 18/19)",%,2011–15,2020–24,4.83,3.33,-1.5,-1.23,False
+South Lawndale (Little Village),"Uninsured, age working-age (18/19–64)",%,2011–15,2020–24,49.12,23.94,-25.179999999999996,-13.34,True
+South Lawndale (Little Village),Vacant housing units,%,2006–10,2020–24,22.32,7.0,-15.32,-10.51,True
+South Lawndale (Little Village),Vacant housing units,%,2011–15,2020–24,16.01,7.0,-9.010000000000002,-7.66,True
+South Lawndale (Little Village),Works from home (workers 16+),%,2006–10,2020–24,2.59,9.28,6.6899999999999995,4.96,True
+South Lawndale (Little Village),Works from home (workers 16+),%,2011–15,2020–24,2.5,9.28,6.779999999999999,5.78,True

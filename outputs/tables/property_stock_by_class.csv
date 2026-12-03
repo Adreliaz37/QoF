@@ -1,0 +1,598 @@
+geo,year,class_group,n_pins,n_pins_universe
+Bridgeport,2010,2-6 flat,3115.0,
+Bridgeport,2011,2-6 flat,3112.0,
+Bridgeport,2012,2-6 flat,3113.0,
+Bridgeport,2013,2-6 flat,3110.0,
+Bridgeport,2014,2-6 flat,3106.0,
+Bridgeport,2015,2-6 flat,3111.0,
+Bridgeport,2016,2-6 flat,3107.0,
+Bridgeport,2017,2-6 flat,3100.0,
+Bridgeport,2018,2-6 flat,3101.0,3101.0
+Bridgeport,2019,2-6 flat,3098.0,3098.0
+Bridgeport,2020,2-6 flat,3092.0,3092.0
+Bridgeport,2021,2-6 flat,3093.0,3093.0
+Bridgeport,2022,2-6 flat,3082.0,3082.0
+Bridgeport,2023,2-6 flat,3082.0,3082.0
+Bridgeport,2024,2-6 flat,3087.0,3087.0
+Bridgeport,2025,2-6 flat,3084.0,3084.0
+Bridgeport,2026,2-6 flat,3091.0,3089.0
+Bridgeport,2010,Condo buildings (PIN10s),61.0,
+Bridgeport,2011,Condo buildings (PIN10s),61.0,
+Bridgeport,2012,Condo buildings (PIN10s),60.0,
+Bridgeport,2013,Condo buildings (PIN10s),60.0,
+Bridgeport,2014,Condo buildings (PIN10s),60.0,
+Bridgeport,2015,Condo buildings (PIN10s),62.0,
+Bridgeport,2016,Condo buildings (PIN10s),62.0,
+Bridgeport,2017,Condo buildings (PIN10s),62.0,
+Bridgeport,2018,Condo buildings (PIN10s),63.0,
+Bridgeport,2019,Condo buildings (PIN10s),62.0,
+Bridgeport,2020,Condo buildings (PIN10s),63.0,
+Bridgeport,2021,Condo buildings (PIN10s),64.0,
+Bridgeport,2022,Condo buildings (PIN10s),66.0,
+Bridgeport,2023,Condo buildings (PIN10s),64.0,
+Bridgeport,2024,Condo buildings (PIN10s),64.0,
+Bridgeport,2025,Condo buildings (PIN10s),64.0,
+Bridgeport,2026,Condo buildings (PIN10s),64.0,
+Bridgeport,2010,Condominium,947.0,
+Bridgeport,2011,Condominium,947.0,
+Bridgeport,2012,Condominium,944.0,
+Bridgeport,2013,Condominium,944.0,
+Bridgeport,2014,Condominium,944.0,
+Bridgeport,2015,Condominium,953.0,
+Bridgeport,2016,Condominium,977.0,
+Bridgeport,2017,Condominium,985.0,
+Bridgeport,2018,Condominium,985.0,985.0
+Bridgeport,2019,Condominium,993.0,993.0
+Bridgeport,2020,Condominium,995.0,995.0
+Bridgeport,2021,Condominium,1003.0,1003.0
+Bridgeport,2022,Condominium,1009.0,1009.0
+Bridgeport,2023,Condominium,997.0,997.0
+Bridgeport,2024,Condominium,997.0,997.0
+Bridgeport,2025,Condominium,997.0,997.0
+Bridgeport,2026,Condominium,997.0,997.0
+Bridgeport,2010,Other residential,617.0,
+Bridgeport,2011,Other residential,638.0,
+Bridgeport,2012,Other residential,659.0,
+Bridgeport,2013,Other residential,659.0,
+Bridgeport,2014,Other residential,659.0,
+Bridgeport,2015,Other residential,698.0,
+Bridgeport,2016,Other residential,710.0,
+Bridgeport,2017,Other residential,734.0,
+Bridgeport,2018,Other residential,752.0,2456.0
+Bridgeport,2019,Other residential,749.0,2435.0
+Bridgeport,2020,Other residential,764.0,2475.0
+Bridgeport,2021,Other residential,773.0,2482.0
+Bridgeport,2022,Other residential,771.0,2475.0
+Bridgeport,2023,Other residential,782.0,2508.0
+Bridgeport,2024,Other residential,796.0,2487.0
+Bridgeport,2025,Other residential,812.0,2470.0
+Bridgeport,2026,Other residential,817.0,2461.0
+Bridgeport,2010,Single-family,2976.0,
+Bridgeport,2011,Single-family,2983.0,
+Bridgeport,2012,Single-family,3009.0,
+Bridgeport,2013,Single-family,3036.0,
+Bridgeport,2014,Single-family,3075.0,
+Bridgeport,2015,Single-family,3111.0,
+Bridgeport,2016,Single-family,3154.0,
+Bridgeport,2017,Single-family,3197.0,
+Bridgeport,2018,Single-family,3221.0,3221.0
+Bridgeport,2019,Single-family,3256.0,3256.0
+Bridgeport,2020,Single-family,3287.0,3287.0
+Bridgeport,2021,Single-family,3283.0,3283.0
+Bridgeport,2022,Single-family,3303.0,3303.0
+Bridgeport,2023,Single-family,3315.0,3315.0
+Bridgeport,2024,Single-family,3339.0,3339.0
+Bridgeport,2025,Single-family,3357.0,3356.0
+Bridgeport,2026,Single-family,3359.0,3355.0
+Brighton Park,2010,2-6 flat,3911.0,
+Brighton Park,2011,2-6 flat,3916.0,
+Brighton Park,2012,2-6 flat,3924.0,
+Brighton Park,2013,2-6 flat,3927.0,
+Brighton Park,2014,2-6 flat,3929.0,
+Brighton Park,2015,2-6 flat,3931.0,
+Brighton Park,2016,2-6 flat,3931.0,
+Brighton Park,2017,2-6 flat,3929.0,
+Brighton Park,2018,2-6 flat,3927.0,3927.0
+Brighton Park,2019,2-6 flat,3923.0,3923.0
+Brighton Park,2020,2-6 flat,3920.0,3920.0
+Brighton Park,2021,2-6 flat,3922.0,3922.0
+Brighton Park,2022,2-6 flat,3922.0,3922.0
+Brighton Park,2023,2-6 flat,3924.0,3924.0
+Brighton Park,2024,2-6 flat,3931.0,3931.0
+Brighton Park,2025,2-6 flat,3929.0,3929.0
+Brighton Park,2026,2-6 flat,3929.0,3929.0
+Brighton Park,2010,Condo buildings (PIN10s),14.0,
+Brighton Park,2011,Condo buildings (PIN10s),14.0,
+Brighton Park,2012,Condo buildings (PIN10s),13.0,
+Brighton Park,2013,Condo buildings (PIN10s),13.0,
+Brighton Park,2014,Condo buildings (PIN10s),13.0,
+Brighton Park,2015,Condo buildings (PIN10s),13.0,
+Brighton Park,2016,Condo buildings (PIN10s),13.0,
+Brighton Park,2017,Condo buildings (PIN10s),13.0,
+Brighton Park,2018,Condo buildings (PIN10s),13.0,
+Brighton Park,2019,Condo buildings (PIN10s),13.0,
+Brighton Park,2020,Condo buildings (PIN10s),12.0,
+Brighton Park,2021,Condo buildings (PIN10s),13.0,
+Brighton Park,2022,Condo buildings (PIN10s),13.0,
+Brighton Park,2023,Condo buildings (PIN10s),13.0,
+Brighton Park,2024,Condo buildings (PIN10s),13.0,
+Brighton Park,2025,Condo buildings (PIN10s),12.0,
+Brighton Park,2026,Condo buildings (PIN10s),12.0,
+Brighton Park,2010,Condominium,45.0,
+Brighton Park,2011,Condominium,45.0,
+Brighton Park,2012,Condominium,39.0,
+Brighton Park,2013,Condominium,39.0,
+Brighton Park,2014,Condominium,39.0,
+Brighton Park,2015,Condominium,39.0,
+Brighton Park,2016,Condominium,39.0,
+Brighton Park,2017,Condominium,39.0,
+Brighton Park,2018,Condominium,39.0,39.0
+Brighton Park,2019,Condominium,39.0,39.0
+Brighton Park,2020,Condominium,36.0,36.0
+Brighton Park,2021,Condominium,42.0,42.0
+Brighton Park,2022,Condominium,42.0,42.0
+Brighton Park,2023,Condominium,42.0,42.0
+Brighton Park,2024,Condominium,42.0,42.0
+Brighton Park,2025,Condominium,36.0,36.0
+Brighton Park,2026,Condominium,36.0,36.0
+Brighton Park,2010,Other residential,380.0,
+Brighton Park,2011,Other residential,382.0,
+Brighton Park,2012,Other residential,388.0,
+Brighton Park,2013,Other residential,386.0,
+Brighton Park,2014,Other residential,384.0,
+Brighton Park,2015,Other residential,433.0,
+Brighton Park,2016,Other residential,461.0,
+Brighton Park,2017,Other residential,477.0,
+Brighton Park,2018,Other residential,491.0,1968.0
+Brighton Park,2019,Other residential,490.0,1959.0
+Brighton Park,2020,Other residential,499.0,1961.0
+Brighton Park,2021,Other residential,501.0,1954.0
+Brighton Park,2022,Other residential,494.0,1944.0
+Brighton Park,2023,Other residential,492.0,1932.0
+Brighton Park,2024,Other residential,490.0,1915.0
+Brighton Park,2025,Other residential,489.0,1900.0
+Brighton Park,2026,Other residential,484.0,1897.0
+Brighton Park,2010,Single-family,2976.0,
+Brighton Park,2011,Single-family,2972.0,
+Brighton Park,2012,Single-family,2967.0,
+Brighton Park,2013,Single-family,2964.0,
+Brighton Park,2014,Single-family,2959.0,
+Brighton Park,2015,Single-family,2960.0,
+Brighton Park,2016,Single-family,2962.0,
+Brighton Park,2017,Single-family,2963.0,
+Brighton Park,2018,Single-family,2965.0,2965.0
+Brighton Park,2019,Single-family,2971.0,2971.0
+Brighton Park,2020,Single-family,2981.0,2981.0
+Brighton Park,2021,Single-family,2984.0,2984.0
+Brighton Park,2022,Single-family,2990.0,2990.0
+Brighton Park,2023,Single-family,3001.0,3001.0
+Brighton Park,2024,Single-family,3006.0,3006.0
+Brighton Park,2025,Single-family,3014.0,3013.0
+Brighton Park,2026,Single-family,3020.0,3020.0
+City of Chicago,2018,2-6 flat,,132973.0
+City of Chicago,2019,2-6 flat,,132503.0
+City of Chicago,2020,2-6 flat,,132140.0
+City of Chicago,2021,2-6 flat,,131899.0
+City of Chicago,2022,2-6 flat,,131543.0
+City of Chicago,2023,2-6 flat,,131333.0
+City of Chicago,2024,2-6 flat,,131018.0
+City of Chicago,2025,2-6 flat,,130806.0
+City of Chicago,2026,2-6 flat,,130676.0
+City of Chicago,2018,Condominium,,280495.0
+City of Chicago,2019,Condominium,,280515.0
+City of Chicago,2020,Condominium,,280916.0
+City of Chicago,2021,Condominium,,286422.0
+City of Chicago,2022,Condominium,,287368.0
+City of Chicago,2023,Condominium,,286657.0
+City of Chicago,2024,Condominium,,286950.0
+City of Chicago,2025,Condominium,,284861.0
+City of Chicago,2026,Condominium,,286420.0
+City of Chicago,2018,Other residential,,183342.0
+City of Chicago,2019,Other residential,,183071.0
+City of Chicago,2020,Other residential,,183235.0
+City of Chicago,2021,Other residential,,177801.0
+City of Chicago,2022,Other residential,,177845.0
+City of Chicago,2023,Other residential,,177732.0
+City of Chicago,2024,Other residential,,176866.0
+City of Chicago,2025,Other residential,,175841.0
+City of Chicago,2026,Other residential,,175564.0
+City of Chicago,2018,Single-family,,285846.0
+City of Chicago,2019,Single-family,,285962.0
+City of Chicago,2020,Single-family,,285955.0
+City of Chicago,2021,Single-family,,286593.0
+City of Chicago,2022,Single-family,,286851.0
+City of Chicago,2023,Single-family,,287210.0
+City of Chicago,2024,Single-family,,288029.0
+City of Chicago,2025,Single-family,,288478.0
+City of Chicago,2026,Single-family,,288918.0
+City of Chicago (townships 70-77),2010,2-6 flat,137279.0,
+City of Chicago (townships 70-77),2011,2-6 flat,136877.0,
+City of Chicago (townships 70-77),2012,2-6 flat,136394.0,
+City of Chicago (townships 70-77),2013,2-6 flat,135850.0,
+City of Chicago (townships 70-77),2014,2-6 flat,135346.0,
+City of Chicago (townships 70-77),2015,2-6 flat,134846.0,
+City of Chicago (townships 70-77),2016,2-6 flat,134302.0,
+City of Chicago (townships 70-77),2017,2-6 flat,133727.0,
+City of Chicago (townships 70-77),2018,2-6 flat,132973.0,
+City of Chicago (townships 70-77),2019,2-6 flat,132503.0,
+City of Chicago (townships 70-77),2020,2-6 flat,132140.0,
+City of Chicago (townships 70-77),2021,2-6 flat,131899.0,
+City of Chicago (townships 70-77),2022,2-6 flat,131542.0,
+City of Chicago (townships 70-77),2023,2-6 flat,131333.0,
+City of Chicago (townships 70-77),2024,2-6 flat,131018.0,
+City of Chicago (townships 70-77),2025,2-6 flat,130852.0,
+City of Chicago (townships 70-77),2026,2-6 flat,130751.0,
+City of Chicago (townships 70-77),2010,Condominium,280076.0,
+City of Chicago (townships 70-77),2011,Condominium,281688.0,
+City of Chicago (townships 70-77),2012,Condominium,280997.0,
+City of Chicago (townships 70-77),2013,Condominium,280936.0,
+City of Chicago (townships 70-77),2014,Condominium,280926.0,
+City of Chicago (townships 70-77),2015,Condominium,281048.0,
+City of Chicago (townships 70-77),2016,Condominium,281516.0,
+City of Chicago (townships 70-77),2017,Condominium,281884.0,
+City of Chicago (townships 70-77),2018,Condominium,280495.0,
+City of Chicago (townships 70-77),2019,Condominium,280515.0,
+City of Chicago (townships 70-77),2020,Condominium,280916.0,
+City of Chicago (townships 70-77),2021,Condominium,286422.0,
+City of Chicago (townships 70-77),2022,Condominium,287367.0,
+City of Chicago (townships 70-77),2023,Condominium,286656.0,
+City of Chicago (townships 70-77),2024,Condominium,286949.0,
+City of Chicago (townships 70-77),2025,Condominium,287054.0,
+City of Chicago (townships 70-77),2026,Condominium,287479.0,
+City of Chicago (townships 70-77),2010,Single-family,282623.0,
+City of Chicago (townships 70-77),2011,Single-family,282479.0,
+City of Chicago (townships 70-77),2012,Single-family,283761.0,
+City of Chicago (townships 70-77),2013,Single-family,283439.0,
+City of Chicago (townships 70-77),2014,Single-family,283418.0,
+City of Chicago (townships 70-77),2015,Single-family,284212.0,
+City of Chicago (townships 70-77),2016,Single-family,284536.0,
+City of Chicago (townships 70-77),2017,Single-family,284842.0,
+City of Chicago (townships 70-77),2018,Single-family,285845.0,
+City of Chicago (townships 70-77),2019,Single-family,285961.0,
+City of Chicago (townships 70-77),2020,Single-family,285954.0,
+City of Chicago (townships 70-77),2021,Single-family,286592.0,
+City of Chicago (townships 70-77),2022,Single-family,286850.0,
+City of Chicago (townships 70-77),2023,Single-family,287209.0,
+City of Chicago (townships 70-77),2024,Single-family,288028.0,
+City of Chicago (townships 70-77),2025,Single-family,288545.0,
+City of Chicago (townships 70-77),2026,Single-family,288997.0,
+Lower West Side (Pilsen),2010,2-6 flat,3495.0,
+Lower West Side (Pilsen),2011,2-6 flat,3503.0,
+Lower West Side (Pilsen),2012,2-6 flat,3503.0,
+Lower West Side (Pilsen),2013,2-6 flat,3501.0,
+Lower West Side (Pilsen),2014,2-6 flat,3499.0,
+Lower West Side (Pilsen),2015,2-6 flat,3494.0,
+Lower West Side (Pilsen),2016,2-6 flat,3491.0,
+Lower West Side (Pilsen),2017,2-6 flat,3489.0,
+Lower West Side (Pilsen),2018,2-6 flat,3489.0,3489.0
+Lower West Side (Pilsen),2019,2-6 flat,3489.0,3489.0
+Lower West Side (Pilsen),2020,2-6 flat,3507.0,3507.0
+Lower West Side (Pilsen),2021,2-6 flat,3508.0,3508.0
+Lower West Side (Pilsen),2022,2-6 flat,3503.0,3503.0
+Lower West Side (Pilsen),2023,2-6 flat,3503.0,3503.0
+Lower West Side (Pilsen),2024,2-6 flat,3519.0,3519.0
+Lower West Side (Pilsen),2025,2-6 flat,3513.0,3512.0
+Lower West Side (Pilsen),2026,2-6 flat,3524.0,3522.0
+Lower West Side (Pilsen),2010,Condo buildings (PIN10s),58.0,
+Lower West Side (Pilsen),2011,Condo buildings (PIN10s),58.0,
+Lower West Side (Pilsen),2012,Condo buildings (PIN10s),58.0,
+Lower West Side (Pilsen),2013,Condo buildings (PIN10s),58.0,
+Lower West Side (Pilsen),2014,Condo buildings (PIN10s),59.0,
+Lower West Side (Pilsen),2015,Condo buildings (PIN10s),60.0,
+Lower West Side (Pilsen),2016,Condo buildings (PIN10s),62.0,
+Lower West Side (Pilsen),2017,Condo buildings (PIN10s),66.0,
+Lower West Side (Pilsen),2018,Condo buildings (PIN10s),69.0,
+Lower West Side (Pilsen),2019,Condo buildings (PIN10s),77.0,
+Lower West Side (Pilsen),2020,Condo buildings (PIN10s),84.0,
+Lower West Side (Pilsen),2021,Condo buildings (PIN10s),90.0,
+Lower West Side (Pilsen),2022,Condo buildings (PIN10s),98.0,
+Lower West Side (Pilsen),2023,Condo buildings (PIN10s),108.0,
+Lower West Side (Pilsen),2024,Condo buildings (PIN10s),112.0,
+Lower West Side (Pilsen),2025,Condo buildings (PIN10s),118.0,
+Lower West Side (Pilsen),2026,Condo buildings (PIN10s),120.0,
+Lower West Side (Pilsen),2010,Condominium,454.0,
+Lower West Side (Pilsen),2011,Condominium,454.0,
+Lower West Side (Pilsen),2012,Condominium,440.0,
+Lower West Side (Pilsen),2013,Condominium,440.0,
+Lower West Side (Pilsen),2014,Condominium,458.0,
+Lower West Side (Pilsen),2015,Condominium,460.0,
+Lower West Side (Pilsen),2016,Condominium,467.0,
+Lower West Side (Pilsen),2017,Condominium,503.0,
+Lower West Side (Pilsen),2018,Condominium,513.0,513.0
+Lower West Side (Pilsen),2019,Condominium,541.0,541.0
+Lower West Side (Pilsen),2020,Condominium,571.0,571.0
+Lower West Side (Pilsen),2021,Condominium,609.0,609.0
+Lower West Side (Pilsen),2022,Condominium,636.0,636.0
+Lower West Side (Pilsen),2023,Condominium,675.0,675.0
+Lower West Side (Pilsen),2024,Condominium,691.0,691.0
+Lower West Side (Pilsen),2025,Condominium,713.0,686.0
+Lower West Side (Pilsen),2026,Condominium,719.0,711.0
+Lower West Side (Pilsen),2010,Other residential,207.0,
+Lower West Side (Pilsen),2011,Other residential,267.0,
+Lower West Side (Pilsen),2012,Other residential,269.0,
+Lower West Side (Pilsen),2013,Other residential,269.0,
+Lower West Side (Pilsen),2014,Other residential,272.0,
+Lower West Side (Pilsen),2015,Other residential,275.0,
+Lower West Side (Pilsen),2016,Other residential,272.0,
+Lower West Side (Pilsen),2017,Other residential,266.0,
+Lower West Side (Pilsen),2018,Other residential,266.0,2645.0
+Lower West Side (Pilsen),2019,Other residential,283.0,2655.0
+Lower West Side (Pilsen),2020,Other residential,299.0,2654.0
+Lower West Side (Pilsen),2021,Other residential,297.0,2636.0
+Lower West Side (Pilsen),2022,Other residential,296.0,2635.0
+Lower West Side (Pilsen),2023,Other residential,293.0,2626.0
+Lower West Side (Pilsen),2024,Other residential,291.0,2606.0
+Lower West Side (Pilsen),2025,Other residential,291.0,2607.0
+Lower West Side (Pilsen),2026,Other residential,288.0,2594.0
+Lower West Side (Pilsen),2010,Single-family,888.0,
+Lower West Side (Pilsen),2011,Single-family,882.0,
+Lower West Side (Pilsen),2012,Single-family,878.0,
+Lower West Side (Pilsen),2013,Single-family,881.0,
+Lower West Side (Pilsen),2014,Single-family,884.0,
+Lower West Side (Pilsen),2015,Single-family,890.0,
+Lower West Side (Pilsen),2016,Single-family,892.0,
+Lower West Side (Pilsen),2017,Single-family,902.0,
+Lower West Side (Pilsen),2018,Single-family,914.0,914.0
+Lower West Side (Pilsen),2019,Single-family,910.0,910.0
+Lower West Side (Pilsen),2020,Single-family,910.0,910.0
+Lower West Side (Pilsen),2021,Single-family,907.0,907.0
+Lower West Side (Pilsen),2022,Single-family,906.0,906.0
+Lower West Side (Pilsen),2023,Single-family,906.0,906.0
+Lower West Side (Pilsen),2024,Single-family,902.0,902.0
+Lower West Side (Pilsen),2025,Single-family,898.0,898.0
+Lower West Side (Pilsen),2026,Single-family,893.0,893.0
+McKinley Park,2010,2-6 flat,1403.0,
+McKinley Park,2011,2-6 flat,1405.0,
+McKinley Park,2012,2-6 flat,1406.0,
+McKinley Park,2013,2-6 flat,1405.0,
+McKinley Park,2014,2-6 flat,1407.0,
+McKinley Park,2015,2-6 flat,1409.0,
+McKinley Park,2016,2-6 flat,1408.0,
+McKinley Park,2017,2-6 flat,1408.0,
+McKinley Park,2018,2-6 flat,1403.0,1403.0
+McKinley Park,2019,2-6 flat,1401.0,1401.0
+McKinley Park,2020,2-6 flat,1399.0,1399.0
+McKinley Park,2021,2-6 flat,1398.0,1398.0
+McKinley Park,2022,2-6 flat,1401.0,1401.0
+McKinley Park,2023,2-6 flat,1401.0,1401.0
+McKinley Park,2024,2-6 flat,1396.0,1396.0
+McKinley Park,2025,2-6 flat,1391.0,1390.0
+McKinley Park,2026,2-6 flat,1392.0,1391.0
+McKinley Park,2010,Condo buildings (PIN10s),13.0,
+McKinley Park,2011,Condo buildings (PIN10s),14.0,
+McKinley Park,2012,Condo buildings (PIN10s),14.0,
+McKinley Park,2013,Condo buildings (PIN10s),14.0,
+McKinley Park,2014,Condo buildings (PIN10s),14.0,
+McKinley Park,2015,Condo buildings (PIN10s),14.0,
+McKinley Park,2016,Condo buildings (PIN10s),14.0,
+McKinley Park,2017,Condo buildings (PIN10s),14.0,
+McKinley Park,2018,Condo buildings (PIN10s),14.0,
+McKinley Park,2019,Condo buildings (PIN10s),14.0,
+McKinley Park,2020,Condo buildings (PIN10s),14.0,
+McKinley Park,2021,Condo buildings (PIN10s),15.0,
+McKinley Park,2022,Condo buildings (PIN10s),17.0,
+McKinley Park,2023,Condo buildings (PIN10s),19.0,
+McKinley Park,2024,Condo buildings (PIN10s),19.0,
+McKinley Park,2025,Condo buildings (PIN10s),19.0,
+McKinley Park,2026,Condo buildings (PIN10s),19.0,
+McKinley Park,2010,Condominium,80.0,
+McKinley Park,2011,Condominium,86.0,
+McKinley Park,2012,Condominium,86.0,
+McKinley Park,2013,Condominium,86.0,
+McKinley Park,2014,Condominium,86.0,
+McKinley Park,2015,Condominium,86.0,
+McKinley Park,2016,Condominium,86.0,
+McKinley Park,2017,Condominium,86.0,
+McKinley Park,2018,Condominium,86.0,86.0
+McKinley Park,2019,Condominium,86.0,86.0
+McKinley Park,2020,Condominium,86.0,86.0
+McKinley Park,2021,Condominium,89.0,89.0
+McKinley Park,2022,Condominium,107.0,107.0
+McKinley Park,2023,Condominium,211.0,211.0
+McKinley Park,2024,Condominium,211.0,211.0
+McKinley Park,2025,Condominium,265.0,209.0
+McKinley Park,2026,Condominium,265.0,265.0
+McKinley Park,2010,Other residential,306.0,
+McKinley Park,2011,Other residential,312.0,
+McKinley Park,2012,Other residential,310.0,
+McKinley Park,2013,Other residential,328.0,
+McKinley Park,2014,Other residential,338.0,
+McKinley Park,2015,Other residential,349.0,
+McKinley Park,2016,Other residential,359.0,
+McKinley Park,2017,Other residential,358.0,
+McKinley Park,2018,Other residential,359.0,1329.0
+McKinley Park,2019,Other residential,363.0,1320.0
+McKinley Park,2020,Other residential,376.0,1303.0
+McKinley Park,2021,Other residential,376.0,1304.0
+McKinley Park,2022,Other residential,397.0,1336.0
+McKinley Park,2023,Other residential,403.0,1349.0
+McKinley Park,2024,Other residential,425.0,1341.0
+McKinley Park,2025,Other residential,427.0,1330.0
+McKinley Park,2026,Other residential,425.0,1327.0
+McKinley Park,2010,Single-family,1502.0,
+McKinley Park,2011,Single-family,1499.0,
+McKinley Park,2012,Single-family,1500.0,
+McKinley Park,2013,Single-family,1505.0,
+McKinley Park,2014,Single-family,1504.0,
+McKinley Park,2015,Single-family,1511.0,
+McKinley Park,2016,Single-family,1527.0,
+McKinley Park,2017,Single-family,1548.0,
+McKinley Park,2018,Single-family,1562.0,1562.0
+McKinley Park,2019,Single-family,1580.0,1580.0
+McKinley Park,2020,Single-family,1586.0,1586.0
+McKinley Park,2021,Single-family,1586.0,1586.0
+McKinley Park,2022,Single-family,1596.0,1596.0
+McKinley Park,2023,Single-family,1595.0,1595.0
+McKinley Park,2024,Single-family,1605.0,1605.0
+McKinley Park,2025,Single-family,1619.0,1617.0
+McKinley Park,2026,Single-family,1622.0,1622.0
+Near West Side,2010,2-6 flat,1373.0,
+Near West Side,2011,2-6 flat,1387.0,
+Near West Side,2012,2-6 flat,1389.0,
+Near West Side,2013,2-6 flat,1394.0,
+Near West Side,2014,2-6 flat,1395.0,
+Near West Side,2015,2-6 flat,1394.0,
+Near West Side,2016,2-6 flat,1390.0,
+Near West Side,2017,2-6 flat,1385.0,
+Near West Side,2018,2-6 flat,1401.0,1401.0
+Near West Side,2019,2-6 flat,1399.0,1399.0
+Near West Side,2020,2-6 flat,1405.0,1405.0
+Near West Side,2021,2-6 flat,1406.0,1406.0
+Near West Side,2022,2-6 flat,1399.0,1399.0
+Near West Side,2023,2-6 flat,1400.0,1400.0
+Near West Side,2024,2-6 flat,1422.0,1422.0
+Near West Side,2025,2-6 flat,1426.0,1425.0
+Near West Side,2026,2-6 flat,1437.0,1435.0
+Near West Side,2010,Condo buildings (PIN10s),560.0,
+Near West Side,2011,Condo buildings (PIN10s),559.0,
+Near West Side,2012,Condo buildings (PIN10s),566.0,
+Near West Side,2013,Condo buildings (PIN10s),567.0,
+Near West Side,2014,Condo buildings (PIN10s),570.0,
+Near West Side,2015,Condo buildings (PIN10s),569.0,
+Near West Side,2016,Condo buildings (PIN10s),568.0,
+Near West Side,2017,Condo buildings (PIN10s),573.0,
+Near West Side,2018,Condo buildings (PIN10s),578.0,
+Near West Side,2019,Condo buildings (PIN10s),580.0,
+Near West Side,2020,Condo buildings (PIN10s),582.0,
+Near West Side,2021,Condo buildings (PIN10s),592.0,
+Near West Side,2022,Condo buildings (PIN10s),595.0,
+Near West Side,2023,Condo buildings (PIN10s),602.0,
+Near West Side,2024,Condo buildings (PIN10s),605.0,
+Near West Side,2025,Condo buildings (PIN10s),608.0,
+Near West Side,2026,Condo buildings (PIN10s),609.0,
+Near West Side,2010,Condominium,22046.0,
+Near West Side,2011,Condominium,22054.0,
+Near West Side,2012,Condominium,22248.0,
+Near West Side,2013,Condominium,22194.0,
+Near West Side,2014,Condominium,22075.0,
+Near West Side,2015,Condominium,22160.0,
+Near West Side,2016,Condominium,22144.0,
+Near West Side,2017,Condominium,22165.0,
+Near West Side,2018,Condominium,22286.0,22286.0
+Near West Side,2019,Condominium,22485.0,22485.0
+Near West Side,2020,Condominium,22626.0,22626.0
+Near West Side,2021,Condominium,22910.0,22910.0
+Near West Side,2022,Condominium,23003.0,23003.0
+Near West Side,2023,Condominium,23152.0,23152.0
+Near West Side,2024,Condominium,23306.0,23306.0
+Near West Side,2025,Condominium,23321.0,23295.0
+Near West Side,2026,Condominium,23387.0,23294.0
+Near West Side,2010,Other residential,1381.0,
+Near West Side,2011,Other residential,1384.0,
+Near West Side,2012,Other residential,1384.0,
+Near West Side,2013,Other residential,1382.0,
+Near West Side,2014,Other residential,1382.0,
+Near West Side,2015,Other residential,1380.0,
+Near West Side,2016,Other residential,1374.0,
+Near West Side,2017,Other residential,1341.0,
+Near West Side,2018,Other residential,1349.0,10454.0
+Near West Side,2019,Other residential,1367.0,10439.0
+Near West Side,2020,Other residential,1359.0,10419.0
+Near West Side,2021,Other residential,1358.0,10220.0
+Near West Side,2022,Other residential,1356.0,10156.0
+Near West Side,2023,Other residential,1365.0,10131.0
+Near West Side,2024,Other residential,1356.0,10089.0
+Near West Side,2025,Other residential,1360.0,9994.0
+Near West Side,2026,Other residential,1359.0,9986.0
+Near West Side,2010,Single-family,679.0,
+Near West Side,2011,Single-family,678.0,
+Near West Side,2012,Single-family,687.0,
+Near West Side,2013,Single-family,683.0,
+Near West Side,2014,Single-family,682.0,
+Near West Side,2015,Single-family,698.0,
+Near West Side,2016,Single-family,712.0,
+Near West Side,2017,Single-family,719.0,
+Near West Side,2018,Single-family,726.0,726.0
+Near West Side,2019,Single-family,734.0,734.0
+Near West Side,2020,Single-family,751.0,751.0
+Near West Side,2021,Single-family,753.0,753.0
+Near West Side,2022,Single-family,754.0,754.0
+Near West Side,2023,Single-family,754.0,754.0
+Near West Side,2024,Single-family,773.0,773.0
+Near West Side,2025,Single-family,777.0,775.0
+Near West Side,2026,Single-family,784.0,784.0
+South Lawndale (Little Village),2010,2-6 flat,5605.0,
+South Lawndale (Little Village),2011,2-6 flat,5603.0,
+South Lawndale (Little Village),2012,2-6 flat,5618.0,
+South Lawndale (Little Village),2013,2-6 flat,5618.0,
+South Lawndale (Little Village),2014,2-6 flat,5618.0,
+South Lawndale (Little Village),2015,2-6 flat,5619.0,
+South Lawndale (Little Village),2016,2-6 flat,5628.0,
+South Lawndale (Little Village),2017,2-6 flat,5625.0,
+South Lawndale (Little Village),2018,2-6 flat,5615.0,5615.0
+South Lawndale (Little Village),2019,2-6 flat,5619.0,5619.0
+South Lawndale (Little Village),2020,2-6 flat,5619.0,5619.0
+South Lawndale (Little Village),2021,2-6 flat,5616.0,5616.0
+South Lawndale (Little Village),2022,2-6 flat,5619.0,5619.0
+South Lawndale (Little Village),2023,2-6 flat,5620.0,5620.0
+South Lawndale (Little Village),2024,2-6 flat,5634.0,5634.0
+South Lawndale (Little Village),2025,2-6 flat,5644.0,5643.0
+South Lawndale (Little Village),2026,2-6 flat,5658.0,5658.0
+South Lawndale (Little Village),2010,Condo buildings (PIN10s),7.0,
+South Lawndale (Little Village),2011,Condo buildings (PIN10s),7.0,
+South Lawndale (Little Village),2012,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2013,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2014,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2015,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2016,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2017,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2018,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2019,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2020,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2021,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2022,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2023,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2024,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2025,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2026,Condo buildings (PIN10s),6.0,
+South Lawndale (Little Village),2010,Condominium,42.0,
+South Lawndale (Little Village),2011,Condominium,42.0,
+South Lawndale (Little Village),2012,Condominium,40.0,
+South Lawndale (Little Village),2013,Condominium,40.0,
+South Lawndale (Little Village),2014,Condominium,40.0,
+South Lawndale (Little Village),2015,Condominium,40.0,
+South Lawndale (Little Village),2016,Condominium,40.0,
+South Lawndale (Little Village),2017,Condominium,40.0,
+South Lawndale (Little Village),2018,Condominium,40.0,40.0
+South Lawndale (Little Village),2019,Condominium,40.0,40.0
+South Lawndale (Little Village),2020,Condominium,40.0,40.0
+South Lawndale (Little Village),2021,Condominium,40.0,40.0
+South Lawndale (Little Village),2022,Condominium,40.0,40.0
+South Lawndale (Little Village),2023,Condominium,40.0,40.0
+South Lawndale (Little Village),2024,Condominium,40.0,40.0
+South Lawndale (Little Village),2025,Condominium,40.0,40.0
+South Lawndale (Little Village),2026,Condominium,40.0,40.0
+South Lawndale (Little Village),2010,Other residential,353.0,
+South Lawndale (Little Village),2011,Other residential,363.0,
+South Lawndale (Little Village),2012,Other residential,365.0,
+South Lawndale (Little Village),2013,Other residential,362.0,
+South Lawndale (Little Village),2014,Other residential,364.0,
+South Lawndale (Little Village),2015,Other residential,368.0,
+South Lawndale (Little Village),2016,Other residential,373.0,
+South Lawndale (Little Village),2017,Other residential,370.0,
+South Lawndale (Little Village),2018,Other residential,366.0,2570.0
+South Lawndale (Little Village),2019,Other residential,369.0,2577.0
+South Lawndale (Little Village),2020,Other residential,368.0,2574.0
+South Lawndale (Little Village),2021,Other residential,368.0,2579.0
+South Lawndale (Little Village),2022,Other residential,369.0,2583.0
+South Lawndale (Little Village),2023,Other residential,370.0,2586.0
+South Lawndale (Little Village),2024,Other residential,372.0,2587.0
+South Lawndale (Little Village),2025,Other residential,366.0,2577.0
+South Lawndale (Little Village),2026,Other residential,371.0,2575.0
+South Lawndale (Little Village),2010,Single-family,2910.0,
+South Lawndale (Little Village),2011,Single-family,2901.0,
+South Lawndale (Little Village),2012,Single-family,2878.0,
+South Lawndale (Little Village),2013,Single-family,2870.0,
+South Lawndale (Little Village),2014,Single-family,2867.0,
+South Lawndale (Little Village),2015,Single-family,2861.0,
+South Lawndale (Little Village),2016,Single-family,2848.0,
+South Lawndale (Little Village),2017,Single-family,2844.0,
+South Lawndale (Little Village),2018,Single-family,2854.0,2854.0
+South Lawndale (Little Village),2019,Single-family,2845.0,2845.0
+South Lawndale (Little Village),2020,Single-family,2844.0,2844.0
+South Lawndale (Little Village),2021,Single-family,2842.0,2842.0
+South Lawndale (Little Village),2022,Single-family,2841.0,2841.0
+South Lawndale (Little Village),2023,Single-family,2840.0,2840.0
+South Lawndale (Little Village),2024,Single-family,2828.0,2828.0
+South Lawndale (Little Village),2025,Single-family,2822.0,2821.0
+South Lawndale (Little Village),2026,Single-family,2811.0,2811.0

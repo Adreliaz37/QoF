@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="583.323342pt" height="224.616pt" viewBox="0 0 583.323342 224.616" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T04:52:25.971995</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 224.616 
+L 583.323342 224.616 
+L 583.323342 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.76625 175.454 
+L 255.14054 175.454 
+L 255.14054 56.014 
+L 36.76625 56.014 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="66.276289" y="187.573" transform="rotate(-0 66.276289 187.573)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(89.114481 189.2305)">2006–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(92.363008 203.5955)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(128.4612 189.2305)">2011–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(131.709727 203.5955)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(167.807918 189.2305)">2015–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(171.056446 203.5955)">2019</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(207.154637 189.2305)">2020–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(210.403165 203.5955)">2024</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 36.76625 160.485353 
+L 255.14054 160.485353 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+     <g id="text_6">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="33.26625" y="164.794853" transform="rotate(-0 33.26625 164.794853)">$40k</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 36.76625 140.512669 
+L 255.14054 140.512669 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_7">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="33.26625" y="144.822169" transform="rotate(-0 33.26625 144.822169)">$50k</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 36.76625 120.539986 
+L 255.14054 120.539986 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_8">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="33.26625" y="124.849486" transform="rotate(-0 33.26625 124.849486)">$60k</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 36.76625 100.567302 
+L 255.14054 100.567302 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="33.26625" y="104.876802" transform="rotate(-0 33.26625 104.876802)">$70k</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 36.76625 80.594619 
+L 255.14054 80.594619 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="33.26625" y="84.904119" transform="rotate(-0 33.26625 84.904119)">$80k</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 36.76625 60.621936 
+L 255.14054 60.621936 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="33.26625" y="64.931436" transform="rotate(-0 33.26625 64.931436)">$90k</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 66.276289 135.174311 
+L 105.623008 140.894886 
+L 144.969727 144.977922 
+L 184.316446 112.687166 
+L 223.663165 80.061229 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m56fac13de7" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #ffffff; stroke-width: 1.2"/>
+    </defs>
+    <g clip-path="url(#p8ce08a7d6a)">
+     <use xlink:href="#m56fac13de7" x="66.276289" y="135.174311" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="105.623008" y="140.894886" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="144.969727" y="144.977922" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="184.316446" y="112.687166" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="223.663165" y="80.061229" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 66.276289 118.111048 
+L 105.623008 143.456243 
+L 144.969727 159.223478 
+L 184.316446 155.326648 
+L 223.663165 131.386211 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #00b894; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="mfed6977d43" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #ffffff; stroke-width: 1.2"/>
+    </defs>
+    <g clip-path="url(#p8ce08a7d6a)">
+     <use xlink:href="#mfed6977d43" x="66.276289" y="118.111048" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="105.623008" y="143.456243" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="144.969727" y="159.223478" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="184.316446" y="155.326648" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="223.663165" y="131.386211" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 66.276289 94.395444 
+L 105.623008 105.532052 
+L 144.969727 111.93104 
+L 184.316446 97.066231 
+L 223.663165 84.182492 
+" clip-path="url(#p8ce08a7d6a)" style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m4bc28a6561" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #ffffff; stroke-width: 1.2"/>
+    </defs>
+    <g clip-path="url(#p8ce08a7d6a)">
+     <use xlink:href="#m4bc28a6561" x="66.276289" y="94.395444" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="105.623008" y="105.532052" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="144.969727" y="111.93104" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="184.316446" y="97.066231" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="223.663165" y="84.182492" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 36.76625 175.454 
+L 255.14054 175.454 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="230.663165" y="77.954492" transform="rotate(-0 230.663165 77.954492)">$80k</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="230.663165" y="134.116211" transform="rotate(-0 230.663165 134.116211)">$55k</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="230.663165" y="86.912492" transform="rotate(-0 230.663165 86.912492)">$78k</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="59.276289" y="137.795111" transform="rotate(-0 59.276289 137.795111)">$53k</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="59.276289" y="120.731848" transform="rotate(-0 59.276289 120.731848)">$61k</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="59.276289" y="97.016244" transform="rotate(-0 59.276289 97.016244)">$73k</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="36.76625" y="52.0774" transform="rotate(-0 36.76625 52.0774)">2024 dollars; medians interpolated from distributions</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 600; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="36.76625" y="40.014" transform="rotate(-0 36.76625 40.014)">Median household income</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 280.76571 175.454 
+L 499.14 175.454 
+L 499.14 56.014 
+L 280.76571 56.014 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_21"/>
+     <g id="text_20">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #666666" x="310.275749" y="187.573" transform="rotate(-0 310.275749 187.573)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_22"/>
+     <g id="text_21">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(333.113941 189.2305)">2006–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(336.362468 203.5955)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_23"/>
+     <g id="text_22">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(372.46066 189.2305)">2011–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(375.709187 203.5955)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_24"/>
+     <g id="text_23">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(411.807379 189.2305)">2015–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(415.055906 203.5955)">2019</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_25"/>
+     <g id="text_24">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(451.154098 189.2305)">2020–</text>
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; fill: #666666" transform="translate(454.402625 203.5955)">2024</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_26">
+      <path d="M 280.76571 175.454 
+L 499.14 175.454 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+     <g id="text_25">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="277.26571" y="179.7635" transform="rotate(-0 277.26571 179.7635)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_28">
+      <path d="M 280.76571 147.030117 
+L 499.14 147.030117 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+     <g id="text_26">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="277.26571" y="151.339617" transform="rotate(-0 277.26571 151.339617)">10</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_30">
+      <path d="M 280.76571 118.606233 
+L 499.14 118.606233 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_27">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="277.26571" y="122.915733" transform="rotate(-0 277.26571 122.915733)">20</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_32">
+      <path d="M 280.76571 90.18235 
+L 499.14 90.18235 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_28">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="277.26571" y="94.49185" transform="rotate(-0 277.26571 94.49185)">30</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_34">
+      <path d="M 280.76571 61.758467 
+L 499.14 61.758467 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35"/>
+     <g id="text_29">
+      <text style="font-size: 11.05px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="277.26571" y="66.067967" transform="rotate(-0 277.26571 66.067967)">40</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_36">
+    <path d="M 310.275749 98.823211 
+L 349.622468 92.967891 
+L 388.969187 94.104846 
+L 428.315906 126.508073 
+L 467.662625 127.161822 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
+    <g clip-path="url(#p7fe79d6669)">
+     <use xlink:href="#m56fac13de7" x="310.275749" y="98.823211" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="349.622468" y="92.967891" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="388.969187" y="94.104846" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="428.315906" y="126.508073" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m56fac13de7" x="467.662625" y="127.161822" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="line2d_37">
+    <path d="M 310.275749 100.073861 
+L 349.622468 91.631968 
+L 388.969187 71.59313 
+L 428.315906 96.009246 
+L 467.662625 117.952484 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #00b894; stroke-width: 2; stroke-linecap: square"/>
+    <g clip-path="url(#p7fe79d6669)">
+     <use xlink:href="#mfed6977d43" x="310.275749" y="100.073861" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="349.622468" y="91.631968" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="388.969187" y="71.59313" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="428.315906" y="96.009246" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#mfed6977d43" x="467.662625" y="117.952484" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="line2d_38">
+    <path d="M 310.275749 119.714765 
+L 349.622468 115.905964 
+L 388.969187 111.983469 
+L 428.315906 123.182479 
+L 467.662625 127.616604 
+" clip-path="url(#p7fe79d6669)" style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: square"/>
+    <g clip-path="url(#p7fe79d6669)">
+     <use xlink:href="#m4bc28a6561" x="310.275749" y="119.714765" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="349.622468" y="115.905964" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="388.969187" y="111.983469" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="428.315906" y="123.182479" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+     <use xlink:href="#m4bc28a6561" x="467.662625" y="127.616604" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 280.76571 175.454 
+L 499.14 175.454 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="474.662625" y="121.388604" transform="rotate(-0 474.662625 121.388604)">17%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="474.662625" y="112.430604" transform="rotate(-0 474.662625 112.430604)">20%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="474.662625" y="130.346604" transform="rotate(-0 474.662625 130.346604)">17%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="303.275749" y="93.736661" transform="rotate(-0 303.275749 93.736661)">27%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="303.275749" y="102.694661" transform="rotate(-0 303.275749 102.694661)">27%</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9.36px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #666666" x="303.275749" y="122.335565" transform="rotate(-0 303.275749 122.335565)">20%</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="280.76571" y="52.0774" transform="rotate(-0 280.76571 52.0774)">% of persons</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 600; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #191919" x="280.76571" y="40.014" transform="rotate(-0 280.76571 40.014)">Poverty rate</text>
+   </g>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 8.19px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #666666" x="4.32" y="218.4942" transform="rotate(-0 4.32 218.4942)">Source: U.S. Census Bureau, Census 2000/2010/2020 and ACS 5-year estimates. Dollars adjusted to 2024 with CPI-U. Tables P052/P087, B19001/B17001.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_39">
+    <path d="M 293.577891 12.3 
+L 301.077891 12.3 
+L 308.577891 12.3 
+" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m4f780a3e52" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #ffffff"/>
+    </defs>
+    <g>
+     <use xlink:href="#m4f780a3e52" x="301.077891" y="12.3" style="fill: #257de0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start" x="314.577891" y="14.925" transform="rotate(-0 314.577891 14.925)">Pilsen</text>
+   </g>
+   <g id="line2d_40">
+    <path d="M 356.215195 12.3 
+L 363.715195 12.3 
+L 371.215195 12.3 
+" style="fill: none; stroke: #00b894; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m79769e329f" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #ffffff"/>
+    </defs>
+    <g>
+     <use xlink:href="#m79769e329f" x="363.715195" y="12.3" style="fill: #00b894; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start" x="377.215195" y="14.925" transform="rotate(-0 377.215195 14.925)">Little Village</text>
+   </g>
+   <g id="line2d_41">
+    <path d="M 445.879805 12.3 
+L 453.379805 12.3 
+L 460.879805 12.3 
+" style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m5d1eb15ec1" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #ffffff"/>
+    </defs>
+    <g>
+     <use xlink:href="#m5d1eb15ec1" x="453.379805" y="12.3" style="fill: #f47230; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9.75px; font-family: 'IBM Plex Sans'; text-anchor: start" x="466.879805" y="14.925" transform="rotate(-0 466.879805 14.925)">Chicago</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8ce08a7d6a">
+   <rect x="36.76625" y="56.014" width="218.37429" height="119.44"/>
+  </clipPath>
+  <clipPath id="p7fe79d6669">
+   <rect x="280.76571" y="56.014" width="218.37429" height="119.44"/>
+  </clipPath>
+ </defs>
+</svg>

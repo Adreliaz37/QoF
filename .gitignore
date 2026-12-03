@@ -3,3 +3,6 @@ data/raw/*.zip
 .env
 census_api_key
 __pycache__/
+data/raw/lodes/
+data/raw/census/*.csv
+data/raw/btos/*.xlsx

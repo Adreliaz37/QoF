@@ -1,0 +1,686 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>Pilsen, Ten Years On</title>
+<style>@font-face { font-family: "Plex Sans"; src: url("fonts/IBMPlexSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Plex Sans"; src: url("fonts/IBMPlexSans-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Plex Sans"; src: url("fonts/IBMPlexSans-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Plex Sans"; src: url("fonts/IBMPlexSans-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Plex Sans"; src: url("fonts/IBMPlexSans-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Plex Sans"; src: url("fonts/IBMPlexSans-Light.ttf"); font-weight: 300; }
+@font-face { font-family: "Plex Serif"; src: url("fonts/IBMPlexSerif-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Plex Serif"; src: url("fonts/IBMPlexSerif-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Plex Serif"; src: url("fonts/IBMPlexSerif-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Plex Serif"; src: url("fonts/IBMPlexSerif-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Plex Serif"; src: url("fonts/IBMPlexSerif-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Plex Serif"; src: url("fonts/IBMPlexSerif-Light.ttf"); font-weight: 300; }
+
+:root {
+  --ink: #191919; --ink2: #555; --ink3: #8a8a8a; --rule: #dcdcdc; --paper: #ffffff;
+  --navy: #0f2a4a; --blue: #257de0; --orange: #f47230; --aqua: #00b894; --cream: #f6f3ee;
+  --red: #c0392b; --green: #0a7d32; --amber: #b7791f;
+}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #e9e9e9; }
+body { font-family: "Plex Sans", sans-serif; color: var(--ink); font-size: 9pt; line-height: 1.42;
+       -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media print { html, body { background: white; } }
+
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; background: var(--paper);
+        padding: 0.62in 0.65in 0.75in; margin: 0 auto 0.25in; page-break-after: always; break-after: page; }
+@media print { .page { margin: 0; } }
+.folio { position: absolute; left: 0.65in; right: 0.65in; bottom: 0.38in; display: flex; justify-content: space-between;
+         font-size: 6.8pt; color: var(--ink3); letter-spacing: .04em; text-transform: uppercase; border-top: 0.5pt solid var(--rule); padding-top: 5pt; }
+.folio .sep { margin: 0 6pt; color: var(--rule); }
+.folio .pn { font-weight: 600; color: var(--ink); }
+
+h1, h2, h3 { margin: 0; font-weight: 600; }
+.serif { font-family: "Plex Serif", serif; }
+h2.serif.big { font-size: 22pt; line-height: 1.12; margin: 2pt 0 10pt; font-weight: 600; letter-spacing: -.01em; max-width: 6.4in; }
+h3 { font-size: 9.6pt; margin: 10pt 0 3pt; }
+h3.serif { font-size: 14pt; line-height: 1.2; margin: 2pt 0 8pt; }
+p { margin: 0 0 7pt; }
+.eyebrow { font-size: 7pt; text-transform: uppercase; letter-spacing: .14em; color: var(--blue); font-weight: 600; margin-bottom: 4pt; }
+.lede { font-size: 10.5pt; color: var(--ink2); max-width: 6.2in; margin-bottom: 12pt; }
+.lede-sm { font-size: 10pt; color: var(--ink2); }
+.small { font-size: 7.4pt; color: var(--ink2); }
+.srcline { font-size: 6.6pt; color: var(--ink3); margin-top: 4pt; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
+.grid2.tight { gap: 0.25in; margin-top: 4pt; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.2in; }
+.grid-side { display: grid; grid-template-columns: 2.05in 1fr; gap: 0.28in; }
+.side { font-size: 8.6pt; border-top: 2pt solid var(--blue); padding-top: 8pt; }
+.cols3 { column-count: 3; column-gap: 0.25in; font-size: 7.6pt; }
+.cols3 p { break-inside: avoid; }
+
+/* opener band */
+.opener { margin: -0.62in -0.65in 0.22in; padding: 0.55in 0.65in 0.28in; background: var(--navy); color: white;
+          display: grid; grid-template-columns: 1.05in 1fr; align-items: end; min-height: 2.05in; }
+.onum { font-family: "Plex Serif"; font-size: 60pt; line-height: .85; color: #7fb3f0; font-weight: 300; }
+.okick { font-size: 7pt; text-transform: uppercase; letter-spacing: .16em; color: #9fc3ee; margin-bottom: 5pt; }
+.opener h1 { font-family: "Plex Serif"; font-size: 25pt; line-height: 1.05; font-weight: 600; }
+.opener .dek { font-size: 10.5pt; color: #dbe6f3; margin: 6pt 0 0; max-width: 5.2in; }
+
+/* figures */
+figure { margin: 0 0 9pt; }
+figure img { width: 100%; display: block; object-fit: contain; object-position: left top; }
+figcaption { display: flex; justify-content: space-between; gap: 10pt; align-items: flex-start; border-top: 0.5pt solid var(--rule);
+             padding-top: 3pt; margin-top: 2pt; }
+.cap { font-size: 7.4pt; color: var(--ink2); }
+.tags { display: flex; gap: 4pt; flex-shrink: 0; max-width: 55%; justify-content: flex-end; flex-wrap: wrap; }
+.tag { font-size: 6.2pt; letter-spacing: .02em; padding: 1pt 4pt; border-radius: 2pt; white-space: nowrap; }
+.tag.src { background: #eef4fc; color: #1d5fae; }
+.tag.plan { background: #fdecec; color: var(--red); font-weight: 600; }
+
+/* stats */
+.stat { border-top: 2pt solid var(--blue); padding-top: 6pt; }
+.sv { font-family: "Plex Serif"; font-size: 20pt; font-weight: 600; line-height: 1.05; }
+.sl { font-size: 8pt; font-weight: 500; margin-top: 3pt; }
+.ss { font-size: 7pt; color: var(--ink3); }
+.small-stats { margin: 12pt 0 10pt; }
+.glance-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 0.22in; }
+.glance { border-top: 0.6pt solid var(--rule); padding: 7pt 0 9pt; }
+.gl { font-size: 7.6pt; color: var(--ink2); min-height: 21pt; }
+.gv { font-family: "Plex Serif"; font-size: 17pt; font-weight: 600; line-height: 1.1; margin-top: 2pt; }
+.g0 { color: var(--ink3); font-weight: 400; font-size: 13pt; }
+.arrow { color: var(--blue); margin: 0 4pt; font-size: 12pt; }
+.gc { font-size: 7pt; color: var(--ink3); font-weight: 500; margin-top: 2pt; }
+
+.callout { background: var(--navy); color: white; padding: 10pt 12pt; font-size: 8.6pt; border-radius: 2pt; margin-top: 8pt; }
+.callout.soft { background: var(--cream); color: var(--ink); border-left: 3pt solid var(--blue); }
+.note { margin-top: 16pt; font-size: 7.8pt; color: var(--ink2); border-top: 0.5pt solid var(--rule); padding-top: 8pt; }
+
+/* tables */
+table { width: 100%; border-collapse: collapse; font-size: 7.4pt; margin: 4pt 0 6pt; }
+th { text-align: left; font-weight: 600; font-size: 6.8pt; text-transform: uppercase; letter-spacing: .04em; color: var(--ink2);
+     border-bottom: 1pt solid var(--ink); padding: 3pt 4pt; vertical-align: bottom; }
+td { border-bottom: 0.5pt solid var(--rule); padding: 3pt 4pt; vertical-align: top; }
+.data-table.compact td, .data-table.compact th { padding: 2.2pt 4pt; }
+.data-table td:first-child { font-weight: 500; }
+.src-table td:first-child { font-weight: 500; width: 38%; }
+.redline { font-size: 6.9pt; }
+.redline td:nth-child(2) { width: 30%; }
+del { color: var(--red); text-decoration: line-through; text-decoration-thickness: 1pt; }
+ins { color: var(--green); text-decoration: none; font-weight: 600; }
+.st { font-size: 6.4pt; font-weight: 600; padding: 1pt 4pt; border-radius: 2pt; white-space: nowrap; }
+.st.confirmed, .st.met { background: #e5f4ea; color: var(--green); }
+.st.corrected, .st.miss { background: #fdecec; color: var(--red); }
+.st.not { background: #fff4e0; color: var(--amber); }
+.st.na { background: #f0f0f0; color: #666; }
+.st.part { background: #fff4e0; color: var(--amber); }
+.chip { display: inline-block; font-size: 7.4pt; background: #f2f2f2; padding: 1pt 6pt; border-radius: 8pt; margin-right: 4pt; }
+.scorecard td:nth-child(2) { width: 30%; }
+
+/* toc */
+.toc { list-style: none; padding: 0; margin: 4pt 0 0; font-size: 9pt; }
+.toc li { display: flex; gap: 6pt; padding: 4pt 0; border-bottom: 0.5pt solid var(--rule); }
+.toc .dots { flex: 1; }
+.about p { font-size: 8.8pt; }
+.exec p { font-size: 8.6pt; }
+.exec h3 { color: var(--navy); }
+.recs { padding-left: 14pt; font-size: 8.4pt; } .recs li { margin-bottom: 5pt; }
+.methods p { margin-bottom: 6pt; }
+
+/* cover */
+.cover { background: var(--navy); color: white; padding: 0.9in 0.75in; }
+.cover-kicker { font-size: 8pt; letter-spacing: .18em; text-transform: uppercase; color: #9fc3ee; }
+.cover-title { font-family: "Plex Serif"; font-size: 64pt; line-height: .95; font-weight: 600; margin: 0.5in 0 0.25in; letter-spacing: -.02em; }
+.cover-sub { font-size: 14pt; color: #dbe6f3; max-width: 5in; font-weight: 300; }
+.cover-figures { position: absolute; left: 0.75in; right: 0.75in; bottom: 1.6in; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.3in; }
+.cover-figures div { border-top: 1.5pt solid #7fb3f0; padding-top: 8pt; }
+.cn { display: block; font-family: "Plex Serif"; font-size: 18pt; font-weight: 600; }
+.cl { display: block; font-size: 8pt; color: #b9cde6; margin-top: 4pt; }
+.cover-foot { position: absolute; left: 0.75in; right: 0.75in; bottom: 0.6in; display: flex; justify-content: space-between; font-size: 8pt; color: #9fc3ee; }
+.backcover { background: var(--navy); color: #dbe6f3; display: flex; align-items: flex-end; }
+.back .serif { font-size: 24pt; color: white; }
+
+.methods-ac p, .methods-ac li { font-size: 8pt; }
+.cols2 { column-count: 2; column-gap: 0.3in; }
+.cols2 p { break-inside: avoid; font-size: 8.2pt; }
+.eq { font-family: "Plex Serif"; font-style: italic; background: #f4f6f9; padding: 0 3pt; white-space: nowrap; }
+.tiny td, .tiny th { font-size: 6.4pt; padding: 1.6pt 3pt; }
+.prov td { font-size: 6.2pt; padding: 1.5pt 3pt; line-height: 1.25; }
+.prov th { font-size: 6pt; }
+.refs { column-count: 2; column-gap: 0.3in; }
+.refs p { font-size: 7.3pt; padding-left: 12pt; text-indent: -12pt; margin-bottom: 4pt; break-inside: avoid; }
+
+.tiny td:first-child { white-space: nowrap; }
+
+/* decorative: papel picado + cover art */
+.opener { position: relative; padding-top: 0.75in; }
+.opener::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 0.42in;
+  background: url("img/papel_picado.svg") repeat-x left top / auto 0.42in; opacity: .95; }
+.cover { position: relative; }
+.cover::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 0.5in;
+  background: url("img/papel_picado.svg") repeat-x left top / auto 0.5in; }
+.cover-art { position: absolute; left: 0; right: 0; top: 3.55in; height: 6.2in; background: url("img/cover_buildings.png") center top / cover no-repeat; }
+.cover-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,42,74,0) 45%, rgba(15,42,74,.92) 78%); }
+.cover-top, .cover-figures, .cover-foot { position: relative; z-index: 2; }
+.cover-figures { position: absolute; }
+.cover-foot { position: absolute; }
+.cover-cap { position: absolute; right: 0.75in; top: 4.05in; z-index: 2; font-size: 6.8pt; color: #b9cde6; text-align: right; }
+.cover-cap b { color: #f2a600; }
+.plate h2 { margin-top: 0; }
+</style></head><body><section class="page cover">
+<div class="cover-art"></div>
+<div class="cover-cap">Every building in Pilsen · <b>built since 2000</b></div>
+<div class="cover-top">
+  <div class="cover-kicker">Lower West Side · Chicago Community Area 31 · 2000–2026</div>
+  <h1 class="cover-title">Pilsen,<br/>Ten Years On</h1>
+  <p class="cover-sub">A data update, verification and extension of the 2017 Pilsen Quality-of-Life Plan</p>
+</div>
+<div class="cover-figures">
+  <div><span class="cn">80% → 68%</span><span class="cl">Latino share of residents<br/>2011–15 → 2020–24</span></div>
+  <div><span class="cn">$47.8k → $80.3k</span><span class="cl">Median household income<br/>(2024 dollars)</span></div>
+  <div><span class="cn">−39%</span><span class="cl">Latino residents, 2000 → 2020<br/>(Census complete counts)</span></div>
+</div>
+<div class="cover-foot"><span>December 2026 · Working edition v1.0</span><span>Prepared for the Pilsen community and its partners</span></div>
+</section><section class="page ">
+<div class="grid2 about">
+  <div>
+    <div class="eyebrow">About this update</div>
+    <h2 class="serif">Why revisit the plan now</h2>
+    <p>The 2017 <i>Pilsen Quality-of-Life Plan</i> (UIC Great Cities Institute for the Pilsen Planning Committee) described a
+    community at a turning point: rising housing costs, stagnant incomes and the first signs that Pilsen's role as the center of
+    Mexican life in Chicago was under pressure. Its baseline data came mostly from the 2011–15 American Community Survey.</p>
+    <p>This edition does three things. It <b>verifies</b> the main quantitative statements in the 2017 plan against the primary
+    source; it <b>updates</b> the indicators to the latest data (ACS 2020–24, Census 2020, LODES 2024, city records through
+    November 2026); and it <b>extends</b> the analysis with comparisons to neighboring areas, a tract-level typology of
+    neighborhood change, a ten-year follow-up of the businesses on 18th Street, and a first look at technology and AI readiness.</p>
+    <h3>How to read the source tags</h3>
+    <p>Every chart carries a <span class="tag src">source tag</span> naming the dataset and table, and a <span class="tag plan">2017 Plan p.</span>
+    tag where it updates a figure printed in the original. In the Redline section, figures the 2017 plan got wrong are shown as
+    <del>struck through</del> with the <ins>verified value</ins> beside them.</p>
+    <h3>Comparison areas</h3>
+    <p>Pilsen (Lower West Side, CA 31) is compared with the City of Chicago and five neighboring community areas: South Lawndale
+    (Little Village, CA 30), Near West Side (28), Bridgeport (60), McKinley Park (59) and Brighton Park (58).</p>
+  </div>
+  <div>
+    <div class="eyebrow">Contents</div>
+    <ol class="toc"><li><span>At a glance</span><span class="dots"></span><span>03</span></li><li><span>Executive summary</span><span class="dots"></span><span>04</span></li><li><span>Study area, data and approach</span><span class="dots"></span><span>05</span></li><li><span>Pilsen, building by building</span><span class="dots"></span><span>06</span></li><li><span>01 People</span><span class="dots"></span><span>07</span></li><li><span>02 Income, education &amp; work</span><span class="dots"></span><span>09</span></li><li><span>03 Housing</span><span class="dots"></span><span>10</span></li><li><span>04 Property market &amp; assessment</span><span class="dots"></span><span>11</span></li><li><span>05 Neighborhood change</span><span class="dots"></span><span>13</span></li><li><span>06 Local economy &amp; 18th Street</span><span class="dots"></span><span>15</span></li><li><span>07 Jobs &amp; commuting</span><span class="dots"></span><span>18</span></li><li><span>08 Health</span><span class="dots"></span><span>20</span></li><li><span>09 Education &amp; youth</span><span class="dots"></span><span>23</span></li><li><span>10 Public safety</span><span class="dots"></span><span>25</span></li><li><span>11 Technology, digital access &amp; AI readiness</span><span class="dots"></span><span>26</span></li><li><span>12 Redline: verifying the 2017 plan</span><span class="dots"></span><span>29</span></li><li><span>13 The 2017 targets, scored</span><span class="dots"></span><span>37</span></li><li><span>14 What to track next</span><span class="dots"></span><span>38</span></li><li><span>A  Methodological appendix</span><span class="dots"></span><span>39</span></li></ol>
+    <div class="note">
+      <b>Reproducibility.</b> All figures are produced by open scripts from public data
+      (project repository). Numbers can be regenerated as new data are released.
+    </div>
+  </div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>About this update</span><span class="pn">02</span></div></section><section class="page ">
+<div class="eyebrow">At a glance</div>
+<h2 class="serif big">Nine years that reshaped Pilsen</h2>
+<p class="lede">The 2017 plan's baseline (ACS 2011–15) against the latest five-year estimates (ACS 2020–24). Of 43 indicators tested, 32 changed
+significantly (90% level, false-discovery rate controlled at 10%); the population total itself did not. Real median household income,
+which fell between 2000 and 2011–15, rose 68% in the nine years that followed.</p>
+<div class="glance-grid"><div class="glance"><div class="gl">Latino share of residents</div><div class="gv"><span class="g0">80%</span><span class="arrow">→</span><span class="g1">68%</span></div><div class="gc">Chicago today: 30%</div></div><div class="glance"><div class="gl">Speak Spanish at home (age 5+)</div><div class="gv"><span class="g0">71%</span><span class="arrow">→</span><span class="g1">58%</span></div><div class="gc">Chicago today: 24%</div></div><div class="glance"><div class="gl">Adults 25+ with a bachelor&#x27;s degree</div><div class="gv"><span class="g0">23%</span><span class="arrow">→</span><span class="g1">42%</span></div><div class="gc">Chicago today: 44%</div></div><div class="glance"><div class="gl">Median household income (2024 $)</div><div class="gv"><span class="g0">$47.8k</span><span class="arrow">→</span><span class="g1">$80.3k</span></div><div class="gc">Chicago today: $78.2k</div></div><div class="glance"><div class="gl">Poverty rate</div><div class="gv"><span class="g0">29%</span><span class="arrow">→</span><span class="g1">17%</span></div><div class="gc">Chicago today: 17%</div></div><div class="glance"><div class="gl">Working-age adults without health insurance</div><div class="gv"><span class="g0">41%</span><span class="arrow">→</span><span class="g1">16%</span></div><div class="gc">Chicago today: 13%</div></div><div class="glance"><div class="gl">Median gross rent (2024 $)</div><div class="gv"><span class="g0">$1,077</span><span class="arrow">→</span><span class="g1">$1,335</span></div><div class="gc">Chicago today: $1,440</div></div><div class="glance"><div class="gl">Renters paying 30%+ of income on housing</div><div class="gv"><span class="g0">51%</span><span class="arrow">→</span><span class="g1">36%</span></div><div class="gc">Chicago today: 48%</div></div><div class="glance"><div class="gl">Family households</div><div class="gv"><span class="g0">57%</span><span class="arrow">→</span><span class="g1">48%</span></div><div class="gc">Chicago today: 50%</div></div><div class="glance"><div class="gl">Residents under 18</div><div class="gv"><span class="g0">25%</span><span class="arrow">→</span><span class="g1">17%</span></div><div class="gc">Chicago today: 19%</div></div><div class="glance"><div class="gl">Residents in computer, engineering &amp; science jobs</div><div class="gv"><span class="g0">4.4%</span><span class="arrow">→</span><span class="g1">9.8%</span></div><div class="gc">Chicago today: 7.9%</div></div><div class="glance"><div class="gl">Workers who work from home</div><div class="gv"><span class="g0">2%</span><span class="arrow">→</span><span class="g1">19%</span></div><div class="gc">Chicago today: 21%</div></div></div>
+<div class="grid3 small-stats">
+  <div class="stat "><div class="sv">158 → 158</div><div class="sl">Licensed storefronts on 18th Street</div><div class="ss">2016 → 2026: stable count, new occupants</div></div>
+  <div class="stat "><div class="sv">58%</div><div class="sl">of licensed business locations today were first registered after 2016</div><div class="ss">440 of 762; includes changes of owner or account</div></div>
+  <div class="stat "><div class="sv">3.7%</div><div class="sl">of jobs located in Pilsen are held by residents</div><div class="ss">798 of 21,611 jobs in 2024 (4.8% in 2014)</div></div>
+</div>
+<p class="srcline">Sources: U.S. Census Bureau ACS 5-year 2011–15 and 2020–24 (tract tables aggregated to CA 31); City of Chicago Business Licenses; LEHD LODES 8.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>At a glance</span><span class="pn">03</span></div></section><section class="page ">
+<div class="eyebrow">Executive summary</div>
+<h2 class="serif big">From a threatened Mexican port of entry to a neighborhood in transition</h2>
+<div class="grid2 exec">
+<div>
+<p class="lede-sm">In 2017 the plan warned that rising housing costs and stagnant wages threatened Pilsen's Latino identity. The
+data since then are consistent with that concern: the population size held roughly steady while its make-up changed.
+Cross-sectional data cannot say how much of the change reflects households leaving and arriving versus change among those who stayed.</p>
+<h3>1. Fewer Latino residents, more households</h3>
+<p>Pilsen had 39,144 Latino residents in 2000 and 23,974 in 2020
+(Census) — a loss of 15,170, or 39%. Since the plan's baseline the
+Latino share fell from 80.5% to 68.2% while the number of households grew 23% (11,958 → 14,718) and housing units
+rose 17%. Households are smaller, younger adults and non-Latino White residents are more numerous, and children
+fell from one in four residents to one in six.</p>
+<h3>2. Incomes rose sharply</h3>
+<p>Median household income rose 68% in real terms ($47.8k → $80.3k, 2024 dollars) and is now at the level of the city median
+(the difference is within sampling error). Bachelor's-degree attainment almost doubled (23% → 42%). Rent burden fell from 51% to 36% of renters.
+Together with the fall in Latino and immigrant residents, this pattern most likely reflects in large part who lives in Pilsen now; these data
+cannot separate in-migration from gains among existing households.</p>
+<h3>3. No tract is low-income and unchanged</h3>
+<p>On point estimates, 5 of Pilsen's 11 tracts are classed as <b>gentrifying</b> and 3 more show both upgrading signals
+(rising degree share and rising real rent) from above the low-income line; none is low-income and unchanged. Under 18 alternative specifications,
+5–8 tracts show both signals (Appendix A.8); individual tract classes are sensitive to sampling error. 7 tracts meet a
+Latino population-loss threshold (−10% and −5 points); in 3 the decline is statistically significant.</p>
+</div>
+<div>
+<h3>4. 18th Street held its count, not its character</h3>
+<p>The corridor still has 158 licensed establishments (158 in 2016). Of the 199 businesses the plan inventoried in 2016, at least
+56 (28%) are still at the same address — 42% of the 134 that can be traced through City licences. The share of
+corridor businesses with Spanish-language names fell from about 26% to 20% (an approximate indicator).
+Restaurants and cafés grew by 31 establishments across Pilsen while manufacturing and food stores declined.</p>
+<h3>5. Jobs grew, but not for residents</h3>
+<p>Jobs located in Pilsen rose 31% from the plan's 2014 base (16,504 → 21,611), against 11.5% citywide; growth is sensitive to the
+base year because two large employers were re-coded in the job records (Section 06). Only 3.7% of these jobs are held by residents, down from 4.8%.
+Pilsen residents increasingly commute to the Loop and Near West Side.</p>
+<h3>6. Safer than the city in 2025, but not every year</h3>
+<p>All three crime rates were below the city's in 2025, but Pilsen's violent-crime rate exceeded the city's in 2021–23 (a robbery spike in 2023),
+property crime did so in 2024 and again in 2026 to date, and the property-crime rate is higher than at the plan's 2016 baseline.</p>
+<h3>7. The 2017 plan needs a corrected baseline</h3>
+<p>Of 97 figures and targets checked against primary sources, 49 are confirmed. 11 are corrected, 12 crime figures are re-defined because the plan mixed definitions, 7 could not be reproduced or were not met, and the remaining 18 are context rows or cannot be verified with public data.</p>
+<div class="callout"><b>Implication.</b> The policy question is shifting from <i>preventing</i> neighborhood change to <i>managing</i> it:
+protecting the remaining Mexican immigrant households, legacy businesses and affordable units, and connecting residents to the jobs
+located in their own neighborhood.</div>
+</div></div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Executive summary</span><span class="pn">04</span></div></section><section class="page ">
+<div class="eyebrow">Study area, data and approach</div>
+<h2 class="serif big">Same place, better measurement</h2>
+<div class="grid2">
+<div>
+<p>The study area is <b>Chicago Community Area 31 (Lower West Side)</b>, the geography used by the 2017 plan: 16th Street to
+the north, the Chicago River and I-55 to the south and east, and the rail line west of Western Avenue.</p>
+<p><b>Tracts to community areas.</b> Census tracts changed in 2010 and 2020. Each tract vintage is assigned to community
+areas with the Census Bureau's official relationship files (2000 → 2010 by population, 2010 → 2020 by land area, 2020 tracts
+by their internal point). CA 31 contains 15 tracts in 2000 and 11 in 2010 and 2020.</p>
+<p><b>Medians are recomputed, not averaged.</b> Neighborhood medians of income, rent and home value are interpolated from the
+aggregated distributions — the only correct way to obtain a community-area median. The 2017 plan's inconsistent income
+figures appear to stem from this step.</p>
+<p><b>Uncertainty.</b> ACS margins of error (90%) are propagated with Census Bureau formulas. A change is called significant
+only when it exceeds that uncertainty.</p>
+<p><b>Dollars</b> are expressed in 2024 dollars using the CPI-U.</p>
+</div>
+<div><table class="src-table"><thead><tr><th>Source</th><th>Used for</th><th>Geography</th></tr></thead><tbody><tr><td>U.S. Census Bureau — Census 2000, 2010, 2020</td><td>Population, race/ethnicity, tenure, households</td><td>Tract → community area</td></tr><tr><td>U.S. Census Bureau — ACS 5-year (2006–10 … 2020–24)</td><td>Income, education, language, housing costs, insurance, internet, occupations</td><td>Tract → community area; MOEs propagated</td></tr><tr><td>LEHD LODES 8 (2002–2024)</td><td>Jobs located in Pilsen, commuting flows, sectors</td><td>Block → tract → community area</td></tr><tr><td>City of Chicago — Business Licenses (r5kz-chrr)</td><td>Establishments, sectors, survival, relocations</td><td>Address / account + site</td></tr><tr><td>City of Chicago — Crimes 2001–present (ijzp-q8t2)</td><td>Violent, property, quality-of-life crime</td><td>Community area</td></tr><tr><td>City of Chicago — Affordable Rental Housing (s6ha-ppgi)</td><td>Supported affordable units</td><td>Community area</td></tr><tr><td>2017 Pilsen QoL Plan (GCI)</td><td>Baseline figures, targets, 18th St inventory (App. B)</td><td>Printed page cited</td></tr></tbody></table></div>
+</div>
+<div class="callout soft"><b>What this update cannot see.</b> Program outputs promised by the 2017 plan (workshops, units acquired, tax freezes,
+youth served) are recorded by partner organizations, not in public data. The targets section lists the records needed to close that gap.</div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Study area, data and approach</span><span class="pn">05</span></div></section><section class="page ">
+<div class="plate">
+<div class="eyebrow">Plate</div>
+<h2 class="serif big">Pilsen, building by building</h2>
+<p class="lede-sm">Each of the 7,998 active buildings in the community area, coloured by recorded year of construction. The
+nineteenth-century worker-cottage grid north of the rail line still defines the neighborhood; most construction since 2000
+(301 buildings) sits in the industrial corridor and along the edges of the residential grid.</p>
+<figure><img src="../outputs/figures/X1_buildings_by_era.png" style="max-height:7.0in" alt="Active buildings by recorded year built. A large share of records lack a year; &#x27;1899&#x27; is often used by the City for buildings built before 1900."/><figcaption><span class="cap">Active buildings by recorded year built. A large share of records lack a year; '1899' is often used by the City for buildings built before 1900.</span><span class="tags"><span class="tag src">City of Chicago Building Footprints syp8-uezg</span></span></figcaption></figure>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Pilsen, building by building</span><span class="pn">06</span></div></section><section class="page "><header class="opener"><div class="onum">01</div><div><div class="okick">Section</div><h1>People</h1><p class="dek">Pilsen kept roughly the same number of residents since the plan, but not the same residents.</p></div></header>
+<div class="grid-side">
+<div class="side">
+<p><b>Population.</b> After losing 8,300 residents between 2000 and 2010, Pilsen's population has been roughly flat
+(33,751 in 2020; 33,446 ± ACS margin in 2020–24).</p>
+<p><b>Who lives here changed.</b> The Latino share fell from 89% (2000) to 71% (2020) and to 68% in 2020–24. Non-Hispanic White
+residents nearly doubled (3,587 → 7,225).</p>
+<p>Little Village, the plan's natural comparison, remains 81% Latino.</p>
+</div>
+<div><figure><img src="../outputs/figures/P1_population.png" style="max-height:2.45in" alt="Population, 1980–2024. Hatched bars are reported, not re-verified."/><figcaption><span class="cap">Population, 1980–2024. Hatched bars are reported, not re-verified.</span><span class="tags"><span class="tag src">Census 2000–2020 SF1/DHC; ACS 2020–24 B01003</span><span class="tag plan">2017 Plan p.8</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/P2_latino_share.png" style="max-height:2.75in" alt="Latino share of residents, 2000 → 2020 (decennial counts)."/><figcaption><span class="cap">Latino share of residents, 2000 → 2020 (decennial counts).</span><span class="tags"><span class="tag src">Census 2000 SF1 P004; Census 2020 DHC P9</span><span class="tag plan">2017 Plan p.8</span></span></figcaption></figure></div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>People</span><span class="pn">07</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/P3_language.png" style="max-height:2.5in" alt="Spanish at home and limited-English households. Pilsen&#x27;s Spanish-speaking share fell 13 points since 2011–15; it is now closer to McKinley Park than to Little Village."/><figcaption><span class="cap">Spanish at home and limited-English households. Pilsen's Spanish-speaking share fell 13 points since 2011–15; it is now closer to McKinley Park than to Little Village.</span><span class="tags"><span class="tag src">ACS B16004, B16002/C16002</span></span></figcaption></figure>
+<div class="grid-side">
+<div class="side"><p><b>Smaller, older households.</b> Family households fell from 57% to 48% of all households, children from 25% to
+17% of residents, and residents 65+ rose from 8% to 12%. This matters for the plan's school-enrollment goals (see “The 2017 targets, scored”).</p>
+<p><b>Language as a service metric.</b> Even after the decline, one in seven Pilsen households (14%) is limited-English-speaking —
+about 2,100 households who need services in Spanish.</p></div>
+<div><table class="data-table compact"><thead><tr><th>2020–24</th><th>Pilsen</th><th>Little Village</th><th>Near West Side</th><th>Bridgeport</th><th>McKinley Park</th><th>Brighton Park</th><th>Chicago</th></tr></thead><tbody><tr><td>Population (2020–24)</td><td>33,446</td><td>69,884</td><td>68,165</td><td>33,675</td><td>14,854</td><td>42,994</td><td>2,710,553</td></tr><tr><td>Latino</td><td>68%</td><td>81%</td><td>12%</td><td>24%</td><td>57%</td><td>79%</td><td>30%</td></tr><tr><td>Mexican origin (of Latinos)</td><td>90%</td><td>90%</td><td>58%</td><td>75%</td><td>92%</td><td>89%</td><td>72%</td></tr><tr><td>Foreign-born</td><td>35%</td><td>35%</td><td>18%</td><td>33%</td><td>38%</td><td>43%</td><td>21%</td></tr><tr><td>Speak Spanish at home</td><td>58%</td><td>71%</td><td>8%</td><td>14%</td><td>48%</td><td>69%</td><td>24%</td></tr><tr><td>Limited-English households</td><td>14%</td><td>27%</td><td>3%</td><td>17%</td><td>11%</td><td>25%</td><td>7%</td></tr><tr><td>Under 18</td><td>17%</td><td>20%</td><td>11%</td><td>17%</td><td>19%</td><td>23%</td><td>19%</td></tr><tr><td>Age 65+</td><td>12%</td><td>12%</td><td>7%</td><td>16%</td><td>16%</td><td>10%</td><td>14%</td></tr><tr><td>Family households</td><td>48%</td><td>69%</td><td>33%</td><td>56%</td><td>64%</td><td>77%</td><td>50%</td></tr></tbody></table><p class="srcline">ACS 5-year 2020–24; tract tables aggregated to community areas. MOEs in outputs/tables/census_indicators_ca.csv.</p></div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>People</span><span class="pn">08</span></div></section><section class="page "><header class="opener"><div class="onum">02</div><div><div class="okick">Section</div><h1>Income, education &amp; work</h1><p class="dek">Incomes rose and poverty fell as the population changed.</p></div></header>
+<figure><img src="../outputs/figures/P4_income_poverty.png" style="max-height:2.4in" alt="Median household income (2024 dollars) and poverty rate. Pilsen&#x27;s 2020–24 median is at the level of Chicago&#x27;s (difference within sampling error)."/><figcaption><span class="cap">Median household income (2024 dollars) and poverty rate. Pilsen's 2020–24 median is at the level of Chicago's (difference within sampling error).</span><span class="tags"><span class="tag src">Census 2000 SF3 P052/P087; ACS B19001, B17001</span><span class="tag plan">2017 Plan p.9–10, 27</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/P5_education.png" style="max-height:2.4in" alt="Bachelor&#x27;s degree or higher, and adults without a high-school diploma."/><figcaption><span class="cap">Bachelor's degree or higher, and adults without a high-school diploma.</span><span class="tags"><span class="tag src">Census 2000 SF3 P037; ACS B15002</span><span class="tag plan">2017 Plan p.9</span></span></figcaption></figure>
+<div class="grid2 tight"><p>Unemployment fell from 11.4% to 7.0% and working-age adults without health insurance from 41% to 16% (ACA and
+state coverage expansions apply citywide). Households earning $100,000+ rose from 9% to 39% (nominal brackets).</p>
+<p>Little Village shows the same direction but far smaller change (income $40.6k → $54.6k; BA+ 6% → 15%), which suggests that
+Pilsen's change is driven by in-migration rather than by gains for long-time residents.</p></div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Income, education &amp; work</span><span class="pn">09</span></div></section><section class="page "><header class="opener"><div class="onum">03</div><div><div class="okick">Section</div><h1>Housing</h1><p class="dek">Real rents up 24% and home values up 38% since the plan's baseline — far faster than Chicago.</p></div></header>
+<figure><img src="../outputs/figures/P6_housing_costs.png" style="max-height:2.05in" alt="Median gross rent and median home value, 2024 dollars."/><figcaption><span class="cap">Median gross rent and median home value, 2024 dollars.</span><span class="tags"><span class="tag src">Census 2000 SF3 H062/H084; ACS B25063/B25075</span><span class="tag plan">2017 Plan p.17–18</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/P7_burden_ownership.png" style="max-height:2.05in" alt="Cost-burdened renters and owner-occupancy, 2011–15 (grey) to 2020–24 (ACS estimates; see the note on ownership below)."/><figcaption><span class="cap">Cost-burdened renters and owner-occupancy, 2011–15 (grey) to 2020–24 (ACS estimates; see the note on ownership below).</span><span class="tags"><span class="tag src">ACS B25070, B25003</span><span class="tag plan">2017 Plan p.17–18</span></span></figcaption></figure>
+<div class="grid2 tight">
+<p><b>Lower burden is not more affordability.</b> The share of renters paying 30%+ of income fell from 51% to 36% — now well below
+Chicago (48%) — even though rents rose faster than the city's — a pattern consistent with higher-income renters, not with cheaper housing.</p>
+<p><b>Ownership: read with care.</b> The ACS suggests owner-occupancy rose from 27% to 32% (±3), but the
+complete-count censuses found 24.3% in 2010 and 24.2% in 2020 — no change. The ACS has run several points above
+the census in Pilsen since 2006–10, so neither its level nor its apparent rise should be relied on. Occupied units grew from
+12,110 to 13,730 between the two censuses (+13%).</p>
+<div class="callout soft"><b>Affordable inventory.</b> The City's affordable rental list shows <b>352 supported units in 15
+properties</b> in Pilsen, 13 of them owned or managed by The Resurrection Project, and only <b>11 units under the Affordable
+Requirements Ordinance</b> — far from the plan's target of 250 inclusionary units (p.20).</div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Housing</span><span class="pn">10</span></div></section><section class="page "><header class="opener"><div class="onum">04</div><div><div class="okick">Section · New in this edition</div><h1>Property market &amp; assessment</h1><p class="dek">Homes that sell in Pilsen cost 39% more in real terms than in 2016 — and assessments weigh hardest on lower-priced homes.</p></div></header>
+<figure><img src="../outputs/figures/R1_median_sale_prices_by_class.png" style="max-height:2.75in" alt="Median arm&#x27;s-length sale price by property class, 2024 dollars, with bootstrap 95% confidence intervals. Cells with fewer than 20 sales are suppressed."/><figcaption><span class="cap">Median arm's-length sale price by property class, 2024 dollars, with bootstrap 95% confidence intervals. Cells with fewer than 20 sales are suppressed.</span><span class="tags"><span class="tag src">Cook County Assessor, Parcel Sales wvhk-k5uv</span><span class="tag plan">2017 Plan p.17</span></span></figcaption></figure>
+<div class="grid2 tight">
+<p><b>Prices.</b> The median arm's-length residential sale in Pilsen rose from $338k in 2016 (95% CI $297k–$367k;
+n = 184) to $471k in 2024 ($414k–$522k; n = 132), +39% in 2024 dollars;
+Chicago rose 8% ($301k → $325k). The 2025 median was $495k (nominal; n = 155).
+Two-to-six-flat buildings — the core of Pilsen's housing stock — sold for $392k in 2016 and $550k in 2024
+($143 → $198 per square foot by 2025; Chicago $105 → $163).</p>
+<p><b>Same homes, resold.</b> A repeat-sales index, which holds the mix of properties constant (Bailey, Muth & Nourse, 1963; Case & Shiller, 1989),
+puts Pilsen at 183 in 2025 (2016 = 100; 95% CI 166–202; 461 sale pairs) against 159 for Chicago.
+Several neighbors rose faster — Little Village 295, McKinley Park 281, Brighton Park 238 —
+so Pilsen's appreciation is part of a wider Southwest Side wave whose frontier has moved beyond it.</p>
+</div>
+<figure><img src="../outputs/figures/R2_repeat_sales_index.png" style="max-height:2.6in" alt="Repeat-sales price index (2016 = 100, nominal), with bootstrap confidence bands."/><figcaption><span class="cap">Repeat-sales price index (2016 = 100, nominal), with bootstrap confidence bands.</span><span class="tags"><span class="tag src">Cook County Assessor, Parcel Sales; pairs of arm&#x27;s-length sales of the same parcel</span></span></figcaption></figure>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Property market &amp; assessment</span><span class="pn">11</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/R3_flat_stock_and_corporate_buyers.png" style="max-height:2.9in" alt="Stock of two-to-six-flat buildings and condominiums, and share of purchases by companies (LLC, Inc., trusts excluded)."/><figcaption><span class="cap">Stock of two-to-six-flat buildings and condominiums, and share of purchases by companies (LLC, Inc., trusts excluded).</span><span class="tags"><span class="tag src">Cook County Assessor, Assessed Values uzyt-m557 and Parcel Sales</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/R4_assessment_ratio_study.png" style="max-height:2.75in" alt="Assessment ratio study: level (median ratio), uniformity (COD) and vertical equity (PRD)."/><figcaption><span class="cap">Assessment ratio study: level (median ratio), uniformity (COD) and vertical equity (PRD).</span><span class="tags"><span class="tag src">Cook County Assessor; IAAO (2013) standards</span></span></figcaption></figure>
+<div class="grid2 tight" style="font-size:8pt">
+<p><b>Stock and buyers.</b> The number of two-to-six-flat buildings was stable (3,491 in 2016, 3,513 in 2025) while condominium units rose
+from 467 to 713 PINs (including some deeded parking spaces) and condominium buildings from 62 to 118.
+Of 67 condominium buildings created since 2011, 53 were new construction and 9 conversions of older buildings.
+Companies bought 35% of the homes sold in Pilsen in 2017 (95% CI 29–41%; Chicago 15%)
+and 23% in 2025 (Chicago 16%).</p>
+<p><b>Assessments.</b> By IAAO standards Pilsen's assessments are neither uniform nor neutral: in 2025 the coefficient of dispersion was 34
+(standard: ≤ 15) and the price-related differential 1.14 (95% CI 1.08–1.20; standard: 0.98–1.03), meaning lower-priced
+homes are assessed at a higher share of their sale price than expensive ones. Both measures improved since 2016 (45; 1.28).
+<b>Triangulation:</b> homes that sold in 2011–15 went for 88% of the value owners reported to the ACS; in 2020–24, for 123% —
+the market now prices Pilsen above what long-time owners believe their homes are worth.</p>
+</div>
+<p class="small"><b>Plan targets.</b> Foreclosure filings fell from 4.0 to 2.0 per 200 parcels between 2011 and 2014 (target: 1), after which the Recorder's public files end.
+Property-tax exemptions and freezes cannot be scored: no parcel-level exemption data are published. Full methods: docs/property_methods_findings.md.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Property market &amp; assessment</span><span class="pn">12</span></div></section><section class="page "><header class="opener"><div class="onum">05</div><div><div class="okick">Section · New in this edition</div><h1>Neighborhood change</h1><p class="dek">No Pilsen tract is low-income and unchanged; most show both upgrading signals.</p></div></header>
+<figure><img src="../outputs/figures/P10_map_typology.png" style="max-height:4.55in" alt="Neighborhood-change typology, 2011–15 → 2020–24. Hatching marks a Latino population-loss signal."/><figcaption><span class="cap">Neighborhood-change typology, 2011–15 → 2020–24. Hatching marks a Latino population-loss signal.</span><span class="tags"><span class="tag src">ACS 5-yr 2011–15 harmonized to 2020 tracts; ACS 2020–24</span></span></figcaption></figure>
+<table class="data-table compact"><thead><tr><th>Area</th><th>Gentrifying</th><th>Above low-income line, both signals</th><th>Early signs of change</th><th>Low-income, not gentrifying</th><th>Above low-income line, fewer signals</th><th>Latino population-loss signal</th></tr></thead><tbody><tr><td>Bridgeport</td><td>4</td><td>3</td><td>0</td><td>0</td><td>3</td><td>4</td></tr><tr><td>Brighton Park</td><td>1</td><td>1</td><td>4</td><td>1</td><td>3</td><td>4</td></tr><tr><td>Pilsen</td><td>5</td><td>3</td><td>0</td><td>0</td><td>3</td><td>7</td></tr><tr><td>McKinley Park</td><td>0</td><td>3</td><td>0</td><td>0</td><td>2</td><td>2</td></tr><tr><td>Near West Side</td><td>2</td><td>4</td><td>2</td><td>2</td><td>10</td><td>2</td></tr><tr><td>Little Village</td><td>8</td><td>0</td><td>6</td><td>2</td><td>2</td><td>4</td></tr></tbody></table>
+<p class="srcline">Eligible (low-income) tracts: 2011–15 median household income below the 40th percentile of Chicago tracts ($38,221).
+Change signals: gain in bachelor's share above the city tract median (7.09 pts) and real rent growth above the city median (7.2%).</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Neighborhood change</span><span class="pn">13</span></div></section><section class="page ">
+<div class="grid-side">
+<div class="side">
+<div class="eyebrow">Segmentation</div>
+<h3 class="serif">Four kinds of neighborhood</h3>
+<p>To segment the study area, its 74 tracts were clustered on nine 2020–24 indicators (language, nativity, education, income,
+tenure, rent burden, broadband and remote work).</p>
+<p><b>In the four-group solution</b>, 9 of Pilsen's 11 tracts fall in the <i>Latino–professional transition</i> group — mixed Latino
+and non-Latino, 37% with degrees, $73k median income — and one in the <i>Immigrant Mexican core</i> that defines most of Little Village (14 tracts)
+and Brighton Park (9). The grouping depends on the number of clusters: with two or three groups, 7 of Pilsen's 11 tracts group with Little Village's
+core. The clusters are weak (Appendix A.8) and describe tracts, not households.</p>
+<p>Used with care, the segments can help plan services: limited-English and immigrant households remain numerous in Pilsen (14% of households
+are limited-English) and in the neighborhoods to its west and south.</p>
+</div>
+<div><figure><img src="../outputs/figures/P11_map_segments.png" style="max-height:5.6in" alt="Tract segments, 2020–24 (k-means, k = 4)."/><figcaption><span class="cap">Tract segments, 2020–24 (k-means, k = 4).</span><span class="tags"><span class="tag src">ACS 5-yr 2020–24, 9 indicators, standardized</span></span></figcaption></figure></div>
+</div>
+<table class="data-table compact"><thead><tr><th>Segment</th><th>Tracts</th><th>% Latino</th><th>% foreign-born</th><th>% BA+</th><th>Median income</th><th>% renters</th><th>% rent-burdened</th><th>% broadband</th></tr></thead><tbody><tr><td>Immigrant Mexican core</td><td>26</td><td>86</td><td>41</td><td>17</td><td>$62k</td><td>48</td><td>50</td><td>85</td></tr><tr><td>Low-income renters & students</td><td>8</td><td>16</td><td>12</td><td>34</td><td>$40k</td><td>81</td><td>50</td><td>80</td></tr><tr><td>High-income professional</td><td>17</td><td>18</td><td>21</td><td>68</td><td>$109k</td><td>59</td><td>39</td><td>93</td></tr><tr><td>Latino–professional transition</td><td>23</td><td>47</td><td>36</td><td>37</td><td>$73k</td><td>54</td><td>41</td><td>92</td></tr></tbody></table>
+<p class="srcline">Segment averages across tracts (unweighted). Full tract table: outputs/tables/tract_segments_study_area.csv.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Neighborhood change</span><span class="pn">14</span></div></section><section class="page "><header class="opener"><div class="onum">06</div><div><div class="okick">Section</div><h1>Local economy &amp; 18th Street</h1><p class="dek">The corridor kept its storefront count; its business mix changed.</p></div></header>
+<figure><img src="../outputs/figures/B1_establishments.png" style="max-height:2.35in" alt="Licensed fixed-location establishments, Pilsen and the 18th Street corridor."/><figcaption><span class="cap">Licensed fixed-location establishments, Pilsen and the 18th Street corridor.</span><span class="tags"><span class="tag src">Chicago Business Licenses r5kz-chrr; account+site, July 1</span><span class="tag plan">2017 Plan p.28</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/B2_sectors.png" style="max-height:3.0in" alt="Business mix, 2016 vs 2026."/><figcaption><span class="cap">Business mix, 2016 vs 2026.</span><span class="tags"><span class="tag src">Chicago Business Licenses; sector from license type, activity and name</span><span class="tag plan">2017 Plan p.28</span></span></figcaption></figure>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Local economy &amp; 18th Street</span><span class="pn">15</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/B3_survival.png" style="max-height:2.5in" alt="36% of the establishments licensed in 2016 still hold a licence at the same site in 2026 — similar to the 38% of 2006 establishments still licensed in 2016: turnover is high but not new."/><figcaption><span class="cap">36% of the establishments licensed in 2016 still hold a licence at the same site in 2026 — similar to the 38% of 2006 establishments still licensed in 2016: turnover is high but not new.</span><span class="tags"><span class="tag src">Chicago Business Licenses; same account and site</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/B4_spanish_names.png" style="max-height:2.3in" alt="Share of establishments with Spanish-language names — a proxy for Mexican/Latino-identified commerce."/><figcaption><span class="cap">Share of establishments with Spanish-language names — a proxy for Mexican/Latino-identified commerce.</span><span class="tags"><span class="tag src">Chicago Business Licenses; name-based indicator (see Methods)</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/B5_18th_followup.png" style="max-height:2.0in" alt="Follow-up of the 2016 walking inventory of 18th Street (plan Appendix B)."/><figcaption><span class="cap">Follow-up of the 2016 walking inventory of 18th Street (plan Appendix B).</span><span class="tags"><span class="tag src">Plan App. B matched to licenses by address ±4 and name similarity</span><span class="tag plan">2017 Plan p.95–98</span></span></figcaption></figure>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Local economy &amp; 18th Street</span><span class="pn">16</span></div></section><section class="page ">
+<div class="grid-side">
+<div class="side">
+<div class="eyebrow">Relocations</div>
+<h3 class="serif">Fewer business moves within Pilsen</h3>
+<p>Matching each business's city-wide license history identifies 386 relocations since 2006.</p>
+<p>Moves <i>within</i> Pilsen fell from 100 in 2006–16 (9.1 a year) to 44 in 2017–26 (4.4 a year):
+moves within the neighborhood have become less common. Detected moves are a lower bound and are not adjusted for the number of businesses at risk.</p>
+<p>Among departures, the share going to Southwest Side community areas (Little Village, Back of the Yards, Brighton Park, McKinley Park,
+Bridgeport and others) fell from 57% (43 of 75) to 38% (18 of 48;
+Fisher exact p = 0.04; suggestive given the small numbers). Among arrivals, the share from central and North Side areas rose from 47% to 59%,
+a difference that is <b>not statistically significant</b> (p = 0.27) with 68 and 51 cases.</p>
+<p class="small">Counts are a lower bound: moves with a new owner and a new name are not detected.</p>
+</div>
+<div><figure><img src="../outputs/figures/B6_relocations.png" style="max-height:2.35in" alt="Business relocations by period."/><figcaption><span class="cap">Business relocations by period.</span><span class="tags"><span class="tag src">Chicago Business Licenses, same accounts citywide (46,483 records)</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/B7_map_businesses.png" style="max-height:4.4in" alt="Businesses open in 2026, by opening period, and moves within Pilsen since 2017."/><figcaption><span class="cap">Businesses open in 2026, by opening period, and moves within Pilsen since 2017.</span><span class="tags"><span class="tag src">Chicago Business Licenses; geocoded by the City</span></span></figcaption></figure></div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Local economy &amp; 18th Street</span><span class="pn">17</span></div></section><section class="page "><header class="opener"><div class="onum">07</div><div><div class="okick">Section</div><h1>Jobs &amp; commuting</h1><p class="dek">Jobs located in Pilsen grew strongly — and residents hold a smaller share of them.</p></div></header>
+<figure><img src="../outputs/figures/J1_inflow_outflow_2002_2024.png" style="max-height:3.7in" alt="Jobs located in Pilsen and commuting flows, 2002–2024."/><figcaption><span class="cap">Jobs located in Pilsen and commuting flows, 2002–2024.</span><span class="tags"><span class="tag src">LEHD LODES 8 OD/WAC/RAC, JT00</span><span class="tag plan">2017 Plan p.28</span></span></figcaption></figure>
+<div class="grid2 tight"><p>The 2014 inflow/outflow figures in the plan are reproduced exactly (794 / 15,710 / 11,850). By 2024, 20,813 workers commuted
+in and 13,035 residents commuted out; only 798 both lived and worked in Pilsen.</p>
+<p>Caution: health-care and education jobs fall sharply in 2015 and return in 2022–23, consistent with large employers' jobs being re-coded to
+other addresses; 2014 education is also anomalously high. Excluding these two sectors, jobs grew 44% from 2014 and 22% from the 2015–19 average,
+so growth is real but its size depends on the base year.</p></div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Jobs &amp; commuting</span><span class="pn">18</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/J2_sectors_2014_2024.png" style="max-height:3.75in" alt="Jobs located in Pilsen by sector, 2014 and 2024. The plan&#x27;s 2014 values are reproduced exactly (see Redline); 2014 education and 2015–21 health care are affected by employer re-coding."/><figcaption><span class="cap">Jobs located in Pilsen by sector, 2014 and 2024. The plan's 2014 values are reproduced exactly (see Redline); 2014 education and 2015–21 health care are affected by employer re-coding.</span><span class="tags"><span class="tag src">LODES 8 WAC CNS01–CNS20</span><span class="tag plan">2017 Plan p.27</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/J3_knowledge_jobs_2010_2024.png" style="max-height:2.3in" alt="Knowledge-economy jobs (Information, Finance, Professional/technical): share of jobs held by residents vs located in Pilsen."/><figcaption><span class="cap">Knowledge-economy jobs (Information, Finance, Professional/technical): share of jobs held by residents vs located in Pilsen.</span><span class="tags"><span class="tag src">LODES 8 WAC/RAC</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/J4_destinations_2014_2024.png" style="max-height:2.4in" alt="Where Pilsen residents work."/><figcaption><span class="cap">Where Pilsen residents work.</span><span class="tags"><span class="tag src">LODES 8 OD</span></span></figcaption></figure>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Jobs &amp; commuting</span><span class="pn">19</span></div></section><section class="page "><header class="opener"><div class="onum">08</div><div><div class="okick">Section · New in this edition</div><h1>Health</h1><p class="dek">Pilsen still outlives Chicago by four years — but chronic-disease, mental-health and environmental burdens persist.</p></div></header>
+<figure><img src="../outputs/figures/H1_life_expectancy.png" style="max-height:3.2in" alt="Life expectancy at birth, Pilsen vs peers and Chicago. Three-year means smooth single-year noise in small populations."/><figcaption><span class="cap">Life expectancy at birth, Pilsen vs peers and Chicago. Three-year means smooth single-year noise in small populations.</span><span class="tags"><span class="tag src">IDPH death certificates via Chicago Health Atlas (VRLE); CDPH 1990–2010</span></span></figcaption></figure>
+<div class="grid2 tight">
+<p><b>Mortality.</b> Age-adjusted all-cause mortality in 2020–24 was 561 per 100,000 (95% CI 485–638), 27% below Chicago (771; 761–780).
+The four-year life-expectancy advantage (82.5 vs 78.5) dates back to 1990 and is consistent with the documented Latino mortality advantage
+(Markides & Coreil, 1986). Causes are shifting between 2012–16 and 2020–24: coronary deaths fell (84 → 55) while injury (79 → 109), overdose (27 → 41) and
+diabetes-related deaths (77 → 103) rose. On death counts (exact Poisson tests) the coronary, injury and diabetes changes are significant and the overdose rise
+is not; on age-adjusted rates with the Atlas's published errors, none is.</p>
+<p><b>Uncertainty rule.</b> Differences are called significant only when a two-sided z-test on published standard errors gives p &lt; 0.05;
+infant deaths use exact Poisson tests. Indicators without published error (life expectancy, EPA models, canopy, composite indices) are described,
+never tested. About 280 births and 160 deaths occur each year, so most within-Pilsen changes are not statistically distinguishable.</p>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Health</span><span class="pn">20</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/H2_healthy_chicago_survey.png" style="max-height:4.3in" alt="Healthy Chicago Survey measures, baseline (2014–17) and latest (2023–24), with 95% confidence intervals."/><figcaption><span class="cap">Healthy Chicago Survey measures, baseline (2014–17) and latest (2023–24), with 95% confidence intervals.</span><span class="tags"><span class="tag src">CDPH Healthy Chicago Survey via Chicago Health Atlas</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/H4_environment_green_space.png" style="max-height:2.75in" alt="Environmental burden and green space relative to Chicago."/><figcaption><span class="cap">Environmental burden and green space relative to Chicago.</span><span class="tags"><span class="tag src">EPA EJScreen/AirToxScreen via Health Atlas; Chicago tree canopy; Park District acreage</span><span class="tag plan">2017 Plan p.41</span></span></figcaption></figure>
+<p class="small"><b>Reading the evidence.</b> No chronic-disease measure changed significantly in Pilsen (obesity 28.7%, 95% CI 20.0–37.4, vs 34.3% citywide), while
+citywide obesity, diabetes and hypertension rose. Psychological distress (56.7% vs 47.9%, p = 0.08), food worry and fair/poor health are higher than the city
+but not significantly. Diesel particulate exposure is 1.4–1.8× the city, proximity to chemical-accident facilities about 2.2×, tree canopy 8.4% (lowest of the
+seven areas) and park land 1.18 acres per 1,000 residents (city 3.2). Survey mode changed in 2020; EPA methods change between vintages, so only same-year ratios are interpreted.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Health</span><span class="pn">21</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/H3_mortality_birth_outcomes.png" style="max-height:3.4in" alt="Mortality and birth outcomes, 2012–16 vs 2020–24."/><figcaption><span class="cap">Mortality and birth outcomes, 2012–16 vs 2020–24.</span><span class="tags"><span class="tag src">IDPH vital records via Chicago Health Atlas</span></span></figcaption></figure>
+<div class="callout soft"><b>Composition, again.</b> Economic hardship fell (index 87.7 → 66.1) and the Child Opportunity Index rose (7 → 33), probably in large part because
+the population changed. Births fell 40% between 2012–16 and 2020–24. Health gains measured at the neighborhood level therefore partly reflect who lives
+in Pilsen now as well as any change in health for long-time residents — the same caution that applies to income (see “Income, education & work”).</div>
+<p class="small">Full methods, provenance and verification: docs/health_methods_findings.md.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Health</span><span class="pn">22</span></div></section><section class="page "><header class="opener"><div class="onum">09</div><div><div class="okick">Section</div><h1>Education &amp; youth</h1><p class="dek">Enrollment fell 23%, in line with the decline in resident children. English learners now make up half of students.</p></div></header>
+<figure><img src="../outputs/figures/E1_enrollment_index.png" style="max-height:2.4in" alt="Enrollment at CPS schools located in each area, indexed to SY2016-17 = 100."/><figcaption><span class="cap">Enrollment at CPS schools located in each area, indexed to SY2016-17 = 100.</span><span class="tags"><span class="tag src">CPS School Profile Information, SY2016-17 to SY2024-25 (Chicago Data Portal)</span><span class="tag plan">2017 Plan p.53</span></span></figcaption></figure>
+<div class="grid2 tight">
+<p><b>Enrollment.</b> The 15 CPS schools located in Pilsen enrolled 6,989 students in SY2016-17 and 5,403 in SY2024-25 (−22.7%; CPS −11.9%).
+Elementary fell 24% and high school 20% (Juarez 1,739 → 1,508). No school opened or closed. Resident children (ACS under-18) fell by the same
+proportion (−23%, significant), so the ratio of students in Pilsen schools to resident children barely moved (96 → 97 per 100):
+the enrollment decline is consistent with demographic decline; market share cannot be measured without student-residence data.
+The first profile file, labelled SY2016-17 by the portal, appears to hold autumn-2017 counts, so the change covers about seven years.</p>
+<p><b>Unit of analysis.</b> These are schools <i>located</i> in Pilsen, not the schools Pilsen children attend — student residence is not public.
+Profile files carry uncertain year labels (some counts may refer to the following school year); results were re-run with a one-year shift and
+conclusions do not change. SY2019-20 profiles and SY2019-21 progress reports were not published; the SY2023-24 progress file duplicates SY2022-23 and was excluded.</p>
+</div>
+<figure><img src="../outputs/figures/E2_pilsen_enrollment_by_sector.png" style="max-height:2.6in" alt="Pilsen enrollment by school type and level."/><figcaption><span class="cap">Pilsen enrollment by school type and level.</span><span class="tags"><span class="tag src">CPS School Profile Information</span></span></figcaption></figure>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Education &amp; youth</span><span class="pn">23</span></div></section><section class="page ">
+<figure><img src="../outputs/figures/E3_juarez_graduation.png" style="max-height:2.75in" alt="Benito Juárez Community Academy five-year graduation rate vs CPS."/><figcaption><span class="cap">Benito Juárez Community Academy five-year graduation rate vs CPS.</span><span class="tags"><span class="tag src">CPS Progress Reports &amp; Report Cards (Chicago Data Portal)</span><span class="tag plan">2017 Plan p.53</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/E4_composition.png" style="max-height:2.3in" alt="Student composition in Pilsen schools vs CPS: low-income (definition changes; SY2017-18 omitted), English learners and Hispanic students."/><figcaption><span class="cap">Student composition in Pilsen schools vs CPS: low-income (definition changes; SY2017-18 omitted), English learners and Hispanic students.</span><span class="tags"><span class="tag src">CPS School Profile Information</span></span></figcaption></figure>
+<div class="grid2 tight">
+<p><b>Outcomes.</b> Juárez's graduation rate rose from 56.2% (class of 2011) to 80.9% (2016), fell below CPS in 2020–2022 and reached 86.6% in 2023 (CPS 85.6%).
+Freshman on-track was 86.0% (CPS 88.7%). Attendance fell from about 90% to 76–79% after 2020, in line with other CPS high schools. College enrollment was
+46.5% in 2022 (CPS 61.8%); a reported 79.5% for 2023 is a 33-point one-year jump and should be confirmed with CPS before use.</p>
+<p><b>Who the students are.</b> English learners rose from 31.5% to 51.4% of students in Pilsen schools (CPS 17.4% → 27.3%), with a jump in SY2024-25 consistent with
+recent newcomer arrivals. Low-income shares are not comparable over time because CPS changed its measure (SY2017-18 values are anomalous district-wide).
+<b>Implication:</b> a shrinking but increasingly English-learning student body — the opposite of the resident population's trend — points to schools as
+the main remaining anchor of Pilsen's immigrant families.</p>
+</div>
+<p class="small">Full methods and verification: docs/education_methods_findings.md. Blocked: cps.edu historical enrollment (2005–2016) and ISBE report cards.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Education &amp; youth</span><span class="pn">24</span></div></section><section class="page "><header class="opener"><div class="onum">10</div><div><div class="okick">Section</div><h1>Public safety</h1><p class="dek">Below the city rate in 2025 — but not in every recent year.</p></div></header>
+<figure><img src="../outputs/figures/C1_rates_lws_vs_chicago_2007_2025.png" style="max-height:2.35in" alt="Crime rates per 1,000 residents, Pilsen vs Chicago, 2007–2025."/><figcaption><span class="cap">Crime rates per 1,000 residents, Pilsen vs Chicago, 2007–2025.</span><span class="tags"><span class="tag src">Chicago Crimes ijzp-q8t2; Census 2010/2020 population</span><span class="tag plan">2017 Plan p.75</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/C2_rates_2025_lws_peers_chicago.png" style="max-height:2.15in" alt="2025 rates: Pilsen, peers and Chicago. Definitions in Methods; the 2017 plan counted all battery and assault as violent (see Redline)."/><figcaption><span class="cap">2025 rates: Pilsen, peers and Chicago. Definitions in Methods; the 2017 plan counted all battery and assault as violent (see Redline).</span><span class="tags"><span class="tag src">Chicago Crimes ijzp-q8t2</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/C3_ytd_2026_vs_2025.png" style="max-height:2.15in" alt="2026 to date vs the same period of 2025 (Jan 1–Nov 23)."/><figcaption><span class="cap">2026 to date vs the same period of 2025 (Jan 1–Nov 23).</span><span class="tags"><span class="tag src">Chicago Crimes ijzp-q8t2</span></span></figcaption></figure>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Public safety</span><span class="pn">25</span></div></section><section class="page "><header class="opener"><div class="onum">11</div><div><div class="okick">Section · New in this edition</div><h1>Technology, digital access &amp; AI readiness</h1><p class="dek">Pilsen closed its home-internet gap; the next questions are skills and who benefits from new tech jobs.</p></div></header>
+<figure><img src="../outputs/figures/P8_digital_access.png" style="max-height:2.05in" alt="Household computer and internet access, 2013–17 and 2020–24."/><figcaption><span class="cap">Household computer and internet access, 2013–17 and 2020–24.</span><span class="tags"><span class="tag src">ACS B28001, B28002</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/P9_tech_workforce.png" style="max-height:2.05in" alt="Residents in computer, engineering &amp; science occupations, and remote work."/><figcaption><span class="cap">Residents in computer, engineering & science occupations, and remote work.</span><span class="tags"><span class="tag src">ACS C24010, B08301</span></span></figcaption></figure>
+<div class="grid3 small-stats">
+  <div class="stat "><div class="sv">89%</div><div class="sl">of households have broadband</div><div class="ss">73% in 2013–17; equal to Chicago</div></div>
+  <div class="stat "><div class="sv">1 in 10</div><div class="sl">households rely on a smartphone only</div><div class="ss">21% in Little Village</div></div>
+  <div class="stat "><div class="sv">9.8%</div><div class="sl">of employed residents work in computer, engineering & science jobs</div><div class="ss">4.4% in 2011–15; Chicago 7.9%</div></div>
+</div>
+<div class="grid2 tight">
+<p><b>Infrastructure is already here.</b> City licenses show a large data-center campus at 2800 S Ashland Avenue — Quality
+Technology Services (licensed since 2015) and Amazon Data Services (since 2022) — inside Pilsen's industrial corridor. Data
+centers are the physical layer of AI, with high power demand and few local jobs; their footprint belongs in the environmental-health
+and land-use agenda.</p>
+<p><b>Remote work arrived.</b> Workers working from home rose from 2% to 19%, tracking Chicago (21%). Yet knowledge-economy jobs are
+only 5.9% of jobs located in Pilsen (Chicago 25.6%), while 16.1% of resident workers hold one — the tech economy lives in
+Pilsen but works elsewhere.</p>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Technology, digital access &amp; AI readiness</span><span class="pn">26</span></div></section><section class="page ">
+<div class="eyebrow">Technology & AI</div>
+<h2 class="serif big">Measuring AI readiness in a neighborhood</h2>
+<div class="grid2">
+<div><p>The decennial census and the ACS do not yet ask about artificial intelligence. Three sources can fill the gap: the Census
+Bureau's <b>Business Trends and Outlook Survey</b>, which since 2023 asks firms whether they use AI to produce goods or
+services; occupation-level <b>AI exposure</b> measures that can be applied to the jobs residents hold; and a
+<b>local survey module</b> on digital skills and AI use.</p>
+<p>The baseline is favorable on access — broadband parity with Chicago — and mixed on opportunity. Management,
+business, science and arts occupations — among the most exposed to generative AI — grew from 27% to 48% of employed residents,
+while production and transportation occupations fell from 19% to 10%. The residents most affected by AI, for better or worse,
+are increasingly the newcomers; long-time residents risk being left out of both its gains and its training.</p></div>
+<div class="callout"><b>Recommended addition to the plan.</b> Adopt an <i>AI & Digital Opportunity</i> indicator set: broadband and
+device access (ACS), residents in tech occupations (ACS), knowledge jobs located in Pilsen (LODES), business AI adoption (BTOS,
+metro), and a survey module on digital skills — reported every two years.</div>
+</div>
+<table class="data-table compact"><thead><tr><th>Indicator</th><th>Source</th><th>Geography</th><th>Status</th></tr></thead><tbody><tr><td>AI adoption by businesses</td><td>Census Business Trends & Outlook Survey (BTOS) — biweekly AI-use questions since 2023</td><td>U.S., Illinois, Chicago metro; sector; firm size</td><td>Included (next page)</td></tr><tr><td>AI exposure of residents' jobs</td><td>Occupation-level AI exposure scores (academic indices) × ACS occupations of residents (C24010)</td><td>Community area / tract</td><td>Proposed — method defined</td></tr><tr><td>Digital skills & AI use by residents</td><td>Short module in a new Pilsen Quality-of-Life survey (the 2016 survey had none)</td><td>Pilsen</td><td>Proposed — needs survey</td></tr><tr><td>Home internet & devices</td><td>ACS B28001/B28002</td><td>Tract</td><td>Included (this section)</td></tr><tr><td>Tech workforce & remote work</td><td>ACS C24010/C24030/B08301; LODES knowledge jobs</td><td>Tract / CA</td><td>Included (Jobs; this section)</td></tr><tr><td>Digital infrastructure</td><td>City business licenses, building permits (data centers, telecom)</td><td>Address</td><td>Included (this section)</td></tr><tr><td>Student CS / digital learning</td><td>CPS school-level computer-science and device data</td><td>School</td><td>Proposed</td></tr></tbody></table>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Technology, digital access &amp; AI readiness</span><span class="pn">27</span></div></section><section class="page ">
+<div class="eyebrow">Technology & AI · Business adoption</div>
+<h2 class="serif big">One in four Chicago-area businesses now uses AI</h2>
+<p class="lede-sm">24% of Chicago-metro employer businesses used AI in the last two weeks (16% a year earlier; U.S. 24%), and 25% report employees using generative AI for work tasks.</p>
+<figure><img src="../outputs/figures/A1_btos_ai_use_series.png" style="max-height:1.85in" alt="Share of employer businesses using AI, and expecting to use it, Dec 2025 – Nov 2026."/><figcaption><span class="cap">Share of employer businesses using AI, and expecting to use it, Dec 2025 – Nov 2026.</span><span class="tags"><span class="tag src">Census BTOS Q7, Q28 · National, State, Top 25 MSA files</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/A2_btos_ai_sector_size.png" style="max-height:2.15in" alt="AI use by sector and by firm size (U.S., mean of the latest six cycles). Pilsen&#x27;s largest employment sectors sit in the middle and bottom of the ranking."/><figcaption><span class="cap">AI use by sector and by firm size (U.S., mean of the latest six cycles). Pilsen's largest employment sectors sit in the middle and bottom of the ranking.</span><span class="tags"><span class="tag src">Census BTOS Q7 · Sector, Employment Size Class files</span></span></figcaption></figure>
+<figure><img src="../outputs/figures/A3_ai_jobmix_index.png" style="max-height:1.35in" alt="Expected AI adoption of the local job base: national sector rates weighted by 2024 jobs by sector."/><figcaption><span class="cap">Expected AI adoption of the local job base: national sector rates weighted by 2024 jobs by sector.</span><span class="tags"><span class="tag src">Census BTOS × LEHD LODES 8 (2024)</span></span></figcaption></figure>
+<div class="grid2 tight" style="font-size:7.9pt">
+<p><b>What this means for Pilsen.</b> Adoption is concentrated in information, professional services and finance (40–47%) and in large firms (42% at 250+
+employees, 24% at 1–4). The jobs located in Pilsen — logistics, wholesale, food service, health and administrative support — are in sectors
+with below-average adoption, and most of its roughly 762 licensed business locations are small. Pilsen's job base therefore sits about five points below
+Chicago's on expected AI use (22% vs 27%), while its residents, who increasingly work downtown, are close to the city average (25% vs 26%).</p>
+<p><b>Jobs.</b> Nationally, among the roughly one in four businesses that use AI, 7% said it increased their headcount over
+six months and 2.4% that it decreased it; for new hires, decreases (3.2%) exceeded increases (2.4%). These questions
+cover only two recent cycles. <b>Caveats:</b> the survey now labels AI "Super Intelligence (SI),
+formerly referred to as AI"; the current question (any business function) began in late 2025 and is not comparable with earlier, narrower BTOS
+estimates. Estimates are shares of firms, not workers; metro estimates carry standard errors of ±2–3 points.</p>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Technology, digital access &amp; AI readiness</span><span class="pn">28</span></div></section><section class="page "><header class="opener"><div class="onum">12</div><div><div class="okick">Section · Verification</div><h1>Redline: verifying the 2017 plan</h1><p class="dek">The 2017 plan's main figures, traced back to their primary sources.</p></div></header>
+<p class="lede-sm">97 figures checked. <span class="chip">Confirmed: <b>49</b></span> <span class="chip">Not verifiable: <b>16</b></span> <span class="chip">Re-defined: <b>12</b></span> <span class="chip">Corrected: <b>11</b></span> <span class="chip">Not reproduced: <b>5</b></span> <span class="chip">Not met: <b>2</b></span> <span class="chip">Triangulated: <b>1</b></span> <span class="chip">Context only: <b>1</b></span></p>
+<table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Population</td><td>Total population, 2000</td><td>44,031</td><td>44,031</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000 SF1 P001</td></tr><tr><td>Population</td><td>Total population, 2010</td><td>35,769</td><td>35,769</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2010 SF1 P001</td></tr><tr><td>Population</td><td>Total population, 2011–15</td><td>34,410</td><td>34,410</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B01003</td></tr><tr><td>Population</td><td>Population change 2000–2010</td><td><del>−20.4% (&#x27;largest decrease&#x27;)</del></td><td><ins>-18.8%</ins></td><td>p.8</td><td><span class="st corrected">Corrected</span></td><td>Census 2000/2010 SF1</td></tr><tr><td>Population</td><td>Population 1980 / 1990</td><td>44,951 / 45,654</td><td>—</td><td>p.8</td><td><span class="st not">Not verifiable</span></td><td>Census 1980/1990</td></tr><tr><td>Population</td><td>Hispanic/Latino population, 2000</td><td>39,144</td><td>39,144</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000 SF1 P004</td></tr><tr><td>Population</td><td>Hispanic/Latino population, 2011–15</td><td>27,693</td><td>27,693 (±1,609)</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B03002</td></tr><tr><td>Population</td><td>Non-Hispanic White population, 2000</td><td><del>3,486 (text) vs 3,587 (chart)</del></td><td><ins>3,587</ins></td><td>p.8</td><td><span class="st corrected">Corrected</span></td><td>Census 2000 SF1 P004</td></tr><tr><td>Population</td><td>Non-Hispanic White population, 2011–15</td><td>4,617</td><td>4,617 (±485)</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B03002</td></tr><tr><td>Population</td><td>Non-Hispanic Black population, 2011–15</td><td>1,117</td><td>1,117 (±314)</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B03002</td></tr><tr><td>Population</td><td>Latino share of population, 2011–15</td><td>80.5%</td><td>80.5% (±3.2)</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B03002</td></tr><tr><td>Population</td><td>Mexican origin, share of Latinos, 2011–15</td><td>91.9%</td><td>91.9% (±2.2)</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B03001</td></tr><tr><td>Population</td><td>Puerto Rican origin, share of Latinos, 2011–15</td><td>4.8%</td><td>4.4% (±1.7)</td><td>p.8</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B03001</td></tr><tr><td>Population</td><td>Latino share fell ~9 points since 2000</td><td>~9 pp</td><td>88.9% → 80.5% = −8.4 pp</td><td>p.6</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000; ACS 2011–15</td></tr><tr><td>Households</td><td>Family households, 2011–15</td><td>56.8%</td><td>56.8% (±2.7)</td><td>p.9</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B11001</td></tr><tr><td>Households</td><td>Drop in family households 2000 → 2011–15</td><td><del>&#x27;dropped by 26 percentage points&#x27;</del></td><td><ins>72.6% → 56.8% = −15.8 pp</ins></td><td>p.9</td><td><span class="st corrected">Corrected</span></td><td>Plan chart p.9; ACS 2011–15</td></tr><tr><td>Education</td><td>Less than high school diploma, 2011–15</td><td>35.1%</td><td>35.1% (±2.5)</td><td>p.9</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B15002</td></tr></tbody></table>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">29</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Education</td><td>Bachelor&#x27;s degree or higher, 2011–15</td><td><del>21.4% (text) vs 23.1% (chart)</del></td><td><ins>23.1% (±1.8)</ins></td><td>p.9–10</td><td><span class="st corrected">Corrected</span></td><td>ACS 2011–15 B15002</td></tr><tr><td>Education</td><td>Less than high school diploma, 1990 → 2000</td><td>67.7% (1990)</td><td>2000: 56.5%</td><td>p.9</td><td><span class="st not">Not verifiable</span></td><td>Census 2000 SF3 P037</td></tr><tr><td>Income</td><td>Median household income, 2000 (2015 $)</td><td><del>$39,506 (p.10) / $39,433 (p.27) / implied $38,613 (p.9 text)</del></td><td><ins>$39,799</ins></td><td>p.9, 10, 27</td><td><span class="st corrected">Corrected</span></td><td>Census 2000 SF3 P052</td></tr><tr><td>Income</td><td>Median household income, 2011–15</td><td><del>$35,103 (text) vs $35,996 (chart)</del></td><td><ins>$36,090</ins></td><td>p.9–10</td><td><span class="st corrected">Corrected</span></td><td>ACS 2011–15 B19001</td></tr><tr><td>Income</td><td>Change in median income 2000 → 2011–15</td><td><del>−$3,437 (−9%) (p.27); −$3,510 (p.9)</del></td><td><ins>−$3,709 (−9%)</ins></td><td>p.9, 27</td><td><span class="st corrected">Corrected</span></td><td>Census 2000; ACS 2011–15</td></tr><tr><td>Income</td><td>Households earning &lt; $25k, 2000 → 2011–15</td><td>29.7% → 34.3%</td><td>29.8% → 34.4%</td><td>p.10</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000 SF3 P052; ACS B19001</td></tr><tr><td>Income</td><td>Poverty rate, 2000</td><td>24.6%</td><td>24.6% (families)</td><td>p.10</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000 SF3 P090</td></tr><tr><td>Income</td><td>Poverty rate, 2011–15</td><td>24.9%</td><td>24.9% (±3.6; families)</td><td>p.10</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B17010</td></tr><tr><td>Housing</td><td>Owner-occupied: Pilsen vs Chicago, 2011–15</td><td>27% vs 44%</td><td>26.6% vs 44.3%</td><td>p.17</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B25003</td></tr><tr><td>Housing</td><td>&#x27;Pilsen has a lower percentage of homeowners than Chicago by 48 percent&#x27;</td><td><del>48%</del></td><td><ins>17.7 pp lower; 40% lower in relative terms</ins></td><td>p.17</td><td><span class="st corrected">Corrected</span></td><td>ACS 2011–15 B25003</td></tr><tr><td>Housing</td><td>Median home value, 2011–15</td><td>$198,006</td><td>$198,277</td><td>p.17</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B25075</td></tr><tr><td>Housing</td><td>Median home value, 2000 (2015 $)</td><td>$177,488</td><td>$178,599</td><td>p.17</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000 SF3 H084</td></tr><tr><td>Housing</td><td>Median rent, 2011–15</td><td>$814</td><td>$814 (gross rent)</td><td>p.18</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B25063</td></tr><tr><td>Housing</td><td>Median rent, 2000 (2015 $)</td><td>$665</td><td>$664</td><td>p.18</td><td><span class="st confirmed">Confirmed</span></td><td>Census 2000 SF3 H062</td></tr><tr><td>Housing</td><td>Cost-burdened renters / owners with mortgage, 2011–15</td><td>49% / 50%</td><td>51% (±3) / 49% (±7)</td><td>p.18</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B25070, B25091</td></tr><tr><td>Health</td><td>Insured adults 18–64 (Pilsen ~57–60%)</td><td>57% / 58% / 60% by age group</td><td>59% insured (±2)</td><td>p.41</td><td><span class="st confirmed">Confirmed</span></td><td>ACS 2011–15 B27001</td></tr><tr><td>Survey</td><td>Q: level of crime — reported total</td><td><del>Total 163</del></td><td><ins>Rows sum to 117</ins></td><td>p.101</td><td><span class="st corrected">Corrected</span></td><td>Plan Appendix C</td></tr><tr><td>Survey</td><td>Q: afterschool programs affordable?</td><td><del>37 / 27 / 64</del></td><td><ins>Identical to early-childhood item</ins></td><td>p.100</td><td><span class="st corrected">Corrected</span></td><td>Plan Appendix C</td></tr><tr><td>Business</td><td>Businesses on 18th St (walking survey 2016)</td><td>194</td><td>199 business entries parsed from Appendix B</td><td>p.28</td><td><span class="st confirmed">Confirmed</span></td><td>Plan Appendix B</td></tr></tbody></table><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">30</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Document</td><td>Timeline: &#x27;Data sources available on page 56&#x27;</td><td><del>p.56</del></td><td><ins>Data sources are on p.86</ins></td><td>p.7</td><td><span class="st corrected">Corrected</span></td><td>Plan</td></tr><tr><td>Public safety</td><td>Violent rate per 1,000, Lower West Side, 2016</td><td><del>23.1</del></td><td><ins>7.8</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Violent rate per 1,000, Chicago, 2016</td><td><del>30.1</del></td><td><ins>10.2</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Violent crimes, Pilsen (count), 2007</td><td>317</td><td>321</td><td>p.75</td><td><span class="st confirmed">Confirmed</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Violent crimes, Pilsen (count), 2011</td><td>232</td><td>236</td><td>p.75</td><td><span class="st confirmed">Confirmed</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Violent crimes, Pilsen (count), 2015</td><td>228</td><td>230</td><td>p.75</td><td><span class="st confirmed">Confirmed</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Violent crime change 2007-2015, Pilsen (%)</td><td>-28</td><td>-28</td><td>p.75</td><td><span class="st confirmed">Confirmed</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Property rate per 1,000, Lower West Side, 2016</td><td>24.7</td><td>24.7</td><td>p.75</td><td><span class="st confirmed">Confirmed</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Property rate per 1,000, Chicago, 2016</td><td>32.2</td><td>32.2</td><td>p.75</td><td><span class="st confirmed">Confirmed</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Property crimes, Pilsen (count), 2007</td><td><del>1287</del></td><td><ins>1360</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Property crimes, Pilsen (count), 2011</td><td><del>1133</del></td><td><ins>1206</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Property crimes, Pilsen (count), 2015</td><td><del>729</del></td><td><ins>802</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Property crime change 2007-2015, Pilsen (%)</td><td><del>-43</del></td><td><ins>-41</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Quality-of-life rate per 1,000, Lower West Side, 2016</td><td><del>14</del></td><td><ins>15.7</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Quality-of-life rate per 1,000, Chicago, 2016</td><td><del>16.5</del></td><td><ins>19.6</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Quality-of-life crimes, Pilsen (count), 2007</td><td><del>1049</del></td><td><ins>1271</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Quality-of-life crimes, Pilsen (count), 2011</td><td><del>787</del></td><td><ins>1005</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Public safety</td><td>Quality-of-life crimes, Pilsen (count), 2015</td><td><del>508</del></td><td><ins>644</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr></tbody></table><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">31</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Public safety</td><td>Quality-of-life crime change 2007-2015, Pilsen (%)</td><td><del>-52</del></td><td><ins>-49</ins></td><td>p.75</td><td><span class="st corrected">Re-defined</span></td><td>CPD via Data Portal</td></tr><tr><td>Jobs</td><td>Work and live in Pilsen, 2014</td><td>794</td><td>794</td><td>p.28</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Work in Pilsen, live outside, 2014</td><td>15710</td><td>15,710</td><td>p.28</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Live in Pilsen, work outside, 2014 - incl. jobs in other states</td><td>11850</td><td>11,850</td><td>p.28</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Total jobs located in Pilsen, 2014 (implied: 15,710 + 794)</td><td>16504</td><td>16,504</td><td>p.28</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Employed residents, 2014 (implied: 11,850 + 794)</td><td>12644</td><td>12,644</td><td>p.28</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Jobs in Pilsen, Manufacturing (31-33), 2014</td><td>2063</td><td>2,063</td><td>p.27</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Jobs in Pilsen, Wholesale trade (42), 2014</td><td>2519</td><td>2,519</td><td>p.27</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Jobs in Pilsen, Administrative &amp; support, waste mgmt (56), 2014</td><td>1856</td><td>1,856</td><td>p.27</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Jobs in Pilsen, Educational services (61), 2014</td><td>1853</td><td>1,853</td><td>p.27</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Jobs in Pilsen, Health care &amp; social assistance (62), 2014</td><td>3169</td><td>3,169</td><td>p.27</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Jobs</td><td>Top 5 sectors&#x27; share of jobs in Pilsen, 2014 (%)</td><td>nearly 70</td><td>69.4</td><td>p.27</td><td><span class="st confirmed">Confirmed</span></td><td>LEHD LODES 8</td></tr><tr><td>Health</td><td>Open space per 1,000 residents (Pilsen)</td><td>roughly 1 acre per 1,000 (vs 2-acre guideline)</td><td>1.11 acres/1,000 (2010 pop 35,769); 1.18 (2020 pop 33,751); 10 CPD parks, 39.9 listed acres</td><td>p.41</td><td><span class="st confirmed">Confirmed</span></td><td>Chicago Park District park boundaries (data portal ejsh-fztr) + Census 2010 SF1 / 2020 DHC</td></tr><tr><td>Health</td><td>Harrison Park acreage</td><td>17.4 acres</td><td>17.39 acres (CPD locations table); 18.58 acres (CPD boundary file)</td><td>p.41</td><td><span class="st confirmed">Confirmed</span></td><td>Chicago Park District, Parks - Locations (wwy2-k7b3) and Park Boundaries (ejsh-fztr)</td></tr><tr><td>Health</td><td>Dvorak Park acreage</td><td>5.6 acres</td><td>5.63 acres (CPD locations table); 6.34 acres (CPD boundary file)</td><td>p.41</td><td><span class="st confirmed">Confirmed</span></td><td>Chicago Park District, Parks - Locations (wwy2-k7b3) and Park Boundaries (ejsh-fztr)</td></tr></tbody></table><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">32</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Health</td><td>Obesity among Pilsen kindergarteners, 6th and 9th graders, 2010-2011</td><td>47%-53%</td><td>—</td><td>p.42</td><td><span class="st not">Not verifiable</span></td><td>CDPH &amp; CPS (2013) report; not in open data</td></tr><tr><td>Health</td><td>Top three causes of death in Pilsen</td><td><del>coronary heart disease, stroke, diabetes</del></td><td><ins>CDPH 2004-08 (deaths): Cancer (all sites), Coronary heart disease, Injury, unintentional, Stroke (cerebrovascular disease). Health Atlas 2012-16 deaths: heart disease 169 (CHD 84), cancer 155, injury 79 (accidents 41), stroke 37, diabetes 27</ins></td><td>p.40</td><td><span class="st corrected">Not reproduced</span></td><td>CDPH Selected underlying causes of death 2006-2010 release (j6cj-r444); Chicago Health Atlas (IDPH death files)</td></tr><tr><td>Health</td><td>Survey: health care rated available/very available</td><td>34%</td><td>6.0% + 28.4% = 34.4% (n=116)</td><td>p.40, p.42 (table p.104)</td><td><span class="st not">Not verifiable</span></td><td>GCI Quality-of-Life Survey (2016), Appendix C</td></tr><tr><td>Health</td><td>Survey: health-care quality good/very good; poor/very poor</td><td>25%; 32%</td><td>4.5% + 20.5% = 25.0%; 25.0% + 7.1% = 32.1% (n=112)</td><td>p.42 (table p.104)</td><td><span class="st not">Not verifiable</span></td><td>GCI survey, Appendix C</td></tr><tr><td>Health</td><td>Survey: mental-health services little/no availability</td><td>50%</td><td>30.8% + 19.6% = 50.4% (n=107)</td><td>p.40, p.42 (table p.104)</td><td><span class="st not">Not verifiable</span></td><td>GCI survey, Appendix C</td></tr><tr><td>Health</td><td>Survey: healthy food available/very available</td><td>36%</td><td>5.1% + 31.4% = 36.4% (n=118)</td><td>p.42 (table p.104)</td><td><span class="st not">Not verifiable</span></td><td>GCI survey, Appendix C</td></tr><tr><td>Health</td><td>TARGET: +10% green-space ratio (acres per 1,000)</td><td>+10%</td><td>+6.0% (2010-&gt;2020 census population, constant CPD acreage); no new CPD parkland in the public boundary file since 2016</td><td>p.48 (Health Action 4.3, Year 5)</td><td><span class="st not">Not met</span></td><td>CPD park boundaries (ejsh-fztr); Census 2010/2020; Health Atlas UTC (Trees at Work)</td></tr><tr><td>Education</td><td>Total yearly enrollment, Pilsen public schools, 2005</td><td>6,534</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>CPS, 2005-2016 enrollment (per plan); not on data portal</td></tr><tr><td>Education</td><td>Total yearly enrollment, Pilsen public schools, 2016</td><td><del>4,618</del></td><td><ins>5,728 (11 district schools incl. Juarez); 3,989 (10 district elementary); 4,266 (all elementary incl. charter)</ins></td><td>p.53</td><td><span class="st corrected">Not reproduced</span></td><td>City of Chicago Data Portal, CPS School Profile Information SY1617 (8i6r-et8s)</td></tr></tbody></table><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">33</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Education</td><td>Elementary enrollment change 2005-2016</td><td>-29%</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>CPS (per plan)</td></tr><tr><td>Education</td><td>Juarez 5-year cohort graduation rate, class of 2011</td><td><del>55.6%</del></td><td><ins>56.2%</ins></td><td>p.53</td><td><span class="st corrected">Not reproduced</span></td><td>City of Chicago Data Portal, CPS report card (qemx-3d9f)</td></tr><tr><td>Education</td><td>Juarez 5-year cohort graduation rate, class of 2012</td><td><del>68.0%</del></td><td><ins>68.8%</ins></td><td>p.53</td><td><span class="st corrected">Not reproduced</span></td><td>City of Chicago Data Portal, CPS report card (2m8w-izji)</td></tr><tr><td>Education</td><td>Juarez 5-year cohort graduation rate, class of 2013</td><td><del>67.7%</del></td><td><ins>69.3%</ins></td><td>p.53</td><td><span class="st corrected">Not reproduced</span></td><td>City of Chicago Data Portal, CPS report card (2m8w-izji)</td></tr><tr><td>Education</td><td>Juarez 5-year cohort graduation rate, class of 2014</td><td>74.0%</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>City of Chicago Data Portal, CPS report card (n/a)</td></tr><tr><td>Education</td><td>Juarez 5-year cohort graduation rate, class of 2015</td><td>80.8%</td><td>80.8%</td><td>p.53</td><td><span class="st confirmed">Confirmed</span></td><td>City of Chicago Data Portal, CPS report card (cp7s-7gxg)</td></tr><tr><td>Education</td><td>Juarez 5-year cohort graduation rate, class of 2016</td><td>80.9%</td><td>80.9%</td><td>p.53</td><td><span class="st confirmed">Confirmed</span></td><td>City of Chicago Data Portal, CPS report card (wkiz-8iya)</td></tr><tr><td>Education</td><td>CPS 5-year cohort graduation rate, class of 2011</td><td>56.9%</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)</td></tr><tr><td>Education</td><td>CPS 5-year cohort graduation rate, class of 2012</td><td>59.3%</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)</td></tr><tr><td>Education</td><td>CPS 5-year cohort graduation rate, class of 2013</td><td>62.5%</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)</td></tr></tbody></table><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">34</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Education</td><td>CPS 5-year cohort graduation rate, class of 2014</td><td>66.3%</td><td>—</td><td>p.53</td><td><span class="st not">Not verifiable</span></td><td>City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)</td></tr><tr><td>Education</td><td>CPS 5-year cohort graduation rate, class of 2015</td><td>69.9%</td><td>69.9%</td><td>p.53</td><td><span class="st confirmed">Confirmed</span></td><td>City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)</td></tr><tr><td>Education</td><td>CPS 5-year cohort graduation rate, class of 2016</td><td>73.5%</td><td>73.5%</td><td>p.53</td><td><span class="st confirmed">Confirmed</span></td><td>City of Chicago Data Portal, CPS School Progress Reports SY1617 (cp7s-7gxg)</td></tr><tr><td>Education</td><td>Juarez graduation rate change 2011-2016</td><td>+25 pp</td><td>+24.7 pp</td><td>p.53</td><td><span class="st confirmed">Confirmed</span></td><td>9xs2-f89t / qemx-3d9f / cp7s-7gxg</td></tr><tr><td>Education</td><td>Target: +20% enrollment at Pilsen schools by Year 5 (Strategy 1, Action 1.2)</td><td>+20%</td><td>-23.7% all CA-31 schools; -23.4% district neighborhood schools (SY2016-17 -&gt; SY2022-23)</td><td>p.57</td><td><span class="st not">Not met</span></td><td>CPS School Profile Information SY1617-SY2425</td></tr><tr><td>Property</td><td>Median home value, Pilsen (ACS 2011-15 owner-reported)</td><td>$198,006</td><td>ACS $198,277; assessor median arm&#x27;s-length sale 2011-15 = $173,750 (95% CI 165,000-180,000; n=606); single-family $132,633</td><td>p.17</td><td><span class="st not">Triangulated</span></td><td>ACS 5-yr 2011-15 B25077; CCAO Parcel Sales wvhk-k5uv</td></tr><tr><td>Property</td><td>Housing 4.5: property tax freezes/exemptions initiated (100 yr1; 240 yr3; 500 yr5)</td><td>100 / 240 / 500</td><td>Not computable: no PIN-level exemption data on the open portal; the archived tax-code table (a536-gjbq, 2010-19) suppresses 88% of the tax-code x year rows covering Pilsen, and the main tax code (77001) holds 5,830 Pilsen PINs = only 11% of its 51,923 PINs</td><td>p.23</td><td><span class="st not">Not verifiable</span></td><td>CCAO a536-gjbq; nj4t-kc8j (tax_code by CA)</td></tr><tr><td>Property</td><td>Housing 4.2: foreclosure rate (Year 5 target &lt;= 1 per 200 parcels)</td><td>1 per 200 parcels</td><td>Baseline only: Pilsen lis pendens filings per 200 parcels = 2011: 4.05; 2012: 3.58; 2013: 2.70; 2014: 2.04 (Chicago 2011: 5.17; 2012: 5.01; 2013: 2.87; 2014: 1.90)</td><td>p.23</td><td><span class="st not">Not verifiable</span></td><td>Cook County Recorder epxa-9ihc, 9br9-dhca, nk2q-7kjv</td></tr></tbody></table><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">35</span></div></section><section class="page "><table class="data-table redline"><thead><tr><th>Topic</th><th>Indicator</th><th>2017 plan</th><th>Verified</th><th>Page</th><th>Status</th><th>Primary source</th></tr></thead><tbody><tr><td>Property</td><td>Housing 3.1 context: stock of 2-6 flat buildings (class 211+212 PINs), Pilsen</td><td>Preserve 75 2-7 unit properties (yr5)</td><td>2010: 3,495; 2016: 3,491; 2021: 3,508; 2025: 3,513 (+0.6% vs 2016)</td><td>p.22</td><td><span class="st not">Context only</span></td><td>CCAO Assessed Values uzyt-m557</td></tr></tbody></table><div class="callout soft"><b>Notes.</b> "Re-defined" crime rows: the plan's violent-crime rate (23.1) is reproduced only if all battery and assault are
+counted (23.5); its Tribune counts match the narrower FBI-style definition used here. Quality-of-life rates match criminal damage
+plus narcotics only. Module rows (health, education, property)
+use the status vocabulary of their own methods notes.</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Redline: verifying the 2017 plan</span><span class="pn">36</span></div></section><section class="page "><header class="opener"><div class="onum">13</div><div><div class="okick">Section</div><h1>The 2017 targets, scored</h1><p class="dek">Public data can score a handful of the plan's five-year targets; most need partner records.</p></div></header>
+<table class="data-table scorecard"><thead><tr><th>Plan ref.</th><th>2017 target</th><th>Evidence 2026</th><th>Assessment</th></tr></thead><tbody><tr><td>Housing 1.1</td><td>Develop 75 affordable units with CHA vouchers / LIHTC (5 yrs)</td><td>No public build dates; city lists 352 supported units in CA 31</td><td><span class="st na">Cannot assess — request TRP/SCH records</span></td></tr><tr><td>Housing 1.2</td><td>250 affordable units via 21% inclusionary zoning (3 yrs)</td><td>City ARO inventory lists 11 ARO units in CA 31</td><td><span class="st miss">Far below target</span></td></tr><tr><td>Housing 3.1</td><td>Preserve 75 two-to-seven-unit properties (5 yrs)</td><td>Stock of 2–6 flat buildings stable: 3,491 (2016) → 3,513 (2025); cannot be attributed to the program</td><td><span class="st na">Context only</span></td></tr><tr><td>Housing 4.2</td><td>Foreclosure rate 1 per 200 parcels (5 yrs)</td><td>Filings per 200 parcels: 4.05 (2011) → 2.04 (2014); Recorder data on the portal end in March 2015</td><td><span class="st na">Cannot assess (baseline only)</span></td></tr><tr><td>Housing 4.5</td><td>500 property-tax exemptions/freezes (5 yrs)</td><td>No parcel-level exemption data on the open portal; the tax-code table suppresses 88% of Pilsen rows</td><td><span class="st na">Cannot assess</span></td></tr><tr><td>Jobs 3</td><td>Reduce 18th St vacancy rate to 5%</td><td>Licensed storefronts flat at 158; vacancy needs a walking survey</td><td><span class="st na">Cannot assess — repeat survey</span></td></tr><tr><td>Jobs 5</td><td>+5% residents employed in the Pilsen Industrial Corridor</td><td>Residents working in Pilsen: 6.3% (2014) → 5.8% (2024)</td><td><span class="st miss">Not met</span></td></tr><tr><td>Jobs 5</td><td>Industrial vacancy from 11.7% to 9%</td><td>Jobs located in Pilsen +31%; vacancy data not public</td><td><span class="st part">Direction positive</span></td></tr><tr><td>Health 2</td><td>+10% insurance enrollment, ages 18–64</td><td>Uninsured working-age: 40.9% → 15.6%</td><td><span class="st met">Met (policy-driven)</span></td></tr><tr><td>Health 5</td><td>+10% green-space ratio</td><td>Park acres per 1,000 residents +6% (2010 → 2020), only because population fell; no new Park District acreage</td><td><span class="st miss">Not met</span></td></tr><tr><td>Education 1</td><td>+20% enrollment at Pilsen schools</td><td>Enrollment at the 15 CPS schools in Pilsen −22.7% (SY2016-17 → SY2024-25), tracking a −23% drop in resident children</td><td><span class="st miss">Not met</span></td></tr><tr><td>Arts 4.4</td><td>5 new murals in 5 years</td><td>No public registry used</td><td><span class="st na">Cannot assess</span></td></tr><tr><td>Coordination 1</td><td>100% of resources on a community website</td><td>Qualitative</td><td><span class="st na">Ask PPC</span></td></tr></tbody></table>
+<div class="callout soft"><b>Records requested from partners</b> to complete this scorecard: affordable units developed and preserved (TRP, SCH, ESDC);
+workshop and counseling participants (SCH, TRP); property-tax exemptions initiated (Alderman's office / Assessor); artists trained
+(ESDC, PACC); murals and public art (PACC, ElevArte); historical enrollment 2005–2016 and student residence (CPS).</div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>The 2017 targets, scored</span><span class="pn">37</span></div></section><section class="page "><header class="opener"><div class="onum">14</div><div><div class="okick">Section</div><h1>What to track next</h1><p class="dek">A compact dashboard of indicators that can be refreshed every year from public data.</p></div></header>
+<table class="data-table"><thead><tr><th>Domain</th><th>Indicator</th><th>Source &amp; frequency</th><th>Suggested benchmark</th></tr></thead><tbody><tr><td>Displacement</td><td>Latino population and share by tract; long-tenure households</td><td>ACS 5-yr (annual)</td><td>Latino share ≥ 65%</td></tr><tr><td>Housing</td><td>Real median rent; renters burdened; affordable & ARO units</td><td>ACS; City inventory</td><td>+250 ARO units</td></tr><tr><td>Legacy business</td><td>Survival of 2016 inventory; Spanish-named share on 18th St</td><td>City licenses (annual)</td><td>Spanish-named share stable or rising</td></tr><tr><td>Local hiring</td><td>Share of Pilsen jobs held by residents</td><td>LODES (annual)</td><td>≥ 6% by 2030</td></tr><tr><td>Language access</td><td>Limited-English households</td><td>ACS</td><td>Service coverage, not a target</td></tr><tr><td>Health</td><td>Working-age uninsured</td><td>ACS</td><td>≤ Chicago rate</td></tr><tr><td>Digital & AI</td><td>Broadband; smartphone-only; tech occupations; AI module</td><td>ACS; survey; BTOS</td><td>Smartphone-only ≤ 5%</td></tr><tr><td>Safety</td><td>Violent & property rates vs Chicago</td><td>CPD (monthly)</td><td>Below city rate every year</td></tr></tbody></table>
+<div class="grid2">
+<div><h3>Five recommendations</h3>
+<ol class="recs">
+<li><b>Re-baseline the plan</b> with the verified figures in the Redline section before setting new targets.</li>
+<li><b>Keep services where immigrant households are:</b> one in seven Pilsen households is limited-English; plan language access for Pilsen and the neighborhoods to its west and south together.</li>
+<li><b>Protect legacy businesses:</b> follow the 70 businesses from the 2016 inventory still licensed in Pilsen and offer lease and succession support</li>
+<li><b>Local hiring from local growth:</b> pair job growth in Pilsen — largest in administrative support, wholesale, logistics and food service — with resident hiring agreements</li>
+<li><b>Add an AI & digital opportunity agenda</b> and repeat the community survey with a digital-skills module.</li>
+</ol></div>
+<div><h3>Next phase of this study</h3>
+<ul class="recs"><li>CPS student residence data (where Pilsen children attend school), via data-sharing agreement.</li>
+<li>Parcel-level property-tax exemptions and bills (Cook County PTAXSIM), to score the plan's tax-relief targets.</li>
+<li>Building permits and demolitions; a repeat of the 18th Street walking survey with the 2016 protocol.</li>
+<li>A new community survey (the 2016 survey was not repeated), with a digital-skills and AI module.</li>
+<li>Partner program records for the targets that public data cannot score.</li></ul></div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>What to track next</span><span class="pn">38</span></div></section><section class="page "><header class="opener"><div class="onum">A</div><div><div class="okick">Appendix</div><h1>Methodological appendix</h1><p class="dek">Research design, data provenance, estimation, robustness, validity and references.</p></div></header>
+<div class="grid2 methods-ac">
+<div>
+<h3>A.1 Research design</h3>
+<p>This study is a <b>longitudinal, multi-source, comparative case study</b> of one Chicago community area. It combines (i) repeated
+cross-sections of census and survey data aggregated to a fixed geography, (ii) administrative panels (business licenses, crime
+reports, employer–employee job records) and (iii) a document audit of the 2017 plan. Comparison with five neighboring
+community areas and the city provides a reference for secular trends; the design is <b>descriptive and diagnostic, not causal</b>:
+no estimate should be read as the effect of the 2017 plan or of any policy (Shadish, Cook & Campbell, 2002).</p>
+<h3>A.2 Research questions</h3>
+<ol class="recs">
+<li><b>RQ1 Verification.</b> Are the quantitative statements in the 2017 plan reproducible from their primary sources?</li>
+<li><b>RQ2 Change.</b> How did Pilsen's population, income, housing, employment, safety and digital access change from the
+plan's baseline (2011–15) to the latest data (2020–24 / 2024 / 2026)?</li>
+<li><b>RQ3 Relative position.</b> Do these changes differ from neighboring areas and from Chicago?</li>
+<li><b>RQ4 Spatial pattern.</b> Which tracts within Pilsen show signals of gentrification and Latino displacement?</li>
+<li><b>RQ5 Commercial succession.</b> How much of the 2016 business stock survived, moved or was replaced?</li>
+<li><b>RQ6 Technology.</b> What is Pilsen's baseline for digital access, technology employment and AI adoption?</li>
+</ol>
+</div>
+<div>
+<h3>A.3 Units, geography and time</h3>
+<p><b>Area of interest:</b> Chicago Community Area 31 (Lower West Side), identical to the 2017 plan. <b>Comparators:</b> CAs 30, 28, 60, 59, 58
+and the City of Chicago (all 77 CAs). <b>Periods:</b> 2000 and 2010 (decennial), ACS 2006–10 to 2020–24; administrative series annually
+(licenses 2006–2026, crimes 2007–2026, LODES 2002–2024). ACS 5-year estimates are period estimates; overlapping periods (e.g. 2013–17 and
+2015–19) are not independent and are shown for trend context only; formal change tests use the non-overlapping 2011–15 and 2020–24.</p>
+<h3>A.4 Operational definitions</h3>
+<p>All indicators are defined in the script that produces them (<i>scripts/12</i>, <i>14</i>, <i>01–02</i>, <i>20</i>, <i>30</i>, <i>50</i>) with the
+Census table and line numbers used. Shares are reported with their own universes (e.g., persons for whom poverty status is
+determined; renter households paying cash rent with computed burden). Income, rent and value are converted to 2024 dollars with
+CPI-U annual averages (1999 = 166.6; 2000 = 172.2; 2010 = 218.056; 2015 = 237.017; 2024 = 313.689).</p>
+<h3>A.5 Ethics and data protection</h3>
+<p>All data are public and published in aggregated or business-level form. No individual-level data on residents were used.
+Business names appear only as published in City license records. Results for small areas are reported with their uncertainty.</p>
+</div></div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">39</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.6 Data provenance</div>
+<h2 class="serif big">Every dataset, where it came from and when</h2>
+<p class="lede-sm">All sources were accessed programmatically on 2026-12-01. Raw downloads are cached in <i>data/raw/</i> (Census and LODES files are re-downloadable
+with scripts 11 and 30); every table in <i>outputs/tables/</i> is regenerated from code.</p>
+<table class="data-table compact prov"><thead><tr><th>Dataset</th><th>Publisher</th><th>Tables / identifiers</th><th>Coverage</th><th>Unit</th><th>Access point</th></tr></thead><tbody><tr><td>Decennial Census 2000 (SF1, SF3)</td><td>U.S. Census Bureau</td><td>SF1 P001, P004, PCT011, H004; SF3 P037, P052, P087, H062, H084</td><td>2000</td><td>Tract (2000)</td><td>api.census.gov/data/2000/dec/sf1 · /sf3</td></tr><tr><td>Decennial Census 2010 (SF1)</td><td>U.S. Census Bureau</td><td>P001, P005, PCT011, H004, P018</td><td>2010</td><td>Tract (2010)</td><td>api.census.gov/data/2010/dec/sf1</td></tr><tr><td>Decennial Census 2020 (DHC)</td><td>U.S. Census Bureau</td><td>P1, P9, H4, P16</td><td>2020</td><td>Tract (2020)</td><td>api.census.gov/data/2020/dec/dhc</td></tr><tr><td>American Community Survey, 5-year</td><td>U.S. Census Bureau</td><td>31 detailed tables (B01001 … B28002, C16002, C24010, C24030)</td><td>2006–10, 2011–15, 2013–17, 2015–19, 2020–24</td><td>Tract (2010/2020)</td><td>api.census.gov/data/{year}/acs/acs5</td></tr><tr><td>Tract relationship files</td><td>U.S. Census Bureau</td><td>il17trf.txt (2000–10); tab20_tract20_tract10_st17.txt</td><td>2000→2010→2020</td><td>Tract parts</td><td>www2.census.gov/geo/docs/maps-data/data/rel, rel2020</td></tr><tr><td>Gazetteer & TIGERweb tracts</td><td>U.S. Census Bureau</td><td>2020_gaz_tracts_17; tigerWMS_Census2020 layer 6</td><td>2020</td><td>Tract</td><td>www2.census.gov · tigerweb.geo.census.gov</td></tr><tr><td>LEHD Origin-Destination Employment Statistics (LODES 8)</td><td>U.S. Census Bureau</td><td>OD main/aux, WAC, RAC (JT00, JT01, S000)</td><td>2002–2024</td><td>Block (2020)</td><td>lehd.ces.census.gov/data/lodes/LODES8/il</td></tr><tr><td>Business Trends and Outlook Survey (BTOS)</td><td>U.S. Census Bureau</td><td>National, State, Top 25 MSA, Sector, Employment Size Class; Q7, Q8, Q9, Q10, Q28</td><td>Cycles 202525–202623</td><td>U.S., IL, Chicago MSA</td><td>www.census.gov/hfp/btos/downloads</td></tr><tr><td>Business Licenses</td><td>City of Chicago</td><td>r5kz-chrr (history); uupf-x98q (current active)</td><td>2002–Nov 2026</td><td>Address / CA</td><td>data.cityofchicago.org</td></tr><tr><td>Crimes – 2001 to Present</td><td>City of Chicago / CPD</td><td>ijzp-q8t2</td><td>2007–Nov 2026</td><td>Community area</td><td>data.cityofchicago.org</td></tr><tr><td>Affordable Rental Housing Developments</td><td>City of Chicago / DOH</td><td>s6ha-ppgi</td><td>Current</td><td>Property</td><td>data.cityofchicago.org</td></tr><tr><td>Community Area boundaries</td><td>City of Chicago</td><td>igwz-8jzy</td><td>Current</td><td>77 CAs</td><td>data.cityofchicago.org</td></tr><tr><td>Building Footprints</td><td>City of Chicago</td><td>syp8-uezg (active buildings, year built)</td><td>Current</td><td>Building</td><td>data.cityofchicago.org</td></tr><tr><td>School Profile Information; School Progress Reports</td><td>Chicago Public Schools</td><td>17 yearly datasets (IDs in docs/education_methods_findings.md)</td><td>SY2011-12 – SY2024-25</td><td>School</td><td>data.cityofchicago.org</td></tr><tr><td>Chicago Health Atlas (IDPH vital records, Healthy Chicago Survey, EPA, CDC PLACES)</td><td>Chicago Dept. of Public Health</td><td>API v1 indicator keys (docs/health_methods_findings.md)</td><td>2010–2024</td><td>Community area</td><td>chicagohealthatlas.org/api/v1</td></tr><tr><td>Public health statistics (historical); Park boundaries and locations</td><td>CDPH; Chicago Park District</td><td>qjr3-bm53, iqnk-2tcu, j6cj-r444; ejsh-fztr, wwy2-k7b3</td><td>1990–2016</td><td>Community area; park</td><td>data.cityofchicago.org</td></tr><tr><td>Parcel Sales; Assessed Values; Parcel Universe; characteristics</td><td>Cook County Assessor's Office</td><td>wvhk-k5uv, uzyt-m557, nj4t-kc8j, x54s-btds, 3r7i-mrz4</td><td>2010–Nov 2026</td><td>Parcel (PIN)</td><td>datacatalog.cookcountyil.gov</td></tr><tr><td>Foreclosure filings; Annual tax sale</td><td>Cook County Recorder; Treasurer</td><td>epxa-9ihc, 9br9-dhca, nk2q-7kjv; 55ju-2fs9</td><td>2011–Mar 2015</td><td>Parcel (PIN)</td><td>datacatalog.cookcountyil.gov</td></tr><tr><td>Consumer Price Index (CPI-U, U.S. city average)</td><td>U.S. Bureau of Labor Statistics</td><td>CUUR0000SA0, annual averages</td><td>1999–2024</td><td>National</td><td>bls.gov (values documented in code)</td></tr><tr><td>Pilsen Quality-of-Life Plan</td><td>UIC Great Cities Institute</td><td>Report v2.3 (printed pages cited)</td><td>2017</td><td>Pilsen</td><td>Provided by the project team</td></tr></tbody></table>
+<p class="small"><b>Software.</b> Python 3.13 (pandas 3.0, shapely 2.2, scikit-learn 1.9, matplotlib 3.11); Playwright 1.63/Chromium for typesetting. Random seeds fixed (7)
+for clustering and bootstrap. Census API key held outside the repository.</p>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">40</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.7 Estimation</div>
+<h2 class="serif big">Statistical methods</h2>
+<div class="grid2 methods-ac">
+<div>
+<h3>Geographic harmonization</h3>
+<p>For tract <i>t</i> and community area <i>c</i>, counts are allocated as <span class="eq">X<sub>c</sub> = Σ<sub>t</sub> w<sub>tc</sub> x<sub>t</sub></span>. For 2020 tracts
+w<sub>tc</sub> ∈ {0,1} (internal point in polygon). For 2010 tracts w<sub>tc</sub> is the share of the tract's land area in 2020 tracts belonging to <i>c</i>;
+for 2000 tracts, the share of the 2010 population in each 2000/2010 part (cf. Logan, Xu & Stults, 2014). Weights below 0.005 are dropped.
+Areal weighting assumes uniform density within tract parts; because Chicago tracts nest almost perfectly in community areas
+(CA 31: Σw = 11.0 of 11 tracts), allocation error is negligible for CA totals but not for tract-to-tract harmonization (A.8).</p>
+<h3>Uncertainty of ACS aggregates</h3>
+<p>MOE of a sum: <span class="eq">MOE<sub>c</sub> = √ Σ<sub>t</sub> (w<sub>tc</sub> MOE<sub>t</sub>)²</span>. Proportion <i>p = X/Y</i>:
+<span class="eq">MOE<sub>p</sub> = √(MOE<sub>X</sub>² − p² MOE<sub>Y</sub>²) / Y</span>, using the ratio form (+) when the radicand is negative (U.S. Census Bureau, 2020, ch. 8).
+These approximations ignore covariance between estimates and can over- or under-state the true margin of error (U.S. Census Bureau, 2020, ch. 8); tract-level ACS estimates carry large uncertainty (Spielman, Folch & Nagle, 2014).</p>
+<h3>Medians</h3>
+<p>Community-area medians are computed from aggregated frequency distributions by linear interpolation in the median bracket:
+<span class="eq">m = L + (N/2 − F) / f × h</span>, with lower bound <i>L</i>, cumulative count below the bracket <i>F</i>, bracket count <i>f</i> and width <i>h</i>.
+Averaging tract medians is invalid and is the likely source of inconsistent income figures in the 2017 plan. <b>Validation:</b> applied to single
+tracts, the routine reproduces the medians published by the Census Bureau for 2020–24 — gross rent (B25064) within 0.02% and household income
+(B19013) within 1.95% (median absolute error; <i>robust_median_validation.csv</i>). Aggregated medians carry no MOE here; their uncertainty is discussed qualitatively.</p>
+</div>
+<div>
+<h3>Testing change</h3>
+<p>For ACS estimates in non-overlapping periods: <span class="eq">z = (x̂<sub>2</sub> − x̂<sub>1</sub>) / √(SE<sub>1</sub>² + SE<sub>2</sub>²)</span>, SE = MOE / 1.645.
+With 43 indicators tested for Pilsen, the false discovery rate is controlled with the Benjamini–Hochberg (1995) procedure at q = 0.10:
+32 of 43 changes are significant at 90% and all 32 remain significant after adjustment (<i>robust_change_fdr_pilsen.csv</i>).
+Decennial counts are treated as fixed, although 2020 counts include disclosure-avoidance noise (Abowd, 2018; Kenny et al., 2021).</p>
+<h3>Typology</h3>
+<p>Adapted from Freeman (2005), Ding, Hwang & Divringi (2016) and the Urban Displacement Project. A tract is <i>eligible</i> if its 2011–15 median
+household income is ≤ the 40th percentile of Chicago tracts. Signals: Δ BA+ share and real growth of median gross rent above the citywide
+tract median. Latino population-loss signal: Latino count −10% or more and share −5 points or more. 2011–15 counts are areal-weighted onto 2020 tracts.</p>
+<h3>Segmentation</h3>
+<p>k-means (MacQueen, 1967) on nine z-standardized 2020–24 indicators for the 74 study-area tracts; 50 random starts. Model selection
+uses the silhouette coefficient (Rousseeuw, 1987) and bootstrap stability measured by the adjusted Rand index (Hubert & Arabie, 1985; Hennig, 2007).</p>
+<h3>Administrative panels</h3>
+<p>Businesses: account + site panel with interval merging (gaps ≤ 365 days) and 90-day renewal grace; validated against the City's
+current-active file (96% overlap). Relocations: same-account close/open at a distinct normalized address within −120/+365 days (lower bound).
+Crimes: FBI-style category definitions; rates per 1,000 using interpolated census population. LODES: Q2 primary and all jobs; out-of-state
+jobs from RAC minus in-state OD. BTOS: survey-weighted firm shares (Bonney et al., 2024); sector-weighted index = Σ<sub>s</sub> j<sub>s</sub> r<sub>s</sub> / Σ<sub>s</sub> j<sub>s</sub>.</p>
+</div></div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">41</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.8 Robustness</div>
+<h2 class="serif big">Do the conclusions survive other specifications?</h2>
+<p class="small">Specification = income-eligibility percentile · change threshold (median, mean or 60th percentile) · education signal (change in BA+ share in points, or ratio).</p>
+<div class="grid2">
+<div><h3>Typology sensitivity — Pilsen's 11 tracts under 18 specifications</h3>
+<table class="data-table compact tiny"><thead><tr><th>Specification</th><th>Gentrifying</th><th>Above line, both signals</th><th>Early signs</th><th>Above line, fewer signals</th><th>Gent. + intens.</th></tr></thead><tbody><tr><td>p30 · median · Δpp</td><td>3</td><td>5</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p30 · median · ratio</td><td>3</td><td>5</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p30 · mean · Δpp</td><td>2</td><td>5</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p30 · mean · ratio</td><td>1</td><td>4</td><td>2</td><td>4</td><td>5</td></tr><tr><td>p30 · p60 · Δpp</td><td>2</td><td>5</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p30 · p60 · ratio</td><td>2</td><td>5</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p40 · median · Δpp</td><td>5</td><td>3</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p40 · median · ratio</td><td>5</td><td>3</td><td>0</td><td>3</td><td>8</td></tr><tr><td>p40 · mean · Δpp</td><td>4</td><td>3</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p40 · mean · ratio</td><td>3</td><td>2</td><td>2</td><td>4</td><td>5</td></tr><tr><td>p40 · p60 · Δpp</td><td>4</td><td>3</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p40 · p60 · ratio</td><td>4</td><td>3</td><td>1</td><td>3</td><td>7</td></tr><tr><td>p50 · median · Δpp</td><td>6</td><td>2</td><td>2</td><td>1</td><td>8</td></tr><tr><td>p50 · median · ratio</td><td>6</td><td>2</td><td>2</td><td>1</td><td>8</td></tr><tr><td>p50 · mean · Δpp</td><td>5</td><td>2</td><td>3</td><td>1</td><td>7</td></tr><tr><td>p50 · mean · ratio</td><td>4</td><td>1</td><td>3</td><td>2</td><td>5</td></tr><tr><td>p50 · p60 · Δpp</td><td>5</td><td>2</td><td>3</td><td>1</td><td>7</td></tr><tr><td>p50 · p60 · ratio</td><td>5</td><td>2</td><td>3</td><td>1</td><td>7</td></tr></tbody></table>
+<p class="small">Across the 18 specifications, 5 to 8 of Pilsen's 11 tracts (median 7) are classified as gentrifying or higher-income
+intensifying; a tract is classified as low-income and not gentrifying in 1 of the 18. The qualitative conclusion (no Pilsen tract is low-income and unchanged) holds across specifications, but individual tract classes are also sensitive to ACS sampling error, which these specifications do not capture; the split between
+"gentrifying" and "intensifying" depends on the income threshold, and stricter change thresholds move tracts to "early signs" or "stable".</p></div>
+<div><h3>Displacement-signal thresholds</h3>
+<table class="data-table compact tiny"><thead><tr><th>Latino loss</th><th>Share drop</th><th>Pilsen tracts</th><th>Little Village</th><th>Chicago tracts</th></tr></thead><tbody><tr><td>≥5%</td><td>≥3 pp</td><td>7</td><td>5</td><td>185</td></tr><tr><td>≥5%</td><td>≥5 pp</td><td>7</td><td>4</td><td>152</td></tr><tr><td>≥5%</td><td>≥8 pp</td><td>6</td><td>4</td><td>107</td></tr><tr><td>≥10%</td><td>≥3 pp</td><td>7</td><td>5</td><td>174</td></tr><tr><td>≥10%</td><td>≥5 pp</td><td>7</td><td>4</td><td>147</td></tr><tr><td>≥10%</td><td>≥8 pp</td><td>6</td><td>4</td><td>105</td></tr><tr><td>≥15%</td><td>≥3 pp</td><td>6</td><td>4</td><td>163</td></tr><tr><td>≥15%</td><td>≥5 pp</td><td>6</td><td>4</td><td>140</td></tr><tr><td>≥15%</td><td>≥8 pp</td><td>5</td><td>4</td><td>100</td></tr></tbody></table>
+<p class="small">The number of Pilsen tracts flagged ranges from 5 to 7 of 11.</p>
+<h3>Cluster diagnostics</h3>
+<table class="data-table compact tiny"><thead><tr><th>k</th><th>Silhouette</th><th>Bootstrap ARI (mean)</th><th>ARI 5th pct.</th><th>Inertia</th></tr></thead><tbody><tr><td>2</td><td>0.266</td><td>0.73</td><td>0.565</td><td>457.5</td></tr><tr><td>3</td><td>0.269</td><td>0.585</td><td>0.324</td><td>383.0</td></tr><tr><td>4</td><td>0.219</td><td>0.588</td><td>0.293</td><td>323.2</td></tr><tr><td>5</td><td>0.207</td><td>0.523</td><td>0.344</td><td>287.3</td></tr><tr><td>6</td><td>0.215</td><td>0.541</td><td>0.357</td><td>257.1</td></tr><tr><td>7</td><td>0.215</td><td>0.582</td><td>0.412</td><td>227.8</td></tr></tbody></table>
+<p class="small"><b>Interpretation.</b> Cluster structure is weak to moderate (silhouette ≈ 0.2–0.27) and the k = 4 solution is moderately stable
+(mean ARI 0.59). Segments are therefore reported as an <i>exploratory, descriptive</i> device for service planning, not as natural types.
+k = 4 was retained for interpretability. Results depend on k: with k = 2 or 3, 7 of Pilsen&#8217;s 11 tracts group with Little Village&#8217;s core, whereas with k = 4 only one does.</p></div>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">42</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · A.9 Validity and limitations</div>
+<h2 class="serif big">Threats to validity</h2>
+<div class="cols2 methods-ac">
+<p><b>Construct validity.</b> Several constructs are proxies: Spanish-language business names for Latino-identified commerce; license
+non-renewal for closure; LODES jobs for employment (excludes self-employment and informal work); BTOS firm shares for AI adoption
+(not worker exposure). Each proxy is labeled as such where used.</p>
+<p><b>Internal validity.</b> Compositional change (in- and out-migration) and change among stable residents cannot be separated with
+cross-sectional data. Rising median incomes therefore describe the neighborhood, not the trajectory of long-time households.
+Policy shocks common to all areas (ACA coverage expansion, the COVID-19 pandemic, remote work) are visible in comparators.</p>
+<p><b>Statistical conclusion validity.</b> ACS sampling error is propagated and tested with FDR control for community-area indicators; tract-level classes (typology, segments) are reported on point estimates and are sensitive to sampling error; administrative counts are
+treated as complete enumerations, but are subject to reporting and classification changes (e.g., CPD categories, license types).
+Small counts (e.g., 165 information jobs) are volatile.</p>
+<p><b>Measurement and geography.</b> Areal-weighting and the modifiable areal unit problem (Openshaw, 1984) affect tract harmonization; the 2020
+census applies differential privacy (Kenny et al., 2021); ACS 2020 data collection was disrupted by the pandemic; LODES reassigns
+employer addresses (a 2015–2021 health/education relocation is documented).</p>
+<p><b>Survey versus complete counts.</b> Where both exist they are compared. Owner-occupancy is the clearest divergence: ACS estimates for Pilsen
+(27% in 2011–15, 32% in 2020–24) run several points above the 2010 and 2020 census counts (24% in both), consistent with lower survey response
+among renters; ACS tenure levels are therefore not interpreted.</p>
+<p><b>Ecological inference.</b> Area-level associations do not describe individuals (Robinson, 1950). Tract typologies flag places,
+not households.</p>
+<p><b>External validity.</b> Findings describe Pilsen and its comparators; Chicago's Latino gateway neighborhoods have followed
+divergent paths (Betancur, 2011; Hwang & Sampson, 2014).</p>
+<p><b>Plan audit.</b> Where the 2017 plan did not document methods, its figures were reverse-engineered; a figure labeled "Not reproduced"
+may reflect undocumented choices rather than error.</p>
+<p><b>Not covered.</b> Program outputs recorded by partner organizations; resident perceptions (the 2016 survey was not repeated);
+qualitative evidence. These are priorities for the next phase.</p>
+</div><div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">43</span></div></section><section class="page ">
+<div class="eyebrow">Appendix · References</div>
+<h2 class="serif big">References</h2>
+<div class="refs"><p>Abowd, J. M. (2018). The U.S. Census Bureau adopts differential privacy. In <i>Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining</i> (p. 2867). ACM.</p><p>Bailey, M. J., Muth, R. F., & Nourse, H. O. (1963). A regression method for real estate price index construction. <i>Journal of the American Statistical Association, 58</i>(304), 933–942.</p><p>Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. <i>Journal of the Royal Statistical Society: Series B, 57</i>(1), 289–300.</p><p>Betancur, J. J. (2011). Gentrification and community fabric in Chicago. <i>Urban Studies, 48</i>(2), 383–406.</p><p>Bonney, K., Breaux, C., Buffington, C., Dinlersoz, E., Foster, L., Goldschlag, N., Haltiwanger, J., Kroff, Z., & Savage, K. (2024). <i>Tracking firm use of AI in real time: A snapshot from the Business Trends and Outlook Survey</i> (NBER Working Paper No. 32319). National Bureau of Economic Research.</p><p>Case, K. E., & Shiller, R. J. (1989). The efficiency of the market for single-family homes. <i>American Economic Review, 79</i>(1), 125–137.</p><p>Chicago Department of Public Health. (2026). <i>Chicago Health Atlas</i> [Data set; API v1]. Retrieved December 1, 2026, from chicagohealthatlas.org.</p><p>Chicago Department of Public Health. (various years). <i>Healthy Chicago Survey</i>. City of Chicago.</p><p>Chicago Park District. (2016–2022). <i>Parks – Locations</i> [wwy2-k7b3] and <i>Park Boundaries</i> [ejsh-fztr]. Chicago Data Portal. Retrieved December 1, 2026.</p><p>Chicago Public Schools. (2012–2014). <i>Progress Report Cards</i> (SY2011-12 to SY2013-14) [Data sets: 9xs2-f89t, qemx-3d9f, 2m8w-izji]. Chicago Data Portal. Retrieved December 1, 2026.</p><p>Chicago Public Schools. (2017–2025). <i>Chicago Public Schools – School Profile Information</i> (SY2016-17 to SY2024-25) and <i>School Progress Reports</i> (SY2015-16 to SY2024-25) [Data sets]. Chicago Data Portal. Retrieved December 1, 2026.</p><p>City of Chicago. (2026). <i>Business Licenses</i> [r5kz-chrr]; <i>Crimes – 2001 to Present</i> [ijzp-q8t2]; <i>Affordable Rental Housing Developments</i> [s6ha-ppgi]; <i>Boundaries – Community Areas</i> [igwz-8jzy]. Chicago Data Portal. Retrieved December 1, 2026.</p><p>Cook County Assessor's Office. (2026). <i>Assessor – Parcel Sales</i> [wvhk-k5uv]; <i>Assessed Values</i> [uzyt-m557]; <i>Parcel Universe (Historical)</i> [nj4t-kc8j]; <i>Residential characteristics</i> [x54s-btds, 3r7i-mrz4]. Cook County Open Data. Retrieved December 1, 2026.</p><p>Cook County Recorder of Deeds. (2015). <i>Foreclosures, 2011–March 2015</i> [epxa-9ihc, 9br9-dhca, nk2q-7kjv]. Cook County Open Data. Retrieved December 1, 2026.</p><p>Ding, L., Hwang, J., & Divringi, E. (2016). Gentrification and residential mobility in Philadelphia. <i>Regional Science and Urban Economics, 61</i>, 38–51.</p><p>Efron, B., & Tibshirani, R. J. (1993). <i>An introduction to the bootstrap</i>. Chapman & Hall.</p><p>Eloundou, T., Manning, S., Mishkin, P., & Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. <i>Science, 384</i>(6702), 1306–1308.</p><p>Felten, E., Raj, M., & Seamans, R. (2021). Occupational, industry, and geographic exposure to artificial intelligence: A novel dataset and its potential uses. <i>Strategic Management Journal, 42</i>(12), 2195–2217.</p><p>Freeman, L. (2005). Displacement or succession? Residential mobility in gentrifying neighborhoods. <i>Urban Affairs Review, 40</i>(4), 463–491.</p><p>Hennig, C. (2007). Cluster-wise assessment of cluster stability. <i>Computational Statistics & Data Analysis, 52</i>(1), 258–271.</p><p>Hubert, L., & Arabie, P. (1985). Comparing partitions. <i>Journal of Classification, 2</i>(1), 193–218.</p><p>Hwang, J., & Sampson, R. J. (2014). Divergent pathways of gentrification: Racial inequality and the social order of renewal in Chicago neighborhoods. <i>American Sociological Review, 79</i>(4), 726–751.</p><p>International Association of Assessing Officers. (2013). <i>Standard on ratio studies</i>. IAAO.</p><p>Kenny, C. T., Kuriwaki, S., McCartan, C., Rosenman, E. T. R., Simko, T., & Imai, K. (2021). The use of differential privacy for census data and its impact on redistricting: The case of the 2020 U.S. Census. <i>Science Advances, 7</i>(41), eabk3283.</p><p>Logan, J. R., Xu, Z., & Stults, B. J. (2014). Interpolating U.S. decennial census tract data from as early as 1970 to 2010: A longitudinal tract database. <i>The Professional Geographer, 66</i>(3), 412–420.</p><p>MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. In <i>Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability</i> (Vol. 1, pp. 281–297). University of California Press.</p><p>Markides, K. S., & Coreil, J. (1986). The health of Hispanics in the southwestern United States: An epidemiologic paradox. <i>Public Health Reports, 101</i>(3), 253–265.</p><p>Openshaw, S. (1984). <i>The modifiable areal unit problem</i> (CATMOG 38). Geo Books.</p><p>Robinson, W. S. (1950). Ecological correlations and the behavior of individuals. <i>American Sociological Review, 15</i>(3), 351–357.</p><p>Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. <i>Journal of Computational and Applied Mathematics, 20</i>, 53–65.</p><p>Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). <i>Experimental and quasi-experimental designs for generalized causal inference</i>. Houghton Mifflin.</p><p>Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. <i>Applied Geography, 46</i>, 147–157.</p><p>U.S. Census Bureau. (2020). <i>Understanding and using American Community Survey data: What all data users need to know</i>. U.S. Government Publishing Office.</p><p>U.S. Census Bureau. (n.d.). <i>Business Trends and Outlook Survey: Methodology</i>. Retrieved December 1, 2026, from www.census.gov/hfp/btos.</p><p>U.S. Census Bureau. (n.d.). <i>LEHD Origin-Destination Employment Statistics (LODES) dataset structure, version 8</i>. Center for Economic Studies.</p><p>UIC Great Cities Institute. (2017). <i>Pilsen quality-of-life plan</i> (v2.3). University of Illinois at Chicago, for the Pilsen Planning Committee.</p><p>Urban Displacement Project. (n.d.). <i>Gentrification and displacement typology: Methodology</i>. University of California, Berkeley.</p><p>Wilson, D., Wouters, J., & Grammenos, D. (2004). Successful protect-community discourse: Spatiality and politics in Chicago's Pilsen neighborhood. <i>Environment and Planning A, 36</i>(7), 1173–1190.</p></div>
+<div class="folio"><span>Pilsen, Ten Years On<span class="sep">/</span>Methodological appendix</span><span class="pn">44</span></div></section><section class="page backcover">
+<div class="back">
+<p class="serif">Pilsen, Ten Years On</p>
+<p>A data update to the 2017 Pilsen Quality-of-Life Plan.<br/>Working edition, December 2026.</p>
+<p class="small">Data, code and tables are available from the project team. All data are public. Figures may be reproduced with attribution.</p>
+</div></section></body></html>

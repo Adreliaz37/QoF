@@ -1,0 +1,13 @@
+variant,count,population,rate,rank,chi_rate
+V1 violent (this study),270,34558.2,7.8,37,10.2
+V2 violent + ALL battery & assault,813,34558.2,23.5,36,30.6
+"V3 violent FBI index (01A,02,03,04A,04B)",276,34558.2,8.0,38,10.4
+P1 property (this study),852,34558.2,24.7,46,32.2
+"P2 property FBI index (05,06,07,09)",852,34558.2,24.7,46,32.2
+P3 property + DECEPTIVE PRACTICE,1024,34558.2,29.6,46,39.3
+Q1 QoL 7 types (this study),544,34558.2,15.7,35,19.6
+Q2 QoL without CRIMINAL DAMAGE,145,34558.2,4.2,39,8.2
+Q3 QoL without NARCOTICS,461,34558.2,13.3,35,14.7
+Q4 QoL 7 types + INTERFERENCE + WEAPONS,581,34558.2,16.8,34,21.2
+Q5 QoL = CRIMINAL DAMAGE + NARCOTICS only,482,34558.2,13.9,34,16.3
+Q6 QoL = CRIMINAL DAMAGE + NARCOTICS + PROSTITUTION,482,34558.2,13.9,34,16.6
